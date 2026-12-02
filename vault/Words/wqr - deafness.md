@@ -2,12 +2,42 @@
 type: word
 lemma: "وَقْر"
 slug: "wqr - deafness"
+root: "wqr"
+root_ar: "وقر"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَقْر", "وقر"]
 ---
 
 # wqr - deafness
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وقر` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>*n - ears` · `أُذُن` · 6 shared ayahs
+- `>knp - coverings` · `أَكِنَّة` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+- `qlb - hearts` · `قَلْب` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>*n - by permission` · `أذن` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `jEl - we made` · `جعل` · 4 shared ayahs
+- `knn - coverings` · `كنن` · 4 shared ayahs
+- `qlb - hearts` · `قلب` · 4 shared ayahs
 
 ## Graph connections
 

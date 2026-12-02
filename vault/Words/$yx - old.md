@@ -2,12 +2,42 @@
 type: word
 lemma: "شَيْخ"
 slug: "$yx - old"
+root: "$yx"
+root_ar: "شيخ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَيْخ", "شيخ"]
 ---
 
 # $yx - old
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `شيخ` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>b - father` · `أَب` · 2 shared ayahs
+- `kbyr - great` · `كَبِير` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>$d - maturity` · `أَشُدّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>bw - forefathers` · `أبو` · 2 shared ayahs
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

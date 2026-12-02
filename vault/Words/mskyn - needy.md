@@ -2,12 +2,50 @@
 type: word
 lemma: "مِسْكِين"
 slug: "mskyn - needy"
+root: "skn"
+root_ar: "سكن"
 surah_count: 18
 ayah_count: 23
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِسْكِين", "مسكين"]
 ---
 
 # mskyn - needy
+
+## At a glance
+
+- **Counts:** 18 surahs · 23 ayahs · 23 occurrences · 12 written forms
+- **Root:** `سكن` — across all its lemmas the root occurs in 66 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `skn - dwell` · `سَكَنَ` · 15 ayahs
+- `mskn - dwellings` · `مَسْكَن` · 12 ayahs
+- `skynp - tranquility` · `سَكِينَة` · 6 ayahs
+- `>skn - lodge them` · `أَسْكَن` · 5 ayahs
+- `skn - rest` · `سَكَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qrbY - relatives` · `قُرْبَى` · 9 shared ayahs
+- `sbyl - way` · `سَبِيل` · 9 shared ayahs
+- `Abn - son` · `ابْن` · 8 shared ayahs
+- `ytym - orphans` · `يَتِيم` · 8 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `qrb - near` · `قرب` · 10 shared ayahs
+- `TEm - food` · `طعم` · 9 shared ayahs
+- `bny - son` · `بني` · 9 shared ayahs
+- `sbl - way` · `سبل` · 9 shared ayahs
 
 ## Graph connections
 

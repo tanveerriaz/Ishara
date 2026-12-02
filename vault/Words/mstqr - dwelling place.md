@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسْتَقَرّ"
 slug: "mstqr - dwelling place"
+root: "qrr"
+root_ar: "قرر"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْتَقَرّ", "مستقر"]
 ---
 
 # mstqr - dwelling place
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 8 written forms
+- **Root:** `قرر` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qrAr - settlement` · `قَرار` · 9 ayahs
+- `tqr - may cooled` · `تَقَرَّ` · 5 ayahs
+- `>qrr - you ratified` · `أَقْرَرْ` · 3 ayahs
+- `mstqr - placed` · `مُسْتَقِرّ` · 3 ayahs
+- `qrp - comfort` · `قُرَّة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Edw - enemy` · `عَدُوّ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Hyn - time` · `حِين` · 2 shared ayahs
+- `bED - others` · `بَعْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `Edw - enemy` · `عدو` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
 
 ## Graph connections
 

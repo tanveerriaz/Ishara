@@ -2,12 +2,46 @@
 type: word
 lemma: "عَزْم"
 slug: "Ezm - determination"
+root: "Ezm"
+root_ar: "عزم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَزْم", "عزم"]
 ---
 
 # Ezm - determination
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `عزم` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ezm - they resolve` · `عَزَمَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sbr - patient` · `صَبَرَ` · 4 shared ayahs
+- `>mr - command` · `أَمْر` · 3 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+- `>*Y - hurt` · `أَذًى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sbr - patient` · `صبر` · 4 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
 
 ## Graph connections
 

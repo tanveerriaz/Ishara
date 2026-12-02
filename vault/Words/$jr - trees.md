@@ -2,12 +2,46 @@
 type: word
 lemma: "شَجَر"
 slug: "$jr - trees"
+root: "$jr"
+root_ar: "شجر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَجَر", "شجر"]
 ---
 
 # $jr - trees
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `شجر` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$jrp - tree` · `شَجَرَة` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jbl - mountains` · `جَبَل` · 2 shared ayahs
+- `mA' - water` · `ماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jbl - mountains` · `جبل` · 2 shared ayahs
+- `mwh - water` · `موه` · 2 shared ayahs
 
 ## Graph connections
 

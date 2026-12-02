@@ -2,12 +2,50 @@
 type: word
 lemma: "مُؤْمِنَة"
 slug: "m&mnp - believing women"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 13
 ayah_count: 24
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُؤْمِنَة", "مؤمنة"]
 ---
 
 # m&mnp - believing women
+
+## At a glance
+
+- **Counts:** 13 surahs · 24 ayahs · 28 occurrences · 15 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+- `Amn - secure` · `آمِن` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 5 shared ayahs
+- `>y - o you` · `أَيّ` · 5 shared ayahs
+- `AtY - give` · `آتَى` · 5 shared ayahs
+- `EZym - great` · `عَظِيم` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `byn - clear` · `بين` · 8 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
 
 ## Graph connections
 

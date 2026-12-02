@@ -2,12 +2,50 @@
 type: word
 lemma: "مُقام"
 slug: "mqAm - resting place"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُقام", "مقام"]
 ---
 
 # mqAm - resting place
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mstqr - dwelling place` · `مُسْتَقَرّ` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `Ast>*n - ask permission` · `اسْتَأْذَنَ` · 1 shared ayah
+- `Hsn - good 3` · `حَسُنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qrr - comfort` · `قرر` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `Hsn - good` · `حسن` · 1 shared ayah
+- `Twf - group` · `طوف` · 1 shared ayah
 
 ## Graph connections
 

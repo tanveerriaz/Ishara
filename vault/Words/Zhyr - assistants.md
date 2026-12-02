@@ -2,12 +2,50 @@
 type: word
 lemma: "ظَهِير"
 slug: "Zhyr - assistants"
+root: "Zhr"
+root_ar: "ظهر"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظَهِير", "ظهير"]
 ---
 
 # Zhyr - assistants
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `ظهر` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zhr - backs` · `ظَهْر` · 15 ayahs
+- `Zhr - apparent` · `ظَهَرَ` · 9 ayahs
+- `>Zhr - manifest it` · `أَظْهَرَ` · 8 ayahs
+- `ZAhr - apparent` · `ظاهِر` · 8 ayahs
+- `ZAhr - pronounce zihar` · `ظاهَرُ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `dwn - besides` · `دون` · 2 shared ayahs
 
 ## Graph connections
 

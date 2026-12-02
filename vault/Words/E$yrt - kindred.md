@@ -2,12 +2,49 @@
 type: word
 lemma: "عَشِيرَت"
 slug: "E$yrt - kindred"
+root: "E$r"
+root_ar: "عشر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَشِيرَت", "عشيرت"]
 ---
 
 # E$yrt - kindred
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عشر` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E$r - ten` · `عَشْر` · 7 ayahs
+- `E$r - ten 2` · `عَشَر` · 4 ayahs
+- `E$rp - ten days` · `عَشَرَة` · 2 ayahs
+- `E$rp - twelve` · `عَشْرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x - brother` · `أَخ` · 2 shared ayahs
+- `AbA' - forefathers` · `آباء` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>bw - forefathers` · `أبو` · 2 shared ayahs
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

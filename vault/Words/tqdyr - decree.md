@@ -2,12 +2,50 @@
 type: word
 lemma: "تَقْدِير"
 slug: "tqdyr - decree"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَقْدِير", "تقدير"]
 ---
 
 # tqdyr - decree
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `Ezyz - all-mighty` · `عَزِيز` · 3 shared ayahs
+- `$ms - sun` · `شَمْس` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Ezz - all-mighty` · `عزز` · 3 shared ayahs
+- `$ms - sun` · `شمس` · 2 shared ayahs
+- `SbH - morning` · `صبح` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
 
 ## Graph connections
 

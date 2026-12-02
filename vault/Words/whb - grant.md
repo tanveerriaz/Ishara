@@ -2,12 +2,42 @@
 type: word
 lemma: "وَهَبَ"
 slug: "whb - grant"
+root: "whb"
+root_ar: "وهب"
 surah_count: 12
 ayah_count: 21
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَهَبَ", "وهب"]
 ---
 
 # whb - grant
+
+## At a glance
+
+- **Counts:** 12 surahs · 21 ayahs · 22 occurrences · 11 written forms
+- **Root:** `وهب` — across all its lemmas the root occurs in 22 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 6 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 4 shared ayahs
+- `SAlH - righteous` · `صالِح` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `jEl - we made` · `جعل` · 6 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 5 shared ayahs
+- `rHm - mercy` · `رحم` · 5 shared ayahs
+- `*rr - offspring` · `ذرر` · 4 shared ayahs
 
 ## Graph connections
 

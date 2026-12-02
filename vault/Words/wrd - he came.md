@@ -2,12 +2,47 @@
 type: word
 lemma: "وَرَدَ"
 slug: "wrd - he came"
+root: "wrd"
+root_ar: "ورد"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَرَدَ", "ورد"]
 ---
 
 # wrd - he came
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `ورد` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wArd - water drawer` · `وارِد` · 3 ayahs
+- `wrd - place` · `وِرْد` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yx - old` · `شَيْخ` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>b - father` · `أَب` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `Amr>t - wife` · `امْرَأَت` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$yx - old` · `شيخ` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>lh - god` · `أله` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

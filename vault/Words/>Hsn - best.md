@@ -2,12 +2,50 @@
 type: word
 lemma: "أَحْسَن"
 slug: ">Hsn - best"
+root: "Hsn"
+root_ar: "حسن"
 surah_count: 22
 ayah_count: 36
+occurrence_count: 36
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحْسَن", "أحسن"]
 ---
 
 # >Hsn - best
+
+## At a glance
+
+- **Counts:** 22 surahs · 36 ayahs · 36 occurrences · 10 written forms
+- **Root:** `حسن` — across all its lemmas the root occurs in 177 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHsn - good-doers` · `مُحْسِن` · 38 ayahs
+- `Hsnp - good` · `حَسَنَة` · 30 ayahs
+- `Hsn - good` · `حَسَن` · 20 ayahs
+- `>Hsn - do good` · `أَحْسَنَ` · 19 ayahs
+- `HsnY - best` · `حُسْنَى` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `Eml - do` · `عَمِلَ` · 8 shared ayahs
+- `jzY - we recompense` · `جَزَى` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>y - o you` · `أَيّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `Eml - do` · `عمل` · 11 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `jzy - recompense` · `جزي` · 6 shared ayahs
 
 ## Graph connections
 

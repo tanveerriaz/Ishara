@@ -2,12 +2,50 @@
 type: word
 lemma: "لِقاء"
 slug: "lqA' - meeting"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 13
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لِقاء", "لقاء"]
 ---
 
 # lqA' - meeting
+
+## At a glance
+
+- **Counts:** 13 surahs · 24 ayahs · 24 occurrences · 10 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+- `tlqY - then received` · `تَلَقَّى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `ywm - day` · `يَوْم` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
 
 ## Graph connections
 

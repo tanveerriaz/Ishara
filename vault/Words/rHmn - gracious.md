@@ -2,12 +2,50 @@
 type: word
 lemma: "رَحْمٰن"
 slug: "rHmn - gracious"
+root: "rHm"
+root_ar: "رحم"
 surah_count: 18
 ayah_count: 56
+occurrence_count: 57
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَحْمٰن", "رحمن"]
 ---
 
 # rHmn - gracious
+
+## At a glance
+
+- **Counts:** 18 surahs · 56 ayahs · 57 occurrences · 12 written forms
+- **Root:** `رحم` — across all its lemmas the root occurs in 313 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 116 ayahs
+- `rHmp - mercy` · `رَحْمَة` · 112 ayahs
+- `rHm - receive mercy` · `رَحِمَ` · 28 ayahs
+- `>rHAm - wombs` · `أَرْحام` · 12 ayahs
+- `rAHm - merciful` · `راحِم` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `<lh - god` · `إِلٰه` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 19 shared ayahs
+- `Ebd - worship` · `عبد` · 9 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>x* - take` · `أخذ` · 7 shared ayahs
+- `smw - name` · `سمو` · 7 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَيان"
 slug: "byAn - declaration"
+root: "byn"
+root_ar: "بين"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيان", "بيان"]
 ---
 
 # byAn - declaration
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بين` — across all its lemmas the root occurs in 454 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byn - between them` · `بَيْن` · 217 ayahs
+- `mbyn - clear` · `مُبِين` · 119 ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 69 ayahs
+- `byn - makes clear` · `بَيَّنُ` · 35 ayahs
+- `tbyn - became clear` · `تَبَيَّنَ` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - he taught` · `عَلَّمَ` · 1 shared ayah
+- `hdY - guidance` · `هُدًى` · 1 shared ayah
+- `mtqy - righteous` · `مُتَّقي` · 1 shared ayah
+- `mwEZp - admonition` · `مَوْعِظَة` · 1 shared ayah
+- `nAs - people` · `ناس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `hdy - guide` · `هدي` · 1 shared ayah
+- `wEZ - admonition` · `وعظ` · 1 shared ayah
+- `wqy - fear` · `وقي` · 1 shared ayah
 
 ## Graph connections
 

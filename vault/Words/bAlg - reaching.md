@@ -2,12 +2,50 @@
 type: word
 lemma: "بالِغ"
 slug: "bAlg - reaching"
+root: "blg"
+root_ar: "بلغ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بالِغ", "بالغ"]
 ---
 
 # bAlg - reaching
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `بلغ` — across all its lemmas the root occurs in 73 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blg - he reached` · `بَلَغَ` · 38 ayahs
+- `blAg - conveyance` · `بَلاغ` · 15 ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 5 ayahs
+- `blg - convey` · `بَلَّغْ` · 5 ayahs
+- `bAlgp - conclusive` · `بالِغَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `>jl - term` · `أَجَل` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

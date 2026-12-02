@@ -2,12 +2,44 @@
 type: word
 lemma: "مُنقَلِب"
 slug: "mnqlb - will return"
+root: "qlb"
+root_ar: "قلب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنقَلِب", "منقلب"]
 ---
 
 # mnqlb - will return
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قلب` — across all its lemmas the root occurs in 155 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qlb - hearts` · `قَلْب` · 124 ayahs
+- `Anqlb - turns back` · `انقَلَبَ` · 15 ayahs
+- `qlb - had upset` · `قَلَّبُ` · 6 ayahs
+- `tqlb - movement` · `تَقَلُّب` · 5 ayahs
+- `mnqlb - as return` · `مُنقَلَب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "غَفْلَة"
 slug: "gflp - heedlessness"
+root: "gfl"
+root_ar: "غفل"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَفْلَة", "غفلة"]
 ---
 
 # gflp - heedlessness
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `غفل` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gAfl - unaware` · `غافِل` · 27 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Aqtrb - has approached` · `اقْتَرَبَ` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qDY - surely` · `قَضَى` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qDy - surely` · `قضي` · 2 shared ayahs
+- `qrb - near` · `قرب` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
 
 ## Graph connections
 

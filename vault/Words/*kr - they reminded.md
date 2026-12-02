@@ -2,12 +2,50 @@
 type: word
 lemma: "ذُكِّرَ"
 slug: "*kr - they reminded"
+root: "*kr"
+root_ar: "ذكر"
 surah_count: 15
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذُكِّرَ", "ذكر"]
 ---
 
 # *kr - they reminded
+
+## At a glance
+
+- **Counts:** 15 surahs · 18 ayahs · 18 occurrences · 7 written forms
+- **Root:** `ذكر` — across all its lemmas the root occurs in 264 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 79 ayahs
+- `*kr - reminder` · `ذِكْر` · 71 ayahs
+- `t*kr - remember` · `تَذَكَّرَ` · 50 ayahs
+- `*krY - reminder` · `ذِكْرَى` · 23 ayahs
+- `*kr - male` · `ذَكَر` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `nsy - they forgot` · `نَسِيَ` · 5 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `nsy - they forgot` · `نسي` · 5 shared ayahs
+- `>x* - take` · `أخذ` · 4 shared ayahs
 
 ## Graph connections
 

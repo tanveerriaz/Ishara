@@ -2,12 +2,50 @@
 type: word
 lemma: "جَمْع"
 slug: "jmE - two hosts"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 11
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَمْع", "جمع"]
 ---
 
 # jmE - two hosts
+
+## At a glance
+
+- **Counts:** 11 surahs · 13 ayahs · 13 occurrences · 11 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jmyE - all` · `جَمِيع` · 50 ayahs
+- `>jmE - all` · `أَجْمَع` · 26 ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 22 ayahs
+- `>jmE - agreed` · `أَجْمَعُ` · 4 ayahs
+- `jAmE - will gather` · `جامِع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+- `AltqY - met` · `الْتَقَى` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `lqy - meeting` · `لقي` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "تُرْجِي"
 slug: "trjy - postpone him"
+root: "rjw"
+root_ar: "رجو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تُرْجِي", "ترجي"]
 ---
 
 # trjy - postpone him
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `رجو` — across all its lemmas the root occurs in 27 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yrjwA - expect` · `يَرْجُوا۟` · 21 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x - brother` · `أَخ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>dnY - nearer` · `أَدْنَى` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `H$r - will gathered` · `حشر` · 2 shared ayahs
+- `mdn - city` · `مدن` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

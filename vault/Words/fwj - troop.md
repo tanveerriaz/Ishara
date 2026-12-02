@@ -2,12 +2,42 @@
 type: word
 lemma: "فَوْج"
 slug: "fwj - troop"
+root: "fwj"
+root_ar: "فوج"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَوْج", "فوج"]
 ---
 
 # fwj - troop
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `فوج` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

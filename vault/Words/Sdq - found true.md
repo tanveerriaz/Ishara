@@ -2,12 +2,50 @@
 type: word
 lemma: "صَدَّقَ"
 slug: "Sdq - found true"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدَّقَ", "صدق"]
 ---
 
 # Sdq - found true
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `>HSnt - guarded` · `أَحْصَنَتْ` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

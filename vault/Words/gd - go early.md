@@ -2,12 +2,47 @@
 type: word
 lemma: "غَدَ"
 slug: "gd - go early"
+root: "gdw"
+root_ar: "غدو"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَدَ", "غد"]
 ---
 
 # gd - go early
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `غدو` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gd - tomorrow` · `غَد` · 5 ayahs
+- `gdw - mornings` · `غُدُوّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+- `Hrv - harvest` · `حَرْث` · 1 shared ayah
+- `bw> - post` · `بَوَّأَ` · 1 shared ayah
+- `kAn - is` · `كانَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Hrv - harvest` · `حرث` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

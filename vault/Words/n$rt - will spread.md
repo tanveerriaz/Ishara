@@ -2,12 +2,48 @@
 type: word
 lemma: "نُشِرَتْ"
 slug: "n$rt - will spread"
+root: "n$r"
+root_ar: "نشر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُشِرَتْ", "نشرت"]
 ---
 
 # n$rt - will spread
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `نشر` — across all its lemmas the root occurs in 20 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n$wr - resurrection` · `نُشُور` · 5 ayahs
+- `>n$r - raise dead` · `أَنشَرَ` · 3 ayahs
+- `tnt$r - then disperse` · `تَنتَشِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rHmp - mercy` · `رَحْمَة` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `AEtzl - they withdraw you` · `اعْتَزَلَ` · 1 shared ayah
+- `Ebd - worship` · `عَبَدَ` · 1 shared ayah
+- `Hmyd - praiseworthy` · `حَمِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rHm - mercy` · `رحم` · 2 shared ayahs
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>wy - abode` · `أوي` · 1 shared ayah
+- `Ebd - worship` · `عبد` · 1 shared ayah
+- `Ezl - they withdraw you` · `عزل` · 1 shared ayah
 
 ## Graph connections
 

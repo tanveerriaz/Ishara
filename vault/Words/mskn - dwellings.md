@@ -2,12 +2,50 @@
 type: word
 lemma: "مَسْكَن"
 slug: "mskn - dwellings"
+root: "skn"
+root_ar: "سكن"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسْكَن", "مسكن"]
 ---
 
 # mskn - dwellings
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 11 written forms
+- **Root:** `سكن` — across all its lemmas the root occurs in 66 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 23 ayahs
+- `skn - dwell` · `سَكَنَ` · 15 ayahs
+- `skynp - tranquility` · `سَكِينَة` · 6 ayahs
+- `>skn - lodge them` · `أَسْكَن` · 5 ayahs
+- `skn - rest` · `سَكَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>hlk - we destroyed` · `أَهْلَكَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `Tybp - good things` · `طَيِّبَة` · 3 shared ayahs
+- `hdY - guide` · `هَدَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Tyb - good things` · `طيب` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `hlk - we destroyed` · `هلك` · 3 shared ayahs
 
 ## Graph connections
 

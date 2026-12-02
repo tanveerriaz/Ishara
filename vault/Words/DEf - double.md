@@ -2,12 +2,50 @@
 type: word
 lemma: "ضِعْف"
 slug: "DEf - double"
+root: "DEf"
+root_ar: "ضعف"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضِعْف", "ضعف"]
 ---
 
 # DEf - double
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 11 occurrences · 9 written forms
+- **Root:** `ضعف` — across all its lemmas the root occurs in 45 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yDAEf - will doubled` · `يُضاعِفُ` · 9 ayahs
+- `AstDEf - were oppressed` · `اسْتَضْعَفُ` · 8 ayahs
+- `DEyf - weak` · `ضَعِيف` · 8 ayahs
+- `DEf - they weakened` · `ضَعُفَ` · 2 ayahs
+- `DEf - weakness` · `ضَعْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
 
 ## Graph connections
 

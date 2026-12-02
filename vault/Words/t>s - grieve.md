@@ -2,12 +2,42 @@
 type: word
 lemma: "تَأْسَ"
 slug: "t>s - grieve"
+root: ">sw"
+root_ar: "أسو"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَأْسَ", "تأس"]
 ---
 
 # t>s - grieve
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `أسو` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "قَدَّمَ"
 slug: "qdm - sent forth"
+root: "qdm"
+root_ar: "قدم"
 surah_count: 23
 ayah_count: 27
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدَّمَ", "قدم"]
 ---
 
 # qdm - sent forth
+
+## At a glance
+
+- **Counts:** 23 surahs · 27 ayahs · 27 occurrences · 9 written forms
+- **Root:** `قدم` — across all its lemmas the root occurs in 48 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdm - feet` · `قَدَم` · 8 ayahs
+- `ystqdm - seek advance it` · `يَسْتَقْدِمُ` · 4 ayahs
+- `qdym - old` · `قَدِيم` · 3 ayahs
+- `qdm - he will precede` · `قَدِمْ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yd - hands` · `يَد` · 14 shared ayahs
+- `nfs - themselves` · `نَفْس` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `ydy - hands` · `يدي` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 6 shared ayahs
+- `nfs - themselves` · `نفس` · 6 shared ayahs
 
 ## Graph connections
 

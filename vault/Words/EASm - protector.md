@@ -2,12 +2,47 @@
 type: word
 lemma: "عاصِم"
 slug: "EASm - protector"
+root: "ESm"
+root_ar: "عصم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاصِم", "عاصم"]
 ---
 
 # EASm - protector
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عصم` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AEtSm - hold fast` · `اعْتَصَمُ` · 5 ayahs
+- `yESm - will protect you` · `يَعْصِمُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `*lp - humiliation` · `ذِلَّة` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>g$yt - he covers` · `أُغْشِيَتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>wy - abode` · `أوي` · 1 shared ayah
 
 ## Graph connections
 

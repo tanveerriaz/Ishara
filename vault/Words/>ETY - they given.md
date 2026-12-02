@@ -2,12 +2,46 @@
 type: word
 lemma: "أَعْطَى"
 slug: ">ETY - they given"
+root: "ETw"
+root_ar: "عطو"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْطَى", "أعطى"]
 ---
 
 # >ETY - they given
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 7 written forms
+- **Root:** `عطو` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ETA' - gift` · `عَطاء` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rDy - they pleased` · `رَضِيَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rDw - pleasure` · `رضو` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

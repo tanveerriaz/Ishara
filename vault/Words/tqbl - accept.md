@@ -2,12 +2,50 @@
 type: word
 lemma: "تَقَبَّلَ"
 slug: "tqbl - accept"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَقَبَّلَ", "تقبل"]
 ---
 
 # tqbl - accept
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 10 occurrences · 10 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qbl - before` · `قَبْل` · 235 ayahs
+- `>qbl - will approach` · `أَقْبَلَ` · 9 ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 9 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+- `qbl - towards` · `قِبَل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
 
 ## Graph connections
 

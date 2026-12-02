@@ -2,12 +2,50 @@
 type: word
 lemma: "ظُلْم"
 slug: "Zlm - wrongdoing"
+root: "Zlm"
+root_ar: "ظلم"
 surah_count: 14
 ayah_count: 20
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظُلْم", "ظلم"]
 ---
 
 # Zlm - wrongdoing
+
+## At a glance
+
+- **Counts:** 14 surahs · 20 ayahs · 20 occurrences · 12 written forms
+- **Root:** `ظلم` — across all its lemmas the root occurs in 290 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ZAlm - wrongdoers` · `ظالِم` · 129 ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 94 ayahs
+- `Zlmp - darknesses` · `ظُلُمَة` · 21 ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 16 ayahs
+- `ZlAm - unjust` · `ظَلّام` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `bEd - after` · `بعد` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>hl - people` · `أهل` · 3 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
 
 ## Graph connections
 

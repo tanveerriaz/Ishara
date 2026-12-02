@@ -2,12 +2,47 @@
 type: word
 lemma: "نَصَب"
 slug: "nSb - fatigue"
+root: "nSb"
+root_ar: "نصب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصَب", "نصب"]
 ---
 
 # nSb - fatigue
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `نصب` — across all its lemmas the root occurs in 29 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSyb - share` · `نَصِيب` · 18 ayahs
+- `nSb - stone altars` · `نُصُب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ms - touches` · `مَسَّ` · 2 shared ayahs
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+- `>ErAb - bedouins` · `أَعْراب` · 1 shared ayah
+- `>Hl - made lawful` · `أَحَلَّ` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mss - touches` · `مسس` · 2 shared ayahs
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>jr - reward` · `أجر` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `DyE - allow lost` · `ضيع` · 1 shared ayah
 
 ## Graph connections
 

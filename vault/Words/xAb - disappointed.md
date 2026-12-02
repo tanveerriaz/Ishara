@@ -2,12 +2,42 @@
 type: word
 lemma: "خابَ"
 slug: "xAb - disappointed"
+root: "xyb"
+root_ar: "خيب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خابَ", "خاب"]
 ---
 
 # xAb - disappointed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `خيب` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AftrY - invent` · `افْتَرَى` · 1 shared ayah
+- `AstftH - that` · `اسْتَفْتَحُ` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `Enyd - obstinate` · `عَنِيد` · 1 shared ayah
+- `Hml - will bear` · `حَمَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
+- `Hml - will bear` · `حمل` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
+- `Zlm - wrongdoers` · `ظلم` · 1 shared ayah
 
 ## Graph connections
 

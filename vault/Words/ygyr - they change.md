@@ -2,12 +2,46 @@
 type: word
 lemma: "يُغَيِّرُ"
 slug: "ygyr - they change"
+root: "gyr"
+root_ar: "غير"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُغَيِّرُ", "يغير"]
 ---
 
 # ygyr - they change
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 3 written forms
+- **Root:** `غير` — across all its lemmas the root occurs in 146 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gyr - without` · `غَيْر` · 142 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>*n - ears` · `أُذُن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `dwn - besides` · `دون` · 2 shared ayahs
+- `nEm - favor` · `نعم` · 2 shared ayahs
 
 ## Graph connections
 

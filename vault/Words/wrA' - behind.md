@@ -2,12 +2,42 @@
 type: word
 lemma: "وَراء"
 slug: "wrA' - behind"
+root: "wry"
+root_ar: "وري"
 surah_count: 19
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَراء", "وراء"]
 ---
 
 # wrA' - behind
+
+## At a glance
+
+- **Counts:** 19 surahs · 24 ayahs · 24 occurrences · 12 written forms
+- **Root:** `وري` — across all its lemmas the root occurs in 31 ayahs (25 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `AtY - give` · `آتَى` · 4 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `Zhr - backs` · `ظَهْر` · 4 shared ayahs
+- `ktAb - book` · `كِتاب` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `Zhr - backs` · `ظهر` · 6 shared ayahs
+- `>x* - take` · `أخذ` · 5 shared ayahs
 
 ## Graph connections
 

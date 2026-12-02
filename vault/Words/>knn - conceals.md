@@ -2,12 +2,47 @@
 type: word
 lemma: "أَكْنَن"
 slug: ">knn - conceals"
+root: "knn"
+root_ar: "كنن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْنَن", "أكنن"]
 ---
 
 # >knn - conceals
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `كنن` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>knp - coverings` · `أَكِنَّة` · 4 ayahs
+- `mknwn - well-protected` · `مَكْنُون` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `>Eln - they declare` · `أَعْلَن` · 2 shared ayahs
+- `Sdr - breasts` · `صَدْر` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Eln - they declare` · `علن` · 2 shared ayahs
+- `Sdr - breasts` · `صدر` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

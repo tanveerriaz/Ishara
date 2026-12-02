@@ -2,12 +2,42 @@
 type: word
 lemma: "بَغْتَة"
 slug: "bgtp - suddenly"
+root: "bgt"
+root_ar: "بغت"
 surah_count: 10
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَغْتَة", "بغتة"]
 ---
 
 # bgtp - suddenly
+
+## At a glance
+
+- **Counts:** 10 surahs · 13 ayahs · 13 occurrences · 4 written forms
+- **Root:** `بغت` — across all its lemmas the root occurs in 13 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 10 shared ayahs
+- `sAEp - hour` · `ساعَة` · 6 shared ayahs
+- `y$Er - perceive` · `يَشْعُرُ` · 6 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 11 shared ayahs
+- `$Er - perceive` · `شعر` · 6 shared ayahs
+- `swE - hour` · `سوع` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
 
 ## Graph connections
 

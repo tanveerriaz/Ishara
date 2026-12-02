@@ -2,12 +2,42 @@
 type: word
 lemma: "سَقْف"
 slug: "sqf - roof"
+root: "sqf"
+root_ar: "سقف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَقْف", "سقف"]
 ---
 
 # sqf - roof
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `سقف` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

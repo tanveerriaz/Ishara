@@ -2,12 +2,46 @@
 type: word
 lemma: "ازْدادُ"
 slug: "AzdAd - they increased"
+root: "zyd"
+root_ar: "زيد"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ازْدادُ", "ازداد"]
 ---
 
 # AzdAd - they increased
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `زيد` — across all its lemmas the root occurs in 59 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zAd - increase` · `زادَ` · 47 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 4 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

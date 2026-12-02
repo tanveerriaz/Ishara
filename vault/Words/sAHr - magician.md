@@ -2,12 +2,49 @@
 type: word
 lemma: "ساحِر"
 slug: "sAHr - magician"
+root: "sHr"
+root_ar: "سحر"
 surah_count: 8
 ayah_count: 21
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ساحِر", "ساحر"]
 ---
 
 # sAHr - magician
+
+## At a glance
+
+- **Counts:** 8 surahs · 21 ayahs · 22 occurrences · 12 written forms
+- **Root:** `سحر` — across all its lemmas the root occurs in 59 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sHr - magic` · `سِحْر` · 28 ayahs
+- `msHwr - bewitched` · `مَسْحُور` · 4 ayahs
+- `sHr - before dawn` · `سَحَر` · 3 ayahs
+- `sHr - they bewitched` · `سَحَرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 5 shared ayahs
+- `jA' - came them` · `جاءَ` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 15 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `jy> - came them` · `جيأ` · 5 shared ayahs
+- `lqy - meeting` · `لقي` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
 
 ## Graph connections
 

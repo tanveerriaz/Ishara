@@ -2,12 +2,49 @@
 type: word
 lemma: "كَرِهَ"
 slug: "krh - dislike it"
+root: "krh"
+root_ar: "كره"
 surah_count: 10
 ayah_count: 16
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَرِهَ", "كره"]
 ---
 
 # krh - dislike it
+
+## At a glance
+
+- **Counts:** 10 surahs · 16 ayahs · 17 occurrences · 8 written forms
+- **Root:** `كره` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kArh - averse` · `كارِه` · 7 ayahs
+- `krh - unwillingly` · `كَرْه` · 5 ayahs
+- `>krh - compel` · `أُكْرِهَ` · 4 ayahs
+- `krh - hardship` · `كُرْه` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 3 shared ayahs
+- `bED - others` · `بَعْض` · 3 shared ayahs
+- `dyn - religion` · `دِين` · 3 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `Hqq - truth` · `حقق` · 4 shared ayahs
+- `nwr - fire` · `نور` · 4 shared ayahs
+- `bED - others` · `بعض` · 3 shared ayahs
+- `dyn - judgment` · `دين` · 3 shared ayahs
 
 ## Graph connections
 

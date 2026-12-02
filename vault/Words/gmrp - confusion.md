@@ -2,12 +2,42 @@
 type: word
 lemma: "غَمْرَة"
 slug: "gmrp - confusion"
+root: "gmr"
+root_ar: "غمر"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَمْرَة", "غمرة"]
 ---
 
 # gmrp - confusion
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `غمر` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EAml - working` · `عامِل` · 1 shared ayah
+- `Eml - deeds` · `عَمَل` · 1 shared ayah
+- `Hyn - time` · `حِين` · 1 shared ayah
+- `dwn - besides` · `دُون` · 1 shared ayah
+- `qlb - hearts` · `قَلْب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 1 shared ayah
+- `Hyn - time` · `حين` · 1 shared ayah
+- `dwn - besides` · `دون` · 1 shared ayah
+- `qlb - hearts` · `قلب` · 1 shared ayah
+- `w*r - leave` · `وذر` · 1 shared ayah
 
 ## Graph connections
 

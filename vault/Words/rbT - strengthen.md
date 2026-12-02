@@ -2,12 +2,42 @@
 type: word
 lemma: "رَبَطْ"
 slug: "rbT - strengthen"
+root: "rbT"
+root_ar: "ربط"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَبَطْ", "ربط"]
 ---
 
 # rbT - strengthen
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ربط` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>*hb - remove` · `أَذْهَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qlb - hearts` · `قلب` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `$TT - exceed just limit` · `شطط` · 1 shared ayah
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
 
 ## Graph connections
 

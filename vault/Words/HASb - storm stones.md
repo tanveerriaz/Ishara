@@ -2,12 +2,42 @@
 type: word
 lemma: "حاصِب"
 slug: "HASb - storm stones"
+root: "HSb"
+root_ar: "حصب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاصِب", "حاصب"]
 ---
 
 # HASb - storm stones
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حصب` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 4 shared ayahs
+- `>mn - you secure` · `أَمِنَ` · 2 shared ayahs
+- `xsf - becomes dark` · `خَسَفَ` · 2 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>grq - we drowned` · `أُغْرِقُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `xsf - becomes dark` · `خسف` · 2 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

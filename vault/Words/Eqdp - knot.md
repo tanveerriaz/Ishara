@@ -2,12 +2,42 @@
 type: word
 lemma: "عُقْدَة"
 slug: "Eqdp - knot"
+root: "Eqd"
+root_ar: "عقد"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُقْدَة", "عقدة"]
 ---
 
 # Eqdp - knot
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عقد` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nkAH - marriage` · `نِكاح` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>jl - term` · `أَجَل` · 1 shared ayah
+- `>knn - conceals` · `أَكْنَن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `nkH - marry` · `نكح` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>jl - term` · `أجل` · 1 shared ayah
 
 ## Graph connections
 

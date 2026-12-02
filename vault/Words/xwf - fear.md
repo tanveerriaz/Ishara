@@ -2,12 +2,48 @@
 type: word
 lemma: "خَوْف"
 slug: "xwf - fear"
+root: "xwf"
+root_ar: "خوف"
 surah_count: 16
 ayah_count: 25
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَوْف", "خوف"]
 ---
 
 # xwf - fear
+
+## At a glance
+
+- **Counts:** 16 surahs · 25 ayahs · 26 occurrences · 8 written forms
+- **Root:** `خوف` — across all its lemmas the root occurs in 112 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAf - fear` · `خافَ` · 76 ayahs
+- `xyfp - fear` · `خِيفَة` · 6 ayahs
+- `yxwf - frightens you` · `يُخَوِّفُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yHzn - will grieve` · `يَحْزُن` · 14 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `>jr - reward` · `أَجْر` · 5 shared ayahs
+- `End - near` · `عِند` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hzn - will grieve` · `حزن` · 14 shared ayahs
+- `allah - God` · `الله` · 13 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
 
 ## Graph connections
 

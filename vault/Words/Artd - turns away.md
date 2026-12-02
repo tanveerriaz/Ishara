@@ -2,12 +2,48 @@
 type: word
 lemma: "ارْتَدَّ"
 slug: "Artd - turns away"
+root: "rdd"
+root_ar: "ردد"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ارْتَدَّ", "ارتد"]
 ---
 
 # Artd - turns away
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `ردد` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rd - returned` · `رَدَّ` · 35 ayahs
+- `mrd - return` · `مَرَدّ` · 6 ayahs
+- `rd - repel it` · `رَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+- `Trf - glance` · `طَرْف` · 2 shared ayahs
+- `dbr - backs` · `دُبُر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "صَدِيق"
 slug: "Sdyq - friend"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدِيق", "صديق"]
 ---
 
 # Sdyq - friend
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>EmY - blind` · `أَعْمَى` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `>xt - sisters` · `أُخْت` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$tt - diverse` · `شتت` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

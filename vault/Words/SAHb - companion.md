@@ -2,12 +2,47 @@
 type: word
 lemma: "صاحِب"
 slug: "SAHb - companion"
+root: "SHb"
+root_ar: "صحب"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صاحِب", "صاحب"]
 ---
 
 # SAHb - companion
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 10 written forms
+- **Root:** `صحب` — across all its lemmas the root occurs in 89 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>SHAb - companions` · `أَصْحاب` · 70 ayahs
+- `SAHbp - wife` · `صاحِبَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `jnp - madness` · `جِنَّة` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

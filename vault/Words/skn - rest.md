@@ -2,12 +2,50 @@
 type: word
 lemma: "سَكَن"
 slug: "skn - rest"
+root: "skn"
+root_ar: "سكن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَكَن", "سكن"]
 ---
 
 # skn - rest
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `سكن` — across all its lemmas the root occurs in 66 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 23 ayahs
+- `skn - dwell` · `سَكَنَ` · 15 ayahs
+- `mskn - dwellings` · `مَسْكَن` · 12 ayahs
+- `skynp - tranquility` · `سَكِينَة` · 6 ayahs
+- `>skn - lodge them` · `أَسْكَن` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `Astxf - you find light` · `اسْتَخَفَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `$ms - sun` · `شمس` · 1 shared ayah
 
 ## Graph connections
 

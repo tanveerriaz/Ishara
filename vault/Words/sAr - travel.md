@@ -2,12 +2,46 @@
 type: word
 lemma: "سارَ"
 slug: "sAr - travel"
+root: "syr"
+root_ar: "سير"
 surah_count: 14
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سارَ", "سار"]
 ---
 
 # sAr - travel
+
+## At a glance
+
+- **Counts:** 14 surahs · 16 ayahs · 16 occurrences · 5 written forms
+- **Root:** `سير` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `syrt - could moved` · `سُيِّرَتْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `kyf - how` · `كَيْف` · 12 shared ayahs
+- `nZr - see` · `نَظَرَ` · 12 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 13 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `kyf - how` · `كيف` · 12 shared ayahs
+- `nZr - see` · `نظر` · 12 shared ayahs
+- `Eqb - end` · `عقب` · 11 shared ayahs
 
 ## Graph connections
 

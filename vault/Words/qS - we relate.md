@@ -2,12 +2,46 @@
 type: word
 lemma: "قَصَّ"
 slug: "qS - we relate"
+root: "qSS"
+root_ar: "قصص"
 surah_count: 11
 ayah_count: 18
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَصَّ", "قص"]
 ---
 
 # qS - we relate
+
+## At a glance
+
+- **Counts:** 11 surahs · 18 ayahs · 20 occurrences · 14 written forms
+- **Root:** `قصص` — across all its lemmas the root occurs in 25 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qSS - story` · `قَصَص` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `rswl - messenger` · `رَسُول` · 6 shared ayahs
+- `nb> - news` · `نَبَأ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `qbl - before` · `قَبْل` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `rsl - messenger` · `رسل` · 6 shared ayahs
+- `nb> - prophet` · `نبأ` · 5 shared ayahs
+- `qbl - before` · `قبل` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "غُلام"
 slug: "glAm - boy"
+root: "glm"
+root_ar: "غلم"
 surah_count: 8
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غُلام", "غلام"]
 ---
 
 # glAm - boy
+
+## At a glance
+
+- **Counts:** 8 surahs · 13 ayahs · 13 occurrences · 7 written forms
+- **Root:** `غلم` — across all its lemmas the root occurs in 13 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `b$r - give tidings` · `بُشِّرَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 8 shared ayahs
+- `b$r - man` · `بشر` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
 
 ## Graph connections
 

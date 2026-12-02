@@ -2,12 +2,42 @@
 type: word
 lemma: "صَدْر"
 slug: "Sdr - breasts"
+root: "Sdr"
+root_ar: "صدر"
 surah_count: 30
 ayah_count: 41
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدْر", "صدر"]
 ---
 
 # Sdr - breasts
+
+## At a glance
+
+- **Counts:** 30 surahs · 41 ayahs · 44 occurrences · 16 written forms
+- **Root:** `صدر` — across all its lemmas the root occurs in 43 ayahs (31 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `Elm - knowledge` · `علم` · 19 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
 
 ## Graph connections
 

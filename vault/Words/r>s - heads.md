@@ -2,12 +2,42 @@
 type: word
 lemma: "رَأْس"
 slug: "r>s - heads"
+root: "r>s"
+root_ar: "رأس"
 surah_count: 15
 ayah_count: 17
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَأْس", "رأس"]
 ---
 
 # r>s - heads
+
+## At a glance
+
+- **Counts:** 15 surahs · 17 ayahs · 18 occurrences · 13 written forms
+- **Root:** `رأس` — across all its lemmas the root occurs in 17 ayahs (15 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `r>y - you see` · `رأي` · 4 shared ayahs
 
 ## Graph connections
 

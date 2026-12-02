@@ -2,12 +2,49 @@
 type: word
 lemma: "فَرِيق"
 slug: "fryq - party"
+root: "frq"
+root_ar: "فرق"
 surah_count: 18
 ayah_count: 28
+occurrence_count: 33
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرِيق", "فريق"]
 ---
 
 # fryq - party
+
+## At a glance
+
+- **Counts:** 18 surahs · 28 ayahs · 33 occurrences · 11 written forms
+- **Root:** `فرق` — across all its lemmas the root occurs in 66 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `frq - they differentiate` · `فَرَّقُ` · 9 ayahs
+- `tfrq - divided` · `تَفَرَّقَ` · 8 ayahs
+- `frqAn - criterion` · `فُرْقان` · 7 ayahs
+- `frq - we parted` · `فَرَقْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 7 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `ktb - book` · `كتب` · 9 shared ayahs
+- `>ty - give` · `أتي` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
 
 ## Graph connections
 

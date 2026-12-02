@@ -2,12 +2,46 @@
 type: word
 lemma: "خَزَنَت"
 slug: "xznt - its keepers"
+root: "xzn"
+root_ar: "خزن"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَزَنَت", "خزنت"]
 ---
 
 # xznt - its keepers
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `خزن` — across all its lemmas the root occurs in 13 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xzA}n - treasures` · `خَزائِن` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `bAb - gate` · `باب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `bwb - gate` · `بوب` · 2 shared ayahs
 
 ## Graph connections
 

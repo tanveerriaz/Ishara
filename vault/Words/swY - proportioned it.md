@@ -2,12 +2,48 @@
 type: word
 lemma: "سَوَّى"
 slug: "swY - proportioned it"
+root: "swy"
+root_ar: "سوي"
 surah_count: 11
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَوَّى", "سوى"]
 ---
 
 # swY - proportioned it
+
+## At a glance
+
+- **Counts:** 11 surahs · 13 ayahs · 13 occurrences · 10 written forms
+- **Root:** `سوي` — across all its lemmas the root occurs in 80 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstwY - equal` · `اسْتَوَى` · 33 ayahs
+- `swA' - it same` · `سَواء` · 27 ayahs
+- `swy - even` · `سَوِيّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - created` · `خَلَقَ` · 5 shared ayahs
+- `nfx - will blown` · `نَفَخَ` · 3 shared ayahs
+- `rwH - spirit` · `رُوح` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sAjd - prostrating` · `ساجِد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 5 shared ayahs
+- `nfx - will blown` · `نفخ` · 3 shared ayahs
+- `rwH - wind` · `روح` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

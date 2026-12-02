@@ -2,12 +2,46 @@
 type: word
 lemma: "يُولِجُ"
 slug: "ywlj - causes enter"
+root: "wlj"
+root_ar: "ولج"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُولِجُ", "يولج"]
 ---
 
 # ywlj - causes enter
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 10 occurrences · 4 written forms
+- **Root:** `ولج` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ylj - penetrates` · `يَلِجَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lyl - night` · `لَيْل` · 5 shared ayahs
+- `nhAr - day` · `نَهار` · 5 shared ayahs
+- `$ms - sun` · `شَمْس` · 2 shared ayahs
+- `>jl - term` · `أَجَل` · 2 shared ayahs
+- `jry - flow` · `جَرَيْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lyl - night` · `ليل` · 5 shared ayahs
+- `nhr - day` · `نهر` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `$ms - sun` · `شمس` · 2 shared ayahs
+- `>jl - term` · `أجل` · 2 shared ayahs
 
 ## Graph connections
 

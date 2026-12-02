@@ -2,12 +2,50 @@
 type: word
 lemma: "يَحْتَسِبُ"
 slug: "yHtsb - taken account"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَحْتَسِبُ", "يحتسب"]
 ---
 
 # yHtsb - taken account
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hyv - wherever` · `حَيْث` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `Hyv - wherever` · `حيث` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

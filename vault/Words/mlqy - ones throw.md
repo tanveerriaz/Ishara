@@ -2,12 +2,48 @@
 type: word
 lemma: "مُلْقي"
 slug: "mlqy - ones throw"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُلْقي", "ملقي"]
 ---
 
 # mlqy - ones throw
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 1 shared ayah
+- `kAn - is` · `كانَ` · 1 shared ayah
+- `sAHr - magician` · `ساحِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 1 shared ayah
+- `kwn - is` · `كون` · 1 shared ayah
+- `sHr - magic` · `سحر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "واسِعَة"
 slug: "wAsEp - spacious"
+root: "wsE"
+root_ar: "وسع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واسِعَة", "واسعة"]
 ---
 
 # wAsEp - spacious
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `وسع` — across all its lemmas the root occurs in 29 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAsE - all-encompassing` · `واسِع` · 9 ayahs
+- `wsE - encompasses` · `وَسِعَ` · 6 ayahs
+- `sEp - abundance` · `سَعَة` · 5 ayahs
+- `wsE - its capacity` · `وُسْع` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

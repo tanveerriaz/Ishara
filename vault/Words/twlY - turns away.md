@@ -2,12 +2,50 @@
 type: word
 lemma: "تَوَلَّى"
 slug: "twlY - turns away"
+root: "wly"
+root_ar: "ولي"
 surah_count: 34
 ayah_count: 76
+occurrence_count: 78
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَوَلَّى", "تولى"]
 ---
 
 # twlY - turns away
+
+## At a glance
+
+- **Counts:** 34 surahs · 76 ayahs · 78 occurrences · 28 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wly - protector` · `وَلِيّ` · 80 ayahs
+- `wlY - so turn` · `وَلَّى` · 27 ayahs
+- `mwlY - protector` · `مَوْلَى` · 14 ayahs
+- `>wlY - woe` · `أَوْلَى` · 8 ayahs
+- `mwAly - heirs` · `مَوالِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `rswl - messenger` · `رَسُول` · 13 shared ayahs
+- `>TAE - obey` · `أَطاعَ` · 9 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 9 shared ayahs
+- `qwm - people` · `قَوْم` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 39 shared ayahs
+- `qwl - say` · `قول` · 20 shared ayahs
+- `rsl - messenger` · `رسل` · 17 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
+- `kfr - disbelieve` · `كفر` · 10 shared ayahs
 
 ## Graph connections
 

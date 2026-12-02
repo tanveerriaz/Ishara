@@ -2,12 +2,46 @@
 type: word
 lemma: "طَرِيق"
 slug: "Tryq - way"
+root: "Trq"
+root_ar: "طرق"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَرِيق", "طريق"]
 ---
 
 # Tryq - way
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `طرق` — across all its lemmas the root occurs in 11 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Tryqp - way` · `طَرِيقَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>bdA - ever` · `أَبَدًا` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>srY - so travel` · `أَسْرَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `hdy - guide` · `هدي` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>bd - ever` · `أبد` · 1 shared ayah
+- `Drb - strike` · `ضرب` · 1 shared ayah
 
 ## Graph connections
 

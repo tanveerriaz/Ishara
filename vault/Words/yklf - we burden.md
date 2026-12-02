@@ -2,12 +2,42 @@
 type: word
 lemma: "يُكَلِّفُ"
 slug: "yklf - we burden"
+root: "klf"
+root_ar: "كلف"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُكَلِّفُ", "يكلف"]
 ---
 
 # yklf - we burden
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `كلف` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 7 shared ayahs
+- `wsE - its capacity` · `وُسْع` · 5 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `rzq - provision` · `رِزْق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfs - themselves` · `نفس` · 7 shared ayahs
+- `wsE - all-encompassing` · `وسع` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

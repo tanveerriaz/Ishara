@@ -2,12 +2,48 @@
 type: word
 lemma: "مُتَّقي"
 slug: "mtqy - righteous"
+root: "wqy"
+root_ar: "وقي"
 surah_count: 30
 ayah_count: 49
+occurrence_count: 49
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُتَّقي", "متقي"]
 ---
 
 # mtqy - righteous
+
+## At a glance
+
+- **Counts:** 30 surahs · 49 ayahs · 49 occurrences · 7 written forms
+- **Root:** `وقي` — across all its lemmas the root occurs in 237 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtqY - fear` · `اتَّقَى` · 158 ayahs
+- `tqwY - righteousness` · `تَقْوَى` · 17 ayahs
+- `wqY - save us` · `وَقَى` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `Axr - hereafter` · `آخِر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `jnn - gardens` · `جنن` · 12 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `qwm - upright` · `قوم` · 7 shared ayahs
+- `>xr - hereafter` · `أخر` · 6 shared ayahs
 
 ## Graph connections
 

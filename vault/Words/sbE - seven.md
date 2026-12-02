@@ -2,12 +2,46 @@
 type: word
 lemma: "سَبْع"
 slug: "sbE - seven"
+root: "sbE"
+root_ar: "سبع"
 surah_count: 13
 ayah_count: 19
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبْع", "سبع"]
 ---
 
 # sbE - seven
+
+## At a glance
+
+- **Counts:** 13 surahs · 19 ayahs · 23 occurrences · 11 written forms
+- **Root:** `سبع` — across all its lemmas the root occurs in 24 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbEp - seven` · `سَبْعَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 7 shared ayahs
+- `xlq - created` · `خَلَقَ` · 5 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 7 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `xlq - create` · `خلق` · 5 shared ayahs
+- `>kl - eat` · `أكل` · 4 shared ayahs
 
 ## Graph connections
 

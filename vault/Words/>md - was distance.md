@@ -2,12 +2,42 @@
 type: word
 lemma: "أَمَد"
 slug: ">md - was distance"
+root: ">md"
+root_ar: "أمد"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمَد", "أمد"]
 ---
 
 # >md - was distance
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `أمد` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>HSY - best calculated` · `أَحْصَى` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ny - hours` · `أني` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

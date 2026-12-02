@@ -2,12 +2,46 @@
 type: word
 lemma: "بِكْر"
 slug: "bkr - virgins"
+root: "bkr"
+root_ar: "بكر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بِكْر", "بكر"]
 ---
 
 # bkr - virgins
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بكر` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bkrp - morning` · `بُكْرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `EsY - perhaps` · `عَسَى` · 1 shared ayah
+- `Tlq - you divorce` · `طَلَّقَ` · 1 shared ayah
+- `byn - between them` · `بَيْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `Ebd - worship` · `عبد` · 1 shared ayah
+- `Esy - perhaps` · `عسي` · 1 shared ayah
 
 ## Graph connections
 

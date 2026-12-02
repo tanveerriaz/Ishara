@@ -2,12 +2,42 @@
 type: word
 lemma: "دامُ"
 slug: "dAm - as long as"
+root: "dwm"
+root_ar: "دوم"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دامُ", "دام"]
 ---
 
 # dAm - as long as
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `دوم` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
 
 ## Graph connections
 

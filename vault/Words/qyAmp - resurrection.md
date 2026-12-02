@@ -2,12 +2,50 @@
 type: word
 lemma: "قِيامَة"
 slug: "qyAmp - resurrection"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 30
 ayah_count: 70
+occurrence_count: 70
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِيامَة", "قيامة"]
 ---
 
 # qyAmp - resurrection
+
+## At a glance
+
+- **Counts:** 30 surahs · 70 ayahs · 70 occurrences · 5 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+- `qA}m - standing` · `قائِم` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 70 shared ayahs
+- `kAn - is` · `كانَ` · 21 shared ayahs
+- `qAl - say` · `قالَ` · 17 shared ayahs
+- `byn - between them` · `بَيْن` · 14 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 70 shared ayahs
+- `allah - God` · `الله` · 30 shared ayahs
+- `kwn - is` · `كون` · 21 shared ayahs
+- `qwl - say` · `قول` · 17 shared ayahs
+- `byn - clear` · `بين` · 15 shared ayahs
 
 ## Graph connections
 

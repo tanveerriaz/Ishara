@@ -2,12 +2,42 @@
 type: word
 lemma: "اعْتَزَلَ"
 slug: "AEtzl - they withdraw you"
+root: "Ezl"
+root_ar: "عزل"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اعْتَزَلَ", "اعتزل"]
 ---
 
 # AEtzl - they withdraw you
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 7 written forms
+- **Root:** `عزل` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 2 shared ayahs
+- `Hyv - wherever` · `حَيْث` · 2 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
 
 ## Graph connections
 

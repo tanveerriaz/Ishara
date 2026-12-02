@@ -2,12 +2,50 @@
 type: word
 lemma: "أَخْرَجَ"
 slug: ">xrj - brings forth"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 43
 ayah_count: 90
+occurrence_count: 99
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخْرَجَ", "أخرج"]
 ---
 
 # >xrj - brings forth
+
+## At a glance
+
+- **Counts:** 43 surahs · 90 ayahs · 99 occurrences · 70 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 27 shared ayahs
+- `>rD - earth` · `أَرْض` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 15 shared ayahs
+- `Amn - believe` · `آمَنَ` · 13 shared ayahs
+- `rb - lord` · `رَبّ` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 40 shared ayahs
+- `qwl - say` · `قول` · 28 shared ayahs
+- `>rD - earth` · `أرض` · 21 shared ayahs
+- `>mn - believe` · `أمن` · 18 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 16 shared ayahs
 
 ## Graph connections
 

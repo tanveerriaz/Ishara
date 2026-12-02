@@ -2,12 +2,47 @@
 type: word
 lemma: "مُخْلَص"
 slug: "mxlS - chosen ones"
+root: "xlS"
+root_ar: "خلص"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخْلَص", "مخلص"]
 ---
 
 # mxlS - chosen ones
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 9 occurrences · 2 written forms
+- **Root:** `خلص` — across all its lemmas the root occurs in 30 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mxlS - being sincere` · `مُخْلِص` · 11 ayahs
+- `xAlSp - exclusively` · `خالِصَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `Srf - averted` · `صَرَفَ` · 1 shared ayah
+- `brhAn - proof` · `بُرْهان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ebd - worship` · `عبد` · 8 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `Srf - we explain` · `صرف` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خَمْسَة"
 slug: "xmsp - five"
+root: "xms"
+root_ar: "خمس"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَمْسَة", "خمسة"]
 ---
 
 # xmsp - five
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `خمس` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `vlAvp - three` · `ثَلاثَة` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>Elm - knowing` · `أَعْلَم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `rbE - four` · `ربع` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `sds - say` · `سدس` · 2 shared ayahs
+- `vlv - three` · `ثلث` · 2 shared ayahs
 
 ## Graph connections
 

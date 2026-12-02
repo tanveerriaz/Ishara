@@ -2,12 +2,46 @@
 type: word
 lemma: "صاعِقَة"
 slug: "SAEqp - thunderbolt"
+root: "SEq"
+root_ar: "صعق"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صاعِقَة", "صاعقة"]
 ---
 
 # SAEqp - thunderbolt
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 8 occurrences · 6 written forms
+- **Root:** `صعق` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SEq - then will fall` · `صَعِقَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `jhrp - manifestly` · `جَهْرَة` · 2 shared ayahs
+- `nZr - see` · `نَظَرَ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Swb - befalls you` · `صوب` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
 
 ## Graph connections
 

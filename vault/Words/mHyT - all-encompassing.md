@@ -2,12 +2,46 @@
 type: word
 lemma: "مُحِيط"
 slug: "mHyT - all-encompassing"
+root: "HwT"
+root_ar: "حوط"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُحِيط", "محيط"]
 ---
 
 # mHyT - all-encompassing
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `حوط` — across all its lemmas the root occurs in 27 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>HAT - they encompass` · `أَحاطَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `Eml - do` · `عمل` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "رَمَى"
 slug: "rmY - accuse"
+root: "rmy"
+root_ar: "رمي"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَمَى", "رمى"]
 ---
 
 # rmY - accuse
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 9 occurrences · 6 written forms
+- **Root:** `رمي` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hAdp - witnessed` · `شَهادَة` · 2 shared ayahs
+- `$hyd - witness` · `شَهِيد` · 2 shared ayahs
+- `mHSnp - chaste women` · `مُحْصَنَة` · 2 shared ayahs
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `HSn - chaste women` · `حصن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `rbE - four` · `ربع` · 2 shared ayahs
 
 ## Graph connections
 

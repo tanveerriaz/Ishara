@@ -2,12 +2,47 @@
 type: word
 lemma: "عِظام"
 slug: "EZAm - bones"
+root: "EZm"
+root_ar: "عظم"
 surah_count: 8
 ayah_count: 12
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِظام", "عظام"]
 ---
 
 # EZAm - bones
+
+## At a glance
+
+- **Counts:** 8 surahs · 12 ayahs · 13 occurrences · 5 written forms
+- **Root:** `عظم` — across all its lemmas the root occurs in 127 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EZym - great` · `عَظِيم` · 107 ayahs
+- `>EZm - greater` · `أَعْظَم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `mAt - died` · `ماتَ` · 5 shared ayahs
+- `mbEwv - will resurrected` · `مَبْعُوث` · 5 shared ayahs
+- `trAb - dust` · `تُراب` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 8 shared ayahs
+- `bEv - we sent` · `بعث` · 6 shared ayahs
+- `mwt - death` · `موت` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `trb - dust` · `ترب` · 5 shared ayahs
 
 ## Graph connections
 

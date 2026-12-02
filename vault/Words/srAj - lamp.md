@@ -2,12 +2,42 @@
 type: word
 lemma: "سِراج"
 slug: "srAj - lamp"
+root: "srj"
+root_ar: "سرج"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِراج", "سراج"]
 ---
 
 # srAj - lamp
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `سرج` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `mnyr - enlightening` · `مُنِير` · 2 shared ayahs
+- `qmr - moon` · `قَمَر` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `qmr - moon` · `قمر` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

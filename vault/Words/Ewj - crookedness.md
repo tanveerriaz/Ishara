@@ -2,12 +2,42 @@
 type: word
 lemma: "عِوَج"
 slug: "Ewj - crookedness"
+root: "Ewj"
+root_ar: "عوج"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِوَج", "عوج"]
 ---
 
 # Ewj - crookedness
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `عوج` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sd - hinder` · `صَدَّ` · 5 shared ayahs
+- `bgY - seek it` · `بَغَى` · 5 shared ayahs
+- `sbyl - way` · `سَبِيل` · 5 shared ayahs
+- `Axr - hereafter` · `آخِر` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Sdd - hinder` · `صدد` · 5 shared ayahs
+- `bgy - seeking` · `بغي` · 5 shared ayahs
+- `sbl - way` · `سبل` · 5 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
 
 ## Graph connections
 

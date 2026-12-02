@@ -2,12 +2,42 @@
 type: word
 lemma: "نَكَثَ"
 slug: "nkv - broke word"
+root: "nkv"
+root_ar: "نكث"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَكَثَ", "نكث"]
 ---
 
 # nkv - broke word
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 4 written forms
+- **Root:** `نكث` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `k$f - we removed` · `كَشَفَ` · 2 shared ayahs
+- `qAtl - fight` · `قاتَلَ` · 2 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 2 shared ayahs
+- `<mAm - leaders` · `إِمام` · 1 shared ayah
+- `<xrAj - eviction` · `إِخْراج` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ehd - covenant` · `عهد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `k$f - we removed` · `كشف` · 2 shared ayahs
+- `qtl - kill` · `قتل` · 2 shared ayahs
+- `ymn - oaths` · `يمن` · 2 shared ayahs
 
 ## Graph connections
 

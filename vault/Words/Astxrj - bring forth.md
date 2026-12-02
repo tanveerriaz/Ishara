@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَخْرَجَ"
 slug: "Astxrj - bring forth"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَخْرَجَ", "استخرج"]
 ---
 
 # Astxrj - bring forth
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 2 shared ayahs
+- `Hlyp - ornaments` · `حِلْيَة` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `Hly - ornaments` · `حلي` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `bgy - seeking` · `بغي` · 2 shared ayahs
 
 ## Graph connections
 

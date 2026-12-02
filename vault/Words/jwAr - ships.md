@@ -2,12 +2,43 @@
 type: word
 lemma: "جَوار"
 slug: "jwAr - ships"
+root: "jry"
+root_ar: "جري"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَوار", "جوار"]
 ---
 
 # jwAr - ships
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `جري` — across all its lemmas the root occurs in 64 ayahs (43 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jry - flow` · `جَرَيْ` · 57 ayahs
+- `jAryp - sailing` · `جارِيَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `n$> - we produced` · `نشأ` · 1 shared ayah
 
 ## Graph connections
 

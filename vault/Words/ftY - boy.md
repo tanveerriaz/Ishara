@@ -2,12 +2,47 @@
 type: word
 lemma: "فَتَى"
 slug: "ftY - boy"
+root: "fty"
+root_ar: "فتي"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَتَى", "فتى"]
 ---
 
 # ftY - boy
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فتي` — across all its lemmas the root occurs in 19 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ystft - inquire` · `يَسْتَفْتُ` · 6 ayahs
+- `yfty - explain me` · `يُفْتِي` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>brH - will i leave` · `أَبْرَحَ` · 1 shared ayah
+- `Amr>t - wife` · `امْرَأَت` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+- `DlAl - error` · `ضَلال` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `Ezz - all-mighty` · `عزز` · 1 shared ayah
+- `Hbb - love` · `حبب` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "حِمْل"
 slug: "Hml - load"
+root: "Hml"
+root_ar: "حمل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِمْل", "حمل"]
 ---
 
 # Hml - load
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حمل` — across all its lemmas the root occurs in 50 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hml - will bear` · `حَمَلَ` · 37 ayahs
+- `Hml - burden` · `حَمْل` · 5 ayahs
+- `Hml - lay us` · `حُمِّلَ` · 4 ayahs
+- `AHtml - carries` · `احْتَمَلَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>n*r - warn` · `أَنذَرَ` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+- `SlAp - prayer` · `صَلاة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Slw - prayer` · `صلو` · 1 shared ayah
+- `Syr - destination` · `صير` · 1 shared ayah
 
 ## Graph connections
 

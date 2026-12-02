@@ -2,12 +2,42 @@
 type: word
 lemma: "نِصْف"
 slug: "nSf - half"
+root: "nSf"
+root_ar: "نصف"
 surah_count: 3
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نِصْف", "نصف"]
 ---
 
 # nSf - half
+
+## At a glance
+
+- **Counts:** 3 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `نصف` — across all its lemmas the root occurs in 7 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `trk - we left` · `تَرَكَ` · 3 shared ayahs
+- `wld - children` · `وَلَد` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `vlv - three` · `ثلث` · 4 shared ayahs
+- `>xw - brother` · `أخو` · 3 shared ayahs
 
 ## Graph connections
 

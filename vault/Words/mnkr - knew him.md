@@ -2,12 +2,49 @@
 type: word
 lemma: "مُنكِر"
 slug: "mnkr - knew him"
+root: "nkr"
+root_ar: "نكر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنكِر", "منكر"]
 ---
 
 # mnkr - knew him
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `نكر` — across all its lemmas the root occurs in 37 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mnkr - wrong` · `مُنكَر` · 18 ayahs
+- `nkyr - my rejection` · `نَكِير` · 5 ayahs
+- `nkr - terrible` · `نُكْر` · 3 ayahs
+- `ynkr - deny` · `يُنكِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Erf - they recognize` · `عَرَفَ` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `<xwp - brothers` · `إِخْوَة` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `dxl - enter` · `دَخَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Erf - fair manner` · `عرف` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `brk - blessed` · `برك` · 1 shared ayah
+- `dxl - enter` · `دخل` · 1 shared ayah
 
 ## Graph connections
 

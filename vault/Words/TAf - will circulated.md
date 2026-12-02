@@ -2,12 +2,47 @@
 type: word
 lemma: "طافَ"
 slug: "TAf - will circulated"
+root: "Twf"
+root_ar: "طوف"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طافَ", "طاف"]
 ---
 
 # TAf - will circulated
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `طوف` — across all its lemmas the root occurs in 35 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TA}fp - group` · `طائِفَة` · 19 ayahs
+- `TA}f - circumambulate` · `طائِف` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kwAb - cups` · `أَكْواب` · 2 shared ayahs
+- `l&l& - pearls` · `لُؤْلُؤ` · 2 shared ayahs
+- `wlyd - children` · `وَلِيد` · 2 shared ayahs
+- `*hb - gold` · `ذَهَب` · 1 shared ayah
+- `A$tht - they desire` · `اشْتَهَتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xld - abiding forever` · `خلد` · 3 shared ayahs
+- `>ny - hours` · `أني` · 2 shared ayahs
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `kwb - cups` · `كوب` · 2 shared ayahs
+- `l&l& - pearls` · `لؤلؤ` · 2 shared ayahs
 
 ## Graph connections
 

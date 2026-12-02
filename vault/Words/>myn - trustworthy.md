@@ -2,12 +2,50 @@
 type: word
 lemma: "أَمِين"
 slug: ">myn - trustworthy"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 8
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمِين", "أمين"]
 ---
 
 # >myn - trustworthy
+
+## At a glance
+
+- **Counts:** 8 surahs · 14 ayahs · 14 occurrences · 5 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `mqAm - place` · `مَقام` · 2 shared ayahs
+- `qwy - all-strong` · `قَوِيّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 7 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `qwy - strength` · `قوي` · 2 shared ayahs
 
 ## Graph connections
 

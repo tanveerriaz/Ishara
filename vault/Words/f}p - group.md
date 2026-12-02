@@ -2,12 +2,42 @@
 type: word
 lemma: "فِئَة"
 slug: "f}p - group"
+root: "f>y"
+root_ar: "فأي"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فِئَة", "فئة"]
 ---
 
 # f}p - group
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 10 occurrences · 5 written forms
+- **Root:** `فأي` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `mntSr - he supported` · `مُنتَصِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `lqy - meeting` · `لقي` · 3 shared ayahs
+- `nSr - christians` · `نصر` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "انتَصَرَ"
 slug: "AntSr - defend themselves"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انتَصَرَ", "انتصر"]
 ---
 
 # AntSr - defend themselves
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$dd - we strengthened` · `شَدَدْ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
 
 ## Graph connections
 

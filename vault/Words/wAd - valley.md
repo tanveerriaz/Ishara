@@ -2,12 +2,42 @@
 type: word
 lemma: "واد"
 slug: "wAd - valley"
+root: "wdy"
+root_ar: "ودي"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واد"]
 ---
 
 # wAd - valley
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `ودي` — across all its lemmas the root occurs in 11 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `nAdY - he called` · `نادَى` · 2 shared ayahs
+- `$jrp - tree` · `شَجَرَة` · 1 shared ayah
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Twy - fold` · `طوي` · 2 shared ayahs
+- `ndy - he called` · `ندي` · 2 shared ayahs
+- `qds - holy spirit` · `قدس` · 2 shared ayahs
 
 ## Graph connections
 

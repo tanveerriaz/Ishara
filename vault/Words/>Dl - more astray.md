@@ -2,12 +2,50 @@
 type: word
 lemma: "أَضَلّ"
 slug: ">Dl - more astray"
+root: "Dll"
+root_ar: "ضلل"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَضَلّ", "أضل"]
 ---
 
 # >Dl - more astray
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 3 written forms
+- **Root:** `ضلل` — across all its lemmas the root occurs in 170 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 60 ayahs
+- `Dl - lost` · `ضَلَّ` · 48 ayahs
+- `DlAl - error` · `ضَلال` · 38 ayahs
+- `DAl - astray` · `ضالّ` · 14 ayahs
+- `DlAlp - error` · `ضَلالَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbyl - way` · `سَبِيل` · 5 shared ayahs
+- `$r - evil` · `شَرّ` · 2 shared ayahs
+- `AstjAb - respond` · `اسْتَجابَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `sbl - way` · `سبل` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `$rr - evil` · `شرر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

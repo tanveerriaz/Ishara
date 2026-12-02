@@ -2,12 +2,50 @@
 type: word
 lemma: "أَنْعَمَ"
 slug: ">nEm - i bestowed"
+root: "nEm"
+root_ar: "نعم"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنْعَمَ", "أنعم"]
 ---
 
 # >nEm - i bestowed
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 17 occurrences · 6 written forms
+- **Root:** `نعم` — across all its lemmas the root occurs in 128 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nEmp - favor` · `نِعْمَة` · 49 ayahs
+- `nEm - cattle` · `نَعَم` · 31 ayahs
+- `nEym - delight` · `نَعِيم` · 17 ayahs
+- `nEm - excellent` · `نِعْمَ` · 16 ayahs
+- `nEmp - pleasant things` · `نَعْمَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `bnY - children` · `بُنَىّ` · 4 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 3 shared ayahs
+- `<nsAn - man` · `إِنسان` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `bny - son` · `بني` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "صَبَّ"
 slug: "Sb - will poured"
+root: "Sbb"
+root_ar: "صبب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَبَّ", "صب"]
 ---
 
 # Sb - will poured
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `صبب` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `Hmym - scalding water` · `حَمِيم` · 2 shared ayahs
+- `fwq - above them` · `فَوْق` · 2 shared ayahs
+- `r>s - heads` · `رَأْس` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Hmm - scalding water` · `حمم` · 2 shared ayahs
+- `fwq - above them` · `فوق` · 2 shared ayahs
+- `r>s - heads` · `رأس` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "فَضْل"
 slug: "fDl - bounty"
+root: "fDl"
+root_ar: "فضل"
 surah_count: 29
 ayah_count: 77
+occurrence_count: 84
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَضْل", "فضل"]
 ---
 
 # fDl - bounty
+
+## At a glance
+
+- **Counts:** 29 surahs · 77 ayahs · 84 occurrences · 24 written forms
+- **Root:** `فضل` — across all its lemmas the root occurs in 92 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fDl - has bestowed` · `فَضَّلَ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 19 shared ayahs
+- `$A' - he wills` · `شاءَ` · 14 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 14 shared ayahs
+- `rHmp - mercy` · `رَحْمَة` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 55 shared ayahs
+- `>ty - give` · `أتي` · 20 shared ayahs
+- `rHm - mercy` · `رحم` · 20 shared ayahs
+- `$y> - thing` · `شيأ` · 19 shared ayahs
+- `Elm - knowledge` · `علم` · 18 shared ayahs
 
 ## Graph connections
 

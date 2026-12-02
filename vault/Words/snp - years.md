@@ -2,12 +2,46 @@
 type: word
 lemma: "سَنَة"
 slug: "snp - years"
+root: "snw"
+root_ar: "سنو"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَنَة", "سنة"]
 ---
 
 # snp - years
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `سنو` — across all its lemmas the root occurs in 20 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `snyn - years` · `سِنِين` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lf - thousand` · `أَلْف` · 5 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>rbE - forty` · `أَرْبَع` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lf - thousand` · `ألف` · 5 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
 
 ## Graph connections
 

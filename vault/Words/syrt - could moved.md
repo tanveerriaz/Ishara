@@ -2,12 +2,46 @@
 type: word
 lemma: "سُيِّرَتْ"
 slug: "syrt - could moved"
+root: "syr"
+root_ar: "سير"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُيِّرَتْ", "سيرت"]
 ---
 
 # syrt - could moved
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `سير` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sAr - travel` · `سارَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jbl - mountains` · `جَبَل` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Akr - grateful` · `شاكِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jbl - mountains` · `جبل` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "سَواء"
 slug: "swA' - it same"
+root: "swy"
+root_ar: "سوي"
 surah_count: 23
 ayah_count: 27
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَواء", "سواء"]
 ---
 
 # swA' - it same
+
+## At a glance
+
+- **Counts:** 23 surahs · 27 ayahs · 27 occurrences · 13 written forms
+- **Root:** `سوي` — across all its lemmas the root occurs in 80 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstwY - equal` · `اسْتَوَى` · 33 ayahs
+- `swY - proportioned it` · `سَوَّى` · 13 ayahs
+- `swy - even` · `سَوِيّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `sbyl - way` · `سَبِيل` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `sbl - way` · `سبل` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 6 shared ayahs
 
 ## Graph connections
 

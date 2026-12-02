@@ -2,12 +2,42 @@
 type: word
 lemma: "قَفَّيْ"
 slug: "qfy - we sent"
+root: "qfw"
+root_ar: "قفو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَفَّيْ", "قفي"]
 ---
 
 # qfy - we sent
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 2 written forms
+- **Root:** `قفو` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `>vr - footsteps` · `أَثَر` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `>jr - reward` · `أَجْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `bny - son` · `بني` · 3 shared ayahs
+- `>vr - footsteps` · `أثر` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
 
 ## Graph connections
 

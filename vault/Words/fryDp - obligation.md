@@ -2,12 +2,46 @@
 type: word
 lemma: "فَرِيضَة"
 slug: "fryDp - obligation"
+root: "frD"
+root_ar: "فرض"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرِيضَة", "فريضة"]
 ---
 
 # fryDp - obligation
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 6 occurrences · 3 written forms
+- **Root:** `فرض` — across all its lemmas the root occurs in 14 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `frD - undertakes` · `فَرَضَ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 3 shared ayahs
+- `nsA' - women` · `نِساء` · 3 shared ayahs
+- `>qrb - nearer` · `أَقْرَب` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Hkm - all-wise` · `حكم` · 3 shared ayahs
+- `nsw - women` · `نسو` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

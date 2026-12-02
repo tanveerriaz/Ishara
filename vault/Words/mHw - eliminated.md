@@ -2,12 +2,42 @@
 type: word
 lemma: "مَحَوْ"
 slug: "mHw - eliminated"
+root: "mHw"
+root_ar: "محو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَحَوْ", "محو"]
 ---
 
 # mHw - eliminated
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `محو` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `AbtgY - seek` · `ابْتَغَى` · 1 shared ayah
+- `AftrY - invent` · `افْتَرَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

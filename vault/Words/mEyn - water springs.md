@@ -2,12 +2,47 @@
 type: word
 lemma: "مَعِين"
 slug: "mEyn - water springs"
+root: "Eyn"
+root_ar: "عين"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعِين", "معين"]
 ---
 
 # mEyn - water springs
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `عين` — across all its lemmas the root occurs in 63 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 55 ayahs
+- `Eyn - large eyes` · `عِين` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `k>s - cup` · `كَأْس` · 2 shared ayahs
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+- `>kwAb - cups` · `أَكْواب` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `k>s - cup` · `كأس` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wy - abode` · `أوي` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

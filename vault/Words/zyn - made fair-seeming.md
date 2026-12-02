@@ -2,12 +2,46 @@
 type: word
 lemma: "زَيَّنَ"
 slug: "zyn - made fair-seeming"
+root: "zyn"
+root_ar: "زين"
 surah_count: 20
 ayah_count: 26
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَيَّنَ", "زين"]
 ---
 
 # zyn - made fair-seeming
+
+## At a glance
+
+- **Counts:** 20 surahs · 26 ayahs · 26 occurrences · 11 written forms
+- **Root:** `زين` — across all its lemmas the root occurs in 43 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zynp - adornment` · `زِينَة` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - deeds` · `عَمَل` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 6 shared ayahs
+- `smA' - heavens` · `سَماء` · 6 shared ayahs
+- `dnyA - world` · `دُنْيا` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 13 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `smw - name` · `سمو` · 7 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 6 shared ayahs
 
 ## Graph connections
 

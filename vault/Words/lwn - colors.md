@@ -2,12 +2,42 @@
 type: word
 lemma: "لَوْن"
 slug: "lwn - colors"
+root: "lwn"
+root_ar: "لون"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَوْن", "لون"]
 ---
 
 # lwn - colors
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 9 occurrences · 7 written forms
+- **Root:** `لون` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mxtlf - various` · `مُخْتَلِف` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlf - differ` · `خلف` · 6 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
 
 ## Graph connections
 

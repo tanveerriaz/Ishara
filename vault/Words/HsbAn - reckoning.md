@@ -2,12 +2,50 @@
 type: word
 lemma: "حُسْبان"
 slug: "HsbAn - reckoning"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُسْبان", "حسبان"]
 ---
 
 # HsbAn - reckoning
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$ms - sun` · `شَمْس` · 2 shared ayahs
+- `qmr - moon` · `قَمَر` · 2 shared ayahs
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ms - sun` · `شمس` · 2 shared ayahs
+- `SbH - morning` · `صبح` · 2 shared ayahs
+- `qmr - moon` · `قمر` · 2 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

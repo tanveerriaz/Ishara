@@ -2,12 +2,47 @@
 type: word
 lemma: "جارِيَة"
 slug: "jAryp - sailing"
+root: "jry"
+root_ar: "جري"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جارِيَة", "جارية"]
 ---
 
 # jAryp - sailing
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `جري` — across all its lemmas the root occurs in 64 ayahs (43 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jry - flow` · `جَرَيْ` · 57 ayahs
+- `jwAr - ships` · `جَوار` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 1 shared ayah
+- `Hml - will bear` · `حَمَلَ` · 1 shared ayah
+- `TgY - has transgressed` · `طَغَى` · 1 shared ayah
+- `mA' - water` · `ماء` · 1 shared ayah
+- `ysr - ease 2` · `يُسْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 1 shared ayah
+- `Hml - will bear` · `حمل` · 1 shared ayah
+- `Tgy - transgression` · `طغي` · 1 shared ayah
+- `mwh - water` · `موه` · 1 shared ayah
+- `ysr - easy` · `يسر` · 1 shared ayah
 
 ## Graph connections
 

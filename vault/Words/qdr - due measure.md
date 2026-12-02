@@ -2,12 +2,50 @@
 type: word
 lemma: "قَدَر"
 slug: "qdr - due measure"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدَر", "قدر"]
 ---
 
 # qdr - due measure
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 11 occurrences · 5 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - power` · `قَدْر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `mA' - water` · `ماء` · 3 shared ayahs
+- `nzl - sends down` · `نَزَّلَ` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nzl - was revealed` · `نزل` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `mwh - water` · `موه` · 3 shared ayahs
 
 ## Graph connections
 

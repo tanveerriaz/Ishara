@@ -2,12 +2,50 @@
 type: word
 lemma: "عَلِيم"
 slug: "Elym - all-knower"
+root: "Elm"
+root_ar: "علم"
 surah_count: 43
 ayah_count: 163
+occurrence_count: 163
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلِيم", "عليم"]
 ---
 
 # Elym - all-knower
+
+## At a glance
+
+- **Counts:** 43 surahs · 163 ayahs · 163 occurrences · 12 written forms
+- **Root:** `علم` — across all its lemmas the root occurs in 728 ayahs (85 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Elm - know` · `عَلِمَ` · 340 ayahs
+- `Elm - knowledge` · `عِلْم` · 102 ayahs
+- `EAlm - worlds` · `عالَم` · 73 ayahs
+- `>Elm - knowing` · `أَعْلَم` · 44 ayahs
+- `Elm - he taught` · `عَلَّمَ` · 35 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 39 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 36 shared ayahs
+- `kl - every` · `كُلّ` · 33 shared ayahs
+- `qAl - say` · `قالَ` · 33 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 32 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 118 shared ayahs
+- `$y> - thing` · `شيأ` · 42 shared ayahs
+- `Hkm - all-wise` · `حكم` · 39 shared ayahs
+- `kwn - is` · `كون` · 39 shared ayahs
+- `qwl - say` · `قول` · 36 shared ayahs
 
 ## Graph connections
 

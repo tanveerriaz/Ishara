@@ -2,12 +2,49 @@
 type: word
 lemma: "آخِر"
 slug: "Axr - hereafter"
+root: ">xr"
+root_ar: "أخر"
 surah_count: 49
 ayah_count: 153
+occurrence_count: 155
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آخِر", "آخر"]
 ---
 
 # Axr - hereafter
+
+## At a glance
+
+- **Counts:** 49 surahs · 153 ayahs · 155 occurrences · 34 written forms
+- **Root:** `أخر` — across all its lemmas the root occurs in 242 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axr - other` · `آخَر` · 68 ayahs
+- `>xr - we delay` · `أَخَّرَ` · 14 ayahs
+- `yst>xr - seek delay` · `يَسْتَأْخِرُ` · 6 ayahs
+- `t>xr - delays` · `تَأَخَّرَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 54 shared ayahs
+- `Amn - believe` · `آمَنَ` · 47 shared ayahs
+- `kAn - is` · `كانَ` · 35 shared ayahs
+- `ywm - day` · `يَوْم` · 30 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 28 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 80 shared ayahs
+- `dnw - world` · `دنو` · 55 shared ayahs
+- `>mn - believe` · `أمن` · 51 shared ayahs
+- `kwn - is` · `كون` · 35 shared ayahs
+- `ywm - day` · `يوم` · 30 shared ayahs
 
 ## Graph connections
 

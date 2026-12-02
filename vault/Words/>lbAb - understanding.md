@@ -2,12 +2,42 @@
 type: word
 lemma: "أَلْباب"
 slug: ">lbAb - understanding"
+root: "lbb"
+root_ar: "لبب"
 surah_count: 10
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْباب", "ألباب"]
 ---
 
 # >lbAb - understanding
+
+## At a glance
+
+- **Counts:** 10 surahs · 16 ayahs · 16 occurrences · 2 written forms
+- **Root:** `لبب` — across all its lemmas the root occurs in 16 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `t*kr - remember` · `تَذَكَّرَ` · 6 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 4 shared ayahs
+- `*krY - reminder` · `ذِكْرَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 10 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `nzl - was revealed` · `نزل` · 5 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

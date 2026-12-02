@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسْتَكْبِر"
 slug: "mstkbr - arrogant"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْتَكْبِر", "مستكبر"]
 ---
 
 # mstkbr - arrogant
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `b$r - give tidings` · `بُشِّرَ` · 2 shared ayahs
+- `smE - we heard` · `سَمِعَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>lm - painful` · `ألم` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `b$r - man` · `بشر` · 2 shared ayahs
 
 ## Graph connections
 

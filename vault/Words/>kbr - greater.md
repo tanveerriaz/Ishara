@@ -2,12 +2,50 @@
 type: word
 lemma: "أَكْبَر"
 slug: ">kbr - greater"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 17
 ayah_count: 22
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْبَر", "أكبر"]
 ---
 
 # >kbr - greater
+
+## At a glance
+
+- **Counts:** 17 surahs · 22 ayahs · 24 occurrences · 10 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+- `kbyrp - great` · `كَبِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 6 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `Axr - hereafter` · `آخِر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `>xr - hereafter` · `أخر` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 6 shared ayahs
+- `byn - clear` · `بين` · 6 shared ayahs
 
 ## Graph connections
 

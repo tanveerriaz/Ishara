@@ -2,12 +2,49 @@
 type: word
 lemma: "سَعَة"
 slug: "sEp - abundance"
+root: "wsE"
+root_ar: "وسع"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَعَة", "سعة"]
 ---
 
 # sEp - abundance
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 6 written forms
+- **Root:** `وسع` — across all its lemmas the root occurs in 29 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAsE - all-encompassing` · `واسِع` · 9 ayahs
+- `wsE - encompasses` · `وَسِعَ` · 6 ayahs
+- `wsE - its capacity` · `وُسْع` · 5 ayahs
+- `wAsEp - spacious` · `واسِعَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 2 shared ayahs
+- `mhAjr - emigrants` · `مُهاجِر` · 2 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `hjr - emigrated` · `هجر` · 2 shared ayahs
 
 ## Graph connections
 

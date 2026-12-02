@@ -2,12 +2,47 @@
 type: word
 lemma: "غُرُور"
 slug: "grwr - delusion"
+root: "grr"
+root_ar: "غرر"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غُرُور", "غرور"]
 ---
 
 # grwr - delusion
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `غرر` — across all its lemmas the root occurs in 21 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gr - deceive you` · `غَرَّ` · 12 ayahs
+- `grwr - deceiver` · `غَرُور` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 4 shared ayahs
+- `wEd - promised` · `وَعَدَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Edw - enemy` · `عَدُوّ` · 2 shared ayahs
+- `HyAp - life` · `حَياة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `wEd - promise` · `وعد` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
 
 ## Graph connections
 

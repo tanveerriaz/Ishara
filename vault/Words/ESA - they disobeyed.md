@@ -2,12 +2,42 @@
 type: word
 lemma: "عَصا"
 slug: "ESA - they disobeyed"
+root: "ESy"
+root_ar: "عصي"
 surah_count: 20
 ayah_count: 27
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَصا", "عصا"]
 ---
 
 # ESA - they disobeyed
+
+## At a glance
+
+- **Counts:** 20 surahs · 27 ayahs · 27 occurrences · 20 written forms
+- **Root:** `عصي` — across all its lemmas the root occurs in 32 ayahs (23 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `rswl - messenger` · `رَسُول` · 7 shared ayahs
+- `>mr - command` · `أَمْر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>mr - command` · `أمر` · 7 shared ayahs
 
 ## Graph connections
 

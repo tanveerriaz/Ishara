@@ -2,12 +2,36 @@
 type: word
 lemma: "أَشْقَى"
 slug: ">$qY - wretched one"
+root: "$qw"
+root_ar: "شقو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَشْقَى", "أشقى"]
 ---
 
 # >$qY - wretched one
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `شقو` — across all its lemmas the root occurs in 12 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ySlY - burn therein` · `يَصْلَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sly - burn therein` · `صلي` · 1 shared ayah
+- `bEv - we sent` · `بعث` · 1 shared ayah
+- `jnb - side` · `جنب` · 1 shared ayah
 
 ## Graph connections
 

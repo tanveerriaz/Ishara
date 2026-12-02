@@ -2,12 +2,49 @@
 type: word
 lemma: "اضْطُرَّ"
 slug: "ADTr - forced"
+root: "Drr"
+root_ar: "ضرر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اضْطُرَّ", "اضطر"]
 ---
 
 # ADTr - forced
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `ضرر` — across all its lemmas the root occurs in 70 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yDr - harms them` · `يَضُرَّ` · 19 ayahs
+- `Dr - adversity` · `ضُرّ` · 16 ayahs
+- `Dr - any harm` · `ضَرّ` · 10 ayahs
+- `DrA' - hardship` · `ضَرّاء` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gyr - without` · `غَيْر` · 5 shared ayahs
+- `>hl - dedicated` · `أُهِلَّ` · 4 shared ayahs
+- `Hrm - made unlawful` · `حَرَّمَ` · 4 shared ayahs
+- `dm - blood` · `دَم` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 5 shared ayahs
+- `gyr - without` · `غير` · 5 shared ayahs
+- `Edw - enemy` · `عدو` · 4 shared ayahs
+- `dmw - blood` · `دمو` · 4 shared ayahs
 
 ## Graph connections
 

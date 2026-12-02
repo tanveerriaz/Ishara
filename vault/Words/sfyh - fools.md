@@ -2,12 +2,42 @@
 type: word
 lemma: "سَفِيه"
 slug: "sfyh - fools"
+root: "sfh"
+root_ar: "سفه"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَفِيه", "سفيه"]
 ---
 
 # sfyh - fools
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `سفه` — across all its lemmas the root occurs in 10 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `fEl - you do` · `فَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

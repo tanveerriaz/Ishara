@@ -2,12 +2,42 @@
 type: word
 lemma: "يُحَرِّفُ"
 slug: "yHrf - they distort"
+root: "Hrf"
+root_ar: "حرف"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُحَرِّفُ", "يحرف"]
 ---
 
 # yHrf - they distort
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حرف` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `klm - words` · `كَلِم` · 3 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `hAd - jews` · `هادُ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `klm - words` · `كلم` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `smE - all-hearer` · `سمع` · 3 shared ayahs
+- `wDE - she delivered` · `وضع` · 3 shared ayahs
 
 ## Graph connections
 

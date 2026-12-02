@@ -2,12 +2,46 @@
 type: word
 lemma: "تَبَرَّأَ"
 slug: "tbr> - will disown"
+root: "br>"
+root_ar: "برأ"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَبَرَّأَ", "تبرأ"]
 ---
 
 # tbr> - will disown
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `برأ` — across all its lemmas the root occurs in 28 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bry' - innocent` · `بَرِيء` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>b - father` · `أَب` · 1 shared ayah
+- `>gwy - you have sent` · `أَغْوَيْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `tbE - follow` · `تبع` · 2 shared ayahs
 
 ## Graph connections
 

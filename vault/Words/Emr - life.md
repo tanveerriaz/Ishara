@@ -2,12 +2,47 @@
 type: word
 lemma: "عُمُر"
 slug: "Emr - life"
+root: "Emr"
+root_ar: "عمر"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُمُر", "عمر"]
 ---
 
 # Emr - life
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `عمر` — across all its lemmas the root occurs in 19 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yEmr - granted life` · `يُعَمَّرُ` · 4 ayahs
+- `Emr - maintain` · `عَمَرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - knowledge` · `عِلْم` · 3 shared ayahs
+- `xlq - created` · `خَلَقَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>r*l - lowest us` · `أَرْذَل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `xlq - create` · `خلق` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "بَطَنَ"
 slug: "bTn - concealed"
+root: "bTn"
+root_ar: "بطن"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَطَنَ", "بطن"]
 ---
 
 # bTn - concealed
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `بطن` — across all its lemmas the root occurs in 25 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bTn - bellies` · `بَطْن` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `Hrm - made unlawful` · `حَرَّمَ` · 2 shared ayahs
+- `Zhr - apparent` · `ظَهَرَ` · 2 shared ayahs
+- `fAH$p - immorality` · `فاحِشَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `Zhr - backs` · `ظهر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

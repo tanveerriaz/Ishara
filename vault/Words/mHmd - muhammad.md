@@ -2,12 +2,47 @@
 type: word
 lemma: "مُحَمَّد"
 slug: "mHmd - muhammad"
+root: "Hmd"
+root_ar: "حمد"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُحَمَّد", "محمد"]
 ---
 
 # mHmd - muhammad
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حمد` — across all its lemmas the root occurs in 66 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hmd - all praise` · `حَمْد` · 41 ayahs
+- `Hmyd - praiseworthy` · `حَمِيد` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

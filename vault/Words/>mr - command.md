@@ -2,12 +2,46 @@
 type: word
 lemma: "أَمْر"
 slug: ">mr - command"
+root: ">mr"
+root_ar: "أمر"
 surah_count: 53
 ayah_count: 153
+occurrence_count: 166
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمْر", "أمر"]
 ---
 
 # >mr - command
+
+## At a glance
+
+- **Counts:** 53 surahs · 153 ayahs · 166 occurrences · 59 written forms
+- **Root:** `أمر` — across all its lemmas the root occurs in 226 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mr - enjoin` · `أَمَرَ` · 71 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 42 shared ayahs
+- `qAl - say` · `قالَ` · 40 shared ayahs
+- `rb - lord` · `رَبّ` · 34 shared ayahs
+- `>rD - earth` · `أَرْض` · 21 shared ayahs
+- `qDY - surely` · `قَضَى` · 21 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 71 shared ayahs
+- `qwl - say` · `قول` · 43 shared ayahs
+- `kwn - is` · `كون` · 42 shared ayahs
+- `rbb - Lord` · `ربب` · 34 shared ayahs
+- `qDy - surely` · `قضي` · 22 shared ayahs
 
 ## Graph connections
 

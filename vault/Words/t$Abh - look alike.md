@@ -2,12 +2,46 @@
 type: word
 lemma: "تَشابَهَ"
 slug: "t$Abh - look alike"
+root: "$bh"
+root_ar: "شبه"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَشابَهَ", "تشابه"]
 ---
 
 # t$Abh - look alike
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `شبه` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mt$Abh - similar` · `مُتَشابِه` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `byn - makes clear` · `بَيَّنُ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

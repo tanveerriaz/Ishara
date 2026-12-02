@@ -2,12 +2,42 @@
 type: word
 lemma: "تَلَى"
 slug: "tlY - recited"
+root: "tlw"
+root_ar: "تلو"
 surah_count: 32
 ayah_count: 60
+occurrence_count: 61
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَلَى", "تلى"]
 ---
 
 # tlY - recited
+
+## At a glance
+
+- **Counts:** 32 surahs · 60 ayahs · 61 occurrences · 22 written forms
+- **Root:** `تلو` — across all its lemmas the root occurs in 61 ayahs (33 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 33 shared ayahs
+- `qAl - say` · `قالَ` · 23 shared ayahs
+- `kAn - is` · `كانَ` · 22 shared ayahs
+- `ktAb - book` · `كِتاب` · 16 shared ayahs
+- `rb - lord` · `رَبّ` · 12 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 34 shared ayahs
+- `allah - God` · `الله` · 24 shared ayahs
+- `qwl - say` · `قول` · 24 shared ayahs
+- `kwn - is` · `كون` · 22 shared ayahs
+- `ktb - book` · `كتب` · 16 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "تَلْقَفُ"
 slug: "tlqf - swallowed"
+root: "lqf"
+root_ar: "لقف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَلْقَفُ", "تلقف"]
 ---
 
 # tlqf - swallowed
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `لقف` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 3 shared ayahs
+- `>fk - they deluded` · `أُفِكَ` · 2 shared ayahs
+- `ESA - staff` · `عَصا` · 2 shared ayahs
+- `>flH - successful` · `أَفْلَحَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lqy - meeting` · `لقي` · 3 shared ayahs
+- `>fk - lie` · `أفك` · 2 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Hyv - wherever` · `حيث` · 1 shared ayah
 
 ## Graph connections
 

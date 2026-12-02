@@ -2,12 +2,49 @@
 type: word
 lemma: "شارِب"
 slug: "$Arb - drinkers"
+root: "$rb"
+root_ar: "شرب"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شارِب", "شارب"]
 ---
 
 # $Arb - drinkers
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `شرب` — across all its lemmas the root occurs in 34 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$rb - drink` · `شَرِبَ` · 13 ayahs
+- `$rAb - drink` · `شَراب` · 11 ayahs
+- `m$rb - drinking place` · `مَشْرَب` · 3 ayahs
+- `$rb - share drink` · `شِرْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hmym - scalding water` · `حَمِيم` · 2 shared ayahs
+- `>byD - white` · `أَبْيَض` · 1 shared ayah
+- `>sqy - we give you` · `أَسْقَيْ` · 1 shared ayah
+- `Ebrp - surely lesson` · `عِبْرَة` · 1 shared ayah
+- `bTn - bellies` · `بَطْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hmm - scalding water` · `حمم` · 2 shared ayahs
+- `l** - sweet` · `لذذ` · 2 shared ayahs
+- `sqy - we give you` · `سقي` · 2 shared ayahs
+- `Ebr - surely lesson` · `عبر` · 1 shared ayah
+- `Sfw - has chosen` · `صفو` · 1 shared ayah
 
 ## Graph connections
 

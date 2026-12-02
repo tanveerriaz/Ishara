@@ -2,12 +2,48 @@
 type: word
 lemma: "جاهِل"
 slug: "jAhl - ignorant"
+root: "jhl"
+root_ar: "جهل"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاهِل", "جاهل"]
 ---
 
 # jAhl - ignorant
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 10 occurrences · 4 written forms
+- **Root:** `جهل` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yjhl - ignorant` · `يَجْهَلُ` · 5 ayahs
+- `jAhlyp - time ignorance` · `جاهِلِيَّة` · 4 ayahs
+- `jhAlp - ignorance` · `جَهالَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `>ErD - turn away` · `أَعْرَضَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
 
 ## Graph connections
 

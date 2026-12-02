@@ -2,12 +2,47 @@
 type: word
 lemma: "أَكِنَّة"
 slug: ">knp - coverings"
+root: "knn"
+root_ar: "كنن"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكِنَّة", "أكنة"]
 ---
 
 # >knp - coverings
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `كنن` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mknwn - well-protected` · `مَكْنُون` · 4 ayahs
+- `>knn - conceals` · `أَكْنَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>*n - ears` · `أُذُن` · 4 shared ayahs
+- `qlb - hearts` · `قَلْب` · 4 shared ayahs
+- `wqr - deafness` · `وَقْر` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `yfqh - understand` · `يَفْقَهُ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>*n - by permission` · `أذن` · 4 shared ayahs
+- `qlb - hearts` · `قلب` · 4 shared ayahs
+- `wqr - deafness` · `وقر` · 4 shared ayahs
+- `fqh - understand` · `فقه` · 3 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بُشْر"
 slug: "b$r - as glad tidings"
+root: "b$r"
+root_ar: "بشر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُشْر", "بشر"]
 ---
 
 # b$r - as glad tidings
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `بشر` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b$r - give tidings` · `بُشِّرَ` · 37 ayahs
+- `b$r - man` · `بَشَر` · 37 ayahs
+- `b$rY - glad tidings` · `بُشْرَى` · 15 ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 9 ayahs
+- `b$yr - bearer glad tidings` · `بَشِير` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `rHmp - mercy` · `رَحْمَة` · 3 shared ayahs
+- `ryH - wind` · `رِيح` · 3 shared ayahs
+- `yd - hands` · `يَد` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 3 shared ayahs
+- `rHm - mercy` · `رحم` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `rwH - wind` · `روح` · 3 shared ayahs
+- `ydy - hands` · `يدي` · 3 shared ayahs
 
 ## Graph connections
 

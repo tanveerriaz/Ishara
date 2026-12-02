@@ -2,12 +2,47 @@
 type: word
 lemma: "جَهْرَة"
 slug: "jhrp - manifestly"
+root: "jhr"
+root_ar: "جهر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَهْرَة", "جهرة"]
 ---
 
 # jhrp - manifestly
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `جهر` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jhr - public mention` · `جَهْر` · 7 ayahs
+- `jhr - loud` · `جَهَرَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `SAEqp - thunderbolt` · `صاعِقَة` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
 
 ## Graph connections
 

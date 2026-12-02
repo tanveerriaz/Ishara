@@ -2,12 +2,42 @@
 type: word
 lemma: "سَفَر"
 slug: "sfr - journey"
+root: "sfr"
+root_ar: "سفر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَفَر", "سفر"]
 ---
 
 # sfr - journey
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `سفر` — across all its lemmas the root occurs in 12 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `mryD - sick` · `مَرِيض` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 3 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `mrD - disease` · `مرض` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

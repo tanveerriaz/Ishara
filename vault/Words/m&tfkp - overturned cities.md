@@ -2,12 +2,47 @@
 type: word
 lemma: "مُؤْتَفِكَة"
 slug: "m&tfkp - overturned cities"
+root: ">fk"
+root_ar: "أفك"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُؤْتَفِكَة", "مؤتفكة"]
 ---
 
 # m&tfkp - overturned cities
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أفك` — across all its lemmas the root occurs in 29 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>fk - they deluded` · `أُفِكَ` · 15 ayahs
+- `<fk - lie` · `إِفْك` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `EAd - aad` · `عاد` · 1 shared ayah
+- `Zlm - wronged` · `ظَلَمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Ewd - aad` · `عود` · 1 shared ayah
+- `SHb - companion` · `صحب` · 1 shared ayah
+- `Zlm - wrongdoers` · `ظلم` · 1 shared ayah
 
 ## Graph connections
 

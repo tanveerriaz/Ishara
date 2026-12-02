@@ -2,12 +2,42 @@
 type: word
 lemma: "ذَنب"
 slug: "*nb - sins"
+root: "*nb"
+root_ar: "ذنب"
 surah_count: 25
 ayah_count: 36
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَنب", "ذنب"]
 ---
 
 # *nb - sins
+
+## At a glance
+
+- **Counts:** 25 surahs · 36 ayahs · 37 occurrences · 24 written forms
+- **Root:** `ذنب` — across all its lemmas the root occurs in 37 ayahs (26 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gfr - forgive` · `غَفَرَ` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gfr - oft-forgiving` · `غفر` · 19 shared ayahs
+- `allah - God` · `الله` · 18 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
 
 ## Graph connections
 

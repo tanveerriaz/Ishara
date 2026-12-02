@@ -2,12 +2,50 @@
 type: word
 lemma: "خارِج"
 slug: "xArj - will come out"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خارِج", "خارج"]
 ---
 
 # xArj - will come out
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `>HyA - gives life` · `أَحْيا` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `>ry - show me` · `أَرَيْ` · 1 shared ayah
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Hsr - regret` · `حسر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "عَجَّلَ"
 slug: "Ejl - hastens"
+root: "Ejl"
+root_ar: "عجل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَجَّلَ", "عجل"]
 ---
 
 # Ejl - hastens
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `عجل` — across all its lemmas the root occurs in 44 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstEjl - seek hasten` · `اسْتَعْجَلَ` · 19 ayahs
+- `Ejl - calf` · `عِجْل` · 10 ayahs
+- `Ejl - hasten` · `عَجِلَ` · 5 ayahs
+- `EAjlp - immediate` · `عاجِلَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$r - evil` · `شَرّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

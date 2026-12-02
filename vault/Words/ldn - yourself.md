@@ -2,12 +2,42 @@
 type: word
 lemma: "لَدُن"
 slug: "ldn - yourself"
+root: "ldn"
+root_ar: "لدن"
 surah_count: 10
 ayah_count: 17
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَدُن", "لدن"]
 ---
 
 # ldn - yourself
+
+## At a glance
+
+- **Counts:** 10 surahs · 17 ayahs · 18 occurrences · 6 written forms
+- **Root:** `لدن` — across all its lemmas the root occurs in 17 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `AtY - give` · `آتَى` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>jr - reward` · `أَجْر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>ty - give` · `أتي` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>jr - reward` · `أجر` · 3 shared ayahs
 
 ## Graph connections
 

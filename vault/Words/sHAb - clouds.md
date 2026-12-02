@@ -2,12 +2,42 @@
 type: word
 lemma: "سَحاب"
 slug: "sHAb - clouds"
+root: "sHb"
+root_ar: "سحب"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَحاب", "سحاب"]
 ---
 
 # sHAb - clouds
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `سحب` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `r>Y - you see` · `رَأَى` · 5 shared ayahs
+- `ryH - wind` · `رِيح` · 4 shared ayahs
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `r>y - you see` · `رأي` · 6 shared ayahs
+- `rwH - wind` · `روح` · 4 shared ayahs
+- `smw - name` · `سمو` · 4 shared ayahs
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
 
 ## Graph connections
 

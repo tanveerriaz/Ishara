@@ -2,12 +2,46 @@
 type: word
 lemma: "رَبَتْ"
 slug: "rbt - it swells"
+root: "rbw"
+root_ar: "ربو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَبَتْ", "ربت"]
 ---
 
 # rbt - it swells
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `ربو` — across all its lemmas the root occurs in 15 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rbA - usury` · `رِبا` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Ahtzt - moving` · `اهْتَزَّتْ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `hzz - moving` · `هزز` · 2 shared ayahs
 
 ## Graph connections
 

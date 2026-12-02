@@ -2,12 +2,47 @@
 type: word
 lemma: "أَذْهَبَ"
 slug: ">*hb - remove"
+root: "*hb"
+root_ar: "ذهب"
 surah_count: 10
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَذْهَبَ", "أذهب"]
 ---
 
 # >*hb - remove
+
+## At a glance
+
+- **Counts:** 10 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `ذهب` — across all its lemmas the root occurs in 56 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*hb - go` · `ذَهَبَ` · 35 ayahs
+- `*hb - gold` · `ذَهَب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

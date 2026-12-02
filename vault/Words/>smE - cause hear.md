@@ -2,12 +2,49 @@
 type: word
 lemma: "أَسْمَعَ"
 slug: ">smE - cause hear"
+root: "smE"
+root_ar: "سمع"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْمَعَ", "أسمع"]
 ---
 
 # >smE - cause hear
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 13 occurrences · 6 written forms
+- **Root:** `سمع` — across all its lemmas the root occurs in 163 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 70 ayahs
+- `smyE - all-hearer` · `سَمِيع` · 47 ayahs
+- `smE - hearing` · `سَمْع` · 21 ayahs
+- `AstmE - listen` · `اسْتَمَعَ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Sm - deaf` · `أَصَمّ` · 4 shared ayahs
+- `>EmY - blind` · `أَعْمَى` · 3 shared ayahs
+- `myt - dead` · `مَيِّت` · 3 shared ayahs
+- `>bSr - see` · `أَبْصَرَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dll - astray` · `ضلل` · 4 shared ayahs
+- `Smm - deaf` · `صمم` · 4 shared ayahs
+- `wly - protector` · `ولي` · 4 shared ayahs
+- `Emy - blind` · `عمي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "اطَّيَّرْ"
 slug: "ATyr - they ascribe evil"
+root: "Tyr"
+root_ar: "طير"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اطَّيَّرْ", "اطير"]
 ---
 
 # ATyr - they ascribe evil
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `طير` — across all its lemmas the root occurs in 24 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Tyr - birds` · `طَيْر` · 17 ayahs
+- `TA}r - bird` · `طائِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>lym - painful` · `أَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `End - near` · `عند` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `>lm - painful` · `ألم` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

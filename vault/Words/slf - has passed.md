@@ -2,12 +2,42 @@
 type: word
 lemma: "سَلَفَ"
 slug: "slf - has passed"
+root: "slf"
+root_ar: "سلف"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَلَفَ", "سلف"]
 ---
 
 # slf - has passed
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سلف` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EAd - you return` · `عادَ` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `AnthY - you desist` · `انتَهَى` · 2 shared ayahs
+- `Hrm - made unlawful` · `حَرَّمَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ewd - aad` · `عود` · 3 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Hll - lawful` · `حلل` · 2 shared ayahs
 
 ## Graph connections
 

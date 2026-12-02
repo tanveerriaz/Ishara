@@ -2,12 +2,50 @@
 type: word
 lemma: "حَيَّ"
 slug: "Hy - you greeted"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَيَّ", "حي"]
 ---
 
 # Hy - you greeted
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 4 occurrences · 4 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `>HyA - gives life` · `أَحْيا` · 47 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 8 ayahs
+- `HY - we live` · `حَىَّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>Hsn - best` · `أَحْسَن` · 1 shared ayah
+- `E*b - punishes` · `عَذَّبَ` · 1 shared ayah
+- `EAd - you return` · `عادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsb - account` · `حسب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>vm - sin` · `أثم` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

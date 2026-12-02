@@ -2,12 +2,46 @@
 type: word
 lemma: "طَرْف"
 slug: "Trf - glance"
+root: "Trf"
+root_ar: "طرف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَرْف", "طرف"]
 ---
 
 # Trf - glance
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `طرف` — across all its lemmas the root occurs in 11 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Trf - its borders` · `طَرَف` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 3 shared ayahs
+- `qASrp - will companions modest` · `قاصِرَة` · 3 shared ayahs
+- `Artd - turns away` · `ارْتَدَّ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 3 shared ayahs
+- `qSr - will companions modest` · `قصر` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

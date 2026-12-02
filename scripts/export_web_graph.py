@@ -447,6 +447,10 @@ def wikilinks(body: str) -> list[str]:
 
 def strip_md_noise(body: str) -> str:
     # Keep readable Qur’an content; drop vault/tooling chrome
+    # "At a glance" + "Top related …" are vault-only (counts and co-occurrence lists written by
+    # build_full_quran_vault.py). The web NotePanel renders word/root notes from structured fields,
+    # never from `html`, so shipping them would only add ~4 MB to the static site.
+    body = re.sub(r"(?ms)^## At a glance\n.*?(?=^## )", "", body)
     body = re.sub(r"^Open \*\*Local graph\*\*.*$", "", body, flags=re.M)
     body = re.sub(r"(?i)obsidian", "", body)
     body = re.sub(r"(?im)^.*(github\.com|quran-gbrain|OPEN-IN-OBSIDIAN).*$", "", body)

@@ -2,12 +2,50 @@
 type: word
 lemma: "نَصَرَ"
 slug: "nSr - will helped"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 28
 ayah_count: 53
+occurrence_count: 59
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصَرَ", "نصر"]
 ---
 
 # nSr - will helped
+
+## At a glance
+
+- **Counts:** 28 surahs · 53 ayahs · 59 occurrences · 38 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+- `AntSr - defend themselves` · `انتَصَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `qwm - people` · `قَوْم` · 10 shared ayahs
+- `ywm - day` · `يَوْم` · 10 shared ayahs
+- `dwn - besides` · `دُون` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 28 shared ayahs
+- `qwm - upright` · `قوم` · 13 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `ywm - day` · `يوم` · 10 shared ayahs
 
 ## Graph connections
 

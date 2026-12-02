@@ -2,12 +2,42 @@
 type: word
 lemma: "افْتَرَى"
 slug: "AftrY - invent"
+root: "fry"
+root_ar: "فري"
 surah_count: 22
 ayah_count: 46
+occurrence_count: 50
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["افْتَرَى", "افترى"]
 ---
 
 # AftrY - invent
+
+## At a glance
+
+- **Counts:** 22 surahs · 46 ayahs · 50 occurrences · 16 written forms
+- **Root:** `فري` — across all its lemmas the root occurs in 54 ayahs (24 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `k*b - lie` · `كَذِب` · 21 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 9 shared ayahs
+- `Dl - lost` · `ضَلَّ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 34 shared ayahs
+- `k*b - denied` · `كذب` · 22 shared ayahs
+- `qwl - say` · `قول` · 21 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 11 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "أَعْلَى"
 slug: ">ElY - highest"
+root: "Elw"
+root_ar: "علو"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْلَى", "أعلى"]
 ---
 
 # >ElY - highest
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `Ely - high` · `عَلِيّ` · 11 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `ElA - exalt yourselves` · `عَلا` · 6 ayahs
+- `EAly - its upside` · `عالِي` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `Ezyz - all-mighty` · `عَزِيز` · 2 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 2 shared ayahs
+- `ml> - chiefs` · `مَلَأ` · 2 shared ayahs
+- `mvl - example` · `مَثَل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `Ezz - all-mighty` · `عزز` · 2 shared ayahs
+- `Hkm - all-wise` · `حكم` · 2 shared ayahs
+- `ml> - chiefs` · `ملأ` · 2 shared ayahs
+- `mvl - example` · `مثل` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "مُلِئَتْ"
 slug: "ml}t - surely"
+root: "ml>"
+root_ar: "ملأ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُلِئَتْ", "ملئت"]
 ---
 
 # ml}t - surely
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `ملأ` — across all its lemmas the root occurs in 40 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ml> - chiefs` · `مَلَأ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jmE - all` · `أَجْمَع` · 4 shared ayahs
+- `jnp - madness` · `جِنَّة` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `tbE - follows` · `تَبِعَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jmE - all` · `جمع` · 4 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `tbE - follow` · `تبع` · 2 shared ayahs
 
 ## Graph connections
 

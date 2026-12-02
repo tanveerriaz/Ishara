@@ -2,12 +2,42 @@
 type: word
 lemma: "خَتَمَ"
 slug: "xtm - sealed"
+root: "xtm"
+root_ar: "ختم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَتَمَ", "ختم"]
 ---
 
 # xtm - sealed
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `ختم` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 4 shared ayahs
+- `bSr - vision` · `بَصَر` · 3 shared ayahs
+- `smE - hearing` · `سَمْع` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qlb - hearts` · `قلب` · 4 shared ayahs
+- `bSr - all-seer` · `بصر` · 3 shared ayahs
+- `smE - all-hearer` · `سمع` · 3 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "بايَعْ"
 slug: "bAyE - pledging you"
+root: "byE"
+root_ar: "بيع"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بايَعْ", "بايع"]
 ---
 
 # bAyE - pledging you
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 6 occurrences · 5 written forms
+- **Root:** `بيع` — across all its lemmas the root occurs in 11 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byE - trade` · `بَيْع` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wfY - fulfil` · `أَوْفَى` · 2 shared ayahs
+- `EZym - great` · `عَظِيم` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `qtl - kill` · `قَتَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `EZm - great` · `عظم` · 2 shared ayahs
+- `Ehd - covenant` · `عهد` · 2 shared ayahs
 
 ## Graph connections
 

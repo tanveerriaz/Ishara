@@ -2,12 +2,46 @@
 type: word
 lemma: "كاشِف"
 slug: "kA$f - remover"
+root: "k$f"
+root_ar: "كشف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كاشِف", "كاشف"]
 ---
 
 # kA$f - remover
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `كشف` — across all its lemmas the root occurs in 20 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `k$f - we removed` · `كَشَفَ` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Dr - adversity` · `ضُرّ` · 2 shared ayahs
+- `ms - touches` · `مَسَّ` · 2 shared ayahs
+- `xyr - better` · `خَيْر` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Drr - adversity` · `ضرر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `mss - touches` · `مسس` · 2 shared ayahs
+- `xyr - better` · `خير` · 2 shared ayahs
 
 ## Graph connections
 

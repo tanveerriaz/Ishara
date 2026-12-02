@@ -2,12 +2,42 @@
 type: word
 lemma: "سُنَّة"
 slug: "snp - way"
+root: "snn"
+root_ar: "سنن"
 surah_count: 10
 ayah_count: 11
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُنَّة", "سنة"]
 ---
 
 # snp - way
+
+## At a glance
+
+- **Counts:** 10 surahs · 11 ayahs · 16 occurrences · 9 written forms
+- **Root:** `سنن` — across all its lemmas the root occurs in 15 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qbl - before` · `قَبْل` · 6 shared ayahs
+- `xlA - passed away` · `خَلا` · 6 shared ayahs
+- `>wl - first` · `أَوَّل` · 4 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qbl - before` · `قبل` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `xlw - passed away` · `خلو` · 6 shared ayahs
+- `>wl - first` · `أول` · 4 shared ayahs
+- `wjd - we found` · `وجد` · 4 shared ayahs
 
 ## Graph connections
 

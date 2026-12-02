@@ -2,12 +2,42 @@
 type: word
 lemma: "أَنقَذَ"
 slug: ">nq* - would saved"
+root: "nq*"
+root_ar: "نقذ"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنقَذَ", "أنقذ"]
 ---
 
 # >nq* - would saved
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `نقذ` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$fAEp - intercession` · `شَفاعَة` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `nwr - fire` · `نور` · 2 shared ayahs
+- `$fE - intercession` · `شفع` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>lf - thousand` · `ألف` · 1 shared ayah
 
 ## Graph connections
 

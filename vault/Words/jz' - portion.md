@@ -2,12 +2,42 @@
 type: word
 lemma: "جُزْء"
 slug: "jz' - portion"
+root: "jz>"
+root_ar: "جزأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُزْء", "جزء"]
 ---
 
 # jz' - portion
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `جزأ` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>HyA - gives life` · `أَحْيا` · 1 shared ayah
+- `>rbEp - four` · `أَرْبَعَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

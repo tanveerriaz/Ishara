@@ -2,12 +2,50 @@
 type: word
 lemma: "جَنَّة"
 slug: "jnp - gardens"
+root: "jnn"
+root_ar: "جنن"
 surah_count: 65
 ayah_count: 143
+occurrence_count: 147
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَنَّة", "جنة"]
 ---
 
 # jnp - gardens
+
+## At a glance
+
+- **Counts:** 65 surahs · 143 ayahs · 147 occurrences · 33 written forms
+- **Root:** `جنن` — across all its lemmas the root occurs in 196 ayahs (70 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jn - gardens` · `جِنّ` · 22 ayahs
+- `mjnwn - madman` · `مَجْنُون` · 11 ayahs
+- `jnp - madness` · `جِنَّة` · 9 ayahs
+- `jAn - any jinn` · `جانّ` · 7 ayahs
+- `jnp - as cover` · `جُنَّة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nhr - rivers` · `نَهَر` · 42 shared ayahs
+- `jry - flow` · `جَرَيْ` · 37 shared ayahs
+- `tHt - underneath it` · `تَحْت` · 37 shared ayahs
+- `Amn - believe` · `آمَنَ` · 31 shared ayahs
+- `Eml - do` · `عَمِلَ` · 29 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nhr - day` · `نهر` · 42 shared ayahs
+- `dxl - enter` · `دخل` · 40 shared ayahs
+- `allah - God` · `الله` · 39 shared ayahs
+- `>mn - believe` · `أمن` · 37 shared ayahs
+- `jry - flow` · `جري` · 37 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "صَدَقَ"
 slug: "Sdq - true"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدَقَ", "صدق"]
 ---
 
 # Sdq - true
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 15 occurrences · 10 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+- `Sdq - found true` · `صَدَّقَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `kA*b - liars` · `كاذِب` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `wEd - promise` · `وعد` · 5 shared ayahs
 
 ## Graph connections
 

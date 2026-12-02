@@ -2,12 +2,47 @@
 type: word
 lemma: "وَصِيَّة"
 slug: "wSyp - any will"
+root: "wSy"
+root_ar: "وصي"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَصِيَّة", "وصية"]
 ---
 
 # wSyp - any will
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 8 occurrences · 4 written forms
+- **Root:** `وصي` — across all its lemmas the root occurs in 21 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wSY - enjoined` · `وَصَّى` · 10 ayahs
+- `twAS - enjoin each other` · `تَواصَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `trk - we left` · `تَرَكَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `gyr - without` · `غير` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qrb - near` · `قرب` · 3 shared ayahs
 
 ## Graph connections
 

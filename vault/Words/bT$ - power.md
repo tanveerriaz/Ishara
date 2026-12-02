@@ -2,12 +2,46 @@
 type: word
 lemma: "بَطْش"
 slug: "bT$ - power"
+root: "bT$"
+root_ar: "بطش"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَطْش", "بطش"]
 ---
 
 # bT$ - power
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `بطش` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bT$ - you seize` · `بَطَشْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>$d - stronger` · `أَشَدّ` · 2 shared ayahs
+- `>hlk - we destroyed` · `أَهْلَكَ` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `bld - city` · `بَلَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$dd - severe` · `شدد` · 3 shared ayahs
+- `hlk - we destroyed` · `هلك` · 2 shared ayahs
+- `>wl - first` · `أول` · 1 shared ayah
+- `HyS - place escape` · `حيص` · 1 shared ayah
+- `bld - city` · `بلد` · 1 shared ayah
 
 ## Graph connections
 

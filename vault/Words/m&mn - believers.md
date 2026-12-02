@@ -2,12 +2,50 @@
 type: word
 lemma: "مُؤْمِن"
 slug: "m&mn - believers"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 47
 ayah_count: 193
+occurrence_count: 202
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُؤْمِن", "مؤمن"]
 ---
 
 # m&mn - believers
+
+## At a glance
+
+- **Counts:** 47 surahs · 193 ayahs · 202 occurrences · 34 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+- `Amn - secure` · `آمِن` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 77 shared ayahs
+- `qAl - say` · `قالَ` · 41 shared ayahs
+- `rswl - messenger` · `رَسُول` · 30 shared ayahs
+- `rb - lord` · `رَبّ` · 23 shared ayahs
+- `Ayp - signs` · `آيَة` · 22 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 107 shared ayahs
+- `kwn - is` · `كون` · 78 shared ayahs
+- `qwl - say` · `قول` · 41 shared ayahs
+- `>yy - signs` · `أيي` · 35 shared ayahs
+- `rsl - messenger` · `رسل` · 31 shared ayahs
 
 ## Graph connections
 

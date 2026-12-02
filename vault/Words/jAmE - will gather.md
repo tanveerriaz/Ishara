@@ -2,12 +2,50 @@
 type: word
 lemma: "جامِع"
 slug: "jAmE - will gather"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جامِع", "جامع"]
 ---
 
 # jAmE - will gather
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jmyE - all` · `جَمِيع` · 50 ayahs
+- `>jmE - all` · `أَجْمَع` · 26 ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 22 ayahs
+- `jmE - two hosts` · `جَمْع` · 13 ayahs
+- `>jmE - agreed` · `أَجْمَعُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$>n - any situation` · `شَأْن` · 1 shared ayah
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$>n - any situation` · `شأن` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

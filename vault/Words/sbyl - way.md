@@ -2,12 +2,42 @@
 type: word
 lemma: "سَبِيل"
 slug: "sbyl - way"
+root: "sbl"
+root_ar: "سبل"
 surah_count: 47
 ayah_count: 164
+occurrence_count: 176
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبِيل", "سبيل"]
 ---
 
 # sbyl - way
+
+## At a glance
+
+- **Counts:** 47 surahs · 164 ayahs · 176 occurrences · 38 written forms
+- **Root:** `سبل` — across all its lemmas the root occurs in 164 ayahs (47 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 42 shared ayahs
+- `kAn - is` · `كانَ` · 39 shared ayahs
+- `Amn - believe` · `آمَنَ` · 28 shared ayahs
+- `Sd - hinder` · `صَدَّ` · 22 shared ayahs
+- `rb - lord` · `رَبّ` · 22 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 109 shared ayahs
+- `qwl - say` · `قول` · 42 shared ayahs
+- `kwn - is` · `كون` · 41 shared ayahs
+- `>mn - believe` · `أمن` · 37 shared ayahs
+- `Dll - astray` · `ضلل` · 34 shared ayahs
 
 ## Graph connections
 

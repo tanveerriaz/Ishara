@@ -2,12 +2,42 @@
 type: word
 lemma: "زَيْتُون"
 slug: "zytwn - olives"
+root: "zyt"
+root_ar: "زيت"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَيْتُون", "زيتون"]
 ---
 
 # zytwn - olives
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `زيت` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nxl - date-palms` · `نَخْل` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Enb - grapes` · `عِنَب` · 2 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nxl - date-palms` · `نخل` · 4 shared ayahs
+- `vmr - fruits` · `ثمر` · 3 shared ayahs
+- `$bh - similar` · `شبه` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Enb - grapes` · `عنب` · 2 shared ayahs
 
 ## Graph connections
 

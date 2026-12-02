@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسْلِم"
 slug: "mslm - muslims"
+root: "slm"
+root_ar: "سلم"
 surah_count: 24
 ayah_count: 39
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْلِم", "مسلم"]
 ---
 
 # mslm - muslims
+
+## At a glance
+
+- **Counts:** 24 surahs · 39 ayahs · 39 occurrences · 10 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+- `slm - peace` · `سَلَم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `Amn - believe` · `آمَنَ` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `<lh - god` · `إِلٰه` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 16 shared ayahs
+- `>mn - believe` · `أمن` · 15 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `rbb - Lord` · `ربب` · 11 shared ayahs
 
 ## Graph connections
 

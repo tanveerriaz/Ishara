@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْتَغْنَى"
 slug: "AstgnY - self-sufficient"
+root: "gny"
+root_ar: "غني"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَغْنَى", "استغنى"]
 ---
 
 # AstgnY - self-sufficient
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `غني` — across all its lemmas the root occurs in 72 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gnt - will avail` · `أَغْنَتْ` · 28 ayahs
+- `gny - free need` · `غَنِيّ` · 24 ayahs
+- `>gnY - availed` · `أَغْنَى` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Hmyd - praiseworthy` · `حَمِيد` · 1 shared ayah
+- `b$r - man` · `بَشَر` · 1 shared ayah
+- `bxl - withhold` · `بَخِلَ` · 1 shared ayah
+- `bynp - clear proofs` · `بَيِّنَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Hmd - praise` · `حمد` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `b$r - man` · `بشر` · 1 shared ayah
+- `bxl - withhold` · `بخل` · 1 shared ayah
 
 ## Graph connections
 

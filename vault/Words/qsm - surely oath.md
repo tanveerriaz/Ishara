@@ -2,12 +2,43 @@
 type: word
 lemma: "قَسَم"
 slug: "qsm - surely oath"
+root: "qsm"
+root_ar: "قسم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَسَم", "قسم"]
 ---
 
 # qsm - surely oath
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `قسم` — across all its lemmas the root occurs in 31 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>qsm - i swear` · `أَقْسَمُ` · 19 ayahs
+- `qsmp - division` · `قِسْمَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+- `Hjr - partition` · `حِجْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `EZm - great` · `عظم` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Hjr - stones` · `حجر` · 1 shared ayah
 
 ## Graph connections
 

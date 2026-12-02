@@ -2,12 +2,50 @@
 type: word
 lemma: "وَلَّى"
 slug: "wlY - so turn"
+root: "wly"
+root_ar: "ولي"
 surah_count: 19
 ayah_count: 27
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَلَّى", "ولى"]
 ---
 
 # wlY - so turn
+
+## At a glance
+
+- **Counts:** 19 surahs · 27 ayahs · 30 occurrences · 20 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wly - protector` · `وَلِيّ` · 80 ayahs
+- `twlY - turns away` · `تَوَلَّى` · 76 ayahs
+- `mwlY - protector` · `مَوْلَى` · 14 ayahs
+- `>wlY - woe` · `أَوْلَى` · 8 ayahs
+- `mwAly - heirs` · `مَوالِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dbr - backs` · `دُبُر` · 8 shared ayahs
+- `mdbr - fleeing` · `مُدْبِر` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `wjh - faces` · `وَجْه` · 5 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `dbr - turn back` · `دبر` · 15 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qbl - before` · `قبل` · 5 shared ayahs
+- `wjh - faces` · `وجه` · 5 shared ayahs
 
 ## Graph connections
 

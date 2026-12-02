@@ -2,12 +2,50 @@
 type: word
 lemma: "كَذِب"
 slug: "k*b - lie"
+root: "k*b"
+root_ar: "كذب"
 surah_count: 19
 ayah_count: 31
+occurrence_count: 33
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَذِب", "كذب"]
 ---
 
 # k*b - lie
+
+## At a glance
+
+- **Counts:** 19 surahs · 31 ayahs · 33 occurrences · 11 written forms
+- **Root:** `كذب` — across all its lemmas the root occurs in 257 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `k*b - denied` · `كَذَّبَ` · 163 ayahs
+- `kA*b - liars` · `كاذِب` · 32 ayahs
+- `mk*b - deniers` · `مُكَذِّب` · 21 ayahs
+- `k*b - lied` · `كَذَبَ` · 11 ayahs
+- `k*Ab - liar` · `كَذّاب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AftrY - invent` · `افْتَرَى` · 21 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 9 shared ayahs
+- `ZAlm - wrongdoers` · `ظالِم` · 6 shared ayahs
+- `qwm - people` · `قَوْم` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 30 shared ayahs
+- `fry - invent` · `فري` · 21 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 10 shared ayahs
+- `qwm - upright` · `قوم` · 8 shared ayahs
 
 ## Graph connections
 

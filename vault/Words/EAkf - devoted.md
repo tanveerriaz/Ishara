@@ -2,12 +2,42 @@
 type: word
 lemma: "عاكِف"
 slug: "EAkf - devoted"
+root: "Ekf"
+root_ar: "عكف"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاكِف", "عاكف"]
 ---
 
 # EAkf - devoted
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `عكف` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `Zl - turns` · `ظَلَّ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `msjd - al-masjid` · `مَسْجِد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `sjd - prostrate` · `سجد` · 3 shared ayahs
+- `Zll - shade` · `ظلل` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

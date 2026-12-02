@@ -2,12 +2,42 @@
 type: word
 lemma: "مَكَثَ"
 slug: "mkv - stay here"
+root: "mkv"
+root_ar: "مكث"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَكَثَ", "مكث"]
 ---
 
 # mkv - stay here
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `مكث` — across all its lemmas the root occurs in 7 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `Ans - you perceive` · `آنَسَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

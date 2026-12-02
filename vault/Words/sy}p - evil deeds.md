@@ -2,12 +2,50 @@
 type: word
 lemma: "سَيِّئَة"
 slug: "sy}p - evil deeds"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 29
 ayah_count: 53
+occurrence_count: 58
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَيِّئَة", "سيئة"]
 ---
 
 # sy}p - evil deeds
+
+## At a glance
+
+- **Counts:** 29 surahs · 53 ayahs · 58 occurrences · 22 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sw' - evil` · `سُوء` · 50 ayahs
+- `sA' - evil` · `ساءَ` · 30 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `sw'p - shame` · `سَوْءَة` · 6 ayahs
+- `>sA' - does evil` · `أَساءَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 17 shared ayahs
+- `Hsnp - good` · `حَسَنَة` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `kfr - remove` · `كَفَّرَ` · 13 shared ayahs
+- `Amn - believe` · `آمَنَ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsn - good` · `حسن` · 21 shared ayahs
+- `allah - God` · `الله` · 21 shared ayahs
+- `Eml - do` · `عمل` · 19 shared ayahs
+- `kfr - disbelieve` · `كفر` · 15 shared ayahs
+- `>mn - believe` · `أمن` · 14 shared ayahs
 
 ## Graph connections
 

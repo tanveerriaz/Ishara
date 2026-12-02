@@ -2,12 +2,47 @@
 type: word
 lemma: "نَصِيب"
 slug: "nSyb - share"
+root: "nSb"
+root_ar: "نصب"
 surah_count: 10
 ayah_count: 18
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصِيب", "نصيب"]
 ---
 
 # nSyb - share
+
+## At a glance
+
+- **Counts:** 10 surahs · 18 ayahs · 21 occurrences · 7 written forms
+- **Root:** `نصب` — across all its lemmas the root occurs in 29 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSb - fatigue` · `نَصَب` · 4 ayahs
+- `nSb - stone altars` · `نُصُب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `AtY - give` · `آتَى` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+- `ktAb - book` · `كِتاب` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `>ty - give` · `أتي` · 7 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `jEl - we made` · `جعل` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "حِزْب"
 slug: "Hzb - party"
+root: "Hzb"
+root_ar: "حزب"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِزْب", "حزب"]
 ---
 
 # Hzb - party
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 20 occurrences · 9 written forms
+- **Root:** `حزب` — across all its lemmas the root occurs in 17 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `rswl - messenger` · `رَسُول` · 4 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
 
 ## Graph connections
 

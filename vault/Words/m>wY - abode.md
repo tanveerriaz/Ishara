@@ -2,12 +2,46 @@
 type: word
 lemma: "مَأْوَى"
 slug: "m>wY - abode"
+root: ">wy"
+root_ar: "أوي"
 surah_count: 16
 ayah_count: 22
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَأْوَى", "مأوى"]
 ---
 
 # m>wY - abode
+
+## At a glance
+
+- **Counts:** 16 surahs · 22 ayahs · 22 occurrences · 11 written forms
+- **Root:** `أوي` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AwY - gave shelter` · `آوَى` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 9 shared ayahs
+- `nAr - fire` · `نار` · 8 shared ayahs
+- `mSyr - destination` · `مَصِير` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `b>s - wretched` · `بأس` · 9 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `nwr - fire` · `نور` · 8 shared ayahs
+- `Syr - destination` · `صير` · 7 shared ayahs
+- `kfr - disbelieve` · `كفر` · 7 shared ayahs
 
 ## Graph connections
 

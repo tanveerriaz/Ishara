@@ -2,12 +2,48 @@
 type: word
 lemma: "اتَّقَى"
 slug: "AtqY - fear"
+root: "wqy"
+root_ar: "وقي"
 surah_count: 42
 ayah_count: 158
+occurrence_count: 166
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اتَّقَى", "اتقى"]
 ---
 
 # AtqY - fear
+
+## At a glance
+
+- **Counts:** 42 surahs · 158 ayahs · 166 occurrences · 33 written forms
+- **Root:** `وقي` — across all its lemmas the root occurs in 237 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtqy - righteous` · `مُتَّقي` · 49 ayahs
+- `tqwY - righteousness` · `تَقْوَى` · 17 ayahs
+- `wqY - save us` · `وَقَى` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 35 shared ayahs
+- `qAl - say` · `قالَ` · 35 shared ayahs
+- `kAn - is` · `كانَ` · 33 shared ayahs
+- `>y - o you` · `أَيّ` · 25 shared ayahs
+- `rb - lord` · `رَبّ` · 23 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 102 shared ayahs
+- `>mn - believe` · `أمن` · 45 shared ayahs
+- `qwl - say` · `قول` · 35 shared ayahs
+- `kwn - is` · `كون` · 33 shared ayahs
+- `>yy - signs` · `أيي` · 32 shared ayahs
 
 ## Graph connections
 

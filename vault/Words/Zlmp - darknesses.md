@@ -2,12 +2,50 @@
 type: word
 lemma: "ظُلُمَة"
 slug: "Zlmp - darknesses"
+root: "Zlm"
+root_ar: "ظلم"
 surah_count: 13
 ayah_count: 21
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظُلُمَة", "ظلمة"]
 ---
 
 # Zlmp - darknesses
+
+## At a glance
+
+- **Counts:** 13 surahs · 21 ayahs · 23 occurrences · 8 written forms
+- **Root:** `ظلم` — across all its lemmas the root occurs in 290 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ZAlm - wrongdoers` · `ظالِم` · 129 ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 94 ayahs
+- `Zlm - wrongdoing` · `ظُلْم` · 20 ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 16 ayahs
+- `ZlAm - unjust` · `ظَلّام` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nwr - light` · `نُور` · 13 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 8 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 8 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `bHr - sea` · `بَحْر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `nwr - fire` · `نور` · 13 shared ayahs
+- `xrj - brings forth` · `خرج` · 9 shared ayahs
+- `jEl - we made` · `جعل` · 8 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
 
 ## Graph connections
 

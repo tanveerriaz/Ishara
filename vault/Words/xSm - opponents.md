@@ -2,12 +2,47 @@
 type: word
 lemma: "خَصْم"
 slug: "xSm - opponents"
+root: "xSm"
+root_ar: "خصم"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَصْم", "خصم"]
 ---
 
 # xSm - opponents
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خصم` — across all its lemmas the root occurs in 17 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AxtSm - dispute` · `اخْتَصَمُ` · 8 ayahs
+- `xSym - opponent` · `خَصِيم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Hkm - judge` · `حَكَمَ` · 1 shared ayah
+- `Hmym - scalding water` · `حَمِيم` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `Sb - will poured` · `صَبَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$TT - exceed just limit` · `شطط` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Hkm - all-wise` · `حكم` · 1 shared ayah
+- `Hmm - scalding water` · `حمم` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
 
 ## Graph connections
 

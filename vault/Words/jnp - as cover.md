@@ -2,12 +2,50 @@
 type: word
 lemma: "جُنَّة"
 slug: "jnp - as cover"
+root: "jnn"
+root_ar: "جنن"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُنَّة", "جنة"]
 ---
 
 # jnp - as cover
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `جنن` — across all its lemmas the root occurs in 196 ayahs (70 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 143 ayahs
+- `jn - gardens` · `جِنّ` · 22 ayahs
+- `mjnwn - madman` · `مَجْنُون` · 11 ayahs
+- `jnp - madness` · `جِنَّة` · 9 ayahs
+- `jAn - any jinn` · `جانّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `Sd - hinder` · `صَدَّ` · 2 shared ayahs
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `Sdd - hinder` · `صدد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
+- `ymn - oaths` · `يمن` · 2 shared ayahs
 
 ## Graph connections
 

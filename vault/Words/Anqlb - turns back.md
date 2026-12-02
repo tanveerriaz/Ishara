@@ -2,12 +2,50 @@
 type: word
 lemma: "انقَلَبَ"
 slug: "Anqlb - turns back"
+root: "qlb"
+root_ar: "قلب"
 surah_count: 12
 ayah_count: 15
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انقَلَبَ", "انقلب"]
 ---
 
 # Anqlb - turns back
+
+## At a glance
+
+- **Counts:** 12 surahs · 15 ayahs · 17 occurrences · 13 written forms
+- **Root:** `قلب` — across all its lemmas the root occurs in 155 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qlb - hearts` · `قَلْب` · 124 ayahs
+- `qlb - had upset` · `قَلَّبُ` · 6 ayahs
+- `tqlb - movement` · `تَقَلُّب` · 5 ayahs
+- `mnqlb - will return` · `مُنقَلِب` · 3 ayahs
+- `mnqlb - as return` · `مُنقَلَب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 4 shared ayahs
+- `Eqb - heels` · `عَقِب` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `>hl - people` · `أهل` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Eqb - end` · `عقب` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

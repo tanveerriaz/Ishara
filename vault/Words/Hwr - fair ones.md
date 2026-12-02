@@ -2,12 +2,45 @@
 type: word
 lemma: "حُور"
 slug: "Hwr - fair ones"
+root: "Hwr"
+root_ar: "حور"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُور", "حور"]
 ---
 
 # Hwr - fair ones
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حور` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HwAry - disciples` · `حَوارِيّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - large eyes` · `عِين` · 3 shared ayahs
+- `zwjt - paired` · `زُوِّجَتْ` · 2 shared ayahs
+- `mtk} - reclining` · `مُتَّكِئ` · 1 shared ayah
+- `srr - thrones` · `سُرُر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 3 shared ayahs
+- `zwj - wives` · `زوج` · 2 shared ayahs
+- `Sff - rows` · `صفف` · 1 shared ayah
+- `qSr - will companions modest` · `قصر` · 1 shared ayah
+- `srr - secretly` · `سرر` · 1 shared ayah
 
 ## Graph connections
 

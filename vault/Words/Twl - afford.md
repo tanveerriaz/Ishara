@@ -2,12 +2,46 @@
 type: word
 lemma: "طَوْل"
 slug: "Twl - afford"
+root: "Twl"
+root_ar: "طول"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَوْل", "طول"]
 ---
 
 # Twl - afford
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `طول` — across all its lemmas the root occurs in 10 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TAl - then` · `طالَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

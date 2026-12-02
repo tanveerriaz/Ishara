@@ -2,12 +2,50 @@
 type: word
 lemma: "ظَهَرَ"
 slug: "Zhr - apparent"
+root: "Zhr"
+root_ar: "ظهر"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظَهَرَ", "ظهر"]
 ---
 
 # Zhr - apparent
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 10 occurrences · 5 written forms
+- **Root:** `ظهر` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zhr - backs` · `ظَهْر` · 15 ayahs
+- `>Zhr - manifest it` · `أَظْهَرَ` · 8 ayahs
+- `ZAhr - apparent` · `ظاهِر` · 8 ayahs
+- `ZAhr - pronounce zihar` · `ظاهَرُ` · 6 ayahs
+- `Zhyr - assistants` · `ظَهِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>$rk - associate` · `أَشْرَكَ` · 2 shared ayahs
+- `>flH - successful` · `أَفْلَحَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `Hqq - truth` · `حقق` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

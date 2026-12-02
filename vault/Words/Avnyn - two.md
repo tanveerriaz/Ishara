@@ -2,12 +2,47 @@
 type: word
 lemma: "اثْنَيْن"
 slug: "Avnyn - two"
+root: "vny"
+root_ar: "ثني"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اثْنَيْن", "اثنين"]
 ---
 
 # Avnyn - two
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 13 occurrences · 6 written forms
+- **Root:** `ثني` — across all its lemmas the root occurs in 24 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Avntyn - two` · `اثْنَتَيْن` · 5 ayahs
+- `mvnY - two` · `مَثْنَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `zwj - wives` · `زَوْج` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 8 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `zwj - wives` · `زوج` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

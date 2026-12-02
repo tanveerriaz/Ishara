@@ -2,12 +2,42 @@
 type: word
 lemma: "فَوْق"
 slug: "fwq - above them"
+root: "fwq"
+root_ar: "فوق"
 surah_count: 26
 ayah_count: 39
+occurrence_count: 41
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَوْق", "فوق"]
 ---
 
 # fwq - above them
+
+## At a glance
+
+- **Counts:** 26 surahs · 39 ayahs · 41 occurrences · 13 written forms
+- **Root:** `فوق` — across all its lemmas the root occurs in 41 ayahs (27 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `rfE - we raised` · `رَفَعَ` · 7 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `rfE - we raised` · `رفع` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 7 shared ayahs
 
 ## Graph connections
 

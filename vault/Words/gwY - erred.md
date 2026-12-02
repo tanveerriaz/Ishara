@@ -2,12 +2,48 @@
 type: word
 lemma: "غَوَى"
 slug: "gwY - erred"
+root: "gwy"
+root_ar: "غوي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَوَى", "غوى"]
 ---
 
 # gwY - erred
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `غوي` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gwy - you have sent` · `أَغْوَيْ` · 6 ayahs
+- `gAwy - deviators` · `غاوي` · 6 ayahs
+- `gy - error` · `غَيّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `Adm - o adam` · `آدَم` · 1 shared ayah
+- `Dl - lost` · `ضَلَّ` · 1 shared ayah
+- `ESA - they disobeyed` · `عَصا` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>dm - o adam` · `أدم` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `ESy - they disobeyed` · `عصي` · 1 shared ayah
 
 ## Graph connections
 

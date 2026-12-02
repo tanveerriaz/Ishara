@@ -2,12 +2,50 @@
 type: word
 lemma: "وَعْد"
 slug: "wEd - promise"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 28
 ayah_count: 46
+occurrence_count: 49
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَعْد", "وعد"]
 ---
 
 # wEd - promise
+
+## At a glance
+
+- **Counts:** 28 surahs · 46 ayahs · 49 occurrences · 14 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promised` · `وَعَدَ` · 65 ayahs
+- `mwEd - appointment` · `مَوْعِد` · 12 ayahs
+- `myEAd - promise` · `مِيعاد` · 6 ayahs
+- `wEyd - my threat` · `وَعِيد` · 6 ayahs
+- `wAEd - we appointed` · `واعَدْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 19 shared ayahs
+- `kAn - is` · `كانَ` · 18 shared ayahs
+- `qAl - say` · `قالَ` · 17 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `SAdq - truthful` · `صادِق` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `Hqq - truth` · `حقق` · 19 shared ayahs
+- `kwn - is` · `كون` · 18 shared ayahs
+- `qwl - say` · `قول` · 18 shared ayahs
+- `Sdq - truthful` · `صدق` · 12 shared ayahs
 
 ## Graph connections
 

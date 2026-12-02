@@ -2,12 +2,50 @@
 type: word
 lemma: "اقْتَتَلَ"
 slug: "Aqttl - fight"
+root: "qtl"
+root_ar: "قتل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اقْتَتَلَ", "اقتتل"]
 ---
 
 # Aqttl - fight
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 3 written forms
+- **Root:** `قتل` — across all its lemmas the root occurs in 122 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qtl - kill` · `قَتَلَ` · 67 ayahs
+- `qAtl - fight` · `قاتَلَ` · 41 ayahs
+- `qtAl - fighting` · `قِتال` · 10 ayahs
+- `qtl - killing` · `قَتْل` · 10 ayahs
+- `qtl - they killed` · `قُتِّلُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$yEp - sects` · `شِيعَة` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `<HdY - one them` · `إِحْدَى` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

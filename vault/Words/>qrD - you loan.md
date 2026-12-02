@@ -2,12 +2,46 @@
 type: word
 lemma: "أَقْرَضُ"
 slug: ">qrD - you loan"
+root: "qrD"
+root_ar: "قرض"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْرَضُ", "أقرض"]
 ---
 
 # >qrD - you loan
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `قرض` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qrD - loan` · `قَرْض` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hsn - good` · `حَسَن` · 6 shared ayahs
+- `yDAEf - will doubled` · `يُضاعِفُ` · 4 shared ayahs
+- `>jr - reward` · `أَجْر` · 3 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsn - good` · `حسن` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `DEf - weak` · `ضعف` · 4 shared ayahs
+- `>jr - reward` · `أجر` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

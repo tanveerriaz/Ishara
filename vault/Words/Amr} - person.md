@@ -2,12 +2,47 @@
 type: word
 lemma: "امْرِئ"
 slug: "Amr} - person"
+root: "mr>"
+root_ar: "مرأ"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["امْرِئ", "امرئ"]
 ---
 
 # Amr} - person
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `مرأ` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amr>t - wife` · `امْرَأَت` · 25 ayahs
+- `mr' - man` · `مَرْء` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `$>n - any situation` · `شَأْن` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 5 shared ayahs
+- `ksb - earn` · `كسب` · 2 shared ayahs
+- `$>n - any situation` · `شأن` · 1 shared ayah
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

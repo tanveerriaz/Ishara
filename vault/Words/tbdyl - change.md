@@ -2,12 +2,49 @@
 type: word
 lemma: "تَبْدِيل"
 slug: "tbdyl - change"
+root: "bdl"
+root_ar: "بدل"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَبْدِيل", "تبديل"]
 ---
 
 # tbdyl - change
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `بدل` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bdl - but changed` · `بَدَّلَ` · 21 ayahs
+- `ybdl - would change them` · `يُبْدِلَ` · 3 ayahs
+- `ystbdl - would you exchange` · `يَسْتَبْدِلْ` · 3 ayahs
+- `ytbdl - exchange` · `يَتَبَدَّلِ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `snp - way` · `سُنَّة` · 3 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 3 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `xlA - passed away` · `خَلا` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `snn - way` · `سنن` · 3 shared ayahs
+- `wjd - we found` · `وجد` · 3 shared ayahs
+- `nZr - see` · `نظر` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
 
 ## Graph connections
 

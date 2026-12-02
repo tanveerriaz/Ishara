@@ -2,12 +2,50 @@
 type: word
 lemma: "كَثُرَ"
 slug: "kvr - much"
+root: "kvr"
+root_ar: "كثر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَثُرَ", "كثر"]
 ---
 
 # kvr - much
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `كثر` — across all its lemmas the root occurs in 162 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>kvr - them` · `أَكْثَر` · 79 ayahs
+- `kvyr - many` · `كَثِير` · 60 ayahs
+- `kvyrp - many` · `كَثِيرَة` · 11 ayahs
+- `Astkvr - acquire more` · `اسْتَكْثَرْ` · 3 ayahs
+- `>kvr - made much` · `أَكْثَرُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>gnt - will avail` · `أَغْنَتْ` · 1 shared ayah
+- `>qrb - nearer` · `أَقْرَب` · 1 shared ayah
+- `AnthY - you desist` · `انتَهَى` · 1 shared ayah
+- `AstftH - that` · `اسْتَفْتَحُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Ewd - aad` · `عود` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `f>y - group` · `فأي` · 1 shared ayah
 
 ## Graph connections
 

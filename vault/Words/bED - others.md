@@ -2,12 +2,42 @@
 type: word
 lemma: "بَعْض"
 slug: "bED - others"
+root: "bED"
+root_ar: "بعض"
 surah_count: 38
 ayah_count: 86
+occurrence_count: 157
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَعْض", "بعض"]
 ---
 
 # bED - others
+
+## At a glance
+
+- **Counts:** 38 surahs · 86 ayahs · 157 occurrences · 40 written forms
+- **Root:** `بعض` — across all its lemmas the root occurs in 87 ayahs (38 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 31 shared ayahs
+- `kAn - is` · `كانَ` · 17 shared ayahs
+- `rb - lord` · `رَبّ` · 17 shared ayahs
+- `Amn - believe` · `آمَنَ` · 16 shared ayahs
+- `byn - between them` · `بَيْن` · 12 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 49 shared ayahs
+- `qwl - say` · `قول` · 34 shared ayahs
+- `>mn - believe` · `أمن` · 21 shared ayahs
+- `byn - clear` · `بين` · 19 shared ayahs
+- `Elm - knowledge` · `علم` · 17 shared ayahs
 
 ## Graph connections
 

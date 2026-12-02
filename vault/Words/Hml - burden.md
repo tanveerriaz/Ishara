@@ -2,12 +2,49 @@
 type: word
 lemma: "حَمْل"
 slug: "Hml - burden"
+root: "Hml"
+root_ar: "حمل"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَمْل", "حمل"]
 ---
 
 # Hml - burden
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 7 occurrences · 6 written forms
+- **Root:** `حمل` — across all its lemmas the root occurs in 50 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hml - will bear` · `حَمَلَ` · 37 ayahs
+- `Hml - lay us` · `حُمِّلَ` · 4 ayahs
+- `AHtml - carries` · `احْتَمَلَ` · 3 ayahs
+- `Hml - load` · `حِمْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wDE - she delivered` · `وَضَعَ` · 4 shared ayahs
+- `$hr - months` · `شَهْر` · 2 shared ayahs
+- `>rDEt - nursed you` · `أَرْضَعَتْ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wDE - she delivered` · `وضع` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `$hr - months` · `شهر` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
 
 ## Graph connections
 

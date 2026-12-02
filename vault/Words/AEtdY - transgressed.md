@@ -2,12 +2,50 @@
 type: word
 lemma: "اعْتَدَى"
 slug: "AEtdY - transgressed"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 3
 ayah_count: 13
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اعْتَدَى", "اعتدى"]
 ---
 
 # AEtdY - transgressed
+
+## At a glance
+
+- **Counts:** 3 surahs · 13 ayahs · 15 occurrences · 9 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+- `mEtdy - transgressors` · `مُعْتَدي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `>yy - signs` · `أيي` · 7 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
 
 ## Graph connections
 

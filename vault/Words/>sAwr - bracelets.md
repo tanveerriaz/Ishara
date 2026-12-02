@@ -2,12 +2,46 @@
 type: word
 lemma: "أَساوِر"
 slug: ">sAwr - bracelets"
+root: "swr"
+root_ar: "سور"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَساوِر", "أساور"]
 ---
 
 # >sAwr - bracelets
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `سور` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `swrp - surah` · `سُورَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*hb - gold` · `ذَهَب` · 4 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 4 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `Hryr - will silk` · `حَرِير` · 2 shared ayahs
+- `jry - flow` · `جَرَيْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*hb - go` · `ذهب` · 4 shared ayahs
+- `Hly - ornaments` · `حلي` · 4 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `lbs - garments` · `لبس` · 3 shared ayahs
+- `Hrr - heat` · `حرر` · 2 shared ayahs
 
 ## Graph connections
 

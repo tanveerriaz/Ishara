@@ -2,12 +2,42 @@
 type: word
 lemma: "نَبَذَ"
 slug: "nb* - threw away"
+root: "nb*"
+root_ar: "نبذ"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَبَذَ", "نبذ"]
 ---
 
 # nb* - threw away
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 9 written forms
+- **Root:** `نبذ` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `Zhr - backs` · `ظَهْر` · 2 shared ayahs
+- `fryq - party` · `فَرِيق` · 2 shared ayahs
+- `jnd - hosts` · `جُند` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Ery - become naked` · `عري` · 2 shared ayahs
+- `Zhr - backs` · `ظهر` · 2 shared ayahs
 
 ## Graph connections
 

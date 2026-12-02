@@ -2,12 +2,49 @@
 type: word
 lemma: "عِجْل"
 slug: "Ejl - calf"
+root: "Ejl"
+root_ar: "عجل"
 surah_count: 6
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِجْل", "عجل"]
 ---
 
 # Ejl - calf
+
+## At a glance
+
+- **Counts:** 6 surahs · 10 ayahs · 10 occurrences · 4 written forms
+- **Root:** `عجل` — across all its lemmas the root occurs in 44 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstEjl - seek hasten` · `اسْتَعْجَلَ` · 19 ayahs
+- `Ejl - hasten` · `عَجِلَ` · 5 ayahs
+- `Ejl - hastens` · `عَجَّلَ` · 5 ayahs
+- `EAjlp - immediate` · `عاجِلَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+- `jA' - came them` · `جاءَ` · 4 shared ayahs
+- `ZAlm - wrongdoers` · `ظالِم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 7 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `bEd - after` · `بعد` · 4 shared ayahs
+- `jy> - came them` · `جيأ` · 4 shared ayahs
 
 ## Graph connections
 

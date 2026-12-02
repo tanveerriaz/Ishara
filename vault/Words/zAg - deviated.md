@@ -2,12 +2,42 @@
 type: word
 lemma: "زاغَ"
 slug: "zAg - deviated"
+root: "zyg"
+root_ar: "زيغ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زاغَ", "زاغ"]
 ---
 
 # zAg - deviated
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `زيغ` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 3 shared ayahs
+- `qlb - hearts` · `قَلْب` · 3 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>*Aq - surely` · `أَذاقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `bSr - all-seer` · `بصر` · 3 shared ayahs
+- `qlb - hearts` · `قلب` · 3 shared ayahs
+- `$hr - months` · `شهر` · 1 shared ayah
+- `*wq - taste` · `ذوق` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "قَرْن"
 slug: "qrn - generations"
+root: "qrn"
+root_ar: "قرن"
 surah_count: 15
 ayah_count: 22
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَرْن", "قرن"]
 ---
 
 # qrn - generations
+
+## At a glance
+
+- **Counts:** 15 surahs · 22 ayahs · 23 occurrences · 11 written forms
+- **Root:** `قرن` — across all its lemmas the root occurs in 34 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryn - companion` · `قَرِين` · 7 ayahs
+- `mqrn - bound together` · `مُقَرَّن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hlk - we destroyed` · `أَهْلَكَ` · 12 shared ayahs
+- `qbl - before` · `قَبْل` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `bEd - after` · `بَعْد` · 5 shared ayahs
+- `>n$> - we produced` · `أَنشَأَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `hlk - we destroyed` · `هلك` · 12 shared ayahs
+- `qbl - before` · `قبل` · 12 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `bEd - after` · `بعد` · 5 shared ayahs
+- `n$> - we produced` · `نشأ` · 4 shared ayahs
 
 ## Graph connections
 

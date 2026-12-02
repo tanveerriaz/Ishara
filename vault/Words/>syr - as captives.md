@@ -2,12 +2,42 @@
 type: word
 lemma: "أَسِير"
 slug: ">syr - as captives"
+root: ">sr"
+root_ar: "أسر"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسِير", "أسير"]
 ---
 
 # >syr - as captives
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `أسر` — across all its lemmas the root occurs in 6 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 2 shared ayahs
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `<xrAj - eviction` · `إِخْراج` · 1 shared ayah
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
+- `nb> - prophet` · `نبأ` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

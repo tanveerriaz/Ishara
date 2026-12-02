@@ -2,12 +2,50 @@
 type: word
 lemma: "قُتِّلُ"
 slug: "qtl - they killed"
+root: "qtl"
+root_ar: "قتل"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُتِّلُ", "قتل"]
 ---
 
 # qtl - they killed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `قتل` — across all its lemmas the root occurs in 122 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qtl - kill` · `قَتَلَ` · 67 ayahs
+- `qAtl - fight` · `قاتَلَ` · 41 ayahs
+- `qtAl - fighting` · `قِتال` · 10 ayahs
+- `qtl - killing` · `قَتْل` · 10 ayahs
+- `Aqttl - fight` · `اقْتَتَلَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `EZym - great` · `عَظِيم` · 2 shared ayahs
+- `nsA' - women` · `نِساء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `EZm - great` · `عظم` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "نَجْم"
 slug: "njm - stars"
+root: "njm"
+root_ar: "نجم"
 surah_count: 12
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَجْم", "نجم"]
 ---
 
 # njm - stars
+
+## At a glance
+
+- **Counts:** 12 surahs · 13 ayahs · 13 occurrences · 9 written forms
+- **Root:** `نجم` — across all its lemmas the root occurs in 13 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$ms - sun` · `شَمْس` · 3 shared ayahs
+- `lyl - night` · `لَيْل` · 3 shared ayahs
+- `qmr - moon` · `قَمَر` · 3 shared ayahs
+- `$jr - trees` · `شَجَر` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ms - sun` · `شمس` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `lyl - night` · `ليل` · 3 shared ayahs
+- `qmr - moon` · `قمر` · 3 shared ayahs
+- `$jr - tree` · `شجر` · 2 shared ayahs
 
 ## Graph connections
 

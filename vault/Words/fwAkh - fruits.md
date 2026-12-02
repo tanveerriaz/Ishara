@@ -2,12 +2,47 @@
 type: word
 lemma: "فَواكِه"
 slug: "fwAkh - fruits"
+root: "fkh"
+root_ar: "فكه"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَواكِه", "فواكه"]
 ---
 
 # fwAkh - fruits
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فكه` — across all its lemmas the root occurs in 19 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fAkhp - fruits` · `فاكِهَة` · 11 ayahs
+- `fAkh - amusement` · `فاكِه` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>n$> - we produced` · `أَنشَأَ` · 1 shared ayah
+- `A$tht - they desire` · `اشْتَهَتْ` · 1 shared ayah
+- `Enb - grapes` · `عِنَب` · 1 shared ayah
+- `jnp - gardens` · `جَنَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hw - they desire` · `شهو` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `Enb - grapes` · `عنب` · 1 shared ayah
+- `jnn - gardens` · `جنن` · 1 shared ayah
+- `krm - noble` · `كرم` · 1 shared ayah
 
 ## Graph connections
 

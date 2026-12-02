@@ -2,12 +2,46 @@
 type: word
 lemma: "أَتَمَّ"
 slug: ">tm - complete"
+root: "tmm"
+root_ar: "تمم"
 surah_count: 9
 ayah_count: 15
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَتَمَّ", "أتم"]
 ---
 
 # >tm - complete
+
+## At a glance
+
+- **Counts:** 9 surahs · 15 ayahs · 16 occurrences · 15 written forms
+- **Root:** `تمم` — across all its lemmas the root occurs in 20 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tm - was fulfilled` · `تَمَّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nEmp - favor` · `نِعْمَة` · 6 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `nEm - favor` · `نعم` · 6 shared ayahs
+- `wqy - fear` · `وقي` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
 
 ## Graph connections
 

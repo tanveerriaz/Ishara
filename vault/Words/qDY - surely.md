@@ -2,12 +2,42 @@
 type: word
 lemma: "قَضَى"
 slug: "qDY - surely"
+root: "qDy"
+root_ar: "قضي"
 surah_count: 28
 ayah_count: 56
+occurrence_count: 59
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَضَى", "قضى"]
 ---
 
 # qDY - surely
+
+## At a glance
+
+- **Counts:** 28 surahs · 56 ayahs · 59 occurrences · 33 written forms
+- **Root:** `قضي` — across all its lemmas the root occurs in 59 ayahs (29 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 21 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `byn - between them` · `بَيْن` · 15 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 23 shared ayahs
+- `allah - God` · `الله` · 23 shared ayahs
+- `byn - clear` · `بين` · 20 shared ayahs
+- `qwl - say` · `قول` · 20 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
 
 ## Graph connections
 

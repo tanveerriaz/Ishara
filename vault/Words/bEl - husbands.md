@@ -2,12 +2,42 @@
 type: word
 lemma: "بَعْل"
 slug: "bEl - husbands"
+root: "bEl"
+root_ar: "بعل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَعْل", "بعل"]
 ---
 
 # bEl - husbands
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 7 occurrences · 6 written forms
+- **Root:** `بعل` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rjAl - men` · `رِجال` · 2 shared ayahs
+- `$H - miserly` · `شُحّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

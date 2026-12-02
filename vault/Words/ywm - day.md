@@ -2,12 +2,42 @@
 type: word
 lemma: "يَوْم"
 slug: "ywm - day"
+root: "ywm"
+root_ar: "يوم"
 surah_count: 80
 ayah_count: 437
+occurrence_count: 475
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَوْم", "يوم"]
 ---
 
 # ywm - day
+
+## At a glance
+
+- **Counts:** 80 surahs · 437 ayahs · 475 occurrences · 51 written forms
+- **Root:** `يوم` — across all its lemmas the root occurs in 437 ayahs (80 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 95 shared ayahs
+- `kAn - is` · `كانَ` · 92 shared ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 51 shared ayahs
+- `rb - lord` · `رَبّ` · 49 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 132 shared ayahs
+- `qwm - upright` · `قوم` · 104 shared ayahs
+- `qwl - say` · `قول` · 97 shared ayahs
+- `kwn - is` · `كون` · 93 shared ayahs
+- `>mn - believe` · `أمن` · 63 shared ayahs
 
 ## Graph connections
 

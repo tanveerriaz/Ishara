@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنتَصِر"
 slug: "mntSr - he supported"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنتَصِر", "منتصر"]
 ---
 
 # mntSr - he supported
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `f}p - group` · `فِئَة` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `AstTAE - they able` · `اسْتَطاعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `dwn - besides` · `دون` · 2 shared ayahs
+- `f>y - group` · `فأي` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "دُبُر"
 slug: "dbr - backs"
+root: "dbr"
+root_ar: "دبر"
 surah_count: 13
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دُبُر", "دبر"]
 ---
 
 # dbr - backs
+
+## At a glance
+
+- **Counts:** 13 surahs · 18 ayahs · 18 occurrences · 13 written forms
+- **Root:** `دبر` — across all its lemmas the root occurs in 44 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mdbr - fleeing` · `مُدْبِر` · 8 ayahs
+- `>dbr - turned back` · `أَدْبَرَ` · 4 ayahs
+- `dAbr - roots` · `دابِر` · 4 ayahs
+- `ydbr - disposing` · `يُدَبِّرُ` · 4 ayahs
+- `ytdbr - they ponder` · `يَتَدَبَّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wlY - so turn` · `وَلَّى` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `qAtl - fight` · `قاتَلَ` · 3 shared ayahs
+- `wjh - faces` · `وَجْه` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wly - protector` · `ولي` · 8 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qtl - kill` · `قتل` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

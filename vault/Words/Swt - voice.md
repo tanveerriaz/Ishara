@@ -2,12 +2,42 @@
 type: word
 lemma: "صَوْت"
 slug: "Swt - voice"
+root: "Swt"
+root_ar: "صوت"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَوْت", "صوت"]
 ---
 
 # Swt - voice
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 8 occurrences · 8 written forms
+- **Root:** `صوت` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ygD - lower` · `يَغُضُّ` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>jr - reward` · `أَجْر` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gDD - lower` · `غضض` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `>jr - reward` · `أجر` · 1 shared ayah
 
 ## Graph connections
 

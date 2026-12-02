@@ -2,12 +2,42 @@
 type: word
 lemma: "هاتُ"
 slug: "hAt - bring"
+root: "hAt"
+root_ar: "هات"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هاتُ", "هات"]
 ---
 
 # hAt - bring
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `هات` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `brhAn - proof` · `بُرْهان` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `brhn - proof` · `برهن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

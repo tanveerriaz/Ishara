@@ -2,12 +2,49 @@
 type: word
 lemma: "اعْتَرَفُ"
 slug: "AEtrf - have acknowledged"
+root: "Erf"
+root_ar: "عرف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اعْتَرَفُ", "اعترف"]
 ---
 
 # AEtrf - have acknowledged
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عرف` — across all its lemmas the root occurs in 63 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mErwf - fair manner` · `مَعْرُوف` · 35 ayahs
+- `Erf - they recognize` · `عَرَفَ` · 17 ayahs
+- `Erf - good` · `عُرْف` · 2 ayahs
+- `Erf - he has made` · `عَرَّفَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*nb - sins` · `ذَنب` · 3 shared ayahs
+- `>HyA - gives life` · `أَحْيا` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>mAt - causes death` · `أَماتَ` · 1 shared ayah
+- `Avntyn - two` · `اثْنَتَيْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*nb - sin` · `ذنب` · 3 shared ayahs
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `Esy - perhaps` · `عسي` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
 
 ## Graph connections
 

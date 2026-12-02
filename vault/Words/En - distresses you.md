@@ -2,12 +2,42 @@
 type: word
 lemma: "عَنِ"
 slug: "En - distresses you"
+root: "Ent"
+root_ar: "عنت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَنِ", "عن"]
 ---
 
 # En - distresses you
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `عنت` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>fwAh - mouths` · `أَفْواه` · 1 shared ayah
+- `>kbr - greater` · `أَكْبَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
+- `>lw - favors` · `ألو` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
 
 ## Graph connections
 

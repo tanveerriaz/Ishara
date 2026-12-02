@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسْتَقِيم"
 slug: "mstqym - straight"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 24
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْتَقِيم", "مستقيم"]
 ---
 
 # mstqym - straight
+
+## At a glance
+
+- **Counts:** 24 surahs · 37 ayahs · 37 occurrences · 10 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+- `qA}m - standing` · `قائِم` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SrAT - path` · `صِراط` · 33 shared ayahs
+- `hdY - guide` · `هَدَى` · 17 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `$A' - he wills` · `شاءَ` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SrT - path` · `صرط` · 33 shared ayahs
+- `hdy - guide` · `هدي` · 20 shared ayahs
+- `allah - God` · `الله` · 16 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
+- `$y> - thing` · `شيأ` · 7 shared ayahs
 
 ## Graph connections
 

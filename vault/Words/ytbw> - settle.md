@@ -2,12 +2,47 @@
 type: word
 lemma: "يَتَبَوَّأُ"
 slug: "ytbw> - settle"
+root: "bw>"
+root_ar: "بوأ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَبَوَّأُ", "يتبوأ"]
 ---
 
 # ytbw> - settle
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `بوأ` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bA' - they incurred` · `باءَ` · 6 ayahs
+- `bw> - post` · `بَوَّأَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Hyv - wherever` · `حَيْث` · 2 shared ayahs
+- `$H - miserly` · `شُحّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>jr - reward` · `أجر` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hyv - wherever` · `حيث` · 2 shared ayahs
 
 ## Graph connections
 

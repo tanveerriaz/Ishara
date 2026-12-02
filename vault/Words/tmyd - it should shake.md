@@ -2,12 +2,42 @@
 type: word
 lemma: "تَمِيدَ"
 slug: "tmyd - it should shake"
+root: "myd"
+root_ar: "ميد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَمِيدَ", "تميد"]
 ---
 
 # tmyd - it should shake
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `ميد` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `rwAsy - firm mountains` · `رَواسِي` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 2 shared ayahs
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `rsw - firm mountains` · `رسو` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
 
 ## Graph connections
 

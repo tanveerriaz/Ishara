@@ -2,12 +2,50 @@
 type: word
 lemma: "مَقام"
 slug: "mqAm - place"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 13
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَقام", "مقام"]
 ---
 
 # mqAm - place
+
+## At a glance
+
+- **Counts:** 13 surahs · 14 ayahs · 14 occurrences · 12 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `xAf - fear` · `خافَ` · 3 shared ayahs
+- `>myn - trustworthy` · `أَمِين` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

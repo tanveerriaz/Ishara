@@ -2,12 +2,50 @@
 type: word
 lemma: "نَصْرانِيّ"
 slug: "nSrAny - christians"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 5
 ayah_count: 14
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصْرانِيّ", "نصراني"]
 ---
 
 # nSrAny - christians
+
+## At a glance
+
+- **Counts:** 5 surahs · 14 ayahs · 15 occurrences · 9 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+- `AntSr - defend themselves` · `انتَصَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `yhwd - jews` · `يَهُود` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `hwd - jews` · `هود` · 13 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
 
 ## Graph connections
 

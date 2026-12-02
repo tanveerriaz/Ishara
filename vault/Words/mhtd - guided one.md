@@ -2,12 +2,50 @@
 type: word
 lemma: "مُهْتَد"
 slug: "mhtd - guided one"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُهْتَد", "مهتد"]
 ---
 
 # mhtd - guided one
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `hdY - guidance` · `هُدًى` · 77 ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 36 ayahs
+- `mhtdy - guided ones` · `مُهْتَدي` · 17 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 2 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 2 shared ayahs
+- `wly - protector` · `وَلِيّ` · 2 shared ayahs
+- `$mAl - left` · `شِمال` · 1 shared ayah
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dll - astray` · `ضلل` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `wjd - we found` · `وجد` · 2 shared ayahs
+- `wly - protector` · `ولي` · 2 shared ayahs
+- `$ml - left` · `شمل` · 1 shared ayah
 
 ## Graph connections
 

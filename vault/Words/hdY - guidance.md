@@ -2,12 +2,50 @@
 type: word
 lemma: "هُدًى"
 slug: "hdY - guidance"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 31
 ayah_count: 77
+occurrence_count: 85
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هُدًى", "هدى"]
 ---
 
 # hdY - guidance
+
+## At a glance
+
+- **Counts:** 31 surahs · 77 ayahs · 85 occurrences · 21 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 36 ayahs
+- `mhtdy - guided ones` · `مُهْتَدي` · 17 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+- `hAd - guide` · `هاد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 22 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `ktAb - book` · `كِتاب` · 16 shared ayahs
+- `nAs - people` · `ناس` · 15 shared ayahs
+- `jA' - came them` · `جاءَ` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 25 shared ayahs
+- `rbb - Lord` · `ربب` · 23 shared ayahs
+- `qwl - say` · `قول` · 21 shared ayahs
+- `>mn - believe` · `أمن` · 18 shared ayahs
+- `>ty - give` · `أتي` · 17 shared ayahs
 
 ## Graph connections
 

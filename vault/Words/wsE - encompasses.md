@@ -2,12 +2,49 @@
 type: word
 lemma: "وَسِعَ"
 slug: "wsE - encompasses"
+root: "wsE"
+root_ar: "وسع"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَسِعَ", "وسع"]
 ---
 
 # wsE - encompasses
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وسع` — across all its lemmas the root occurs in 29 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAsE - all-encompassing` · `واسِع` · 9 ayahs
+- `sEp - abundance` · `سَعَة` · 5 ayahs
+- `wsE - its capacity` · `وُسْع` · 5 ayahs
+- `wAsEp - spacious` · `واسِعَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 6 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 5 shared ayahs
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `$A' - he wills` · `شاءَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `kll - every` · `كلل` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
 
 ## Graph connections
 

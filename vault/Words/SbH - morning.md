@@ -2,12 +2,48 @@
 type: word
 lemma: "صُبْح"
 slug: "SbH - morning"
+root: "SbH"
+root_ar: "صبح"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صُبْح", "صبح"]
 ---
 
 # SbH - morning
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `صبح` — across all its lemmas the root occurs in 43 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>SbH - they became` · `أَصْبَحَ` · 28 ayahs
+- `mSbH - morning` · `مُصْبِح` · 5 ayahs
+- `mSbAH - lamp` · `مِصْباح` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>srY - so travel` · `أَسْرَى` · 1 shared ayah
+- `Amr>t - wife` · `امْرَأَت` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `Swb - befalls you` · `صوب` · 1 shared ayah
+- `gyr - without` · `غير` · 1 shared ayah
+- `lft - twist` · `لفت` · 1 shared ayah
 
 ## Graph connections
 

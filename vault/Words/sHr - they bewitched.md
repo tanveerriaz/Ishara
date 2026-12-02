@@ -2,12 +2,49 @@
 type: word
 lemma: "سَحَرُ"
 slug: "sHr - they bewitched"
+root: "sHr"
+root_ar: "سحر"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَحَرُ", "سحر"]
 ---
 
 # sHr - they bewitched
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `سحر` — across all its lemmas the root occurs in 59 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sHr - magic` · `سِحْر` · 28 ayahs
+- `sAHr - magician` · `ساحِر` · 21 ayahs
+- `msHwr - bewitched` · `مَسْحُور` · 4 ayahs
+- `sHr - before dawn` · `سَحَر` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

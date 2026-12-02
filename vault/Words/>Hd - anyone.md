@@ -2,12 +2,46 @@
 type: word
 lemma: "أَحَد"
 slug: ">Hd - anyone"
+root: ">Hd"
+root_ar: "أحد"
 surah_count: 30
 ayah_count: 72
+occurrence_count: 74
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحَد", "أحد"]
 ---
 
 # >Hd - anyone
+
+## At a glance
+
+- **Counts:** 30 surahs · 72 ayahs · 74 occurrences · 25 written forms
+- **Root:** `أحد` — across all its lemmas the root occurs in 82 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<HdY - one them` · `إِحْدَى` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 33 shared ayahs
+- `rb - lord` · `رَبّ` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `Amn - believe` · `آمَنَ` · 11 shared ayahs
+- `r>Y - you see` · `رَأَى` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 34 shared ayahs
+- `qwl - say` · `قول` · 33 shared ayahs
+- `rbb - Lord` · `ربب` · 18 shared ayahs
+- `Elm - knowledge` · `علم` · 15 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
 
 ## Graph connections
 

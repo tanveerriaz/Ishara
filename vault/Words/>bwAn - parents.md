@@ -2,12 +2,47 @@
 type: word
 lemma: "أَبَوان"
 slug: ">bwAn - parents"
+root: ">bw"
+root_ar: "أبو"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبَوان", "أبوان"]
 ---
 
 # >bwAn - parents
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `أبو` — across all its lemmas the root occurs in 104 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbA' - forefathers` · `آباء` · 60 ayahs
+- `>b - father` · `أَب` · 40 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `<xwp - brothers` · `إِخْوَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Hkm - all-wise` · `حكم` · 3 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
 
 ## Graph connections
 

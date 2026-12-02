@@ -2,12 +2,47 @@
 type: word
 lemma: "بَعَثَ"
 slug: "bEv - we sent"
+root: "bEv"
+root_ar: "بعث"
 surah_count: 26
 ayah_count: 50
+occurrence_count: 52
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَعَثَ", "بعث"]
 ---
 
 # bEv - we sent
+
+## At a glance
+
+- **Counts:** 26 surahs · 50 ayahs · 52 occurrences · 28 written forms
+- **Root:** `بعث` — across all its lemmas the root occurs in 64 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mbEwv - will resurrected` · `مَبْعُوث` · 9 ayahs
+- `bEv - resurrection` · `بَعْث` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `ywm - day` · `يَوْم` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `rswl - messenger` · `رَسُول` · 11 shared ayahs
+- `bEd - after` · `بَعْد` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `qwl - say` · `قول` · 17 shared ayahs
+- `ywm - day` · `يوم` · 16 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 12 shared ayahs
 
 ## Graph connections
 

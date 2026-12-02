@@ -2,12 +2,46 @@
 type: word
 lemma: "زِينَة"
 slug: "zynp - adornment"
+root: "zyn"
+root_ar: "زين"
 surah_count: 11
 ayah_count: 17
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زِينَة", "زينة"]
 ---
 
 # zynp - adornment
+
+## At a glance
+
+- **Counts:** 11 surahs · 17 ayahs · 19 occurrences · 15 written forms
+- **Root:** `زين` — across all its lemmas the root occurs in 43 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zyn - made fair-seeming` · `زَيَّنَ` · 26 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 10 shared ayahs
+- `HyAp - life` · `حَياة` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `dnw - world` · `دنو` · 10 shared ayahs
+- `Hyy - life` · `حيي` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
 
 ## Graph connections
 

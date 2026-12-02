@@ -2,12 +2,50 @@
 type: word
 lemma: "نَذَرْ"
 slug: "n*r - you vow"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَذَرْ", "نذر"]
 ---
 
 # n*r - you vow
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n*yr - warner` · `نَذِير` · 54 ayahs
+- `>n*r - warn` · `أَنذَرَ` · 40 ayahs
+- `mn*r - warners` · `مُنذِر` · 15 ayahs
+- `mn*r - were warned` · `مُنذَر` · 5 ayahs
+- `n*r - vows` · `نَذْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$rb - drink` · `شَرِبَ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>Sm - deaf` · `أَصَمّ` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `smE - all-hearer` · `سمع` · 2 shared ayahs
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
 
 ## Graph connections
 

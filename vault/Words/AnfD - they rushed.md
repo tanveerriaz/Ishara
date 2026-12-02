@@ -2,12 +2,46 @@
 type: word
 lemma: "انفَضُّ"
 slug: "AnfD - they rushed"
+root: "fDD"
+root_ar: "فضض"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انفَضُّ", "انفض"]
 ---
 
 # AnfD - they rushed
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فضض` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fDp - silver` · `فِضَّة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `End - near` · `عند` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$wr - gather honey` · `شور` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

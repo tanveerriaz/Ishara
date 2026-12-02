@@ -2,12 +2,50 @@
 type: word
 lemma: "يَنۢبَغِي"
 slug: "ynbgy - appropriate"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَنۢبَغِي", "ينبغي"]
 ---
 
 # ynbgy - appropriate
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 1 written form
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtgY - seek` · `ابْتَغَى` · 33 ayahs
+- `bgY - seek it` · `بَغَى` · 24 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `bgy - rebellion` · `بَغْي` · 11 ayahs
+- `bAg - being disobedient` · `باغ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `sbH - glory` · `سبح` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
 
 ## Graph connections
 

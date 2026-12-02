@@ -2,12 +2,50 @@
 type: word
 lemma: "عَدُوّ"
 slug: "Edw - enemy"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 23
 ayah_count: 43
+occurrence_count: 50
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَدُوّ", "عدو"]
 ---
 
 # Edw - enemy
+
+## At a glance
+
+- **Counts:** 23 surahs · 43 ayahs · 50 occurrences · 23 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+- `mEtdy - transgressors` · `مُعْتَدي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 18 shared ayahs
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 12 shared ayahs
+- `mbyn - clear` · `مُبِين` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 18 shared ayahs
+- `qwl - say` · `قول` · 17 shared ayahs
+- `allah - God` · `الله` · 16 shared ayahs
+- `byn - clear` · `بين` · 14 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 12 shared ayahs
 
 ## Graph connections
 

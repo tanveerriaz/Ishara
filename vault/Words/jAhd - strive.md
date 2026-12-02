@@ -2,12 +2,47 @@
 type: word
 lemma: "جاهَدَ"
 slug: "jAhd - strive"
+root: "jhd"
+root_ar: "جهد"
 surah_count: 13
 ayah_count: 26
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاهَدَ", "جاهد"]
 ---
 
 # jAhd - strive
+
+## At a glance
+
+- **Counts:** 13 surahs · 26 ayahs · 27 occurrences · 12 written forms
+- **Root:** `جهد` — across all its lemmas the root occurs in 36 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jhd - strongest` · `جَهْد` · 5 ayahs
+- `jhAd - striving` · `جِهاد` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 13 shared ayahs
+- `sbyl - way` · `سَبِيل` · 13 shared ayahs
+- `nfs - themselves` · `نَفْس` · 9 shared ayahs
+- `mAl - wealth` · `مال` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 19 shared ayahs
+- `>mn - believe` · `أمن` · 14 shared ayahs
+- `sbl - way` · `سبل` · 13 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
+- `nfs - themselves` · `نفس` · 9 shared ayahs
 
 ## Graph connections
 

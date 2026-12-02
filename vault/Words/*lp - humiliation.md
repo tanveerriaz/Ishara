@@ -2,12 +2,46 @@
 type: word
 lemma: "ذِلَّة"
 slug: "*lp - humiliation"
+root: "*ll"
+root_ar: "ذلل"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذِلَّة", "ذلة"]
 ---
 
 # *lp - humiliation
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `ذلل` — across all its lemmas the root occurs in 23 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>*lp - weak` · `أَذِلَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `yrhq - will cover` · `يَرْهَقُ` · 4 shared ayahs
+- `gDb - wrath` · `غَضَب` · 3 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 2 shared ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `rhq - hard me` · `رهق` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `gDb - wrath` · `غضب` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

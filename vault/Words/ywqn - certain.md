@@ -2,12 +2,47 @@
 type: word
 lemma: "يُوقِنُ"
 slug: "ywqn - certain"
+root: "yqn"
+root_ar: "يقن"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُوقِنُ", "يوقن"]
 ---
 
 # ywqn - certain
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 2 written forms
+- **Root:** `يقن` — across all its lemmas the root occurs in 28 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yqyn - certainty` · `يَقِين` · 8 ayahs
+- `mwqn - certain` · `مُوقِن` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `Axr - hereafter` · `آخِر` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
 
 ## Graph connections
 

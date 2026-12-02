@@ -2,12 +2,46 @@
 type: word
 lemma: "حِلْيَة"
 slug: "Hlyp - ornaments"
+root: "Hly"
+root_ar: "حلي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِلْيَة", "حلية"]
 ---
 
 # Hlyp - ornaments
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حلي` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hl - they will adorned` · `حُلُّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 2 shared ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bgy - seeking` · `بغي` · 3 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `fDl - bounty` · `فضل` · 2 shared ayahs
 
 ## Graph connections
 

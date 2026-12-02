@@ -2,12 +2,42 @@
 type: word
 lemma: "صَرْح"
 slug: "SrH - palace"
+root: "SrH"
+root_ar: "صرح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَرْح", "صرح"]
 ---
 
 # SrH - palace
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 3 written forms
+- **Root:** `صرح` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>slm - submits` · `أَسْلَمَ` · 1 shared ayah
+- `>wqd - they kindled` · `أَوْقَدُ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `>lh - god` · `أله` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Hsb - account` · `حسب` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "تَقَرَّ"
 slug: "tqr - may cooled"
+root: "qrr"
+root_ar: "قرر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَقَرَّ", "تقر"]
 ---
 
 # tqr - may cooled
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `قرر` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mstqr - dwelling place` · `مُسْتَقَرّ` · 10 ayahs
+- `qrAr - settlement` · `قَرار` · 9 ayahs
+- `>qrr - you ratified` · `أَقْرَرْ` · 3 ayahs
+- `mstqr - placed` · `مُسْتَقِرّ` · 3 ayahs
+- `qrp - comfort` · `قُرَّة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 4 shared ayahs
+- `yHzn - will grieve` · `يَحْزُن` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 4 shared ayahs
+- `Hzn - will grieve` · `حزن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
 
 ## Graph connections
 

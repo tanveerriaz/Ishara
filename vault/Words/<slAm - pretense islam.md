@@ -2,12 +2,50 @@
 type: word
 lemma: "إِسْلام"
 slug: "<slAm - pretense islam"
+root: "slm"
+root_ar: "سلم"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِسْلام", "إسلام"]
 ---
 
 # <slAm - pretense islam
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+- `slm - peace` · `سَلَم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dyn - religion` · `دِين` · 3 shared ayahs
+- `hdY - guide` · `هَدَى` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `$rH - he expands` · `شَرَحَ` · 2 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `dyn - judgment` · `دين` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `$rH - he expands` · `شرح` · 2 shared ayahs
 
 ## Graph connections
 

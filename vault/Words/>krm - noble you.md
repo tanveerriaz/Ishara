@@ -2,12 +2,48 @@
 type: word
 lemma: "أَكْرَم"
 slug: ">krm - noble you"
+root: "krm"
+root_ar: "كرم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْرَم", "أكرم"]
 ---
 
 # >krm - noble you
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `كرم` — across all its lemmas the root occurs in 46 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krym - noble` · `كَرِيم` · 30 ayahs
+- `mkrm - honored` · `مُكْرَم` · 5 ayahs
+- `>krm - make comfortable` · `أَكْرَمَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - male` · `ذَكَر` · 1 shared ayah
+- `>nvY - female` · `أُنثَى` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+- `End - near` · `عِند` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>nv - female` · `أنث` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

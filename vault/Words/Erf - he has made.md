@@ -2,12 +2,49 @@
 type: word
 lemma: "عَرَّفَ"
 slug: "Erf - he has made"
+root: "Erf"
+root_ar: "عرف"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرَّفَ", "عرف"]
 ---
 
 # Erf - he has made
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `عرف` — across all its lemmas the root occurs in 63 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mErwf - fair manner` · `مَعْرُوف` · 35 ayahs
+- `Erf - they recognize` · `عَرَفَ` · 17 ayahs
+- `AEtrf - have acknowledged` · `اعْتَرَفُ` · 3 ayahs
+- `Erf - good` · `عُرْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>Zhr - manifest it` · `أَظْهَرَ` · 1 shared ayah
+- `>dxl - will admit` · `أُدْخِلَ` · 1 shared ayah
+- `>sr - they conceal` · `أَسَرَّ` · 1 shared ayah
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `ErD - turn away` · `عرض` · 1 shared ayah
+- `Hdv - statement` · `حدث` · 1 shared ayah
+- `Zhr - backs` · `ظهر` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

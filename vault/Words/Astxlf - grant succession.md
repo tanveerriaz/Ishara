@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَخْلَفَ"
 slug: "Astxlf - grant succession"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَخْلَفَ", "استخلف"]
 ---
 
 # Astxlf - grant succession
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 5 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

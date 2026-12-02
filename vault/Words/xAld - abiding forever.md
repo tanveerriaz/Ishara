@@ -2,12 +2,46 @@
 type: word
 lemma: "خالِد"
 slug: "xAld - abiding forever"
+root: "xld"
+root_ar: "خلد"
 surah_count: 33
 ayah_count: 74
+occurrence_count: 74
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خالِد", "خالد"]
 ---
 
 # xAld - abiding forever
+
+## At a glance
+
+- **Counts:** 33 surahs · 74 ayahs · 74 occurrences · 8 written forms
+- **Root:** `خلد` — across all its lemmas the root occurs in 86 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xld - eternity` · `خُلْد` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 29 shared ayahs
+- `nhr - rivers` · `نَهَر` · 22 shared ayahs
+- `jry - flow` · `جَرَيْ` · 21 shared ayahs
+- `tHt - underneath it` · `تَحْت` · 21 shared ayahs
+- `nAr - fire` · `نار` · 20 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 32 shared ayahs
+- `jnn - gardens` · `جنن` · 30 shared ayahs
+- `nhr - day` · `نهر` · 22 shared ayahs
+- `nwr - fire` · `نور` · 22 shared ayahs
+- `jry - flow` · `جري` · 21 shared ayahs
 
 ## Graph connections
 

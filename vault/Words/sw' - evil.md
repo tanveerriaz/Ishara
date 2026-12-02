@@ -2,12 +2,50 @@
 type: word
 lemma: "سُوء"
 slug: "sw' - evil"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 21
 ayah_count: 50
+occurrence_count: 50
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُوء", "سوء"]
 ---
 
 # sw' - evil
+
+## At a glance
+
+- **Counts:** 21 surahs · 50 ayahs · 50 occurrences · 20 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 53 ayahs
+- `sA' - evil` · `ساءَ` · 30 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `sw'p - shame` · `سَوْءَة` · 6 ayahs
+- `>sA' - does evil` · `أَساءَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `nfs - themselves` · `نَفْس` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 27 shared ayahs
+- `E*b - punishment` · `عذب` · 15 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `rbb - Lord` · `ربب` · 14 shared ayahs
+- `qwl - say` · `قول` · 13 shared ayahs
 
 ## Graph connections
 

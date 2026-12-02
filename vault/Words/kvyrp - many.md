@@ -2,12 +2,50 @@
 type: word
 lemma: "كَثِيرَة"
 slug: "kvyrp - many"
+root: "kvr"
+root_ar: "كثر"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَثِيرَة", "كثيرة"]
 ---
 
 # kvyrp - many
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 7 written forms
+- **Root:** `كثر` — across all its lemmas the root occurs in 162 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>kvr - them` · `أَكْثَر` · 79 ayahs
+- `kvyr - many` · `كَثِير` · 60 ayahs
+- `Astkvr - acquire more` · `اسْتَكْثَرْ` · 3 ayahs
+- `>kvr - made much` · `أَكْثَرُ` · 2 ayahs
+- `kvr - much` · `كَثُرَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 3 shared ayahs
+- `fAkhp - fruits` · `فاكِهَة` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `fkh - fruits` · `فكه` · 4 shared ayahs
+- `>kl - eat` · `أكل` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `gnm - sheep` · `غنم` · 3 shared ayahs
 
 ## Graph connections
 

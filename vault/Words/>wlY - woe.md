@@ -2,12 +2,50 @@
 type: word
 lemma: "أَوْلَى"
 slug: ">wlY - woe"
+root: "wly"
+root_ar: "ولي"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوْلَى", "أولى"]
 ---
 
 # >wlY - woe
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 11 occurrences · 4 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wly - protector` · `وَلِيّ` · 80 ayahs
+- `twlY - turns away` · `تَوَلَّى` · 76 ayahs
+- `wlY - so turn` · `وَلَّى` · 27 ayahs
+- `mwlY - protector` · `مَوْلَى` · 14 ayahs
+- `mwAly - heirs` · `مَوالِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `>rHAm - wombs` · `أَرْحام` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `bED - others` · `بَعْض` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `bED - others` · `بعض` · 2 shared ayahs
+- `hjr - emigrated` · `هجر` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَلَغَ"
 slug: "blg - he reached"
+root: "blg"
+root_ar: "بلغ"
 surah_count: 21
 ayah_count: 38
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلَغَ", "بلغ"]
 ---
 
 # blg - he reached
+
+## At a glance
+
+- **Counts:** 21 surahs · 38 ayahs · 40 occurrences · 24 written forms
+- **Root:** `بلغ` — across all its lemmas the root occurs in 73 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blAg - conveyance` · `بَلاغ` · 15 ayahs
+- `bAlg - reaching` · `بالِغ` · 6 ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 5 ayahs
+- `blg - convey` · `بَلَّغْ` · 5 ayahs
+- `bAlgp - conclusive` · `بالِغَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `>$d - maturity` · `أَشُدّ` · 8 shared ayahs
+- `>jl - term` · `أَجَل` · 8 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `$dd - severe` · `شدد` · 9 shared ayahs
 
 ## Graph connections
 

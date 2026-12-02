@@ -2,12 +2,47 @@
 type: word
 lemma: "أَخ"
 slug: ">x - brother"
+root: ">xw"
+root_ar: "أخو"
 surah_count: 30
 ayah_count: 69
+occurrence_count: 75
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخ", "أخ"]
 ---
 
 # >x - brother
+
+## At a glance
+
+- **Counts:** 30 surahs · 69 ayahs · 75 occurrences · 41 written forms
+- **Root:** `أخو` — across all its lemmas the root occurs in 80 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xt - sisters` · `أُخْت` · 11 ayahs
+- `<xwp - brothers` · `إِخْوَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 36 shared ayahs
+- `qwm - people` · `قَوْم` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 37 shared ayahs
+- `allah - God` · `الله` · 30 shared ayahs
+- `qwm - upright` · `قوم` · 17 shared ayahs
+- `kwn - is` · `كون` · 15 shared ayahs
+- `>yy - signs` · `أيي` · 13 shared ayahs
 
 ## Graph connections
 

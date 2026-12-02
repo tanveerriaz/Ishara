@@ -2,12 +2,47 @@
 type: word
 lemma: "صُلْب"
 slug: "Slb - loins"
+root: "Slb"
+root_ar: "صلب"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صُلْب", "صلب"]
 ---
 
 # Slb - loins
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صلب` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ySlb - they crucified` · `يُصَلَّبُ` · 4 ayahs
+- `Slb - they crucified him` · `صَلَبُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>rDEt - nursed you` · `أَرْضَعَتْ` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `>xt - sisters` · `أُخْت` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `Emm - paternal aunts` · `عمم` · 1 shared ayah
+- `Hjr - stones` · `حجر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "حَرام"
 slug: "HrAm - al-haraam"
+root: "Hrm"
+root_ar: "حرم"
 surah_count: 12
 ayah_count: 28
+occurrence_count: 33
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرام", "حرام"]
 ---
 
 # HrAm - al-haraam
+
+## At a glance
+
+- **Counts:** 12 surahs · 28 ayahs · 33 occurrences · 13 written forms
+- **Root:** `حرم` — across all its lemmas the root occurs in 71 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hrm - made unlawful` · `حَرَّمَ` · 34 ayahs
+- `mHrm - was forbidden` · `مُحَرَّم` · 4 ayahs
+- `mHrwm - deprived` · `مَحْرُوم` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `msjd - al-masjid` · `مَسْجِد` · 15 shared ayahs
+- `Elm - know` · `عَلِمَ` · 9 shared ayahs
+- `$hr - months` · `شَهْر` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `End - near` · `عِند` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `sjd - prostrate` · `سجد` · 15 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
+- `hdy - guide` · `هدي` · 9 shared ayahs
 
 ## Graph connections
 

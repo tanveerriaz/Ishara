@@ -2,12 +2,47 @@
 type: word
 lemma: "رِيح"
 slug: "ryH - wind"
+root: "rwH"
+root_ar: "روح"
 surah_count: 26
 ayah_count: 28
+occurrence_count: 29
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِيح", "ريح"]
 ---
 
 # ryH - wind
+
+## At a glance
+
+- **Counts:** 26 surahs · 28 ayahs · 29 occurrences · 14 written forms
+- **Root:** `روح` — across all its lemmas the root occurs in 52 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rwH - spirit` · `رُوح` · 20 ayahs
+- `rwH - mercy allah` · `رَوْح` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 13 shared ayahs
+- `smA' - heavens` · `سَماء` · 7 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 6 shared ayahs
+- `kl - every` · `كُلّ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 14 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `smw - name` · `سمو` · 7 shared ayahs
+- `Hyy - life` · `حيي` · 6 shared ayahs
+- `kll - every` · `كلل` · 6 shared ayahs
 
 ## Graph connections
 

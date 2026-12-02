@@ -2,12 +2,50 @@
 type: word
 lemma: "وَعِيد"
 slug: "wEyd - my threat"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 3
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَعِيد", "وعيد"]
 ---
 
 # wEyd - my threat
+
+## At a glance
+
+- **Counts:** 3 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promised` · `وَعَدَ` · 65 ayahs
+- `wEd - promise` · `وَعْد` · 46 ayahs
+- `mwEd - appointment` · `مَوْعِد` · 12 ayahs
+- `myEAd - promise` · `مِيعاد` · 6 ayahs
+- `wAEd - we appointed` · `واعَدْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qr'An - quran` · `قُرْءان` · 2 shared ayahs
+- `xAf - fear` · `خافَ` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `*kr - they reminded` · `ذُكِّرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `qr> - quran` · `قرأ` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `xwf - fear` · `خوف` · 2 shared ayahs
 
 ## Graph connections
 

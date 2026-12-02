@@ -2,12 +2,47 @@
 type: word
 lemma: "ثَلاث"
 slug: "vlAv - three"
+root: "vlv"
+root_ar: "ثلث"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَلاث", "ثلاث"]
 ---
 
 # vlAv - three
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ثلث` — across all its lemmas the root occurs in 28 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vlAvp - three` · `ثَلاثَة` · 13 ayahs
+- `vlAv - three 2` · `ثُلاث` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 2 shared ayahs
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `>rbE - forty` · `أَرْبَع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "أَمَدَّ"
 slug: ">md - reinforces you"
+root: "mdd"
+root_ar: "مدد"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمَدَّ", "أمد"]
 ---
 
 # >md - reinforces you
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 9 written forms
+- **Root:** `مدد` — across all its lemmas the root occurs in 29 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `md - spread` · `مَدَّ` · 13 ayahs
+- `md - extension` · `مَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bnY - children` · `بُنَىّ` · 4 shared ayahs
+- `mAl - wealth` · `مال` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>lf - thousand` · `أَلْف` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bny - son` · `بني` · 4 shared ayahs
+- `mwl - wealth` · `مول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>lf - thousand` · `ألف` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

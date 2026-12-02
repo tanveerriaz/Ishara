@@ -2,12 +2,46 @@
 type: word
 lemma: "بَيْت"
 slug: "byt - houses"
+root: "byt"
+root_ar: "بيت"
 surah_count: 28
 ayah_count: 47
+occurrence_count: 65
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيْت", "بيت"]
 ---
 
 # byt - houses
+
+## At a glance
+
+- **Counts:** 28 surahs · 47 ayahs · 65 occurrences · 32 written forms
+- **Root:** `بيت` — across all its lemmas the root occurs in 54 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byt - surely` · `بَيَّتَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `nAs - people` · `ناس` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `>mn - believe` · `أمن` · 14 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `qwm - upright` · `قوم` · 12 shared ayahs
+- `rbb - Lord` · `ربب` · 12 shared ayahs
 
 ## Graph connections
 

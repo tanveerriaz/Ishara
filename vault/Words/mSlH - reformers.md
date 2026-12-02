@@ -2,12 +2,50 @@
 type: word
 lemma: "مُصْلِح"
 slug: "mSlH - reformers"
+root: "SlH"
+root_ar: "صلح"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُصْلِح", "مصلح"]
 ---
 
 # mSlH - reformers
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `صلح` — across all its lemmas the root occurs in 170 ayahs (54 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAlH - righteous` · `صالِح` · 73 ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 61 ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 27 ayahs
+- `<SlAH - reconciliation` · `إِصْلاح` · 7 ayahs
+- `SlH - were righteous` · `صَلَحَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `fsd - corrupters` · `فسد` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "تَصَدَّقَ"
 slug: "tSdq - gives charity"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَصَدَّقَ", "تصدق"]
 ---
 
 # tSdq - gives charity
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

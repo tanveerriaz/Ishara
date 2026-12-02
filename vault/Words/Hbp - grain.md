@@ -2,12 +2,49 @@
 type: word
 lemma: "حَبَّة"
 slug: "Hbp - grain"
+root: "Hbb"
+root_ar: "حبب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَبَّة", "حبة"]
 ---
 
 # Hbp - grain
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 3 written forms
+- **Root:** `حبب` — across all its lemmas the root occurs in 85 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 59 ayahs
+- `Hb - love` · `حُبّ` · 8 ayahs
+- `Hb - grain` · `حَبّ` · 7 ayahs
+- `AstHb - they prefer` · `اسْتَحَبُّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mvqAl - weight` · `مِثْقال` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
 
 ## Graph connections
 

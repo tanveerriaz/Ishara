@@ -2,12 +2,50 @@
 type: word
 lemma: "صَلَحَ"
 slug: "SlH - were righteous"
+root: "SlH"
+root_ar: "صلح"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَلَحَ", "صلح"]
 ---
 
 # SlH - were righteous
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `صلح` — across all its lemmas the root occurs in 170 ayahs (54 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAlH - righteous` · `صالِح` · 73 ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 61 ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 27 ayahs
+- `<SlAH - reconciliation` · `إِصْلاح` · 7 ayahs
+- `mSlH - reformers` · `مُصْلِح` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*ryp - offspring` · `ذُرِّيَّة` · 2 shared ayahs
+- `AbA' - forefathers` · `آباء` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `zwj - wives` · `زَوْج` · 2 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*rr - offspring` · `ذرر` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 2 shared ayahs
+- `dxl - enter` · `دخل` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `zwj - wives` · `زوج` · 2 shared ayahs
 
 ## Graph connections
 

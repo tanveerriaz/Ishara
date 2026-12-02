@@ -2,12 +2,42 @@
 type: word
 lemma: "أَلْحَقْ"
 slug: ">lHq - join me"
+root: "lHq"
+root_ar: "لحق"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْحَقْ", "ألحق"]
 ---
 
 # >lHq - join me
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `لحق` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hkm - all-wise` · `حكم` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

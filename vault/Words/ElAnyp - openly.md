@@ -2,12 +2,46 @@
 type: word
 lemma: "عَلانِيَة"
 slug: "ElAnyp - openly"
+root: "Eln"
+root_ar: "علن"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلانِيَة", "علانية"]
 ---
 
 # ElAnyp - openly
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `علن` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Eln - they declare` · `أَعْلَن` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nfq - spend` · `أَنفَقَ` · 4 shared ayahs
+- `sr - secretly` · `سِرّ` · 4 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 3 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 3 shared ayahs
+- `rzq - provides you` · `رَزَقَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfq - hypocrites` · `نفق` · 4 shared ayahs
+- `srr - secretly` · `سرر` · 4 shared ayahs
+- `Slw - prayer` · `صلو` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `rzq - provision` · `رزق` · 3 shared ayahs
 
 ## Graph connections
 

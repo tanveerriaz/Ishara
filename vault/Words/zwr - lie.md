@@ -2,12 +2,42 @@
 type: word
 lemma: "زُور"
 slug: "zwr - lie"
+root: "zwr"
+root_ar: "زور"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُور", "زور"]
 ---
 
 # zwr - lie
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `زور` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qwl - speech` · `قَوْل` · 2 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+- `<fk - lie` · `إِفْك` · 1 shared ayah
+- `>Hl - made lawful` · `أَحَلَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>fk - lie` · `أفك` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "أَلْزَمَ"
 slug: ">lzm - should we compel"
+root: "lzm"
+root_ar: "لزم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْزَمَ", "ألزم"]
 ---
 
 # >lzm - should we compel
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `لزم` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>Hq - more worthy` · `أَحَقّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "أُخْت"
 slug: ">xt - sisters"
+root: ">xw"
+root_ar: "أخو"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُخْت", "أخت"]
 ---
 
 # >xt - sisters
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 14 occurrences · 12 written forms
+- **Root:** `أخو` — across all its lemmas the root occurs in 80 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>x - brother` · `أَخ` · 69 ayahs
+- `<xwp - brothers` · `إِخْوَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>m - mother` · `أُمّ` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `nsA' - women` · `نِساء` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mm - nation` · `أمم` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `>bw - forefathers` · `أبو` · 4 shared ayahs
 
 ## Graph connections
 

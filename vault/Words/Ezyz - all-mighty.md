@@ -2,12 +2,47 @@
 type: word
 lemma: "عَزِيز"
 slug: "Ezyz - all-mighty"
+root: "Ezz"
+root_ar: "عزز"
 surah_count: 42
 ayah_count: 101
+occurrence_count: 101
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَزِيز", "عزيز"]
 ---
 
 # Ezyz - all-mighty
+
+## At a glance
+
+- **Counts:** 42 surahs · 101 ayahs · 101 occurrences · 10 written forms
+- **Root:** `عزز` — across all its lemmas the root occurs in 117 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ezp - honor` · `عِزَّة` · 9 ayahs
+- `>Ez - mightier` · `أَعَزّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hkym - all-wise` · `حَكِيم` · 47 shared ayahs
+- `rb - lord` · `رَبّ` · 20 shared ayahs
+- `>rD - earth` · `أَرْض` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 14 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 60 shared ayahs
+- `Hkm - all-wise` · `حكم` · 49 shared ayahs
+- `Elm - knowledge` · `علم` · 20 shared ayahs
+- `rHm - mercy` · `رحم` · 20 shared ayahs
+- `rbb - Lord` · `ربب` · 20 shared ayahs
 
 ## Graph connections
 

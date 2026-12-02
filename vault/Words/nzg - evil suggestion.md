@@ -2,12 +2,45 @@
 type: word
 lemma: "نَزْغ"
 slug: "nzg - evil suggestion"
+root: "nzg"
+root_ar: "نزغ"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَزْغ", "نزغ"]
 ---
 
 # nzg - evil suggestion
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `نزغ` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nzg - sows discord` · `نَزَغَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `AstE* - seek refuge` · `اسْتَعِذْ` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Ew* - seek refuge` · `عوذ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `smE - all-hearer` · `سمع` · 2 shared ayahs
 
 ## Graph connections
 

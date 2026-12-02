@@ -2,12 +2,50 @@
 type: word
 lemma: "كَذّاب"
 slug: "k*Ab - liar"
+root: "k*b"
+root_ar: "كذب"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَذّاب", "كذاب"]
 ---
 
 # k*Ab - liar
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `كذب` — across all its lemmas the root occurs in 257 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `k*b - denied` · `كَذَّبَ` · 163 ayahs
+- `kA*b - liars` · `كاذِب` · 32 ayahs
+- `k*b - lie` · `كَذِب` · 31 ayahs
+- `mk*b - deniers` · `مُكَذِّب` · 21 ayahs
+- `k*b - lied` · `كَذَبَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `sAHr - magician` · `ساحِر` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `sHr - magic` · `سحر` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

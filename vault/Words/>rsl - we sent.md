@@ -2,12 +2,49 @@
 type: word
 lemma: "أَرْسَلَ"
 slug: ">rsl - we sent"
+root: "rsl"
+root_ar: "رسل"
 surah_count: 47
 ayah_count: 127
+occurrence_count: 130
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْسَلَ", "أرسل"]
 ---
 
 # >rsl - we sent
+
+## At a glance
+
+- **Counts:** 47 surahs · 127 ayahs · 130 occurrences · 39 written forms
+- **Root:** `رسل` — across all its lemmas the root occurs in 429 ayahs (69 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rswl - messenger` · `رَسُول` · 292 ayahs
+- `mrsl - messengers` · `مُرْسَل` · 35 ayahs
+- `rsAlp - messages` · `رِسالَة` · 10 ayahs
+- `mrsl - senders` · `مُرْسِل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 29 shared ayahs
+- `qbl - before` · `قَبْل` · 21 shared ayahs
+- `qwm - people` · `قَوْم` · 19 shared ayahs
+- `Ayp - signs` · `آيَة` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 31 shared ayahs
+- `qwl - say` · `قول` · 29 shared ayahs
+- `qbl - before` · `قبل` · 21 shared ayahs
+- `>yy - signs` · `أيي` · 20 shared ayahs
+- `qwm - upright` · `قوم` · 20 shared ayahs
 
 ## Graph connections
 

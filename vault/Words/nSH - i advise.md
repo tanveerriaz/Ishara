@@ -2,12 +2,46 @@
 type: word
 lemma: "نَصَحُ"
 slug: "nSH - i advise"
+root: "nSH"
+root_ar: "نصح"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصَحُ", "نصح"]
 ---
 
 # nSH - i advise
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `نصح` — across all its lemmas the root occurs in 11 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nASH - sincere advisors` · `ناصِح` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `rsAlp - messages` · `رِسالَة` · 3 shared ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `blg - conveyance` · `بلغ` · 3 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

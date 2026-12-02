@@ -2,12 +2,46 @@
 type: word
 lemma: "سَرِيع"
 slug: "sryE - swift"
+root: "srE"
+root_ar: "سرع"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَرِيع", "سريع"]
 ---
 
 # sryE - swift
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 2 written forms
+- **Root:** `سرع` — across all its lemmas the root occurs in 23 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ysArE - hasten` · `يُسارِعُ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HsAb - account` · `حِساب` · 8 shared ayahs
+- `End - near` · `عِند` · 3 shared ayahs
+- `ksb - earn` · `كَسَبَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsb - account` · `حسب` · 8 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `End - near` · `عند` · 3 shared ayahs
+- `Eqb - end` · `عقب` · 3 shared ayahs
 
 ## Graph connections
 

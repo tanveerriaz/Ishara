@@ -2,12 +2,49 @@
 type: word
 lemma: "مُشْرِكَة"
 slug: "m$rkp - polytheist women"
+root: "$rk"
+root_ar: "شرك"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُشْرِكَة", "مشركة"]
 ---
 
 # m$rkp - polytheist women
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `شرك` — across all its lemmas the root occurs in 143 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 67 ayahs
+- `m$rk - polytheists` · `مُشْرِك` · 43 ayahs
+- `$ryk - partners` · `شَرِيك` · 34 ayahs
+- `$rk - associating partners` · `شِرْك` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `E*b - punishes` · `عَذَّبَ` · 2 shared ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 2 shared ayahs
+- `mnAfq - hypocrites` · `مُنافِق` · 2 shared ayahs
+- `mnAfqp - hypocrite women` · `مُنافِقَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `nfq - hypocrites` · `نفق` · 2 shared ayahs
 
 ## Graph connections
 

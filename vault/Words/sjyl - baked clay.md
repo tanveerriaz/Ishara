@@ -2,12 +2,42 @@
 type: word
 lemma: "سِجِّيل"
 slug: "sjyl - baked clay"
+root: "sjl"
+root_ar: "سجل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِجِّيل", "سجيل"]
 ---
 
 # sjyl - baked clay
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `سجل` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HjArp - stones` · `حِجارَة` · 3 shared ayahs
+- `>mTrt - we rained` · `أُمْطِرَتْ` · 2 shared ayahs
+- `EAly - its upside` · `عالِي` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `sAfl - its downside` · `سافِل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hjr - stones` · `حجر` · 3 shared ayahs
+- `Elw - high` · `علو` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `mTr - rain` · `مطر` · 2 shared ayahs
+- `sfl - lowest` · `سفل` · 2 shared ayahs
 
 ## Graph connections
 

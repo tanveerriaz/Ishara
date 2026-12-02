@@ -2,12 +2,50 @@
 type: word
 lemma: "أَجْمَع"
 slug: ">jmE - all"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 16
 ayah_count: 26
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَجْمَع", "أجمع"]
 ---
 
 # >jmE - all
+
+## At a glance
+
+- **Counts:** 16 surahs · 26 ayahs · 26 occurrences · 2 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jmyE - all` · `جَمِيع` · 50 ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 22 ayahs
+- `jmE - two hosts` · `جَمْع` · 13 ayahs
+- `>jmE - agreed` · `أَجْمَعُ` · 4 ayahs
+- `jAmE - will gather` · `جامِع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `mlk - angels` · `مَلَك` · 4 shared ayahs
+- `ml}t - surely` · `مُلِئَتْ` · 4 shared ayahs
+- `nAs - people` · `ناس` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `ml> - chiefs` · `ملأ` · 4 shared ayahs
+- `mlk - sovereignty` · `ملك` · 4 shared ayahs
 
 ## Graph connections
 

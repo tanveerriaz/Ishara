@@ -2,12 +2,47 @@
 type: word
 lemma: "يَسْتَفْتُ"
 slug: "ystft - inquire"
+root: "fty"
+root_ar: "فتي"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَفْتُ", "يستفت"]
 ---
 
 # ystft - inquire
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `فتي` — across all its lemmas the root occurs in 19 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yfty - explain me` · `يُفْتِي` · 5 ayahs
+- `ftY - boy` · `فَتَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

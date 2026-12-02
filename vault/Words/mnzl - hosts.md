@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنزِل"
 slug: "mnzl - hosts"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنزِل", "منزل"]
 ---
 
 # mnzl - hosts
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `xyr - better` · `خَيْر` · 2 shared ayahs
+- `>b - father` · `أَب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `xyr - better` · `خير` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 1 shared ayah
 
 ## Graph connections
 

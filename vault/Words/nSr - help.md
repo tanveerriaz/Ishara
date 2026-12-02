@@ -2,12 +2,50 @@
 type: word
 lemma: "نَصْر"
 slug: "nSr - help"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 15
 ayah_count: 21
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصْر", "نصر"]
 ---
 
 # nSr - help
+
+## At a glance
+
+- **Counts:** 15 surahs · 21 ayahs · 22 occurrences · 14 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+- `AntSr - defend themselves` · `انتَصَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AstTAE - they able` · `اسْتَطاعَ` · 5 shared ayahs
+- `jA' - came them` · `جاءَ` · 5 shared ayahs
+- `Ezyz - all-mighty` · `عَزِيز` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+- `rswl - messenger` · `رَسُول` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `TwE - obey` · `طوع` · 5 shared ayahs
+- `jy> - came them` · `جيأ` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
 
 ## Graph connections
 

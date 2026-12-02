@@ -2,12 +2,46 @@
 type: word
 lemma: "عِند"
 slug: "End - near"
+root: "End"
+root_ar: "عند"
 surah_count: 61
 ayah_count: 185
+occurrence_count: 197
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِند", "عند"]
 ---
 
 # End - near
+
+## At a glance
+
+- **Counts:** 61 surahs · 185 ayahs · 197 occurrences · 34 written forms
+- **Root:** `عند` — across all its lemmas the root occurs in 189 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Enyd - obstinate` · `عَنِيد` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 70 shared ayahs
+- `rb - lord` · `رَبّ` · 61 shared ayahs
+- `kAn - is` · `كانَ` · 39 shared ayahs
+- `Amn - believe` · `آمَنَ` · 30 shared ayahs
+- `Elm - know` · `عَلِمَ` · 22 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 112 shared ayahs
+- `qwl - say` · `قول` · 71 shared ayahs
+- `rbb - Lord` · `ربب` · 61 shared ayahs
+- `Elm - knowledge` · `علم` · 44 shared ayahs
+- `kwn - is` · `كون` · 40 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "يُبْدِيَ"
 slug: "ybdy - you reveal"
+root: "bdw"
+root_ar: "بدو"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُبْدِيَ", "يبدي"]
 ---
 
 # ybdy - you reveal
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 15 occurrences · 9 written forms
+- **Root:** `بدو` — across all its lemmas the root occurs in 29 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bdA - will appear` · `بَدا` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>xfy - you conceal` · `أُخْفِيَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `$Y' - thing` · `شَىْء` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 9 shared ayahs
+- `xfy - hidden` · `خفي` · 8 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
 
 ## Graph connections
 

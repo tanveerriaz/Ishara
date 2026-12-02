@@ -2,12 +2,50 @@
 type: word
 lemma: "وَعَدَ"
 slug: "wEd - promised"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 39
 ayah_count: 65
+occurrence_count: 70
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَعَدَ", "وعد"]
 ---
 
 # wEd - promised
+
+## At a glance
+
+- **Counts:** 39 surahs · 65 ayahs · 70 occurrences · 28 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promise` · `وَعْد` · 46 ayahs
+- `mwEd - appointment` · `مَوْعِد` · 12 ayahs
+- `myEAd - promise` · `مِيعاد` · 6 ayahs
+- `wEyd - my threat` · `وَعِيد` · 6 ayahs
+- `wAEd - we appointed` · `واعَدْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `ywm - day` · `يَوْم` · 10 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 24 shared ayahs
+- `kwn - is` · `كون` · 20 shared ayahs
+- `qwl - say` · `قول` · 20 shared ayahs
+- `r>y - you see` · `رأي` · 12 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
 
 ## Graph connections
 

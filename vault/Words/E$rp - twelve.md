@@ -2,12 +2,49 @@
 type: word
 lemma: "عَشْرَة"
 slug: "E$rp - twelve"
+root: "E$r"
+root_ar: "عشر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَشْرَة", "عشرة"]
 ---
 
 # E$rp - twelve
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 3 occurrences · 1 written form
+- **Root:** `عشر` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E$r - ten` · `عَشْر` · 7 ayahs
+- `E$r - ten 2` · `عَشَر` · 4 ayahs
+- `E$yrt - kindred` · `عَشِيرَت` · 3 ayahs
+- `E$rp - ten days` · `عَشَرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Avntyn - two` · `اثْنَتَيْن` · 2 shared ayahs
+- `Drb - strike` · `ضَرَبَ` · 2 shared ayahs
+- `ESA - staff` · `عَصا` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Drb - strike` · `ضرب` · 2 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
 
 ## Graph connections
 

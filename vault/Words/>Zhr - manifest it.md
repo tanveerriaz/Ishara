@@ -2,12 +2,50 @@
 type: word
 lemma: "أَظْهَرَ"
 slug: ">Zhr - manifest it"
+root: "Zhr"
+root_ar: "ظهر"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَظْهَرَ", "أظهر"]
 ---
 
 # >Zhr - manifest it
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ظهر` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zhr - backs` · `ظَهْر` · 15 ayahs
+- `Zhr - apparent` · `ظَهَرَ` · 9 ayahs
+- `ZAhr - apparent` · `ظاهِر` · 8 ayahs
+- `ZAhr - pronounce zihar` · `ظاهَرُ` · 6 ayahs
+- `Zhyr - assistants` · `ظَهِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `dyn - religion` · `دِين` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `hdY - guidance` · `هُدًى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hqq - truth` · `حقق` · 4 shared ayahs
+- `dyn - judgment` · `دين` · 4 shared ayahs
+- `kll - every` · `كلل` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

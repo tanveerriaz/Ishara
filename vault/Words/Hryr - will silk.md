@@ -2,12 +2,47 @@
 type: word
 lemma: "حَرِير"
 slug: "Hryr - will silk"
+root: "Hrr"
+root_ar: "حرر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرِير", "حرير"]
 ---
 
 # Hryr - will silk
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حرر` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tHryr - then freeing` · `تَحْرِير` · 3 ayahs
+- `Hr - heat` · `حَرّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `*hb - gold` · `ذَهَب` · 2 shared ayahs
+- `>sAwr - bracelets` · `أَساوِر` · 2 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 2 shared ayahs
+- `l&l& - pearls` · `لُؤْلُؤ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `*hb - go` · `ذهب` · 2 shared ayahs
+- `Hly - ornaments` · `حلي` · 2 shared ayahs
+- `dxl - enter` · `دخل` · 2 shared ayahs
+- `l&l& - pearls` · `لؤلؤ` · 2 shared ayahs
 
 ## Graph connections
 

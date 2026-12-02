@@ -2,12 +2,50 @@
 type: word
 lemma: "صَدَقَة"
 slug: "Sdqp - charities"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 4
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدَقَة", "صدقة"]
 ---
 
 # Sdqp - charities
+
+## At a glance
+
+- **Counts:** 4 surahs · 13 ayahs · 13 occurrences · 10 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdq - found true` · `صَدَّقَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyr - better` · `خَيْر` · 4 shared ayahs
+- `>*Y - hurt` · `أَذًى` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `njwY - private conversation` · `نَجْوَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `xyr - better` · `خير` · 4 shared ayahs
+- `>*y - hurt` · `أذي` · 3 shared ayahs
 
 ## Graph connections
 

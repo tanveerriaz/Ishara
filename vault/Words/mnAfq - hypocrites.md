@@ -2,12 +2,47 @@
 type: word
 lemma: "مُنافِق"
 slug: "mnAfq - hypocrites"
+root: "nfq"
+root_ar: "نفق"
 surah_count: 9
 ayah_count: 25
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنافِق", "منافق"]
 ---
 
 # mnAfq - hypocrites
+
+## At a glance
+
+- **Counts:** 9 surahs · 25 ayahs · 27 occurrences · 5 written forms
+- **Root:** `نفق` — across all its lemmas the root occurs in 86 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nfq - spend` · `أَنفَقَ` · 55 ayahs
+- `mnAfqp - hypocrite women` · `مُنافِقَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 6 shared ayahs
+- `rswl - messenger` · `رَسُول` · 5 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `E*b - punishes` · `عَذَّبَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 18 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `E*b - punishment` · `عذب` · 7 shared ayahs
+- `kfr - disbelieve` · `كفر` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
 
 ## Graph connections
 

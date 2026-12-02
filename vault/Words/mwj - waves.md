@@ -2,12 +2,42 @@
 type: word
 lemma: "مَوْج"
 slug: "mwj - waves"
+root: "mwj"
+root_ar: "موج"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوْج", "موج"]
 ---
 
 # mwj - waves
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 4 written forms
+- **Root:** `موج` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `br - land` · `بَرّ` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `brr - land` · `برر` · 2 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
 
 ## Graph connections
 

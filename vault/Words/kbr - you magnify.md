@@ -2,12 +2,50 @@
 type: word
 lemma: "كَبِّرْ"
 slug: "kbr - you magnify"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَبِّرْ", "كبر"]
 ---
 
 # kbr - you magnify
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `$hr - months` · `شهر` · 1 shared ayah
 
 ## Graph connections
 

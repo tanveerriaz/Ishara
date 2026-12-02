@@ -2,12 +2,46 @@
 type: word
 lemma: "طَمَع"
 slug: "TmE - hope"
+root: "TmE"
+root_ar: "طمع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَمَع", "طمع"]
 ---
 
 # TmE - hope
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `طمع` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yTmE - hope` · `يَطْمَعُ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xwf - fear` · `خَوْف` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>ry - show me` · `أَرَيْ` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `brq - lightning` · `بَرْق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xwf - fear` · `خوف` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `bEd - after` · `بعد` · 2 shared ayahs
+- `brq - lightning` · `برق` · 2 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
 
 ## Graph connections
 

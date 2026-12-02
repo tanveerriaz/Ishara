@@ -2,12 +2,46 @@
 type: word
 lemma: "يُذَبِّحُ"
 slug: "y*bH - slaughtering"
+root: "*bH"
+root_ar: "ذبح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُذَبِّحُ", "يذبح"]
 ---
 
 # y*bH - slaughtering
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ذبح` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*bH - you slaughter` · `ذُبِحَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 3 shared ayahs
+- `nsA' - women` · `نِساء` · 3 shared ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 3 shared ayahs
+- `Al - people` · `آل` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `bny - son` · `بني` · 3 shared ayahs
+- `nsw - women` · `نسو` · 3 shared ayahs
+- `>wl - first` · `أول` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
 
 ## Graph connections
 

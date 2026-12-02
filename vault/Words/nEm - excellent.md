@@ -2,12 +2,50 @@
 type: word
 lemma: "نِعْمَ"
 slug: "nEm - excellent"
+root: "nEm"
+root_ar: "نعم"
 surah_count: 14
 ayah_count: 16
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نِعْمَ", "نعم"]
 ---
 
 # nEm - excellent
+
+## At a glance
+
+- **Counts:** 14 surahs · 16 ayahs · 18 occurrences · 8 written forms
+- **Root:** `نعم` — across all its lemmas the root occurs in 128 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nEmp - favor` · `نِعْمَة` · 49 ayahs
+- `nEm - cattle` · `نَعَم` · 31 ayahs
+- `nEym - delight` · `نَعِيم` · 17 ayahs
+- `>nEm - i bestowed` · `أَنْعَمَ` · 16 ayahs
+- `nEmp - pleasant things` · `نَعْمَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 4 shared ayahs
+- `>jr - reward` · `أَجْر` · 3 shared ayahs
+- `EAml - working` · `عامِل` · 3 shared ayahs
+- `jry - flow` · `جَرَيْ` · 3 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Eml - do` · `عمل` · 4 shared ayahs
+- `jnn - gardens` · `جنن` · 4 shared ayahs
+- `>jr - reward` · `أجر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

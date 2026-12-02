@@ -2,12 +2,42 @@
 type: word
 lemma: "أَيَّدَ"
 slug: ">yd - supports"
+root: ">yd"
+root_ar: "أيد"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَيَّدَ", "أيد"]
 ---
 
 # >yd - supports
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 8 written forms
+- **Root:** `أيد` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 4 shared ayahs
+- `rwH - spirit` · `رُوح` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `bny - son` · `بني` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `nSr - christians` · `نصر` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

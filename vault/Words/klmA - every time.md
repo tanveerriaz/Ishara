@@ -2,12 +2,46 @@
 type: word
 lemma: "كُلَّما"
 slug: "klmA - every time"
+root: "kll"
+root_ar: "كلل"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كُلَّما", "كلما"]
 ---
 
 # klmA - every time
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 15 occurrences · 5 written forms
+- **Root:** `كلل` — across all its lemmas the root occurs in 355 ayahs (74 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kl - every` · `كُلّ` · 341 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+- `*Aq - taste` · `ذاقُ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `nwr - fire` · `نور` · 4 shared ayahs
 
 ## Graph connections
 

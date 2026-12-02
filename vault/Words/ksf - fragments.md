@@ -2,12 +2,42 @@
 type: word
 lemma: "كِسَف"
 slug: "ksf - fragments"
+root: "ksf"
+root_ar: "كسف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كِسَف", "كسف"]
 ---
 
 # ksf - fragments
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `كسف` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `tsqT - cause fall` · `تُسْقِطَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 4 shared ayahs
+- `sqT - falls` · `سقط` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "أَقْصا"
 slug: ">qSA - farthest end"
+root: "qSw"
+root_ar: "قصو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْصا", "أقصا"]
 ---
 
 # >qSA - farthest end
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قصو` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `mdynp - city` · `مَدِينَة` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rjl - man` · `رَجُل` · 2 shared ayahs
+- `sEY - strive` · `سَعَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `mdn - city` · `مدن` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rjl - men` · `رجل` · 2 shared ayahs
+- `sEy - effort` · `سعي` · 2 shared ayahs
 
 ## Graph connections
 

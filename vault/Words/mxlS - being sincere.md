@@ -2,12 +2,47 @@
 type: word
 lemma: "مُخْلِص"
 slug: "mxlS - being sincere"
+root: "xlS"
+root_ar: "خلص"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخْلِص", "مخلص"]
 ---
 
 # mxlS - being sincere
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 3 written forms
+- **Root:** `خلص` — across all its lemmas the root occurs in 30 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mxlS - chosen ones` · `مُخْلَص` · 9 ayahs
+- `xAlSp - exclusively` · `خالِصَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dyn - religion` · `دِين` · 10 shared ayahs
+- `dEA - call` · `دَعا` · 6 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `dyn - judgment` · `دين` · 10 shared ayahs
+- `dEw - call` · `دعو` · 6 shared ayahs
+- `Ebd - worship` · `عبد` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

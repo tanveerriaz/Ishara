@@ -2,12 +2,49 @@
 type: word
 lemma: "أُكْرِهَ"
 slug: ">krh - compel"
+root: "krh"
+root_ar: "كره"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُكْرِهَ", "أكره"]
 ---
 
 # >krh - compel
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 5 written forms
+- **Root:** `كره` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krh - dislike it` · `كَرِهَ` · 16 ayahs
+- `kArh - averse` · `كارِه` · 7 ayahs
+- `krh - unwillingly` · `كَرْه` · 5 ayahs
+- `krh - hardship` · `كُرْه` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `xyr - better` · `خَيْر` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `bEd - after` · `بعد` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

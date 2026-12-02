@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنذِر"
 slug: "mn*r - warners"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنذِر", "منذر"]
 ---
 
 # mn*r - warners
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 15 occurrences · 10 written forms
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n*yr - warner` · `نَذِير` · 54 ayahs
+- `>n*r - warn` · `أَنذَرَ` · 40 ayahs
+- `mn*r - were warned` · `مُنذَر` · 5 ayahs
+- `n*r - you vow` · `نَذَرْ` · 4 ayahs
+- `n*r - vows` · `نَذْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 4 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `b$r - man` · `بشر` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
 
 ## Graph connections
 

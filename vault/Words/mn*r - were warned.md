@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنذَر"
 slug: "mn*r - were warned"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنذَر", "منذر"]
 ---
 
 # mn*r - were warned
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n*yr - warner` · `نَذِير` · 54 ayahs
+- `>n*r - warn` · `أَنذَرَ` · 40 ayahs
+- `mn*r - warners` · `مُنذِر` · 15 ayahs
+- `n*r - you vow` · `نَذَرْ` · 4 ayahs
+- `n*r - vows` · `نَذْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sA' - evil` · `ساءَ` · 3 shared ayahs
+- `>mTrt - we rained` · `أُمْطِرَتْ` · 2 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kyf - how` · `كَيْف` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `sw> - evil` · `سوأ` · 3 shared ayahs
+- `Eqb - end` · `عقب` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `kyf - how` · `كيف` · 2 shared ayahs
+- `mTr - rain` · `مطر` · 2 shared ayahs
 
 ## Graph connections
 

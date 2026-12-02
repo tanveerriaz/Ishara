@@ -2,12 +2,42 @@
 type: word
 lemma: "بَرْد"
 slug: "brd - coolness"
+root: "brd"
+root_ar: "برد"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَرْد", "برد"]
 ---
 
 # brd - coolness
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `برد` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$rAb - drink` · `شَراب` · 1 shared ayah
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `kAn - is` · `كانَ` · 1 shared ayah
+- `nAr - fire` · `نار` · 1 shared ayah
+- `qAl - say` · `قالَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `kwn - is` · `كون` · 1 shared ayah
+- `nwr - fire` · `نور` · 1 shared ayah
+- `qwl - say` · `قول` · 1 shared ayah
 
 ## Graph connections
 

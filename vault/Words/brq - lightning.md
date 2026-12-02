@@ -2,12 +2,42 @@
 type: word
 lemma: "بَرْق"
 slug: "brq - lightning"
+root: "brq"
+root_ar: "برق"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَرْق", "برق"]
 ---
 
 # brq - lightning
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `برق` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `*hb - go` · `ذَهَبَ` · 2 shared ayahs
+- `>ry - show me` · `أَرَيْ` · 2 shared ayahs
+- `TmE - hope` · `طَمَع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `*hb - go` · `ذهب` · 2 shared ayahs
 
 ## Graph connections
 

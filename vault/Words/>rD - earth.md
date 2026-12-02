@@ -2,12 +2,42 @@
 type: word
 lemma: "أَرْض"
 slug: ">rD - earth"
+root: ">rD"
+root_ar: "أرض"
 surah_count: 80
 ayah_count: 440
+occurrence_count: 461
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْض", "أرض"]
 ---
 
 # >rD - earth
+
+## At a glance
+
+- **Counts:** 80 surahs · 440 ayahs · 461 occurrences · 30 written forms
+- **Root:** `أرض` — across all its lemmas the root occurs in 440 ayahs (80 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 222 shared ayahs
+- `qAl - say` · `قالَ` · 100 shared ayahs
+- `kAn - is` · `كانَ` · 91 shared ayahs
+- `kl - every` · `كُلّ` · 61 shared ayahs
+- `rb - lord` · `رَبّ` · 58 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 224 shared ayahs
+- `allah - God` · `الله` · 211 shared ayahs
+- `qwl - say` · `قول` · 101 shared ayahs
+- `kwn - is` · `كون` · 91 shared ayahs
+- `Elm - knowledge` · `علم` · 85 shared ayahs
 
 ## Graph connections
 

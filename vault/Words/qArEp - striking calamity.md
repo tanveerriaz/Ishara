@@ -2,12 +2,42 @@
 type: word
 lemma: "قارِعَة"
 slug: "qArEp - striking calamity"
+root: "qrE"
+root_ar: "قرع"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قارِعَة", "قارعة"]
 ---
 
 # qArEp - striking calamity
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `قرع` — across all its lemmas the root occurs in 5 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>drY - can make you` · `أَدْرَى` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "مَفاتِح"
 slug: "mfAtH - keys"
+root: "ftH"
+root_ar: "فتح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَفاتِح", "مفاتح"]
 ---
 
 # mfAtH - keys
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فتح` — across all its lemmas the root occurs in 33 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ftH - we opened` · `فَتَحَ` · 16 ayahs
+- `ftH - victory` · `فَتْح` · 12 ayahs
+- `AstftH - that` · `اسْتَفْتَحُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 2 shared ayahs
+- `>EmY - blind` · `أَعْمَى` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 2 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `$tt - diverse` · `شتت` · 1 shared ayah
 
 ## Graph connections
 

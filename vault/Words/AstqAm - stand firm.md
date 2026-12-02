@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَقامُ"
 slug: "AstqAm - stand firm"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَقامُ", "استقام"]
 ---
 
 # AstqAm - stand firm
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 10 occurrences · 7 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
 
 ## Graph connections
 

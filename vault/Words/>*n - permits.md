@@ -2,12 +2,49 @@
 type: word
 lemma: "أَذِنَ"
 slug: ">*n - permits"
+root: ">*n"
+root_ar: "أذن"
 surah_count: 17
 ayah_count: 23
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَذِنَ", "أذن"]
 ---
 
 # >*n - permits
+
+## At a glance
+
+- **Counts:** 17 surahs · 23 ayahs · 23 occurrences · 13 written forms
+- **Root:** `أذن` — across all its lemmas the root occurs in 90 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<*n - by permission` · `إِذْن` · 35 ayahs
+- `>*n - ears` · `أُذُن` · 16 ayahs
+- `Ast>*n - ask permission` · `اسْتَأْذَنَ` · 9 ayahs
+- `>*n - called out` · `أَذَّنَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+- `kbyr - great` · `كَبِير` · 4 shared ayahs
+- `qbl - before` · `قَبْل` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `Hqq - truth` · `حقق` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أَنسَى"
 slug: ">nsY - so he made"
+root: "nsy"
+root_ar: "نسي"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنسَى", "أنسى"]
 ---
 
 # >nsY - so he made
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `نسي` — across all its lemmas the root occurs in 37 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nsy - they forgot` · `نَسِيَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 4 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 3 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 5 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

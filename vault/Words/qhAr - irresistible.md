@@ -2,12 +2,42 @@
 type: word
 lemma: "قَهّار"
 slug: "qhAr - irresistible"
+root: "qhr"
+root_ar: "قهر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَهّار", "قهار"]
 ---
 
 # qhAr - irresistible
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `قهر` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wAHd - one` · `واحِد` · 6 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `wHd - one` · `وحد` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
 
 ## Graph connections
 

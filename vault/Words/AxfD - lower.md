@@ -2,12 +2,42 @@
 type: word
 lemma: "اخْفِضْ"
 slug: "AxfD - lower"
+root: "xfD"
+root_ar: "خفض"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْفِضْ", "اخفض"]
 ---
 
 # AxfD - lower
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `خفض` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnAH - wing` · `جَناح` · 3 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+- `Eyn - eyes` · `عَيْن` · 1 shared ayah
+- `Sgyr - small` · `صَغِير` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnH - blame` · `جنح` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `Eyn - eyes` · `عين` · 1 shared ayah
+- `Hzn - will grieve` · `حزن` · 1 shared ayah
 
 ## Graph connections
 

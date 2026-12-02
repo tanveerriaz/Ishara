@@ -2,12 +2,48 @@
 type: word
 lemma: "غاوي"
 slug: "gAwy - deviators"
+root: "gwy"
+root_ar: "غوي"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غاوي"]
 ---
 
 # gAwy - deviators
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `غوي` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gwy - you have sent` · `أَغْوَيْ` · 6 ayahs
+- `gy - error` · `غَيّ` · 4 ayahs
+- `gwY - erred` · `غَوَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$AEr - poet` · `شاعِر` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>tbE - he followed` · `أَتْبَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `tbE - follow` · `تبع` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

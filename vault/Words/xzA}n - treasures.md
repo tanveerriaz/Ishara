@@ -2,12 +2,46 @@
 type: word
 lemma: "خَزائِن"
 slug: "xzA}n - treasures"
+root: "xzn"
+root_ar: "خزن"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَزائِن", "خزائن"]
 ---
 
 # xzA}n - treasures
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `خزن` — across all its lemmas the root occurs in 13 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xznt - its keepers` · `خَزَنَت` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `mlk - sovereignty` · `ملك` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "أَساءَ"
 slug: ">sA' - does evil"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَساءَ", "أساء"]
 ---
 
 # >sA' - does evil
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 53 ayahs
+- `sw' - evil` · `سُوء` · 50 ayahs
+- `sA' - evil` · `ساءَ` · 30 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `sw'p - shame` · `سَوْءَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `>Hsn - do good` · `أَحْسَنَ` · 2 shared ayahs
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

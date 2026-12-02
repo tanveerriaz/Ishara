@@ -2,12 +2,50 @@
 type: word
 lemma: "خِلاف"
 slug: "xlAf - opposite sides"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خِلاف", "خلاف"]
 ---
 
 # xlAf - opposite sides
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 4 shared ayahs
+- `rjl - feet` · `رِجْل` · 4 shared ayahs
+- `ySlb - they crucified` · `يُصَلَّبُ` · 4 shared ayahs
+- `yd - hands` · `يَد` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Slb - loins` · `صلب` · 4 shared ayahs
+- `qTE - cut off` · `قطع` · 4 shared ayahs
+- `rjl - men` · `رجل` · 4 shared ayahs
+- `ydy - hands` · `يدي` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

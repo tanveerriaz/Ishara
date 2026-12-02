@@ -2,12 +2,46 @@
 type: word
 lemma: "أَمْسَكَ"
 slug: ">msk - he withholds"
+root: "msk"
+root_ar: "مسك"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمْسَكَ", "أمسك"]
 ---
 
 # >msk - he withholds
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 18 occurrences · 14 written forms
+- **Root:** `مسك` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astmsk - he grasped` · `اسْتَمْسَكَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtqY - fear` · `اتَّقَى` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>jl - term` · `أَجَل` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `smw - name` · `سمو` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
 
 ## Graph connections
 

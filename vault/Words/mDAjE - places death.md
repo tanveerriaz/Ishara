@@ -2,12 +2,42 @@
 type: word
 lemma: "مَضاجِع"
 slug: "mDAjE - places death"
+root: "DjE"
+root_ar: "ضجع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَضاجِع", "مضاجع"]
 ---
 
 # mDAjE - places death
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ضجع` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nfq - spend` · `أَنفَقَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nfq - hypocrites` · `نفق` · 2 shared ayahs
+- `xwf - fear` · `خوف` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

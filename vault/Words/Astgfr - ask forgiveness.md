@@ -2,12 +2,49 @@
 type: word
 lemma: "اسْتَغْفَرَ"
 slug: "Astgfr - ask forgiveness"
+root: "gfr"
+root_ar: "غفر"
 surah_count: 24
 ayah_count: 36
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَغْفَرَ", "استغفر"]
 ---
 
 # Astgfr - ask forgiveness
+
+## At a glance
+
+- **Counts:** 24 surahs · 36 ayahs · 40 occurrences · 26 written forms
+- **Root:** `غفر` — across all its lemmas the root occurs in 202 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gfwr - oft-forgiving` · `غَفُور` · 91 ayahs
+- `gfr - forgive` · `غَفَرَ` · 62 ayahs
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 28 ayahs
+- `gfAr - oft-forgiving` · `غَفّار` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 11 shared ayahs
+- `tAb - repent` · `تابَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `rbb - Lord` · `ربب` · 15 shared ayahs
+- `rHm - mercy` · `رحم` · 14 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "يَخْفَى"
 slug: "yxfY - hidden"
+root: "xfy"
+root_ar: "خفي"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَخْفَى", "يخفى"]
 ---
 
 # yxfY - hidden
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `خفي` — across all its lemmas the root occurs in 31 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xfy - you conceal` · `أُخْفِيَ` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

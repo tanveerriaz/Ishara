@@ -2,12 +2,47 @@
 type: word
 lemma: "خَفَّفَ"
 slug: "xff - will lightened"
+root: "xff"
+root_ar: "خفف"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَفَّفَ", "خفف"]
 ---
 
 # xff - will lightened
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `خفف` — across all its lemmas the root occurs in 17 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astxf - you find light` · `اسْتَخَفَّ` · 3 ayahs
+- `xft - light` · `خَفَّتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 6 shared ayahs
+- `ynZr - will reprieved` · `يُنظَرُ` · 3 shared ayahs
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 2 shared ayahs
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 6 shared ayahs
+- `nZr - see` · `نظر` · 3 shared ayahs
+- `DEf - weak` · `ضعف` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `nwr - fire` · `نور` · 2 shared ayahs
 
 ## Graph connections
 

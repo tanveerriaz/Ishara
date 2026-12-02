@@ -2,12 +2,49 @@
 type: word
 lemma: "سَمِعَ"
 slug: "smE - we heard"
+root: "smE"
+root_ar: "سمع"
 surah_count: 40
 ayah_count: 70
+occurrence_count: 78
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَمِعَ", "سمع"]
 ---
 
 # smE - we heard
+
+## At a glance
+
+- **Counts:** 40 surahs · 70 ayahs · 78 occurrences · 29 written forms
+- **Root:** `سمع` — across all its lemmas the root occurs in 163 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smyE - all-hearer` · `سَمِيع` · 47 ayahs
+- `smE - hearing` · `سَمْع` · 21 ayahs
+- `AstmE - listen` · `اسْتَمَعَ` · 15 ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 29 shared ayahs
+- `Amn - believe` · `آمَنَ` · 9 shared ayahs
+- `Ayp - signs` · `آيَة` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `r>Y - you see` · `رَأَى` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 30 shared ayahs
+- `allah - God` · `الله` · 20 shared ayahs
+- `>mn - believe` · `أمن` · 13 shared ayahs
+- `>yy - signs` · `أيي` · 11 shared ayahs
+- `kfr - disbelieve` · `كفر` · 10 shared ayahs
 
 ## Graph connections
 

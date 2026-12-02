@@ -2,12 +2,49 @@
 type: word
 lemma: "صَبْر"
 slug: "Sbr - patience"
+root: "Sbr"
+root_ar: "صبر"
 surah_count: 8
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَبْر", "صبر"]
 ---
 
 # Sbr - patience
+
+## At a glance
+
+- **Counts:** 8 surahs · 15 ayahs · 15 occurrences · 5 written forms
+- **Root:** `صبر` — across all its lemmas the root occurs in 93 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Sbr - patient` · `صَبَرَ` · 56 ayahs
+- `SAbr - patient ones` · `صابِر` · 20 ayahs
+- `SbAr - patient` · `صَبّار` · 4 ayahs
+- `ASTbr - constant` · `اصْطَبِرْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `AstTAE - they able` · `اسْتَطاعَ` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `>mr - command` · `أَمْر` · 3 shared ayahs
+- `jmyl - good` · `جَمِيل` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `TwE - obey` · `طوع` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "والِد"
 slug: "wAld - parents"
+root: "wld"
+root_ar: "ولد"
 surah_count: 7
 ayah_count: 12
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["والِد", "والد"]
 ---
 
 # wAld - parents
+
+## At a glance
+
+- **Counts:** 7 surahs · 12 ayahs · 14 occurrences · 9 written forms
+- **Root:** `ولد` — across all its lemmas the root occurs in 80 ayahs (39 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wld - children` · `وَلَد` · 47 ayahs
+- `wAldy - parents` · `والِدَي` · 8 ayahs
+- `wld - he begot` · `وَلَدَ` · 8 ayahs
+- `wlyd - children` · `وَلِيد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>qrb - nearer` · `أَقْرَب` · 5 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `<HsAn - good` · `إِحْسان` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qrb - near` · `قرب` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `Hsn - good` · `حسن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "رِضْوان"
 slug: "rDwAn - pleasure"
+root: "rDw"
+root_ar: "رضو"
 surah_count: 7
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِضْوان", "رضوان"]
 ---
 
 # rDwAn - pleasure
+
+## At a glance
+
+- **Counts:** 7 surahs · 13 ayahs · 13 occurrences · 10 written forms
+- **Root:** `رضو` — across all its lemmas the root occurs in 64 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rDy - they pleased` · `رَضِيَ` · 31 ayahs
+- `mrDAt - pleasure` · `مَرْضات` · 5 ayahs
+- `rADyp - pleasant` · `راضِيَة` · 4 ayahs
+- `ArtDY - he approves` · `ارْتَضَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 5 shared ayahs
+- `fDl - bounty` · `فَضْل` · 4 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 3 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 3 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `tbE - follow` · `تبع` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `bgy - seeking` · `بغي` · 4 shared ayahs
+- `fDl - bounty` · `فضل` · 4 shared ayahs
 
 ## Graph connections
 

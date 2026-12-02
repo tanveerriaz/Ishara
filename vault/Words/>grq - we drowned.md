@@ -2,12 +2,46 @@
 type: word
 lemma: "أُغْرِقُ"
 slug: ">grq - we drowned"
+root: "grq"
+root_ar: "غرق"
 surah_count: 14
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُغْرِقُ", "أغرق"]
 ---
 
 # >grq - we drowned
+
+## At a glance
+
+- **Counts:** 14 surahs · 17 ayahs · 17 occurrences · 11 written forms
+- **Root:** `غرق` — across all its lemmas the root occurs in 23 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mgrq - ones drowned` · `مُغْرَق` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 6 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Axr - other` · `آخَر` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 6 shared ayahs
+- `k*b - denied` · `كذب` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
 
 ## Graph connections
 

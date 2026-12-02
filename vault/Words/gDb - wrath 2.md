@@ -2,12 +2,46 @@
 type: word
 lemma: "غَضِبَ"
 slug: "gDb - wrath 2"
+root: "gDb"
+root_ar: "غضب"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَضِبَ", "غضب"]
 ---
 
 # gDb - wrath 2
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `غضب` — across all its lemmas the root occurs in 21 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gDb - wrath` · `غَضَب` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lEn - curse them` · `لَعَنَ` · 3 shared ayahs
+- `>Ed - prepared` · `أَعَدَّ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `twlY - turns away` · `تَوَلَّى` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `lEn - curse` · `لعن` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Edd - number` · `عدد` · 2 shared ayahs
 
 ## Graph connections
 

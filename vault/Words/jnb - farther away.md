@@ -2,12 +2,48 @@
 type: word
 lemma: "جُنُب"
 slug: "jnb - farther away"
+root: "jnb"
+root_ar: "جنب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُنُب", "جنب"]
 ---
 
 # jnb - farther away
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `جنب` — across all its lemmas the root occurs in 31 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAnb - side` · `جانِب` · 9 ayahs
+- `Ajtnb - avoid` · `اجْتَنَبُ` · 8 ayahs
+- `jnb - sides` · `جَنب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `SEyd - earth` · `صَعِيد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

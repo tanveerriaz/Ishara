@@ -2,12 +2,47 @@
 type: word
 lemma: "فاعِل"
 slug: "fAEl - doers"
+root: "fEl"
+root_ar: "فعل"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فاعِل", "فاعل"]
 ---
 
 # fAEl - doers
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `فعل` — across all its lemmas the root occurs in 102 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fEl - you do` · `فَعَلَ` · 83 ayahs
+- `mfEwl - fulfilled` · `مَفْعُول` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>Eyd - repeats it` · `أُعِيدُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `rwd - he intends` · `رود` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
 
 ## Graph connections
 

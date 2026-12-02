@@ -2,12 +2,42 @@
 type: word
 lemma: "أَضاعُ"
 slug: ">DAE - allow lost"
+root: "DyE"
+root_ar: "ضيع"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَضاعُ", "أضاع"]
 ---
 
 # >DAE - allow lost
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 10 occurrences · 5 written forms
+- **Root:** `ضيع` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 7 shared ayahs
+- `mHsn - good-doers` · `مُحْسِن` · 4 shared ayahs
+- `Eml - deeds` · `عَمَل` · 3 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jr - reward` · `أجر` · 7 shared ayahs
+- `Hsn - good` · `حسن` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أَنۢبَتَ"
 slug: ">nbt - grows"
+root: "nbt"
+root_ar: "نبت"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنۢبَتَ", "أنبت"]
 ---
 
 # >nbt - grows
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 16 occurrences · 10 written forms
+- **Root:** `نبت` — across all its lemmas the root occurs in 23 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nbAt - vegetation` · `نَبات` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 9 shared ayahs
+- `kl - every` · `كُلّ` · 8 shared ayahs
+- `zwj - wives` · `زَوْج` · 5 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+- `mA' - water` · `ماء` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 9 shared ayahs
+- `kll - every` · `كلل` · 9 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `zwj - wives` · `زوج` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
 
 ## Graph connections
 

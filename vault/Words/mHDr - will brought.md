@@ -2,12 +2,47 @@
 type: word
 lemma: "مُحْضَر"
 slug: "mHDr - will brought"
+root: "HDr"
+root_ar: "حضر"
 surah_count: 6
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُحْضَر", "محضر"]
 ---
 
 # mHDr - will brought
+
+## At a glance
+
+- **Counts:** 6 surahs · 10 ayahs · 10 occurrences · 5 written forms
+- **Root:** `حضر` — across all its lemmas the root occurs in 25 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HDr - approaches` · `حَضَرَ` · 7 ayahs
+- `>HDrt - swayed` · `أَحْضَرَتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `jmyE - all` · `جَمِيع` · 2 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `jmE - all` · `جمع` · 2 shared ayahs
+- `k*b - denied` · `كذب` · 2 shared ayahs
 
 ## Graph connections
 

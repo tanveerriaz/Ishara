@@ -2,12 +2,46 @@
 type: word
 lemma: "يَرْجُوا۟"
 slug: "yrjwA - expect"
+root: "rjw"
+root_ar: "رجو"
 surah_count: 16
 ayah_count: 21
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَرْجُوا۟", "يرجوا"]
 ---
 
 # yrjwA - expect
+
+## At a glance
+
+- **Counts:** 16 surahs · 21 ayahs · 22 occurrences · 10 written forms
+- **Root:** `رجو` — across all its lemmas the root occurs in 27 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `trjy - postpone him` · `تُرْجِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `lqA' - meeting` · `لِقاء` · 6 shared ayahs
+- `rHmp - mercy` · `رَحْمَة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `lqy - meeting` · `لقي` · 7 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
 
 ## Graph connections
 

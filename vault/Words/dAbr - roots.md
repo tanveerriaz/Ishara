@@ -2,12 +2,50 @@
 type: word
 lemma: "دابِر"
 slug: "dAbr - roots"
+root: "dbr"
+root_ar: "دبر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دابِر", "دابر"]
 ---
 
 # dAbr - roots
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `دبر` — across all its lemmas the root occurs in 44 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dbr - backs` · `دُبُر` · 18 ayahs
+- `mdbr - fleeing` · `مُدْبِر` · 8 ayahs
+- `>dbr - turned back` · `أَدْبَرَ` · 4 ayahs
+- `ydbr - disposing` · `يُدَبِّرُ` · 4 ayahs
+- `ytdbr - they ponder` · `يَتَدَبَّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qTE - they cut` · `قُطِعَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `<HdY - one them` · `إِحْدَى` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>njY - we saved` · `أَنجَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qTE - cut off` · `قطع` · 4 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

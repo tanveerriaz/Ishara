@@ -2,12 +2,50 @@
 type: word
 lemma: "عَدْو"
 slug: "Edw - enmity"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَدْو", "عدو"]
 ---
 
 # Edw - enmity
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>drk - overtakes him` · `أَدْرَكَ` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `>tbE - he followed` · `أَتْبَعَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lh - god` · `أله` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
 
 ## Graph connections
 

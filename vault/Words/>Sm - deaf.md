@@ -2,12 +2,42 @@
 type: word
 lemma: "أَصَمّ"
 slug: ">Sm - deaf"
+root: "Smm"
+root_ar: "صمم"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصَمّ", "أصم"]
 ---
 
 # >Sm - deaf
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `صمم` — across all its lemmas the root occurs in 14 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>EmY - blind` · `أَعْمَى` · 6 shared ayahs
+- `>bkm - dumb` · `أَبْكَم` · 5 shared ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 4 shared ayahs
+- `dEA' - call` · `دُعاء` · 4 shared ayahs
+- `Eql - use reason` · `عَقَلُ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smE - all-hearer` · `سمع` · 7 shared ayahs
+- `Emy - blind` · `عمي` · 6 shared ayahs
+- `bkm - dumb` · `بكم` · 5 shared ayahs
+- `dEw - call` · `دعو` · 4 shared ayahs
+- `Dll - astray` · `ضلل` · 3 shared ayahs
 
 ## Graph connections
 

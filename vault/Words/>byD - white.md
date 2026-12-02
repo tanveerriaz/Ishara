@@ -2,12 +2,42 @@
 type: word
 lemma: "أَبْيَض"
 slug: ">byD - white"
+root: "byD"
+root_ar: "بيض"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبْيَض", "أبيض"]
 ---
 
 # >byD - white
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `بيض` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yd - hands` · `يَد` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `sw' - evil` · `سُوء` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ydy - hands` · `يدي` · 5 shared ayahs
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `gyr - without` · `غير` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

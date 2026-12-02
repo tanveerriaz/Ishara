@@ -2,12 +2,47 @@
 type: word
 lemma: "نُهَى"
 slug: "nhY - intelligence"
+root: "nhy"
+root_ar: "نهي"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُهَى", "نهى"]
 ---
 
 # nhY - intelligence
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `نهي` — across all its lemmas the root occurs in 54 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nhY - forbid` · `نَهَى` · 31 ayahs
+- `AnthY - you desist` · `انتَهَى` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `hdY - guide` · `هَدَى` · 1 shared ayah
+- `m$ - walk` · `مَشَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `hdy - guide` · `هدي` · 1 shared ayah
+- `hlk - we destroyed` · `هلك` · 1 shared ayah
+- `m$y - walk` · `مشي` · 1 shared ayah
 
 ## Graph connections
 

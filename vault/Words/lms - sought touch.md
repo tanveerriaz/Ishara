@@ -2,12 +2,42 @@
 type: word
 lemma: "لَمَسُ"
 slug: "lms - sought touch"
+root: "lms"
+root_ar: "لمس"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَمَسُ", "لمس"]
 ---
 
 # lms - sought touch
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `لمس` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wjd - we found` · `وَجَدَ` · 3 shared ayahs
+- `yd - hands` · `يَد` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wjd - we found` · `وجد` · 3 shared ayahs
+- `ydy - hands` · `يدي` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "طُمِسَتْ"
 slug: "Tmst - we efface"
+root: "Tms"
+root_ar: "طمس"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طُمِسَتْ", "طمست"]
 ---
 
 # Tmst - we efface
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `طمس` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `Eyn - eyes` · `عَيْن` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "نَذْر"
 slug: "n*r - vows"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَذْر", "نذر"]
 ---
 
 # n*r - vows
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n*yr - warner` · `نَذِير` · 54 ayahs
+- `>n*r - warn` · `أَنذَرَ` · 40 ayahs
+- `mn*r - warners` · `مُنذِر` · 15 ayahs
+- `mn*r - were warned` · `مُنذَر` · 5 ayahs
+- `n*r - you vow` · `نَذَرْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `>wfY - fulfil` · `أَوْفَى` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+- `ZAlm - wrongdoers` · `ظالِم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Tyr - birds` · `طير` · 1 shared ayah
+- `Zlm - wrongdoers` · `ظلم` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

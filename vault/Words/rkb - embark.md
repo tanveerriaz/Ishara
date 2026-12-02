@@ -2,12 +2,42 @@
 type: word
 lemma: "رَكِبَ"
 slug: "rkb - embark"
+root: "rkb"
+root_ar: "ركب"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَكِبَ", "ركب"]
 ---
 
 # rkb - embark
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 9 written forms
+- **Root:** `ركب` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - created` · `خَلَقَ` · 3 shared ayahs
+- `flk - ships` · `فُلْك` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `nEm - cattle` · `نَعَم` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `xlq - create` · `خلق` · 3 shared ayahs
+- `flk - ships` · `فلك` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `jry - flow` · `جري` · 2 shared ayahs
 
 ## Graph connections
 

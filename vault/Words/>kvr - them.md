@@ -2,12 +2,50 @@
 type: word
 lemma: "أَكْثَر"
 slug: ">kvr - them"
+root: "kvr"
+root_ar: "كثر"
 surah_count: 36
 ayah_count: 79
+occurrence_count: 80
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْثَر", "أكثر"]
 ---
 
 # >kvr - them
+
+## At a glance
+
+- **Counts:** 36 surahs · 79 ayahs · 80 occurrences · 12 written forms
+- **Root:** `كثر` — across all its lemmas the root occurs in 162 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kvyr - many` · `كَثِير` · 60 ayahs
+- `kvyrp - many` · `كَثِيرَة` · 11 ayahs
+- `Astkvr - acquire more` · `اسْتَكْثَرْ` · 3 ayahs
+- `>kvr - made much` · `أَكْثَرُ` · 2 ayahs
+- `kvr - much` · `كَثُرَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 28 shared ayahs
+- `nAs - people` · `ناس` · 24 shared ayahs
+- `kAn - is` · `كانَ` · 23 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `>rD - earth` · `أَرْض` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 35 shared ayahs
+- `Elm - knowledge` · `علم` · 30 shared ayahs
+- `>ns - people` · `أنس` · 25 shared ayahs
+- `kwn - is` · `كون` · 24 shared ayahs
+- `qwl - say` · `قول` · 21 shared ayahs
 
 ## Graph connections
 

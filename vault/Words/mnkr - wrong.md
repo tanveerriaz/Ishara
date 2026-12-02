@@ -2,12 +2,49 @@
 type: word
 lemma: "مُنكَر"
 slug: "mnkr - wrong"
+root: "nkr"
+root_ar: "نكر"
 surah_count: 12
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنكَر", "منكر"]
 ---
 
 # mnkr - wrong
+
+## At a glance
+
+- **Counts:** 12 surahs · 18 ayahs · 18 occurrences · 11 written forms
+- **Root:** `نكر` — across all its lemmas the root occurs in 37 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nkyr - my rejection` · `نَكِير` · 5 ayahs
+- `mnkr - knew him` · `مُنكِر` · 3 ayahs
+- `nkr - terrible` · `نُكْر` · 3 ayahs
+- `ynkr - deny` · `يُنكِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - enjoin` · `أَمَرَ` · 10 shared ayahs
+- `nhY - forbid` · `نَهَى` · 10 shared ayahs
+- `mErwf - fair manner` · `مَعْرُوف` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `nhy - forbid` · `نهي` · 12 shared ayahs
+- `>mr - command` · `أمر` · 11 shared ayahs
+- `Erf - fair manner` · `عرف` · 10 shared ayahs
+- `qwm - upright` · `قوم` · 7 shared ayahs
 
 ## Graph connections
 

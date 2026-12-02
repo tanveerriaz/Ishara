@@ -2,12 +2,42 @@
 type: word
 lemma: "فَرَّط"
 slug: "frT - we neglected"
+root: "frT"
+root_ar: "فرط"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرَّط", "فرط"]
 ---
 
 # frT - we neglected
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `فرط` — across all its lemmas the root occurs in 8 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hsr - regret` · `حسر` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
 
 ## Graph connections
 

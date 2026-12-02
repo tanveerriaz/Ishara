@@ -2,12 +2,50 @@
 type: word
 lemma: "مَيْت"
 slug: "myt - dead 2"
+root: "mwt"
+root_ar: "موت"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَيْت", "ميت"]
 ---
 
 # myt - dead 2
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `موت` — across all its lemmas the root occurs in 143 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mwt - death` · `مَوْت` · 47 ayahs
+- `mAt - died` · `ماتَ` · 38 ayahs
+- `myt - dead` · `مَيِّت` · 32 ayahs
+- `>mAt - causes death` · `أَماتَ` · 20 ayahs
+- `mytp - dead animals` · `مَيْتَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>HyA - gives life` · `أَحْيا` · 3 shared ayahs
+- `bldp - land` · `بَلْدَة` · 3 shared ayahs
+- `kvyr - many` · `كَثِير` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `bld - city` · `بلد` · 3 shared ayahs
+- `xrj - brings forth` · `خرج` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `kvr - them` · `كثر` · 2 shared ayahs
 
 ## Graph connections
 

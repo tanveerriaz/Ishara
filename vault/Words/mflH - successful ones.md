@@ -2,12 +2,46 @@
 type: word
 lemma: "مُفْلِح"
 slug: "mflH - successful ones"
+root: "flH"
+root_ar: "فلح"
 surah_count: 12
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُفْلِح", "مفلح"]
 ---
 
 # mflH - successful ones
+
+## At a glance
+
+- **Counts:** 12 surahs · 13 ayahs · 13 occurrences · 2 written forms
+- **Root:** `فلح` — across all its lemmas the root occurs in 40 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>flH - successful` · `أَفْلَحَ` · 27 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `rswl - messenger` · `رَسُول` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `xyr - better` · `خير` · 4 shared ayahs
 
 ## Graph connections
 

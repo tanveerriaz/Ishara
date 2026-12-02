@@ -2,12 +2,50 @@
 type: word
 lemma: "ظَلّام"
 slug: "ZlAm - unjust"
+root: "Zlm"
+root_ar: "ظلم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظَلّام", "ظلام"]
 ---
 
 # ZlAm - unjust
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `ظلم` — across all its lemmas the root occurs in 290 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ZAlm - wrongdoers` · `ظالِم` · 129 ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 94 ayahs
+- `Zlmp - darknesses` · `ظُلُمَة` · 21 ayahs
+- `Zlm - wrongdoing` · `ظُلْم` · 20 ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 5 shared ayahs
+- `lys - not` · `لَيْسَ` · 3 shared ayahs
+- `qdm - sent forth` · `قَدَّمَ` · 3 shared ayahs
+- `yd - hands` · `يَد` · 3 shared ayahs
+- `>sA' - does evil` · `أَساءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ebd - worship` · `عبد` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `lys - not` · `ليس` · 3 shared ayahs
+- `qdm - feet` · `قدم` · 3 shared ayahs
+- `ydy - hands` · `يدي` · 3 shared ayahs
 
 ## Graph connections
 

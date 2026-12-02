@@ -2,12 +2,47 @@
 type: word
 lemma: "يَسِير"
 slug: "ysyr - easy"
+root: "ysr"
+root_ar: "يسر"
 surah_count: 12
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسِير", "يسير"]
 ---
 
 # ysyr - easy
+
+## At a glance
+
+- **Counts:** 12 surahs · 15 ayahs · 15 occurrences · 4 written forms
+- **Root:** `يسر` — across all its lemmas the root occurs in 40 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ysr - ease` · `يَسَّرَ` · 11 ayahs
+- `ysr - ease 2` · `يُسْر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `ktAb - book` · `كِتاب` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `ktb - book` · `كتب` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "جَواب"
 slug: "jwAb - answer"
+root: "jwb"
+root_ar: "جوب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَواب", "جواب"]
 ---
 
 # jwAb - answer
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `جوب` — across all its lemmas the root occurs in 41 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstjAb - respond` · `اسْتَجابَ` · 27 ayahs
+- `>jybt - respond` · `أُجِيبَت` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Thr - purer` · `طهر` · 2 shared ayahs
 
 ## Graph connections
 

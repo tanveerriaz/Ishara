@@ -2,12 +2,50 @@
 type: word
 lemma: "نُزُل"
 slug: "nzl - hospitality"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُزُل", "نزل"]
 ---
 
 # nzl - hospitality
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+- `nzl - descends` · `نَزَلَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

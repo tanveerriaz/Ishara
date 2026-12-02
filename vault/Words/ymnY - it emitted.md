@@ -2,12 +2,44 @@
 type: word
 lemma: "يُمْنَى"
 slug: "ymnY - it emitted"
+root: "mny"
+root_ar: "مني"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُمْنَى", "يمنى"]
 ---
 
 # ymnY - it emitted
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `مني` — across all its lemmas the root occurs in 19 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ytmn - then wish` · `يَتَمَنَّ` · 6 ayahs
+- `>mnyt - wishful thinking` · `أُمْنِيَّت` · 5 ayahs
+- `tmnY - he recited` · `تَمَنَّى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nTfp - semen-drop` · `نُطْفَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 1 shared ayah
+- `r>Y - you see` · `رَأَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nTf - semen-drop` · `نطف` · 2 shared ayahs
+- `kwn - is` · `كون` · 1 shared ayah
+- `r>y - you see` · `رأي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "تَبِعَ"
 slug: "tbE - follows"
+root: "tbE"
+root_ar: "تبع"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَبِعَ", "تبع"]
 ---
 
 # tbE - follows
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `تبع` — across all its lemmas the root occurs in 156 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 123 ayahs
+- `>tbE - he followed` · `أَتْبَعَ` · 15 ayahs
+- `tbE - followers` · `تَبَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>jmE - all` · `أَجْمَع` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `hdY - guidance` · `هُدًى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `jmE - all` · `جمع` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "شاءَ"
 slug: "$A' - he wills"
+root: "$y>"
+root_ar: "شيأ"
 surah_count: 53
 ayah_count: 205
+occurrence_count: 236
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شاءَ", "شاء"]
 ---
 
 # $A' - he wills
+
+## At a glance
+
+- **Counts:** 53 surahs · 205 ayahs · 236 occurrences · 29 written forms
+- **Root:** `شيأ` — across all its lemmas the root occurs in 449 ayahs (73 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$Y' - thing` · `شَىْء` · 266 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 53 shared ayahs
+- `rb - lord` · `رَبّ` · 40 shared ayahs
+- `>rD - earth` · `أَرْض` · 33 shared ayahs
+- `kAn - is` · `كانَ` · 33 shared ayahs
+- `kl - every` · `كُلّ` · 28 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 130 shared ayahs
+- `qwl - say` · `قول` · 57 shared ayahs
+- `Elm - knowledge` · `علم` · 42 shared ayahs
+- `rbb - Lord` · `ربب` · 40 shared ayahs
+- `kwn - is` · `كون` · 35 shared ayahs
 
 ## Graph connections
 

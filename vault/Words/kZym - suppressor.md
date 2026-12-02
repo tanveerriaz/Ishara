@@ -2,12 +2,42 @@
 type: word
 lemma: "كَظِيم"
 slug: "kZym - suppressor"
+root: "kZm"
+root_ar: "كظم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَظِيم", "كظيم"]
 ---
 
 # kZym - suppressor
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `كظم` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `Zl - turns` · `ظَلَّ` · 2 shared ayahs
+- `b$r - give tidings` · `بُشِّرَ` · 2 shared ayahs
+- `wjh - faces` · `وَجْه` · 2 shared ayahs
+- `>nvY - female` · `أُنثَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `Zll - shade` · `ظلل` · 2 shared ayahs
+- `b$r - man` · `بشر` · 2 shared ayahs
+- `swd - noble` · `سود` · 2 shared ayahs
+- `wjh - faces` · `وجه` · 2 shared ayahs
 
 ## Graph connections
 

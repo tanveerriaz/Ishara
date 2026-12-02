@@ -2,12 +2,46 @@
 type: word
 lemma: "سُورَة"
 slug: "swrp - surah"
+root: "swr"
+root_ar: "سور"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُورَة", "سورة"]
 ---
 
 # swrp - surah
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 10 occurrences · 5 written forms
+- **Root:** `سور` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sAwr - bracelets` · `أَساوِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nzl - was revealed` · `نزل` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "عَبَدَ"
 slug: "Ebd - worship"
+root: "Ebd"
+root_ar: "عبد"
 surah_count: 43
 ayah_count: 111
+occurrence_count: 122
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَبَدَ", "عبد"]
 ---
 
 # Ebd - worship
+
+## At a glance
+
+- **Counts:** 43 surahs · 111 ayahs · 122 occurrences · 44 written forms
+- **Root:** `عبد` — across all its lemmas the root occurs in 251 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 126 ayahs
+- `EAbd - worshippers` · `عابِد` · 11 ayahs
+- `EbAdt - worship` · `عِبادَت` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 51 shared ayahs
+- `kAn - is` · `كانَ` · 28 shared ayahs
+- `rb - lord` · `رَبّ` · 28 shared ayahs
+- `dwn - besides` · `دُون` · 24 shared ayahs
+- `qwm - people` · `قَوْم` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 68 shared ayahs
+- `qwl - say` · `قول` · 51 shared ayahs
+- `kwn - is` · `كون` · 29 shared ayahs
+- `rbb - Lord` · `ربب` · 28 shared ayahs
+- `qwm - upright` · `قوم` · 25 shared ayahs
 
 ## Graph connections
 

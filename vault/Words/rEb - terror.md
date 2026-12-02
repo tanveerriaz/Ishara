@@ -2,12 +2,42 @@
 type: word
 lemma: "رُعْب"
 slug: "rEb - terror"
+root: "rEb"
+root_ar: "رعب"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رُعْب", "رعب"]
 ---
 
 # rEb - terror
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `رعب` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 4 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qlb - hearts` · `قلب` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Hsb - account` · `حسب` · 2 shared ayahs
 
 ## Graph connections
 

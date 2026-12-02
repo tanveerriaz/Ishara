@@ -2,12 +2,46 @@
 type: word
 lemma: "فَلَك"
 slug: "flk - orbit"
+root: "flk"
+root_ar: "فلك"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَلَك", "فلك"]
 ---
 
 # flk - orbit
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `فلك` — across all its lemmas the root occurs in 25 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `flk - ships` · `فُلْك` · 23 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$ms - sun` · `شَمْس` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `lyl - night` · `لَيْل` · 2 shared ayahs
+- `nhAr - day` · `نَهار` · 2 shared ayahs
+- `qmr - moon` · `قَمَر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ms - sun` · `شمس` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `lyl - night` · `ليل` · 2 shared ayahs
+- `nhr - day` · `نهر` · 2 shared ayahs
+- `qmr - moon` · `قمر` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "اقْتَرَبَ"
 slug: "Aqtrb - has approached"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اقْتَرَبَ", "اقترب"]
 ---
 
 # Aqtrb - has approached
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `>qrb - nearer` · `أَقْرَب` · 18 ayahs
+- `qrbY - relatives` · `قُرْبَى` · 15 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `mqrb - brought near` · `مُقَرَّب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gflp - heedlessness` · `غَفْلَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>jl - term` · `أَجَل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gfl - unaware` · `غفل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$qq - opposes` · `شقق` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>jl - term` · `أجل` · 1 shared ayah
 
 ## Graph connections
 

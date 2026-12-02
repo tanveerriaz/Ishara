@@ -2,12 +2,49 @@
 type: word
 lemma: "عاجِلَة"
 slug: "EAjlp - immediate"
+root: "Ejl"
+root_ar: "عجل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاجِلَة", "عاجلة"]
 ---
 
 # EAjlp - immediate
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `عجل` — across all its lemmas the root occurs in 44 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstEjl - seek hasten` · `اسْتَعْجَلَ` · 19 ayahs
+- `Ejl - calf` · `عِجْل` · 10 ayahs
+- `Ejl - hasten` · `عَجِلَ` · 5 ayahs
+- `Ejl - hastens` · `عَجَّلَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+- `kAn - is` · `كانَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*mm - disgraced` · `ذمم` · 1 shared ayah
+- `Sly - burn therein` · `صلي` · 1 shared ayah
+- `dHr - drive away` · `دحر` · 1 shared ayah
 
 ## Graph connections
 

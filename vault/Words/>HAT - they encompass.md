@@ -2,12 +2,46 @@
 type: word
 lemma: "أَحاطَ"
 slug: ">HAT - they encompass"
+root: "HwT"
+root_ar: "حوط"
 surah_count: 10
 ayah_count: 16
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحاطَ", "أحاط"]
 ---
 
 # >HAT - they encompass
+
+## At a glance
+
+- **Counts:** 10 surahs · 16 ayahs · 17 occurrences · 12 written forms
+- **Root:** `حوط` — across all its lemmas the root occurs in 27 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHyT - all-encompassing` · `مُحِيط` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 5 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `kll - every` · `كلل` · 4 shared ayahs
 
 ## Graph connections
 

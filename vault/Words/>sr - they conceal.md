@@ -2,12 +2,47 @@
 type: word
 lemma: "أَسَرَّ"
 slug: ">sr - they conceal"
+root: "srr"
+root_ar: "سرر"
 surah_count: 16
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسَرَّ", "أسر"]
 ---
 
 # >sr - they conceal
+
+## At a glance
+
+- **Counts:** 16 surahs · 18 ayahs · 18 occurrences · 9 written forms
+- **Root:** `سرر` — across all its lemmas the root occurs in 43 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sr - secretly` · `سِرّ` · 11 ayahs
+- `srr - thrones` · `سُرُر` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Eln - they declare` · `أَعْلَن` · 8 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Sdr - breasts` · `صَدْر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `Eln - they declare` · `علن` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
 
 ## Graph connections
 

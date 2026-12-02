@@ -2,12 +2,49 @@
 type: word
 lemma: "عَذَّبَ"
 slug: "E*b - punishes"
+root: "E*b"
+root_ar: "عذب"
 surah_count: 18
 ayah_count: 38
+occurrence_count: 41
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَذَّبَ", "عذب"]
 ---
 
 # E*b - punishes
+
+## At a glance
+
+- **Counts:** 18 surahs · 38 ayahs · 41 occurrences · 33 written forms
+- **Root:** `عذب` — across all its lemmas the root occurs in 336 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 306 ayahs
+- `mE*b - punish them` · `مُعَذِّب` · 4 ayahs
+- `mE*b - will punished` · `مُعَذَّب` · 4 ayahs
+- `E*b - palatable` · `عَذْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `>lym - painful` · `أَلِيم` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 25 shared ayahs
+- `$y> - thing` · `شيأ` · 11 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 9 shared ayahs
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "يُلاقُ"
 slug: "ylAq - they meet"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُلاقُ", "يلاق"]
 ---
 
 # ylAq - they meet
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `y*r - leave` · `يَذَرَ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `wEd - promised` · `وَعَدَ` · 2 shared ayahs
+- `xAD - they engage` · `خاضُ` · 2 shared ayahs
+- `ylEb - playing` · `يَلْعَبْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `w*r - leave` · `وذر` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `lEb - play` · `لعب` · 2 shared ayahs
+- `wEd - promise` · `وعد` · 2 shared ayahs
+- `xwD - they engage` · `خوض` · 2 shared ayahs
 
 ## Graph connections
 

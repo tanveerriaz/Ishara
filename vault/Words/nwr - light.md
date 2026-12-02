@@ -2,12 +2,47 @@
 type: word
 lemma: "نُور"
 slug: "nwr - light"
+root: "nwr"
+root_ar: "نور"
 surah_count: 20
 ayah_count: 33
+occurrence_count: 43
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُور", "نور"]
 ---
 
 # nwr - light
+
+## At a glance
+
+- **Counts:** 20 surahs · 33 ayahs · 43 occurrences · 28 written forms
+- **Root:** `نور` — across all its lemmas the root occurs in 174 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nAr - fire` · `نار` · 138 ayahs
+- `mnyr - enlightening` · `مُنِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Zlmp - darknesses` · `ظُلُمَة` · 13 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 9 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 14 shared ayahs
+- `>mn - believe` · `أمن` · 11 shared ayahs
+- `byn - clear` · `بين` · 10 shared ayahs
+- `>yy - signs` · `أيي` · 9 shared ayahs
 
 ## Graph connections
 

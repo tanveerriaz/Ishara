@@ -2,12 +2,47 @@
 type: word
 lemma: "أَنجَى"
 slug: ">njY - we saved"
+root: "njw"
+root_ar: "نجو"
 surah_count: 13
 ayah_count: 23
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنجَى", "أنجى"]
 ---
 
 # >njY - we saved
+
+## At a glance
+
+- **Counts:** 13 surahs · 23 ayahs · 23 occurrences · 15 written forms
+- **Root:** `نجو` — across all its lemmas the root occurs in 75 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `njY - we saved` · `نَجَّى` · 35 ayahs
+- `njwY - private conversation` · `نَجْوَى` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 10 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
 
 ## Graph connections
 

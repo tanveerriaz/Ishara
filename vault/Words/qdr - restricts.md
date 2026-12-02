@@ -2,12 +2,50 @@
 type: word
 lemma: "قَدَرَ"
 slug: "qdr - restricts"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 22
 ayah_count: 25
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدَرَ", "قدر"]
 ---
 
 # qdr - restricts
+
+## At a glance
+
+- **Counts:** 22 surahs · 25 ayahs · 25 occurrences · 12 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+- `qdr - power` · `قَدْر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rzq - provision` · `رِزْق` · 12 shared ayahs
+- `$A' - he wills` · `شاءَ` · 10 shared ayahs
+- `$Y' - thing` · `شَىْء` · 10 shared ayahs
+- `bsT - extends` · `بَسَطَ` · 9 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 16 shared ayahs
+- `allah - God` · `الله` · 15 shared ayahs
+- `rzq - provision` · `رزق` · 12 shared ayahs
+- `bsT - extends` · `بسط` · 9 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
 
 ## Graph connections
 

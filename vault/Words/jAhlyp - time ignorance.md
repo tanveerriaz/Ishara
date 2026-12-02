@@ -2,12 +2,48 @@
 type: word
 lemma: "جاهِلِيَّة"
 slug: "jAhlyp - time ignorance"
+root: "jhl"
+root_ar: "جهل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاهِلِيَّة", "جاهلية"]
 ---
 
 # jAhlyp - time ignorance
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `جهل` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAhl - ignorant` · `جاهِل` · 10 ayahs
+- `yjhl - ignorant` · `يَجْهَلُ` · 5 ayahs
+- `jhAlp - ignorance` · `جَهالَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

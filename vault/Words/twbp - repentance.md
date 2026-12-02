@@ -2,12 +2,47 @@
 type: word
 lemma: "تَوْبَة"
 slug: "twbp - repentance"
+root: "twb"
+root_ar: "توب"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَوْبَة", "توبة"]
 ---
 
 # twbp - repentance
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `توب` — across all its lemmas the root occurs in 69 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tAb - repent` · `تابَ` · 56 ayahs
+- `twAb - oft-returning` · `تَوّاب` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 3 shared ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 3 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `sw> - evil` · `سوأ` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
 
 ## Graph connections
 

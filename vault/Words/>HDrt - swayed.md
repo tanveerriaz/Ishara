@@ -2,12 +2,47 @@
 type: word
 lemma: "أَحْضَرَتْ"
 slug: ">HDrt - swayed"
+root: "HDr"
+root_ar: "حضر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحْضَرَتْ", "أحضرت"]
 ---
 
 # >HDrt - swayed
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حضر` — across all its lemmas the root occurs in 25 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHDr - will brought` · `مُحْضَر` · 10 ayahs
+- `HDr - approaches` · `حَضَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$H - miserly` · `شُحّ` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>Hsn - do good` · `أَحْسَنَ` · 1 shared ayah
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `$HH - miserly` · `شحح` · 1 shared ayah
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
 
 ## Graph connections
 

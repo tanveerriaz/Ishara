@@ -2,12 +2,50 @@
 type: word
 lemma: "أَقْرَرْ"
 slug: ">qrr - you ratified"
+root: "qrr"
+root_ar: "قرر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْرَرْ", "أقرر"]
 ---
 
 # >qrr - you ratified
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `قرر` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mstqr - dwelling place` · `مُسْتَقَرّ` · 10 ayahs
+- `qrAr - settlement` · `قَرار` · 9 ayahs
+- `tqr - may cooled` · `تَقَرَّ` · 5 ayahs
+- `mstqr - placed` · `مُسْتَقِرّ` · 3 ayahs
+- `qrp - comfort` · `قُرَّة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hd - bear witness` · `شَهِدَ` · 2 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+- `myvAq - covenant` · `مِيثاق` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `wvq - covenant` · `وثق` · 2 shared ayahs
+- `xrj - brings forth` · `خرج` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

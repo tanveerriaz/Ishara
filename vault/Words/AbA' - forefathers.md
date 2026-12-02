@@ -2,12 +2,47 @@
 type: word
 lemma: "آباء"
 slug: "AbA' - forefathers"
+root: ">bw"
+root_ar: "أبو"
 surah_count: 32
 ayah_count: 60
+occurrence_count: 64
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آباء"]
 ---
 
 # AbA' - forefathers
+
+## At a glance
+
+- **Counts:** 32 surahs · 60 ayahs · 64 occurrences · 33 written forms
+- **Root:** `أبو` — across all its lemmas the root occurs in 104 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>b - father` · `أَب` · 40 ayahs
+- `>bwAn - parents` · `أَبَوان` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 33 shared ayahs
+- `kAn - is` · `كانَ` · 23 shared ayahs
+- `>wl - first` · `أَوَّل` · 10 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 10 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 34 shared ayahs
+- `kwn - is` · `كون` · 24 shared ayahs
+- `allah - God` · `الله` · 23 shared ayahs
+- `>wl - first` · `أول` · 10 shared ayahs
+- `Ebd - worship` · `عبد` · 10 shared ayahs
 
 ## Graph connections
 

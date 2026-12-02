@@ -2,12 +2,42 @@
 type: word
 lemma: "يَرْهَبُ"
 slug: "yrhb - fear me"
+root: "rhb"
+root_ar: "رهب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَرْهَبُ", "يرهب"]
 ---
 
 # yrhb - fear me
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `رهب` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>nEm - i bestowed` · `أَنْعَمَ` · 1 shared ayah
+- `>wfY - fulfil` · `أَوْفَى` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>lh - god` · `أله` · 1 shared ayah
+- `Ehd - covenant` · `عهد` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

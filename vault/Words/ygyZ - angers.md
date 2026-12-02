@@ -2,12 +2,46 @@
 type: word
 lemma: "يَغِيظُ"
 slug: "ygyZ - angers"
+root: "gyZ"
+root_ar: "غيظ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَغِيظُ", "يغيظ"]
 ---
 
 # ygyZ - angers
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `غيظ` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gyZ - rage` · `غَيْظ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>jr - reward` · `أجر` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

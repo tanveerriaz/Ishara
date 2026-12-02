@@ -2,12 +2,50 @@
 type: word
 lemma: "عَلِمَ"
 slug: "Elm - know"
+root: "Elm"
+root_ar: "علم"
 surah_count: 73
 ayah_count: 340
+occurrence_count: 382
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلِمَ", "علم"]
 ---
 
 # Elm - know
+
+## At a glance
+
+- **Counts:** 73 surahs · 340 ayahs · 382 occurrences · 85 written forms
+- **Root:** `علم` — across all its lemmas the root occurs in 728 ayahs (85 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 163 ayahs
+- `Elm - knowledge` · `عِلْم` · 102 ayahs
+- `EAlm - worlds` · `عالَم` · 73 ayahs
+- `>Elm - knowing` · `أَعْلَم` · 44 ayahs
+- `Elm - he taught` · `عَلَّمَ` · 35 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 97 shared ayahs
+- `kAn - is` · `كانَ` · 70 shared ayahs
+- `>rD - earth` · `أَرْض` · 53 shared ayahs
+- `smA' - heavens` · `سَماء` · 35 shared ayahs
+- `$Y' - thing` · `شَىْء` · 34 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 205 shared ayahs
+- `qwl - say` · `قول` · 102 shared ayahs
+- `kwn - is` · `كون` · 73 shared ayahs
+- `>mn - believe` · `أمن` · 56 shared ayahs
+- `>rD - earth` · `أرض` · 53 shared ayahs
 
 ## Graph connections
 

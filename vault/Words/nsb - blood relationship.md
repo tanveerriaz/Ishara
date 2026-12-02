@@ -2,12 +2,42 @@
 type: word
 lemma: "نَسَب"
 slug: "nsb - blood relationship"
+root: "nsb"
+root_ar: "نسب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَسَب", "نسب"]
 ---
 
 # nsb - blood relationship
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `نسب` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+- `Swr - trumpet` · `صُور` · 1 shared ayah
+- `b$r - man` · `بَشَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `HDr - will brought` · `حضر` · 1 shared ayah
+- `Swr - trumpet` · `صور` · 1 shared ayah
 
 ## Graph connections
 

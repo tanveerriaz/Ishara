@@ -2,12 +2,46 @@
 type: word
 lemma: "عَرَبِيّ"
 slug: "Erby - arabic"
+root: "Erb"
+root_ar: "عرب"
 surah_count: 10
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرَبِيّ", "عربي"]
 ---
 
 # Erby - arabic
+
+## At a glance
+
+- **Counts:** 10 surahs · 11 ayahs · 11 occurrences · 6 written forms
+- **Root:** `عرب` — across all its lemmas the root occurs in 22 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ErAb - bedouins` · `أَعْراب` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qr'An - quran` · `قُرْءان` · 7 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 3 shared ayahs
+- `lsAn - tongues` · `لِسان` · 3 shared ayahs
+- `>n*r - warn` · `أَنذَرَ` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qr> - quran` · `قرأ` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `lsn - tongues` · `لسن` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `wqy - fear` · `وقي` · 3 shared ayahs
 
 ## Graph connections
 

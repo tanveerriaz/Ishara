@@ -2,12 +2,50 @@
 type: word
 lemma: "حاكِم"
 slug: "HAkm - judges"
+root: "Hkm"
+root_ar: "حكم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاكِم", "حاكم"]
 ---
 
 # HAkm - judges
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `حكم` — across all its lemmas the root occurs in 189 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hkym - all-wise` · `حَكِيم` · 97 ayahs
+- `Hkm - judge` · `حَكَمَ` · 40 ayahs
+- `Hkm - judgment` · `حُكْم` · 29 ayahs
+- `Hkmp - wisdom` · `حِكْمَة` · 19 ayahs
+- `Hkm - arbitrator` · `حَكَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyr - better` · `خَيْر` · 3 shared ayahs
+- `Sbr - patient` · `صَبَرَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>b - father` · `أَب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `xyr - better` · `خير` · 3 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

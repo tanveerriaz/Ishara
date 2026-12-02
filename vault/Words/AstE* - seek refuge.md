@@ -2,12 +2,46 @@
 type: word
 lemma: "اسْتَعِذْ"
 slug: "AstE* - seek refuge"
+root: "Ew*"
+root_ar: "عوذ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَعِذْ", "استعذ"]
 ---
 
 # AstE* - seek refuge
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `عوذ` — across all its lemmas the root occurs in 17 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E* - seek refuge` · `عُذْ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 3 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 3 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `nzg - evil suggestion` · `نَزْغ` · 2 shared ayahs
+- `nzg - sows discord` · `نَزَغَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 3 shared ayahs
+- `smE - all-hearer` · `سمع` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `nzg - evil suggestion` · `نزغ` · 2 shared ayahs
 
 ## Graph connections
 

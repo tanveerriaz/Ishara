@@ -2,12 +2,46 @@
 type: word
 lemma: "أَخْزَيْ"
 slug: ">xzy - disgrace me"
+root: "xzy"
+root_ar: "خزي"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخْزَيْ", "أخزي"]
 ---
 
 # >xzy - disgrace me
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 9 written forms
+- **Root:** `خزي` — across all its lemmas the root occurs in 24 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xzY - disgrace` · `خِزْى` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 8 shared ayahs
+- `>ty - give` · `أتي` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `ywm - day` · `يوم` · 4 shared ayahs
 
 ## Graph connections
 

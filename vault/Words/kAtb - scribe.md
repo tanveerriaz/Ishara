@@ -2,12 +2,47 @@
 type: word
 lemma: "كاتِب"
 slug: "kAtb - scribe"
+root: "ktb"
+root_ar: "كتب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كاتِب", "كاتب"]
 ---
 
 # kAtb - scribe
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 6 occurrences · 6 written forms
+- **Root:** `كتب` — across all its lemmas the root occurs in 279 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ktAb - book` · `كِتاب` · 236 ayahs
+- `ktb - prescribed` · `كَتَبَ` · 39 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hAdp - witnessed` · `شَهادَة` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

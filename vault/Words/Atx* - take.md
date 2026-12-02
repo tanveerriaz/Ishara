@@ -2,12 +2,50 @@
 type: word
 lemma: "اتَّخَذَ"
 slug: "Atx* - take"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 37
 ayah_count: 118
+occurrence_count: 124
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اتَّخَذَ", "اتخذ"]
 ---
 
 # Atx* - take
+
+## At a glance
+
+- **Counts:** 37 surahs · 118 ayahs · 124 occurrences · 58 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 114 ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 7 ayahs
+- `>x* - seizure` · `أَخْذ` · 5 ayahs
+- `Ax* - take it` · `آخِذ` · 3 ayahs
+- `mtx* - take` · `مُتَّخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 35 shared ayahs
+- `dwn - besides` · `دُون` · 32 shared ayahs
+- `kAn - is` · `كانَ` · 28 shared ayahs
+- `wly - protector` · `وَلِيّ` · 23 shared ayahs
+- `rb - lord` · `رَبّ` · 19 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 60 shared ayahs
+- `qwl - say` · `قول` · 35 shared ayahs
+- `dwn - besides` · `دون` · 32 shared ayahs
+- `kwn - is` · `كون` · 28 shared ayahs
+- `wly - protector` · `ولي` · 24 shared ayahs
 
 ## Graph connections
 

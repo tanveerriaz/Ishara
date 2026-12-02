@@ -2,12 +2,46 @@
 type: word
 lemma: "أَسْفَل"
 slug: ">sfl - lowest"
+root: "sfl"
+root_ar: "سفل"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْفَل", "أسفل"]
 ---
 
 # >sfl - lowest
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `سفل` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sAfl - its downside` · `سافِل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `<ns - men` · `إِنس` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

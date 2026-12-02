@@ -2,12 +2,42 @@
 type: word
 lemma: "جَبّار"
 slug: "jbAr - tyrant"
+root: "jbr"
+root_ar: "جبر"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَبّار", "جبار"]
 ---
 
 # jbAr - tyrant
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `جبر` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Enyd - obstinate` · `عَنِيد` · 2 shared ayahs
+- `bT$ - you seize` · `بَطَشْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

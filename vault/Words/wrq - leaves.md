@@ -2,12 +2,42 @@
 type: word
 lemma: "وَرَق"
 slug: "wrq - leaves"
+root: "wrq"
+root_ar: "ورق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَرَق", "ورق"]
 ---
 
 # wrq - leaves
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `ورق` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Tfq - they began` · `طَفِقَ` · 2 shared ayahs
+- `bdA - will appear` · `بَدا` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sw'p - shame` · `سَوْءَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Tfq - they began` · `طفق` · 2 shared ayahs
+- `bdw - you reveal` · `بدو` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
 
 ## Graph connections
 

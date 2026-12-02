@@ -2,12 +2,50 @@
 type: word
 lemma: "كُبْرَى"
 slug: "kbrY - greatest"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كُبْرَى", "كبرى"]
 ---
 
 # kbrY - greatest
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbyrp - great` · `كَبِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `<HdY - one them` · `إِحْدَى` · 1 shared ayah
+- `>ry - show me` · `أَرَيْ` · 1 shared ayah
+- `bT$ - you seize` · `بَطَشْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `Sly - burn therein` · `صلي` · 1 shared ayah
+- `bT$ - power` · `بطش` · 1 shared ayah
 
 ## Graph connections
 

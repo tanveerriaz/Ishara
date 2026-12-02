@@ -2,12 +2,46 @@
 type: word
 lemma: "بَلْدَة"
 slug: "bldp - land"
+root: "bld"
+root_ar: "بلد"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلْدَة", "بلدة"]
 ---
 
 # bldp - land
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `بلد` — across all its lemmas the root occurs in 19 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bld - city` · `بَلَد` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `myt - dead 2` · `مَيْت` · 3 shared ayahs
+- `>HyA - gives life` · `أَحْيا` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `rzq - provision` · `رِزْق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 3 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

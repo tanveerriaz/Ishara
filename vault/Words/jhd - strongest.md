@@ -2,12 +2,47 @@
 type: word
 lemma: "جَهْد"
 slug: "jhd - strongest"
+root: "jhd"
+root_ar: "جهد"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَهْد", "جهد"]
 ---
 
 # jhd - strongest
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `جهد` — across all its lemmas the root occurs in 36 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAhd - strive` · `جاهَدَ` · 26 ayahs
+- `jhAd - striving` · `جِهاد` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>qsm - i swear` · `أَقْسَمُ` · 5 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `qsm - i swear` · `قسم` · 5 shared ayahs
+- `ymn - oaths` · `يمن` · 5 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "تُحَدِّثُ"
 slug: "tHdv - narrate"
+root: "Hdv"
+root_ar: "حدث"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تُحَدِّثُ", "تحدث"]
 ---
 
 # tHdv - narrate
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حدث` — across all its lemmas the root occurs in 36 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hdyv - statement` · `حَدِيث` · 28 ayahs
+- `yHdv - i present` · `يُحْدِثُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>xbAr - news` · `أَخْبار` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `End - near` · `عِند` · 1 shared ayah
+- `Eql - use reason` · `عَقَلُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
+- `Eql - use reason` · `عقل` · 1 shared ayah
+- `Hjj - argument` · `حجج` · 1 shared ayah
 
 ## Graph connections
 

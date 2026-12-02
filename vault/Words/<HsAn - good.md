@@ -2,12 +2,50 @@
 type: word
 lemma: "إِحْسان"
 slug: "<HsAn - good"
+root: "Hsn"
+root_ar: "حسن"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِحْسان", "إحسان"]
 ---
 
 # <HsAn - good
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 12 occurrences · 10 written forms
+- **Root:** `حسن` — across all its lemmas the root occurs in 177 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHsn - good-doers` · `مُحْسِن` · 38 ayahs
+- `>Hsn - best` · `أَحْسَن` · 36 ayahs
+- `Hsnp - good` · `حَسَنَة` · 30 ayahs
+- `Hsn - good` · `حَسَن` · 20 ayahs
+- `>Hsn - do good` · `أَحْسَنَ` · 19 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `wAld - parents` · `والِد` · 4 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `wld - children` · `ولد` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `Ebd - worship` · `عبد` · 4 shared ayahs
+- `qrb - near` · `قرب` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "يُضاعِفُ"
 slug: "yDAEf - will doubled"
+root: "DEf"
+root_ar: "ضعف"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُضاعِفُ", "يضاعف"]
 ---
 
 # yDAEf - will doubled
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `ضعف` — across all its lemmas the root occurs in 45 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `DEf - double` · `ضِعْف` · 9 ayahs
+- `AstDEf - were oppressed` · `اسْتَضْعَفُ` · 8 ayahs
+- `DEyf - weak` · `ضَعِيف` · 8 ayahs
+- `DEf - they weakened` · `ضَعُفَ` · 2 ayahs
+- `DEf - weakness` · `ضَعْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>qrD - you loan` · `أَقْرَضُ` · 4 shared ayahs
+- `Hsn - good` · `حَسَن` · 4 shared ayahs
+- `qrD - loan` · `قَرْض` · 4 shared ayahs
+- `>jr - reward` · `أَجْر` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `Hsn - good` · `حسن` · 5 shared ayahs
+- `qrD - loan` · `قرض` · 4 shared ayahs
+- `>jr - reward` · `أجر` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
 
 ## Graph connections
 

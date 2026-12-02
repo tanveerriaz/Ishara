@@ -2,12 +2,38 @@
 type: word
 lemma: "عَصْف"
 slug: "ESf - husk"
+root: "ESf"
+root_ar: "عصف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَصْف", "عصف"]
 ---
 
 # ESf - husk
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عصف` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hb - grain` · `حَبّ` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `Hbb - love` · `حبب` · 1 shared ayah
+- `jEl - we made` · `جعل` · 1 shared ayah
+- `rwH - wind` · `روح` · 1 shared ayah
 
 ## Graph connections
 

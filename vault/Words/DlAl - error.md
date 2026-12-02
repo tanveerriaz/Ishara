@@ -2,12 +2,50 @@
 type: word
 lemma: "ضَلال"
 slug: "DlAl - error"
+root: "Dll"
+root_ar: "ضلل"
 surah_count: 27
 ayah_count: 38
+occurrence_count: 38
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَلال", "ضلال"]
 ---
 
 # DlAl - error
+
+## At a glance
+
+- **Counts:** 27 surahs · 38 ayahs · 38 occurrences · 9 written forms
+- **Root:** `ضلل` — across all its lemmas the root occurs in 170 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 60 ayahs
+- `Dl - lost` · `ضَلَّ` · 48 ayahs
+- `DAl - astray` · `ضالّ` · 14 ayahs
+- `>Dl - more astray` · `أَضَلّ` · 9 ayahs
+- `DlAlp - error` · `ضَلالَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mbyn - clear` · `مُبِين` · 19 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `bEyd - far` · `بَعِيد` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 20 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `bEd - after` · `بعد` · 11 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
 
 ## Graph connections
 

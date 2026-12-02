@@ -2,12 +2,48 @@
 type: word
 lemma: "رَجَعَ"
 slug: "rjE - return"
+root: "rjE"
+root_ar: "رجع"
 surah_count: 36
 ayah_count: 78
+occurrence_count: 79
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَجَعَ", "رجع"]
 ---
 
 # rjE - return
+
+## At a glance
+
+- **Counts:** 36 surahs · 78 ayahs · 79 occurrences · 31 written forms
+- **Root:** `رجع` — across all its lemmas the root occurs in 103 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mrjE - return` · `مَرْجِع` · 16 ayahs
+- `rAjE - will return` · `راجِع` · 4 ayahs
+- `rjE - return 2` · `رَجْع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 22 shared ayahs
+- `rb - lord` · `رَبّ` · 12 shared ayahs
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `kl - every` · `كُلّ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 27 shared ayahs
+- `qwl - say` · `قول` · 23 shared ayahs
+- `rbb - Lord` · `ربب` · 12 shared ayahs
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `>rD - earth` · `أرض` · 10 shared ayahs
 
 ## Graph connections
 

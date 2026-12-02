@@ -2,12 +2,46 @@
 type: word
 lemma: "فَرِحَ"
 slug: "frH - rejoice"
+root: "frH"
+root_ar: "فرح"
 surah_count: 11
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرِحَ", "فرح"]
 ---
 
 # frH - rejoice
+
+## At a glance
+
+- **Counts:** 11 surahs · 16 ayahs · 16 occurrences · 10 written forms
+- **Root:** `فرح` — across all its lemmas the root occurs in 21 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `frH - rejoicing` · `فَرِح` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 3 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "سِنِين"
 slug: "snyn - years"
+root: "snw"
+root_ar: "سنو"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِنِين", "سنين"]
 ---
 
 # snyn - years
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 4 written forms
+- **Root:** `سنو` — across all its lemmas the root occurs in 20 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `snp - years` · `سَنَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lbv - you remained` · `لَبِثَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Edd - number` · `عَدَد` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lbv - you remained` · `لبث` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Edd - number` · `عدد` · 4 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

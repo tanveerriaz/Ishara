@@ -2,12 +2,46 @@
 type: word
 lemma: "جَعَلَ"
 slug: "jEl - we made"
+root: "jEl"
+root_ar: "جعل"
 surah_count: 66
 ayah_count: 306
+occurrence_count: 340
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَعَلَ", "جعل"]
 ---
 
 # jEl - we made
+
+## At a glance
+
+- **Counts:** 66 surahs · 306 ayahs · 340 occurrences · 112 written forms
+- **Root:** `جعل` — across all its lemmas the root occurs in 311 ayahs (66 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAEl - going place` · `جاعِل` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 59 shared ayahs
+- `rb - lord` · `رَبّ` · 58 shared ayahs
+- `>rD - earth` · `أَرْض` · 39 shared ayahs
+- `kAn - is` · `كانَ` · 39 shared ayahs
+- `Amn - believe` · `آمَنَ` · 30 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 111 shared ayahs
+- `qwl - say` · `قول` · 60 shared ayahs
+- `rbb - Lord` · `ربب` · 58 shared ayahs
+- `kwn - is` · `كون` · 43 shared ayahs
+- `>mn - believe` · `أمن` · 41 shared ayahs
 
 ## Graph connections
 

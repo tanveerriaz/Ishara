@@ -2,12 +2,42 @@
 type: word
 lemma: "اطْمَأَنَّ"
 slug: "ATm>n - satisfy"
+root: "Tm>n"
+root_ar: "طمأن"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اطْمَأَنَّ", "اطمأن"]
 ---
 
 # ATm>n - satisfy
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 9 occurrences · 8 written forms
+- **Root:** `طمأن` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 5 shared ayahs
+- `Ezyz - all-mighty` · `عَزِيز` · 3 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `qlb - hearts` · `قلب` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Ezz - all-mighty` · `عزز` · 3 shared ayahs
+- `Hkm - all-wise` · `حكم` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "مال"
 slug: "mAl - wealth"
+root: "mwl"
+root_ar: "مول"
 surah_count: 38
 ayah_count: 80
+occurrence_count: 86
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مال"]
 ---
 
 # mAl - wealth
+
+## At a glance
+
+- **Counts:** 38 surahs · 80 ayahs · 86 occurrences · 44 written forms
+- **Root:** `مول` — across all its lemmas the root occurs in 80 ayahs (38 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `nfs - themselves` · `نَفْس` · 17 shared ayahs
+- `Amn - believe` · `آمَنَ` · 16 shared ayahs
+- `sbyl - way` · `سَبِيل` · 16 shared ayahs
+- `wld - children` · `وَلَد` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 44 shared ayahs
+- `kwn - is` · `كون` · 20 shared ayahs
+- `>mn - believe` · `أمن` · 18 shared ayahs
+- `nfs - themselves` · `نفس` · 17 shared ayahs
+- `sbl - way` · `سبل` · 16 shared ayahs
 
 ## Graph connections
 

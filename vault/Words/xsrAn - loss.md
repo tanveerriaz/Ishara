@@ -2,12 +2,50 @@
 type: word
 lemma: "خُسْران"
 slug: "xsrAn - loss"
+root: "xsr"
+root_ar: "خسر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُسْران", "خسران"]
 ---
 
 # xsrAn - loss
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خسر` — across all its lemmas the root occurs in 60 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAsr - losers` · `خاسِر` · 32 ayahs
+- `xsr - lost` · `خَسِرَ` · 16 ayahs
+- `>xsr - greatest losers` · `أَخْسَر` · 4 ayahs
+- `xsAr - loss` · `خَسار` · 3 ayahs
+- `xsr - loss` · `خُسْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mbyn - clear` · `مُبِين` · 3 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 2 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 3 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `dwn - besides` · `دون` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
 
 ## Graph connections
 

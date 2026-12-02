@@ -2,12 +2,48 @@
 type: word
 lemma: "أُمّ"
 slug: ">m - mother"
+root: ">mm"
+root_ar: "أمم"
 surah_count: 22
 ayah_count: 30
+occurrence_count: 34
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُمّ", "أم"]
 ---
 
 # >m - mother
+
+## At a glance
+
+- **Counts:** 22 surahs · 30 ayahs · 34 occurrences · 24 written forms
+- **Root:** `أمم` — across all its lemmas the root occurs in 107 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mp - nation` · `أُمَّة` · 57 ayahs
+- `<mAm - leaders` · `إِمام` · 12 ayahs
+- `>my - unlettered` · `أُمِّيّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `nfs - themselves` · `نَفْس` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `bny - son` · `بني` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
 
 ## Graph connections
 

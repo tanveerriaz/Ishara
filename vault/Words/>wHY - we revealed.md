@@ -2,12 +2,46 @@
 type: word
 lemma: "أَوْحَى"
 slug: ">wHY - we revealed"
+root: "wHy"
+root_ar: "وحي"
 surah_count: 33
 ayah_count: 67
+occurrence_count: 72
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوْحَى", "أوحى"]
 ---
 
 # >wHY - we revealed
+
+## At a glance
+
+- **Counts:** 33 surahs · 67 ayahs · 72 occurrences · 22 written forms
+- **Root:** `وحي` — across all its lemmas the root occurs in 70 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wHY - inspiration` · `وَحْى` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 22 shared ayahs
+- `qAl - say` · `قالَ` · 17 shared ayahs
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `qbl - before` · `قَبْل` · 9 shared ayahs
+- `<lh - god` · `إِلٰه` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 22 shared ayahs
+- `qwl - say` · `قول` · 19 shared ayahs
+- `rbb - Lord` · `ربب` · 16 shared ayahs
+- `allah - God` · `الله` · 14 shared ayahs
+- `qwm - upright` · `قوم` · 12 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "مِلَّة"
 slug: "mlp - religion"
+root: "mll"
+root_ar: "ملل"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِلَّة", "ملة"]
 ---
 
 # mlp - religion
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 15 occurrences · 9 written forms
+- **Root:** `ملل` — across all its lemmas the root occurs in 16 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 5 shared ayahs
+- `Hnyf - upright` · `حَنِيف` · 5 shared ayahs
+- `m$rk - polytheists` · `مُشْرِك` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `$rk - polytheists` · `شرك` · 5 shared ayahs
+- `Hnf - upright` · `حنف` · 5 shared ayahs
 
 ## Graph connections
 

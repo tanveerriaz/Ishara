@@ -2,12 +2,48 @@
 type: word
 lemma: "مِصْباح"
 slug: "mSbAH - lamp"
+root: "SbH"
+root_ar: "صبح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِصْباح", "مصباح"]
 ---
 
 # mSbAH - lamp
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 3 written forms
+- **Root:** `صبح` — across all its lemmas the root occurs in 43 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>SbH - they became` · `أَصْبَحَ` · 28 ayahs
+- `mSbH - morning` · `مُصْبِح` · 5 ayahs
+- `SbH - morning` · `صُبْح` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `zyn - made fair-seeming` · `زَيَّنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `zyn - adornment` · `زين` · 2 shared ayahs
 
 ## Graph connections
 

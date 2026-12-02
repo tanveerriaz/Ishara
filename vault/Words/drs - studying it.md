@@ -2,12 +2,42 @@
 type: word
 lemma: "دَرَسُ"
 slug: "drs - studying it"
+root: "drs"
+root_ar: "درس"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَرَسُ", "درس"]
 ---
 
 # drs - studying it
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `درس` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `>dnY - nearer` · `أَدْنَى` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ktb - book` · `كتب` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "فِسْق"
 slug: "fsq - grave disobedience"
+root: "fsq"
+root_ar: "فسق"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فِسْق", "فسق"]
 ---
 
 # fsq - grave disobedience
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فسق` — across all its lemmas the root occurs in 54 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fAsq - defiantly disobedient` · `فاسِق` · 37 ayahs
+- `fsq - defiantly disobeying` · `فَسَقَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - dedicated` · `أُهِلَّ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 2 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 2 shared ayahs
+- `dm - blood` · `دَم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `Drr - adversity` · `ضرر` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `dmw - blood` · `دمو` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "تَنتَشِرُ"
 slug: "tnt$r - then disperse"
+root: "n$r"
+root_ar: "نشر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَنتَشِرُ", "تنتشر"]
 ---
 
 # tnt$r - then disperse
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `نشر` — across all its lemmas the root occurs in 20 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n$wr - resurrection` · `نُشُور` · 5 ayahs
+- `>n$r - raise dead` · `أَنشَرَ` · 3 ayahs
+- `n$rt - will spread` · `نُشِرَتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>Thr - purer` · `أَطْهَر` · 1 shared ayah
+- `>bdA - ever` · `أَبَدًا` · 1 shared ayah
+- `>flH - successful` · `أَفْلَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>*y - hurt` · `أذي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "بَحْر"
 slug: "bHr - sea"
+root: "bHr"
+root_ar: "بحر"
 surah_count: 25
 ayah_count: 39
+occurrence_count: 41
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَحْر", "بحر"]
 ---
 
 # bHr - sea
+
+## At a glance
+
+- **Counts:** 25 surahs · 39 ayahs · 41 occurrences · 14 written forms
+- **Root:** `بحر` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `br - land` · `بَرّ` · 9 shared ayahs
+- `flk - ships` · `فُلْك` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+- `jry - flow` · `جَرَيْ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `brr - land` · `برر` · 9 shared ayahs
+- `flk - ships` · `فلك` · 9 shared ayahs
+- `jry - flow` · `جري` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
 
 ## Graph connections
 

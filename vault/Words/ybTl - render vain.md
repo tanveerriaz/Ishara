@@ -2,12 +2,47 @@
 type: word
 lemma: "يُبْطِلَ"
 slug: "ybTl - render vain"
+root: "bTl"
+root_ar: "بطل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُبْطِلَ", "يبطل"]
 ---
 
 # ybTl - render vain
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `بطل` — across all its lemmas the root occurs in 34 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bATl - falsehood` · `باطِل` · 25 ayahs
+- `mbTl - falsifiers` · `مُبْطِل` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Eml - deeds` · `عَمَل` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>*Y - hurt` · `أَذًى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

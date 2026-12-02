@@ -2,12 +2,47 @@
 type: word
 lemma: "نَفَرَ"
 slug: "nfr - go forth"
+root: "nfr"
+root_ar: "نفر"
 surah_count: 2
 ayah_count: 6
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفَرَ", "نفر"]
 ---
 
 # nfr - go forth
+
+## At a glance
+
+- **Counts:** 2 surahs · 6 ayahs · 8 occurrences · 5 written forms
+- **Root:** `نفر` — across all its lemmas the root occurs in 16 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nfwr - aversion` · `نُفُور` · 5 ayahs
+- `nfr - men` · `نَفَر` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `jAhd - strive` · `جاهَدَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `sbl - way` · `سبل` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

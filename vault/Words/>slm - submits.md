@@ -2,12 +2,50 @@
 type: word
 lemma: "أَسْلَمَ"
 slug: ">slm - submits"
+root: "slm"
+root_ar: "سلم"
 surah_count: 15
 ayah_count: 19
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْلَمَ", "أسلم"]
 ---
 
 # >slm - submits
+
+## At a glance
+
+- **Counts:** 15 surahs · 19 ayahs · 22 occurrences · 17 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+- `slm - peace` · `سَلَم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `EAlm - worlds` · `عالَم` · 4 shared ayahs
+- `wjh - faces` · `وَجْه` · 4 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
+- `>mr - command` · `أمر` · 4 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "عَفا"
 slug: "EfA - pardon"
+root: "Efw"
+root_ar: "عفو"
 surah_count: 9
 ayah_count: 25
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَفا", "عفا"]
 ---
 
 # EfA - pardon
+
+## At a glance
+
+- **Counts:** 9 surahs · 25 ayahs · 27 occurrences · 18 written forms
+- **Root:** `عفو` — across all its lemmas the root occurs in 31 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Efw - oft-pardoning` · `عَفُوّ` · 5 ayahs
+- `Efw - surplus` · `عَفْو` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 5 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 5 shared ayahs
+- `>mr - command` · `أَمْر` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 18 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 7 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `bEd - after` · `بعد` · 6 shared ayahs
 
 ## Graph connections
 

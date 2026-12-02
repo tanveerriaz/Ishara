@@ -2,12 +2,49 @@
 type: word
 lemma: "بَصِيرَة"
 slug: "bSyrp - enlightenment"
+root: "bSr"
+root_ar: "بصر"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَصِيرَة", "بصيرة"]
 ---
 
 # bSyrp - enlightenment
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `بصر` — across all its lemmas the root occurs in 139 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bSyr - all-seer` · `بَصِير` · 51 ayahs
+- `bSr - vision` · `بَصَر` · 44 ayahs
+- `>bSr - see` · `أَبْصَرَ` · 26 ayahs
+- `mbSr - giving visibility` · `مُبْصِر` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `hdY - guidance` · `هُدًى` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rHmp - mercy` · `رَحْمَة` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rHm - mercy` · `رحم` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

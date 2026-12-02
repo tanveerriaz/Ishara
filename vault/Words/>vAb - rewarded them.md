@@ -2,12 +2,47 @@
 type: word
 lemma: "أَثابَ"
 slug: ">vAb - rewarded them"
+root: "vwb"
+root_ar: "ثوب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَثابَ", "أثاب"]
 ---
 
 # >vAb - rewarded them
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ثوب` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vwAb - reward` · `ثَواب` · 9 ayahs
+- `vyAb - garments` · `ثِياب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `tHt - underneath it` · `تَحْت` · 2 shared ayahs
+- `$jrp - tree` · `شَجَرَة` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `tHt - underneath it` · `تحت` · 2 shared ayahs
+- `$jr - tree` · `شجر` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

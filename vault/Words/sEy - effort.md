@@ -2,12 +2,46 @@
 type: word
 lemma: "سَعْي"
 slug: "sEy - effort"
+root: "sEy"
+root_ar: "سعي"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَعْي", "سعي"]
 ---
 
 # sEy - effort
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 10 occurrences · 10 written forms
+- **Root:** `سعي` — across all its lemmas the root occurs in 28 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sEY - strive` · `سَعَى` · 20 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

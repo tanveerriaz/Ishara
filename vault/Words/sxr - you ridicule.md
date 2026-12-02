@@ -2,12 +2,47 @@
 type: word
 lemma: "سَخِرَ"
 slug: "sxr - you ridicule"
+root: "sxr"
+root_ar: "سخر"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَخِرَ", "سخر"]
 ---
 
 # sxr - you ridicule
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 11 occurrences · 8 written forms
+- **Root:** `سخر` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sxr - subjected` · `سَخَّرَ` · 20 ayahs
+- `sxry - mockery` · `سِخْرِيّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Asthz} - mock` · `اسْتُهْزِئَ` · 2 shared ayahs
+- `HAq - enveloped` · `حاقَ` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `Hyq - enveloped` · `حيق` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

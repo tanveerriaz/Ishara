@@ -2,12 +2,42 @@
 type: word
 lemma: "جَيْب"
 slug: "jyb - bosom"
+root: "jyb"
+root_ar: "جيب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَيْب", "جيب"]
 ---
 
 # jyb - bosom
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `جيب` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `>byD - white` · `أَبْيَض` · 2 shared ayahs
+- `fAsq - defiantly disobedient` · `فاسِق` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gyr - without` · `غير` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `byD - white` · `بيض` · 2 shared ayahs
+- `fsq - defiantly disobedient` · `فسق` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "طاغُوت"
 slug: "TAgwt - false deities"
+root: "Tgy"
+root_ar: "طغي"
 surah_count: 5
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طاغُوت", "طاغوت"]
 ---
 
 # TAgwt - false deities
+
+## At a glance
+
+- **Counts:** 5 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `طغي` — across all its lemmas the root occurs in 39 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TgY - has transgressed` · `طَغَى` · 12 ayahs
+- `TgyAn - transgression` · `طُغْيان` · 9 ayahs
+- `TAgy - transgressing` · `طاغي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 5 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `Dll - astray` · `ضلل` · 3 shared ayahs
+- `Ebd - worship` · `عبد` · 3 shared ayahs
 
 ## Graph connections
 

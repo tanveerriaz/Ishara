@@ -2,12 +2,46 @@
 type: word
 lemma: "يَمِين"
 slug: "ymyn - oaths"
+root: "ymn"
+root_ar: "يمن"
 surah_count: 31
 ayah_count: 58
+occurrence_count: 65
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَمِين", "يمين"]
 ---
 
 # ymyn - oaths
+
+## At a glance
+
+- **Counts:** 31 surahs · 58 ayahs · 65 occurrences · 36 written forms
+- **Root:** `يمن` — across all its lemmas the root occurs in 63 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ymn - right` · `أَيْمَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `mlkt - possess` · `مَلَكَتْ` · 14 shared ayahs
+- `bEd - after` · `بَعْد` · 9 shared ayahs
+- `AtY - give` · `آتَى` · 8 shared ayahs
+- `ywm - day` · `يَوْم` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 32 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `mlk - sovereignty` · `ملك` · 14 shared ayahs
+- `>ty - give` · `أتي` · 12 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "تِجارَة"
 slug: "tjArp - commerce"
+root: "tjr"
+root_ar: "تجر"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تِجارَة", "تجارة"]
 ---
 
 # tjArp - commerce
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 9 occurrences · 7 written forms
+- **Root:** `تجر` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
 
 ## Graph connections
 

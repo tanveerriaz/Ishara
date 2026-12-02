@@ -2,12 +2,46 @@
 type: word
 lemma: "خَلِيل"
 slug: "xlyl - as friend"
+root: "xll"
+root_ar: "خلل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَلِيل", "خليل"]
 ---
 
 # xlyl - as friend
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `خلل` — across all its lemmas the root occurs in 13 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xlAl - midst` · `خِلال` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 3 shared ayahs
+- `>Hsn - best` · `أَحْسَن` · 1 shared ayah
+- `>slm - submits` · `أَسْلَمَ` · 1 shared ayah
+- `>wHY - we revealed` · `أَوْحَى` · 1 shared ayah
+- `AftrY - invent` · `افْتَرَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `Edw - enemy` · `عدو` · 1 shared ayah
+- `Hnf - upright` · `حنف` · 1 shared ayah
+- `Hsn - good` · `حسن` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

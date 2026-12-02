@@ -2,12 +2,46 @@
 type: word
 lemma: "طَلَّقَ"
 slug: "Tlq - you divorce"
+root: "Tlq"
+root_ar: "طلق"
 surah_count: 4
 ayah_count: 8
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَلَّقَ", "طلق"]
 ---
 
 # Tlq - you divorce
+
+## At a glance
+
+- **Counts:** 4 surahs · 8 ayahs · 10 occurrences · 5 written forms
+- **Root:** `طلق` — across all its lemmas the root occurs in 21 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AnTlq - proceed` · `انطَلَقَ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nsA' - women` · `نِساء` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `mErwf - fair manner` · `مَعْرُوف` · 3 shared ayahs
+- `ms - touches` · `مَسَّ` · 3 shared ayahs
+- `nkH - marry` · `نَكَحَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `nkH - marry` · `نكح` · 4 shared ayahs
+- `nsw - women` · `نسو` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

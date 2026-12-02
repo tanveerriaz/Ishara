@@ -2,12 +2,42 @@
 type: word
 lemma: "يَفْقَهُ"
 slug: "yfqh - understand"
+root: "fqh"
+root_ar: "فقه"
 surah_count: 12
 ayah_count: 19
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَفْقَهُ", "يفقه"]
 ---
 
 # yfqh - understand
+
+## At a glance
+
+- **Counts:** 12 surahs · 19 ayahs · 19 occurrences · 5 written forms
+- **Root:** `فقه` — across all its lemmas the root occurs in 20 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `qlb - hearts` · `قَلْب` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qwm - people` · `قَوْم` · 6 shared ayahs
+- `>*n - ears` · `أُذُن` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 9 shared ayahs
+- `qlb - hearts` · `قلب` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 6 shared ayahs
 
 ## Graph connections
 

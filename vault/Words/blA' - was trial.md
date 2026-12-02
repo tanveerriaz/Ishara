@@ -2,12 +2,47 @@
 type: word
 lemma: "بَلاء"
 slug: "blA' - was trial"
+root: "blw"
+root_ar: "بلو"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلاء", "بلاء"]
 ---
 
 # blA' - was trial
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `بلو` — across all its lemmas the root occurs in 35 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blw - test you` · `بَلَوْ` · 18 ayahs
+- `AbtlY - tried` · `ابْتَلَى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 3 shared ayahs
+- `Al - people` · `آل` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `EZym - great` · `عَظِيم` · 3 shared ayahs
+- `nsA' - women` · `نِساء` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>wl - first` · `أول` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
+- `EZm - great` · `عظم` · 3 shared ayahs
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `bny - son` · `بني` · 3 shared ayahs
 
 ## Graph connections
 

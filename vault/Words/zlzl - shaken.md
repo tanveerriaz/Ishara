@@ -2,12 +2,42 @@
 type: word
 lemma: "زُلْزِلُ"
 slug: "zlzl - shaken"
+root: "zlzl"
+root_ar: "زلزل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُلْزِلُ", "زلزل"]
 ---
 
 # zlzl - shaken
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `زلزل` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `AbtlY - tried` · `ابْتَلَى` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Drr - adversity` · `ضرر` · 1 shared ayah
 
 ## Graph connections
 

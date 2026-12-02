@@ -2,12 +2,48 @@
 type: word
 lemma: "عِقاب"
 slug: "EqAb - penalty"
+root: "Eqb"
+root_ar: "عقب"
 surah_count: 11
 ayah_count: 20
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِقاب", "عقاب"]
 ---
 
 # EqAb - penalty
+
+## At a glance
+
+- **Counts:** 11 surahs · 20 ayahs · 20 occurrences · 4 written forms
+- **Root:** `عقب` — across all its lemmas the root occurs in 74 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EAqbp - end` · `عاقِبَة` · 32 ayahs
+- `Eqb - heels` · `عَقِب` · 7 ayahs
+- `EAqb - you retaliate` · `عاقَبَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$dyd - severe` · `شَدِيد` · 14 shared ayahs
+- `rswl - messenger` · `رَسُول` · 8 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 6 shared ayahs
+- `qbl - before` · `قَبْل` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$dd - severe` · `شدد` · 14 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `rsl - messenger` · `رسل` · 8 shared ayahs
+- `qbl - before` · `قبل` · 7 shared ayahs
+- `>x* - take` · `أخذ` · 6 shared ayahs
 
 ## Graph connections
 

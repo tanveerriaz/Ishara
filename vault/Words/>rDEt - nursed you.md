@@ -2,12 +2,42 @@
 type: word
 lemma: "أَرْضَعَتْ"
 slug: ">rDEt - nursed you"
+root: "rDE"
+root_ar: "رضع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْضَعَتْ", "أرضعت"]
 ---
 
 # >rDEt - nursed you
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 5 written forms
+- **Root:** `رضع` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `Hml - burden` · `حَمْل` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `wDE - she delivered` · `وَضَعَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `Hml - will bear` · `حمل` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

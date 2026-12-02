@@ -2,12 +2,50 @@
 type: word
 lemma: "أَخْلَفُ"
 slug: ">xlf - break"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخْلَفُ", "أخلف"]
 ---
 
 # >xlf - break
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 10 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+- `AxtlAf - alternation` · `اخْتِلاف` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `wEd - promise` · `وَعْد` · 6 shared ayahs
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+- `mwEd - appointment` · `مَوْعِد` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wEd - promise` · `وعد` · 12 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `ywm - day` · `يوم` · 5 shared ayahs
 
 ## Graph connections
 

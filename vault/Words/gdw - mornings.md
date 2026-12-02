@@ -2,12 +2,47 @@
 type: word
 lemma: "غُدُوّ"
 slug: "gdw - mornings"
+root: "gdw"
+root_ar: "غدو"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غُدُوّ", "غدو"]
 ---
 
 # gdw - mornings
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `غدو` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gd - tomorrow` · `غَد` · 5 ayahs
+- `gd - go early` · `غَدَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Syl - evening` · `أَصِيل` · 3 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Sl - evening` · `أصل` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

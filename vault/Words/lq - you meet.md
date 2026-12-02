@@ -2,12 +2,50 @@
 type: word
 lemma: "لَقُ"
 slug: "lq - you meet"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَقُ", "لق"]
 ---
 
 # lq - you meet
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 11 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+- `tlqY - then received` · `تَلَقَّى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `qtl - kill` · `قَتَلَ` · 3 shared ayahs
+- `xlA - passed away` · `خَلا` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `qtl - kill` · `قتل` · 3 shared ayahs
+- `xlw - passed away` · `خلو` · 3 shared ayahs
 
 ## Graph connections
 

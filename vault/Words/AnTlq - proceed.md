@@ -2,12 +2,46 @@
 type: word
 lemma: "انطَلَقَ"
 slug: "AnTlq - proceed"
+root: "Tlq"
+root_ar: "طلق"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انطَلَقَ", "انطلق"]
 ---
 
 # AnTlq - proceed
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `طلق` — across all its lemmas the root occurs in 21 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Tlq - you divorce` · `طَلَّقَ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rwd - he intends` · `رود` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
 
 ## Graph connections
 

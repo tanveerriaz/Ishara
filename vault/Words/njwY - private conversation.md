@@ -2,12 +2,47 @@
 type: word
 lemma: "نَجْوَى"
 slug: "njwY - private conversation"
+root: "njw"
+root_ar: "نجو"
 surah_count: 7
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَجْوَى", "نجوى"]
 ---
 
 # njwY - private conversation
+
+## At a glance
+
+- **Counts:** 7 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `نجو` — across all its lemmas the root occurs in 75 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `njY - we saved` · `نَجَّى` · 35 ayahs
+- `>njY - we saved` · `أَنجَى` · 23 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+- `rswl - messenger` · `رَسُول` · 4 shared ayahs
+- `Sdqp - charities` · `صَدَقَة` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>sr - they conceal` · `أَسَرَّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `srr - secretly` · `سرر` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "حِجاب"
 slug: "HjAb - screen"
+root: "Hjb"
+root_ar: "حجب"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِجاب", "حجاب"]
 ---
 
 # HjAb - screen
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `حجب` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `b$r - man` · `بَشَر` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>*n - by permission` · `أذن` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `wry - behind` · `وري` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

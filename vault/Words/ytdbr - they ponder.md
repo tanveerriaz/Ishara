@@ -2,12 +2,50 @@
 type: word
 lemma: "يَتَدَبَّرُ"
 slug: "ytdbr - they ponder"
+root: "dbr"
+root_ar: "دبر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَدَبَّرُ", "يتدبر"]
 ---
 
 # ytdbr - they ponder
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `دبر` — across all its lemmas the root occurs in 44 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dbr - backs` · `دُبُر` · 18 ayahs
+- `mdbr - fleeing` · `مُدْبِر` · 8 ayahs
+- `>dbr - turned back` · `أَدْبَرَ` · 4 ayahs
+- `dAbr - roots` · `دابِر` · 4 ayahs
+- `ydbr - disposing` · `يُدَبِّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qr'An - quran` · `قُرْءان` · 2 shared ayahs
+- `>lbAb - understanding` · `أَلْباب` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qr> - quran` · `قرأ` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

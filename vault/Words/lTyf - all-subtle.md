@@ -2,12 +2,42 @@
 type: word
 lemma: "لَطِيف"
 slug: "lTyf - all-subtle"
+root: "lTf"
+root_ar: "لطف"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَطِيف", "لطيف"]
 ---
 
 # lTyf - all-subtle
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `لطف` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xbyr - all-aware` · `خَبِير` · 5 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xbr - all-aware` · `خبر` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

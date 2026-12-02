@@ -2,12 +2,50 @@
 type: word
 lemma: "مَلَكَتْ"
 slug: "mlkt - possess"
+root: "mlk"
+root_ar: "ملك"
 surah_count: 27
 ayah_count: 42
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَلَكَتْ", "ملكت"]
 ---
 
 # mlkt - possess
+
+## At a glance
+
+- **Counts:** 27 surahs · 42 ayahs · 44 occurrences · 9 written forms
+- **Root:** `ملك` — across all its lemmas the root occurs in 191 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mlk - angels` · `مَلَك` · 86 ayahs
+- `mlk - dominion` · `مُلْك` · 43 ayahs
+- `mlk - king` · `مَلِك` · 15 ayahs
+- `mAlk - master` · `مالِك` · 4 ayahs
+- `mlkwt - dominion` · `مَلَكُوت` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 18 shared ayahs
+- `$Y' - thing` · `شَىْء` · 14 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 14 shared ayahs
+- `dwn - besides` · `دُون` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 27 shared ayahs
+- `qwl - say` · `قول` · 19 shared ayahs
+- `$y> - thing` · `شيأ` · 16 shared ayahs
+- `ymn - oaths` · `يمن` · 14 shared ayahs
+- `dwn - besides` · `دون` · 12 shared ayahs
 
 ## Graph connections
 

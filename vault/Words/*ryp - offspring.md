@@ -2,12 +2,46 @@
 type: word
 lemma: "ذُرِّيَّة"
 slug: "*ryp - offspring"
+root: "*rr"
+root_ar: "ذرر"
 surah_count: 19
 ayah_count: 30
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذُرِّيَّة", "ذرية"]
 ---
 
 # *ryp - offspring
+
+## At a glance
+
+- **Counts:** 19 surahs · 30 ayahs · 32 occurrences · 24 written forms
+- **Root:** `ذرر` — across all its lemmas the root occurs in 36 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*rp - atom` · `ذَرَّة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `kl - every` · `كُلّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 12 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `jEl - we made` · `جعل` · 9 shared ayahs
+- `qwm - upright` · `قوم` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
 
 ## Graph connections
 

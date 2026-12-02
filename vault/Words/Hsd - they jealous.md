@@ -2,12 +2,42 @@
 type: word
 lemma: "حَسَدَ"
 slug: "Hsd - they jealous"
+root: "Hsd"
+root_ar: "حسد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَسَدَ", "حسد"]
 ---
 
 # Hsd - they jealous
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حسد` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `Al - people` · `آل` · 1 shared ayah
+- `AnTlq - proceed` · `انطَلَقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

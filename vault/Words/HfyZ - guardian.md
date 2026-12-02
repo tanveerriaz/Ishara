@@ -2,12 +2,49 @@
 type: word
 lemma: "حَفِيظ"
 slug: "HfyZ - guardian"
+root: "HfZ"
+root_ar: "حفظ"
 surah_count: 7
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَفِيظ", "حفيظ"]
 ---
 
 # HfyZ - guardian
+
+## At a glance
+
+- **Counts:** 7 surahs · 12 ayahs · 12 occurrences · 9 written forms
+- **Root:** `حفظ` — across all its lemmas the root occurs in 42 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HAfZ - guardians` · `حافِظ` · 13 ayahs
+- `HfZ - guard` · `حَفِظَ` · 7 ayahs
+- `yHAfZ - guard strictly` · `يُحافِظُ` · 4 ayahs
+- `HfZ - guard 2` · `حِفْظ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "عَتَ"
 slug: "Et - were insolent"
+root: "Etw"
+root_ar: "عتو"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَتَ", "عت"]
 ---
 
 # Et - were insolent
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `عتو` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>mr - command` · `أَمْر` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
 
 ## Graph connections
 

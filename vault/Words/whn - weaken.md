@@ -2,12 +2,42 @@
 type: word
 lemma: "وَهَنَ"
 slug: "whn - weaken"
+root: "whn"
+root_ar: "وهن"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَهَنَ", "وهن"]
 ---
 
 # whn - weaken
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `وهن` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `AbtgA' - seeking` · `ابْتِغاء` · 1 shared ayah
+- `DEf - they weakened` · `ضَعُفَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `Elw - high` · `علو` · 2 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

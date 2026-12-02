@@ -2,12 +2,46 @@
 type: word
 lemma: "حُلُّ"
 slug: "Hl - they will adorned"
+root: "Hly"
+root_ar: "حلي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُلُّ", "حل"]
 ---
 
 # Hl - they will adorned
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حلي` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hlyp - ornaments` · `حِلْيَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>sAwr - bracelets` · `أَساوِر` · 4 shared ayahs
+- `*hb - gold` · `ذَهَب` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `Hryr - will silk` · `حَرِير` · 2 shared ayahs
+- `jry - flow` · `جَرَيْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `swr - surah` · `سور` · 4 shared ayahs
+- `*hb - go` · `ذهب` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `lbs - garments` · `لبس` · 3 shared ayahs
+- `Hrr - heat` · `حرر` · 2 shared ayahs
 
 ## Graph connections
 

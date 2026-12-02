@@ -2,12 +2,42 @@
 type: word
 lemma: "يَذَرَ"
 slug: "y*r - leave"
+root: "w*r"
+root_ar: "وذر"
 surah_count: 29
 ayah_count: 43
+occurrence_count: 45
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَذَرَ", "يذر"]
 ---
 
 # y*r - leave
+
+## At a glance
+
+- **Counts:** 29 surahs · 43 ayahs · 45 occurrences · 29 written forms
+- **Root:** `وذر` — across all its lemmas the root occurs in 43 ayahs (29 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "أَبْقَى"
 slug: ">bqY - more lasting"
+root: "bqy"
+root_ar: "بقي"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبْقَى", "أبقى"]
 ---
 
 # >bqY - more lasting
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `بقي` — across all its lemmas the root occurs in 21 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bAqyp - but enduring` · `باقِيَة` · 4 ayahs
+- `bqy - remained` · `بَقِيَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyr - better` · `خَيْر` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `HyAp - life` · `حَياة` · 3 shared ayahs
+- `dnyA - world` · `دُنْيا` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xyr - better` · `خير` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

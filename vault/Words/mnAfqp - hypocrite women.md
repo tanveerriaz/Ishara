@@ -2,12 +2,47 @@
 type: word
 lemma: "مُنافِقَة"
 slug: "mnAfqp - hypocrite women"
+root: "nfq"
+root_ar: "نفق"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنافِقَة", "منافقة"]
 ---
 
 # mnAfqp - hypocrite women
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `نفق` — across all its lemmas the root occurs in 86 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nfq - spend` · `أَنفَقَ` · 55 ayahs
+- `mnAfq - hypocrites` · `مُنافِق` · 25 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `E*b - punishes` · `عَذَّبَ` · 2 shared ayahs
+- `lEn - curse them` · `لَعَنَ` · 2 shared ayahs
+- `m$rk - polytheists` · `مُشْرِك` · 2 shared ayahs
+- `m$rkp - polytheist women` · `مُشْرِكَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `lEn - curse` · `لعن` · 2 shared ayahs
 
 ## Graph connections
 

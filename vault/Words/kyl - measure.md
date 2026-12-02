@@ -2,12 +2,42 @@
 type: word
 lemma: "كَيْل"
 slug: "kyl - measure"
+root: "kyl"
+root_ar: "كيل"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَيْل", "كيل"]
 ---
 
 # kyl - measure
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 10 occurrences · 4 written forms
+- **Root:** `كيل` — across all its lemmas the root occurs in 13 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wfY - fulfil` · `أَوْفَى` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>x - brother` · `أَخ` · 4 shared ayahs
+- `>b - father` · `أَب` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `wfy - fulfil` · `وفي` · 6 shared ayahs
+- `>xw - brother` · `أخو` · 4 shared ayahs
+- `>bw - forefathers` · `أبو` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

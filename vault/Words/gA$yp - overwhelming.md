@@ -2,12 +2,47 @@
 type: word
 lemma: "غاشِيَة"
 slug: "gA$yp - overwhelming"
+root: "g$w"
+root_ar: "غشو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غاشِيَة", "غاشية"]
 ---
 
 # gA$yp - overwhelming
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `غشو` — across all its lemmas the root occurs in 26 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `g$y - overcoming` · `غَشِيَ` · 11 ayahs
+- `>g$yt - he covers` · `أُغْشِيَتْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `>mn - you secure` · `أَمِنَ` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `Hdyv - statement` · `حَدِيث` · 1 shared ayah
+- `ZAlm - wrongdoers` · `ظالِم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Hdv - statement` · `حدث` · 1 shared ayah
 
 ## Graph connections
 

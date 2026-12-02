@@ -2,12 +2,47 @@
 type: word
 lemma: "صَلَّى"
 slug: "SlY - send blessings"
+root: "Slw"
+root_ar: "صلو"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَلَّى", "صلى"]
 ---
 
 # SlY - send blessings
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 12 occurrences · 11 written forms
+- **Root:** `صلو` — across all its lemmas the root occurs in 90 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 78 ayahs
+- `mSly - pray` · `مُصَلّي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mlk - angels` · `مَلَك` · 3 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `Sdq - truthful` · `صدق` · 3 shared ayahs
+- `mlk - sovereignty` · `ملك` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

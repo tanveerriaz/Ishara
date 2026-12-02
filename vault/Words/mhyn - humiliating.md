@@ -2,12 +2,46 @@
 type: word
 lemma: "مُهِين"
 slug: "mhyn - humiliating"
+root: "hwn"
+root_ar: "هون"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُهِين", "مهين"]
 ---
 
 # mhyn - humiliating
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 3 written forms
+- **Root:** `هون` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hwn - humiliating` · `هُون` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 14 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 4 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 14 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 7 shared ayahs
+- `>x* - take` · `أخذ` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
 
 ## Graph connections
 

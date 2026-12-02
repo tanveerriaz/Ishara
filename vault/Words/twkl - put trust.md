@@ -2,12 +2,47 @@
 type: word
 lemma: "تَوَكَّلْ"
 slug: "twkl - put trust"
+root: "wkl"
+root_ar: "وكل"
 surah_count: 24
 ayah_count: 38
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَوَكَّلْ", "توكل"]
 ---
 
 # twkl - put trust
+
+## At a glance
+
+- **Counts:** 24 surahs · 38 ayahs · 40 occurrences · 14 written forms
+- **Root:** `وكل` — across all its lemmas the root occurs in 61 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wkyl - guardian` · `وَكِيل` · 24 ayahs
+- `mtwkl - trust` · `مُتَوَكِّل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `$Y' - thing` · `شَىْء` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 31 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `>mn - believe` · `أمن` · 14 shared ayahs
+- `rbb - Lord` · `ربب` · 14 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
 
 ## Graph connections
 

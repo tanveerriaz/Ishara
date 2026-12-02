@@ -2,12 +2,46 @@
 type: word
 lemma: "زَبُور"
 slug: "zbwr - scripture"
+root: "zbr"
+root_ar: "زبر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَبُور", "زبور"]
 ---
 
 # zbwr - scripture
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `زبر` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zbr - scriptures` · `زُبُر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `bEd - after` · `بعد` · 2 shared ayahs
+- `nb> - prophet` · `نبأ` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

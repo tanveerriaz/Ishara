@@ -2,12 +2,42 @@
 type: word
 lemma: "لَبِثَ"
 slug: "lbv - you remained"
+root: "lbv"
+root_ar: "لبث"
 surah_count: 16
 ayah_count: 26
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَبِثَ", "لبث"]
 ---
 
 # lbv - you remained
+
+## At a glance
+
+- **Counts:** 16 surahs · 26 ayahs · 30 occurrences · 19 written forms
+- **Root:** `لبث` — across all its lemmas the root occurs in 27 ayahs (17 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `ywm - day` · `يَوْم` · 11 shared ayahs
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `snyn - years` · `سِنِين` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 13 shared ayahs
+- `ywm - day` · `يوم` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `snw - years` · `سنو` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
 
 ## Graph connections
 

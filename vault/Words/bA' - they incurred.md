@@ -2,12 +2,47 @@
 type: word
 lemma: "باءَ"
 slug: "bA' - they incurred"
+root: "bw>"
+root_ar: "بوأ"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["باءَ", "باء"]
 ---
 
 # bA' - they incurred
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `بوأ` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bw> - post` · `بَوَّأَ` · 6 ayahs
+- `ytbw> - settle` · `يَتَبَوَّأُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gDb - wrath` · `غَضَب` · 4 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `*lp - humiliation` · `ذِلَّة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `gDb - wrath` · `غضب` · 4 shared ayahs
+- `b>s - wretched` · `بأس` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

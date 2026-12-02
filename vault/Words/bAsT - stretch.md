@@ -2,12 +2,46 @@
 type: word
 lemma: "باسِط"
 slug: "bAsT - stretch"
+root: "bsT"
+root_ar: "بسط"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["باسِط", "باسط"]
 ---
 
 # bAsT - stretch
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `بسط` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bsT - extends` · `بَسَطَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `yd - hands` · `يَد` · 2 shared ayahs
+- `$mAl - left` · `شِمال` · 1 shared ayah
+- `>Zlm - more unjust` · `أَظْلَم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ydy - hands` · `يدي` · 2 shared ayahs
+- `$ml - left` · `شمل` · 1 shared ayah
 
 ## Graph connections
 

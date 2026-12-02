@@ -2,12 +2,42 @@
 type: word
 lemma: "أَفاضَ"
 slug: ">fAD - depart"
+root: "fyD"
+root_ar: "فيض"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَفاضَ", "أفاض"]
 ---
 
 # >fAD - depart
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `فيض` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `fDl - bounty` · `فَضْل` · 2 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `rHm - mercy` · `رحم` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "ظالِمَة"
 slug: "ZAlmp - doing wrong"
+root: "Zlm"
+root_ar: "ظلم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظالِمَة", "ظالمة"]
 ---
 
 # ZAlmp - doing wrong
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `ظلم` — across all its lemmas the root occurs in 290 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ZAlm - wrongdoers` · `ظالِم` · 129 ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 94 ayahs
+- `Zlmp - darknesses` · `ظُلُمَة` · 21 ayahs
+- `Zlm - wrongdoing` · `ظُلْم` · 20 ayahs
+- `>Zlm - more unjust` · `أَظْلَم` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qryp - town` · `قَرْيَة` · 4 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `>lym - painful` · `أَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qry - town` · `قري` · 4 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>lm - painful` · `ألم` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
 
 ## Graph connections
 

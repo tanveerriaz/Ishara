@@ -2,12 +2,46 @@
 type: word
 lemma: "بَيَّتَ"
 slug: "byt - surely"
+root: "byt"
+root_ar: "بيت"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيَّتَ", "بيت"]
 ---
 
 # byt - surely
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `بيت` — across all its lemmas the root occurs in 54 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byt - houses` · `بَيْت` · 47 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

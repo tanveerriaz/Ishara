@@ -2,12 +2,42 @@
 type: word
 lemma: "وَجَدَ"
 slug: "wjd - we found"
+root: "wjd"
+root_ar: "وجد"
 surah_count: 31
 ayah_count: 98
+occurrence_count: 106
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَجَدَ", "وجد"]
 ---
 
 # wjd - we found
+
+## At a glance
+
+- **Counts:** 31 surahs · 98 ayahs · 106 occurrences · 42 written forms
+- **Root:** `وجد` — across all its lemmas the root occurs in 99 ayahs (32 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 31 shared ayahs
+- `kAn - is` · `كانَ` · 17 shared ayahs
+- `dwn - besides` · `دُون` · 12 shared ayahs
+- `AbA' - forefathers` · `آباء` · 10 shared ayahs
+- `Amn - believe` · `آمَنَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 49 shared ayahs
+- `qwl - say` · `قول` · 32 shared ayahs
+- `>mn - believe` · `أمن` · 19 shared ayahs
+- `kwn - is` · `كون` · 17 shared ayahs
+- `>bw - forefathers` · `أبو` · 14 shared ayahs
 
 ## Graph connections
 

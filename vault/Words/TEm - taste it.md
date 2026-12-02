@@ -2,12 +2,48 @@
 type: word
 lemma: "طَعِمُ"
 slug: "TEm - taste it"
+root: "TEm"
+root_ar: "طعم"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَعِمُ", "طعم"]
 ---
 
 # TEm - taste it
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `طعم` — across all its lemmas the root occurs in 41 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TEAm - food` · `طَعام` · 23 ayahs
+- `>TEm - feed` · `أَطْعَمَ` · 11 ayahs
+- `<TEAm - feeding` · `إِطْعام` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `lys - not` · `لَيْسَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
 
 ## Graph connections
 

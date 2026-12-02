@@ -2,12 +2,50 @@
 type: word
 lemma: "مُضِلّ"
 slug: "mDl - misleaders"
+root: "Dll"
+root_ar: "ضلل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُضِلّ", "مضل"]
 ---
 
 # mDl - misleaders
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ضلل` — across all its lemmas the root occurs in 170 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 60 ayahs
+- `Dl - lost` · `ضَلَّ` · 48 ayahs
+- `DlAl - error` · `ضَلال` · 38 ayahs
+- `DAl - astray` · `ضالّ` · 14 ayahs
+- `>Dl - more astray` · `أَضَلّ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yEp - sects` · `شِيعَة` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>$hd - take witness` · `أَشْهَدَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `$yE - sects` · `شيع` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

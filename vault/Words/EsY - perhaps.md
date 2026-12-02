@@ -2,12 +2,42 @@
 type: word
 lemma: "عَسَى"
 slug: "EsY - perhaps"
+root: "Esy"
+root_ar: "عسي"
 surah_count: 16
 ayah_count: 28
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَسَى", "عسى"]
 ---
 
 # EsY - perhaps
+
+## At a glance
+
+- **Counts:** 16 surahs · 28 ayahs · 30 occurrences · 9 written forms
+- **Root:** `عسي` — across all its lemmas the root occurs in 28 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `xyr - better` · `خَيْر` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
 
 ## Graph connections
 

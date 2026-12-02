@@ -2,12 +2,47 @@
 type: word
 lemma: "ثِياب"
 slug: "vyAb - garments"
+root: "vwb"
+root_ar: "ثوب"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثِياب", "ثياب"]
 ---
 
 # vyAb - garments
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `ثوب` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vwAb - reward` · `ثَواب` · 9 ayahs
+- `>vAb - rewarded them` · `أَثابَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `>sAwr - bracelets` · `أَساوِر` · 2 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 2 shared ayahs
+- `Hyn - time` · `حِين` · 2 shared ayahs
+- `jnAH - blame` · `جُناح` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `Hly - ornaments` · `حلي` · 2 shared ayahs
+- `Hyn - time` · `حين` · 2 shared ayahs
+- `Thr - purer` · `طهر` · 2 shared ayahs
 
 ## Graph connections
 

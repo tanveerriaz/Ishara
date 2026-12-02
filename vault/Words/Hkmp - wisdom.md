@@ -2,12 +2,50 @@
 type: word
 lemma: "حِكْمَة"
 slug: "Hkmp - wisdom"
+root: "Hkm"
+root_ar: "حكم"
 surah_count: 12
 ayah_count: 19
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِكْمَة", "حكمة"]
 ---
 
 # Hkmp - wisdom
+
+## At a glance
+
+- **Counts:** 12 surahs · 19 ayahs · 20 occurrences · 8 written forms
+- **Root:** `حكم` — across all its lemmas the root occurs in 189 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hkym - all-wise` · `حَكِيم` · 97 ayahs
+- `Hkm - judge` · `حَكَمَ` · 40 ayahs
+- `Hkm - judgment` · `حُكْم` · 29 ayahs
+- `HAkm - judges` · `حاكِم` · 5 ayahs
+- `Hkm - arbitrator` · `حَكَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 10 shared ayahs
+- `Elm - he taught` · `عَلَّمَ` · 8 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
+- `ktb - book` · `كتب` · 10 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 6 shared ayahs
 
 ## Graph connections
 

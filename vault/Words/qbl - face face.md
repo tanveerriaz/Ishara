@@ -2,12 +2,50 @@
 type: word
 lemma: "قُبُل"
 slug: "qbl - face face"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُبُل", "قبل"]
 ---
 
 # qbl - face face
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qbl - before` · `قَبْل` · 235 ayahs
+- `>qbl - will approach` · `أَقْبَلَ` · 9 ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 9 ayahs
+- `tqbl - accept` · `تَقَبَّلَ` · 8 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Ahd - witnesses` · `شاهِد` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

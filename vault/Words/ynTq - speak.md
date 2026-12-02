@@ -2,12 +2,42 @@
 type: word
 lemma: "يَنطِقُ"
 slug: "ynTq - speak"
+root: "nTq"
+root_ar: "نطق"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَنطِقُ", "ينطق"]
 ---
 
 # ynTq - speak
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 3 written forms
+- **Root:** `نطق` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 3 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hqq - truth` · `حقق` · 3 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

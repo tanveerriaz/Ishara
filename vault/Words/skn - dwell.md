@@ -2,12 +2,50 @@
 type: word
 lemma: "سَكَنَ"
 slug: "skn - dwell"
+root: "skn"
+root_ar: "سكن"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَكَنَ", "سكن"]
 ---
 
 # skn - dwell
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 15 occurrences · 11 written forms
+- **Root:** `سكن` — across all its lemmas the root occurs in 66 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 23 ayahs
+- `mskn - dwellings` · `مَسْكَن` · 12 ayahs
+- `skynp - tranquility` · `سَكِينَة` · 6 ayahs
+- `>skn - lodge them` · `أَسْكَن` · 5 ayahs
+- `skn - rest` · `سَكَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 7 shared ayahs
+- `lyl - night` · `لَيْل` · 6 shared ayahs
+- `nhAr - day` · `نَهار` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Hyv - wherever` · `حَيْث` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 7 shared ayahs
+- `lyl - night` · `ليل` · 6 shared ayahs
+- `nhr - day` · `نهر` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `Hyv - wherever` · `حيث` · 4 shared ayahs
 
 ## Graph connections
 

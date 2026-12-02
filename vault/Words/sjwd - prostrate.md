@@ -2,12 +2,48 @@
 type: word
 lemma: "سُجُود"
 slug: "sjwd - prostrate"
+root: "sjd"
+root_ar: "سجد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُجُود", "سجود"]
 ---
 
 # sjwd - prostrate
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 2 written forms
+- **Root:** `سجد` — across all its lemmas the root occurs in 81 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `msjd - al-masjid` · `مَسْجِد` · 27 ayahs
+- `sjd - prostrate` · `سَجَدَ` · 27 ayahs
+- `sAjd - prostrating` · `ساجِد` · 23 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rAkE - bow down` · `راكِع` · 3 shared ayahs
+- `TA}f - circumambulate` · `طائِف` · 2 shared ayahs
+- `Thr - purify you` · `طَهَّرَ` · 2 shared ayahs
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rkE - bow down` · `ركع` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Thr - purer` · `طهر` · 2 shared ayahs
+- `Twf - group` · `طوف` · 2 shared ayahs
+- `byt - houses` · `بيت` · 2 shared ayahs
 
 ## Graph connections
 

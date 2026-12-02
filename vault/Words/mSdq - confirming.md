@@ -2,12 +2,50 @@
 type: word
 lemma: "مُصَدِّق"
 slug: "mSdq - confirming"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 9
 ayah_count: 18
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُصَدِّق", "مصدق"]
 ---
 
 # mSdq - confirming
+
+## At a glance
+
+- **Counts:** 9 surahs · 18 ayahs · 19 occurrences · 8 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+- `Sdq - found true` · `صَدَّقَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 10 shared ayahs
+- `byn - between them` · `بَيْن` · 9 shared ayahs
+- `yd - hands` · `يَد` · 9 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 6 shared ayahs
+- `jA' - came them` · `جاءَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `ktb - book` · `كتب` · 10 shared ayahs
+- `byn - clear` · `بين` · 9 shared ayahs
+- `ydy - hands` · `يدي` · 9 shared ayahs
+- `nzl - was revealed` · `نزل` · 8 shared ayahs
 
 ## Graph connections
 

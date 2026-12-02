@@ -2,12 +2,50 @@
 type: word
 lemma: "أَقْبَلَ"
 slug: ">qbl - will approach"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْبَلَ", "أقبل"]
 ---
 
 # >qbl - will approach
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 7 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qbl - before` · `قَبْل` · 235 ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 9 ayahs
+- `tqbl - accept` · `تَقَبَّلَ` · 8 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+- `qbl - towards` · `قِبَل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bED - others` · `بَعْض` · 4 shared ayahs
+- `ytsA'l - you ask` · `يَتَساءَلُ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `Ahtzt - moving` · `اهْتَزَّتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bED - others` · `بعض` · 4 shared ayahs
+- `s>l - ask` · `سأل` · 4 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `ESw - staff` · `عصو` · 1 shared ayah
 
 ## Graph connections
 

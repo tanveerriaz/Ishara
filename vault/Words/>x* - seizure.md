@@ -2,12 +2,50 @@
 type: word
 lemma: "أَخْذ"
 slug: ">x* - seizure"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخْذ", "أخذ"]
 ---
 
 # >x* - seizure
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 6 occurrences · 6 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 118 ayahs
+- `>x* - we took` · `أَخَذَ` · 114 ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 7 ayahs
+- `Ax* - take it` · `آخِذ` · 3 ayahs
+- `mtx* - take` · `مُتَّخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+- `ESA - they disobeyed` · `عَصا` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lm - painful` · `ألم` · 2 shared ayahs
+- `ESy - they disobeyed` · `عصي` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `rbw - usury` · `ربو` · 2 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
 
 ## Graph connections
 

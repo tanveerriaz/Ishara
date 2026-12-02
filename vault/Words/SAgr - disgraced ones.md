@@ -2,12 +2,46 @@
 type: word
 lemma: "صاغِر"
 slug: "SAgr - disgraced ones"
+root: "Sgr"
+root_ar: "صغر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صاغِر", "صاغر"]
 ---
 
 # SAgr - disgraced ones
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `صغر` — across all its lemmas the root occurs in 13 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Sgyr - small` · `صَغِير` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>*lp - weak` · `أَذِلَّة` · 1 shared ayah
+- `>ETY - they given` · `أَعْطَى` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `xrj - brings forth` · `خرج` · 2 shared ayahs
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
 
 ## Graph connections
 

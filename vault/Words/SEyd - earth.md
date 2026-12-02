@@ -2,12 +2,42 @@
 type: word
 lemma: "صَعِيد"
 slug: "SEyd - earth"
+root: "SEd"
+root_ar: "صعد"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَعِيد", "صعيد"]
 ---
 
 # SEyd - earth
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `صعد` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 2 shared ayahs
+- `Tyb - good` · `طَيِّب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Slw - prayer` · `صلو` · 2 shared ayahs
+- `Tyb - good things` · `طيب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "سَبْعَة"
 slug: "sbEp - seven"
+root: "sbE"
+root_ar: "سبع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبْعَة", "سبعة"]
 ---
 
 # sbEp - seven
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `سبع` — across all its lemmas the root occurs in 24 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbE - seven` · `سَبْع` · 19 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `vlAvp - three` · `ثَلاثَة` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `$jrp - tree` · `شَجَرَة` · 1 shared ayah
+- `>*Y - hurt` · `أَذًى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `vlv - three` · `ثلث` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$jr - tree` · `شجر` · 1 shared ayah
 
 ## Graph connections
 

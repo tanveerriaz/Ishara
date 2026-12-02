@@ -2,12 +2,49 @@
 type: word
 lemma: "قاعِد"
 slug: "qAEd - ones sit"
+root: "qEd"
+root_ar: "قعد"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قاعِد", "قاعد"]
 ---
 
 # qAEd - ones sit
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 7 occurrences · 4 written forms
+- **Root:** `قعد` — across all its lemmas the root occurs in 26 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qEd - sit` · `قَعَدَ` · 12 ayahs
+- `mqEd - take positions` · `مَقْعَد` · 4 ayahs
+- `qEwd - sitting` · `قُعُود` · 4 ayahs
+- `qwAEd - foundations` · `قَواعِد` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Drr - adversity` · `ضرر` · 2 shared ayahs
+- `jhd - strive` · `جهد` · 2 shared ayahs
 
 ## Graph connections
 

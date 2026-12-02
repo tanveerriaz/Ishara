@@ -2,12 +2,42 @@
 type: word
 lemma: "مَثْوًى"
 slug: "mvwY - abode"
+root: "vwy"
+root_ar: "ثوي"
 surah_count: 9
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَثْوًى", "مثوى"]
 ---
 
 # mvwY - abode
+
+## At a glance
+
+- **Counts:** 9 surahs · 13 ayahs · 13 occurrences · 6 written forms
+- **Root:** `ثوي` — across all its lemmas the root occurs in 14 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bAb - gate` · `باب` · 4 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 4 shared ayahs
+- `mtkbr - arrogant` · `مُتَكَبِّر` · 4 shared ayahs
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 4 shared ayahs
+- `b>s - wretched` · `بأس` · 4 shared ayahs
+- `bwb - gate` · `بوب` · 4 shared ayahs
+- `dxl - enter` · `دخل` · 4 shared ayahs
 
 ## Graph connections
 

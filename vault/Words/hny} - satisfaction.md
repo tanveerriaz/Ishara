@@ -2,12 +2,42 @@
 type: word
 lemma: "هَنِيئ"
 slug: "hny} - satisfaction"
+root: "hn>"
+root_ar: "هنأ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هَنِيئ", "هنيئ"]
 ---
 
 # hny} - satisfaction
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `هنأ` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 4 shared ayahs
+- `$rb - drink` · `شَرِبَ` · 3 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 4 shared ayahs
+- `$rb - drink` · `شرب` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "حَدائِق"
 slug: "HdA}q - gardens"
+root: "Hdq"
+root_ar: "حدق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَدائِق", "حدائق"]
 ---
 
 # HdA}q - gardens
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حدق` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$jr - trees` · `شَجَر` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>nbt - grows` · `أَنۢبَتَ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$jr - tree` · `شجر` · 1 shared ayah
+- `>lh - god` · `أله` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Edl - justice` · `عدل` · 1 shared ayah
+- `Enb - grapes` · `عنب` · 1 shared ayah
 
 ## Graph connections
 

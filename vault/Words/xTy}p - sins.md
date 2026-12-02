@@ -2,12 +2,46 @@
 type: word
 lemma: "خَطِيئَة"
 slug: "xTy}p - sins"
+root: "xT>"
+root_ar: "خطأ"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَطِيئَة", "خطيئة"]
 ---
 
 # xTy}p - sins
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 10 occurrences · 10 written forms
+- **Root:** `خطأ` — across all its lemmas the root occurs in 20 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAT} - sinners` · `خاطِئ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gfr - forgive` · `غَفَرَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gfr - oft-forgiving` · `غفر` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `dxl - enter` · `دخل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

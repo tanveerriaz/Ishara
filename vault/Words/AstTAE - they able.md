@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْتَطاعَ"
 slug: "AstTAE - they able"
+root: "TwE"
+root_ar: "طوع"
 surah_count: 22
 ayah_count: 41
+occurrence_count: 42
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَطاعَ", "استطاع"]
 ---
 
 # AstTAE - they able
+
+## At a glance
+
+- **Counts:** 22 surahs · 41 ayahs · 42 occurrences · 17 written forms
+- **Root:** `طوع` — across all its lemmas the root occurs in 118 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>TAE - obey` · `أَطاعَ` · 64 ayahs
+- `TwE - willingly` · `طَوْع` · 4 ayahs
+- `TAEp - obedience` · `طاعَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `dwn - besides` · `دُون` · 7 shared ayahs
+- `sbyl - way` · `سَبِيل` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `dwn - besides` · `دون` · 7 shared ayahs
+- `sbl - way` · `سبل` · 7 shared ayahs
 
 ## Graph connections
 

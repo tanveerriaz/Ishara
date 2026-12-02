@@ -2,12 +2,49 @@
 type: word
 lemma: "قُعُود"
 slug: "qEwd - sitting"
+root: "qEd"
+root_ar: "قعد"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُعُود", "قعود"]
 ---
 
 # qEwd - sitting
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `قعد` — across all its lemmas the root occurs in 26 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qEd - sit` · `قَعَدَ` · 12 ayahs
+- `qAEd - ones sit` · `قاعِد` · 5 ayahs
+- `mqEd - take positions` · `مَقْعَد` · 4 ayahs
+- `qwAEd - foundations` · `قَواعِد` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `jnb - sides` · `جَنب` · 2 shared ayahs
+- `qA}m - standing` · `قائِم` · 2 shared ayahs
+- `>bdA - ever` · `أَبَدًا` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `jnb - side` · `جنب` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

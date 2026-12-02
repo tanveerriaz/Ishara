@@ -2,12 +2,47 @@
 type: word
 lemma: "فُجِّرَتْ"
 slug: "fjrt - we caused gush"
+root: "fjr"
+root_ar: "فجر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُجِّرَتْ", "فجرت"]
 ---
 
 # fjrt - we caused gush
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `فجر` — across all its lemmas the root occurs in 21 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fjr - dawn` · `فَجْر` · 5 ayahs
+- `fjAr - wicked` · `فُجّار` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `Enb - grapes` · `عِنَب` · 2 shared ayahs
+- `nhr - rivers` · `نَهَر` · 2 shared ayahs
+- `nxyl - date-palms` · `نَخِيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `Enb - grapes` · `عنب` · 2 shared ayahs
+- `nhr - day` · `نهر` · 2 shared ayahs
+- `nxl - date-palms` · `نخل` · 2 shared ayahs
 
 ## Graph connections
 

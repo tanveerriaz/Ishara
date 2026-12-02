@@ -2,12 +2,42 @@
 type: word
 lemma: "نَفِدَ"
 slug: "nfd - will exhausted"
+root: "nfd"
+root_ar: "نفد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفِدَ", "نفد"]
 ---
 
 # nfd - will exhausted
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `نفد` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `klmp - words` · `كَلِمَة` · 2 shared ayahs
+- `$jrp - tree` · `شَجَرَة` · 1 shared ayah
+- `>Hsn - best` · `أَحْسَن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `klm - words` · `كلم` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `mdd - spread` · `مدد` · 2 shared ayahs
 
 ## Graph connections
 

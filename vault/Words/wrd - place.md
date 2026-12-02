@@ -2,12 +2,47 @@
 type: word
 lemma: "وِرْد"
 slug: "wrd - place"
+root: "wrd"
+root_ar: "ورد"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وِرْد", "ورد"]
 ---
 
 # wrd - place
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `ورد` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wArd - water drawer` · `وارِد` · 3 ayahs
+- `wrd - he came` · `وَرَدَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 1 shared ayah
+- `mjrm - criminals` · `مُجْرِم` · 1 shared ayah
+- `nAr - fire` · `نار` · 1 shared ayah
+- `qdm - he will precede` · `قَدِمْ` · 1 shared ayah
+- `qwm - people` · `قَوْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `b>s - wretched` · `بأس` · 1 shared ayah
+- `jrm - crime` · `جرم` · 1 shared ayah
+- `nwr - fire` · `نور` · 1 shared ayah
+- `qdm - feet` · `قدم` · 1 shared ayah
+- `qwm - upright` · `قوم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خُضْر"
 slug: "xDr - green"
+root: "xDr"
+root_ar: "خضر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُضْر", "خضر"]
 ---
 
 # xDr - green
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `خضر` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>sAwr - bracelets` · `أَساوِر` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Axr - other` · `آخَر` · 2 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Hly - ornaments` · `حلي` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
 
 ## Graph connections
 

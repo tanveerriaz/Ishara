@@ -2,12 +2,47 @@
 type: word
 lemma: "خالِصَة"
 slug: "xAlSp - exclusively"
+root: "xlS"
+root_ar: "خلص"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خالِصَة", "خالصة"]
 ---
 
 # xAlSp - exclusively
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `خلص` — across all its lemmas the root occurs in 30 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mxlS - being sincere` · `مُخْلِص` · 11 ayahs
+- `mxlS - chosen ones` · `مُخْلَص` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `dAr - home` · `دار` · 2 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
 
 ## Graph connections
 

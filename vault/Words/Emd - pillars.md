@@ -2,12 +2,42 @@
 type: word
 lemma: "عَمَد"
 slug: "Emd - pillars"
+root: "Emd"
+root_ar: "عمد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَمَد", "عمد"]
 ---
 
 # Emd - pillars
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `عمد` — across all its lemmas the root occurs in 7 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gyr - without` · `غير` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
 
 ## Graph connections
 

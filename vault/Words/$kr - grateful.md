@@ -2,12 +2,48 @@
 type: word
 lemma: "شَكَرَ"
 slug: "$kr - grateful"
+root: "$kr"
+root_ar: "شكر"
 surah_count: 28
 ayah_count: 42
+occurrence_count: 46
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَكَرَ", "شكر"]
 ---
 
 # $kr - grateful
+
+## At a glance
+
+- **Counts:** 28 surahs · 42 ayahs · 46 occurrences · 11 written forms
+- **Root:** `شكر` — across all its lemmas the root occurs in 69 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$Akr - grateful` · `شاكِر` · 14 ayahs
+- `$kwr - grateful` · `شَكُور` · 10 ayahs
+- `$kwr - thankful` · `شُكُور` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `fDl - bounty` · `فَضْل` · 11 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `nAs - people` · `ناس` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `fDl - bounty` · `فضل` · 11 shared ayahs
+- `>ns - people` · `أنس` · 10 shared ayahs
+- `jEl - we made` · `جعل` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
 
 ## Graph connections
 

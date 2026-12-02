@@ -2,12 +2,46 @@
 type: word
 lemma: "صَرَفَ"
 slug: "Srf - averted"
+root: "Srf"
+root_ar: "صرف"
 surah_count: 11
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَرَفَ", "صرف"]
 ---
 
 # Srf - averted
+
+## At a glance
+
+- **Counts:** 11 surahs · 14 ayahs · 14 occurrences · 13 written forms
+- **Root:** `صرف` — across all its lemmas the root occurs in 29 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Srf - we explain` · `صَرَّفْ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `r>Y - you see` · `رَأَى` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `r>y - you see` · `رأي` · 6 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنقَلَب"
 slug: "mnqlb - as return"
+root: "qlb"
+root_ar: "قلب"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنقَلَب", "منقلب"]
 ---
 
 # mnqlb - as return
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `قلب` — across all its lemmas the root occurs in 155 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qlb - hearts` · `قَلْب` · 124 ayahs
+- `Anqlb - turns back` · `انقَلَبَ` · 15 ayahs
+- `qlb - had upset` · `قَلَّبُ` · 6 ayahs
+- `tqlb - movement` · `تَقَلُّب` · 5 ayahs
+- `mnqlb - will return` · `مُنقَلِب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AntSr - defend themselves` · `انتَصَرَ` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
 
 ## Graph connections
 

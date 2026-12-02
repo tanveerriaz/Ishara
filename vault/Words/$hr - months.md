@@ -2,12 +2,42 @@
 type: word
 lemma: "شَهْر"
 slug: "$hr - months"
+root: "$hr"
+root_ar: "شهر"
 surah_count: 9
 ayah_count: 17
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَهْر", "شهر"]
 ---
 
 # $hr - months
+
+## At a glance
+
+- **Counts:** 9 surahs · 17 ayahs · 21 occurrences · 17 written forms
+- **Root:** `شهر` — across all its lemmas the root occurs in 17 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HrAm - al-haraam` · `حَرام` · 6 shared ayahs
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+- `>rbEp - four` · `أَرْبَعَة` · 4 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `rbE - four` · `ربع` · 5 shared ayahs
 
 ## Graph connections
 

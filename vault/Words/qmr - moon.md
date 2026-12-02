@@ -2,12 +2,42 @@
 type: word
 lemma: "قَمَر"
 slug: "qmr - moon"
+root: "qmr"
+root_ar: "قمر"
 surah_count: 23
 ayah_count: 26
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَمَر", "قمر"]
 ---
 
 # qmr - moon
+
+## At a glance
+
+- **Counts:** 23 surahs · 26 ayahs · 27 occurrences · 9 written forms
+- **Root:** `قمر` — across all its lemmas the root occurs in 26 ayahs (23 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$ms - sun` · `شَمْس` · 18 shared ayahs
+- `lyl - night` · `لَيْل` · 10 shared ayahs
+- `nhAr - day` · `نَهار` · 9 shared ayahs
+- `sxr - subjected` · `سَخَّرَ` · 7 shared ayahs
+- `kl - every` · `كُلّ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ms - sun` · `شمس` · 18 shared ayahs
+- `lyl - night` · `ليل` · 10 shared ayahs
+- `nhr - day` · `نهر` · 9 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `smw - name` · `سمو` · 8 shared ayahs
 
 ## Graph connections
 

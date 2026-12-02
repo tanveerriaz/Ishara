@@ -2,12 +2,47 @@
 type: word
 lemma: "مَمْنُون"
 slug: "mmnwn - ending"
+root: "mnn"
+root_ar: "منن"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَمْنُون", "ممنون"]
 ---
 
 # mmnwn - ending
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `منن` — across all its lemmas the root occurs in 25 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mn - bestowed favor` · `مَنَّ` · 14 ayahs
+- `mn - reminders generosity` · `مَنّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jr - reward` · `أجر` · 4 shared ayahs
+- `gyr - without` · `غير` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 3 shared ayahs
 
 ## Graph connections
 

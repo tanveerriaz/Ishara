@@ -2,12 +2,42 @@
 type: word
 lemma: "اصْطَفَى"
 slug: "ASTfY - has chosen"
+root: "Sfw"
+root_ar: "صفو"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اصْطَفَى", "اصطفى"]
 ---
 
 # ASTfY - has chosen
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 12 occurrences · 12 written forms
+- **Root:** `صفو` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `EAlm - worlds` · `عالَم` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `mlk - sovereignty` · `ملك` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

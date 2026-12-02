@@ -2,12 +2,47 @@
 type: word
 lemma: "تَحْرِير"
 slug: "tHryr - then freeing"
+root: "Hrr"
+root_ar: "حرر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَحْرِير", "تحرير"]
 ---
 
 # tHryr - then freeing
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 5 occurrences · 3 written forms
+- **Root:** `حرر` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hryr - will silk` · `حَرِير` · 3 ayahs
+- `Hr - heat` · `حَرّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rqbp - slave` · `رَقَبَة` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `SyAm - fasting` · `صِيام` · 2 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `rqb - slave` · `رقب` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `Swm - fasting` · `صوم` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

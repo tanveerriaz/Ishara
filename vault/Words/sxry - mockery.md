@@ -2,12 +2,47 @@
 type: word
 lemma: "سِخْرِيّ"
 slug: "sxry - mockery"
+root: "sxr"
+root_ar: "سخر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِخْرِيّ", "سخري"]
 ---
 
 # sxry - mockery
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `سخر` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sxr - subjected` · `سَخَّرَ` · 20 ayahs
+- `sxr - you ridicule` · `سَخِرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>nsY - so he made` · `أَنسَى` · 1 shared ayah
+- `DHkt - laugh` · `ضَحِكَتْ` · 1 shared ayah
+- `bSr - vision` · `بَصَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `DHk - laugh` · `ضحك` · 1 shared ayah
+- `bSr - all-seer` · `بصر` · 1 shared ayah
+- `kwn - is` · `كون` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "سَبَقَ"
 slug: "sbq - preceded"
+root: "sbq"
+root_ar: "سبق"
 surah_count: 14
 ayah_count: 20
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبَقَ", "سبق"]
 ---
 
 # sbq - preceded
+
+## At a glance
+
+- **Counts:** 14 surahs · 20 ayahs · 20 occurrences · 10 written forms
+- **Root:** `سبق` — across all its lemmas the root occurs in 35 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sAbq - foremost` · `سابِق` · 6 ayahs
+- `Astbq - so race` · `اسْتَبَقَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `klmp - words` · `كَلِمَة` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>jl - term` · `أَجَل` · 4 shared ayahs
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `klm - words` · `كلم` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `>ty - give` · `أتي` · 5 shared ayahs
+- `>jl - term` · `أجل` · 4 shared ayahs
 
 ## Graph connections
 

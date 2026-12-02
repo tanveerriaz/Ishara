@@ -2,12 +2,50 @@
 type: word
 lemma: "بُنْيان"
 slug: "bnyAn - building"
+root: "bny"
+root_ar: "بني"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُنْيان", "بنيان"]
 ---
 
 # bnyAn - building
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 7 occurrences · 6 written forms
+- **Root:** `بني` — across all its lemmas the root occurs in 150 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bnY - children` · `بُنَىّ` · 77 ayahs
+- `Abn - son` · `ابْن` · 57 ayahs
+- `bnt - daughters` · `بِنْت` · 12 ayahs
+- `bnY - construct` · `بَنَى` · 11 ayahs
+- `bnA' - canopy` · `بِناء` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>Elm - knowing` · `أَعْلَم` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `ryb - doubt` · `ريب` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
 
 ## Graph connections
 

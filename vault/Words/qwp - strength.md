@@ -2,12 +2,46 @@
 type: word
 lemma: "قُوَّة"
 slug: "qwp - strength"
+root: "qwy"
+root_ar: "قوي"
 surah_count: 19
 ayah_count: 27
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُوَّة", "قوة"]
 ---
 
 # qwp - strength
+
+## At a glance
+
+- **Counts:** 19 surahs · 27 ayahs · 30 occurrences · 15 written forms
+- **Root:** `قوي` — across all its lemmas the root occurs in 39 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwy - all-strong` · `قَوِيّ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>$d - stronger` · `أَشَدّ` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 6 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$dd - severe` · `شدد` · 12 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>x* - take` · `أخذ` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

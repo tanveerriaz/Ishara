@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنزَل"
 slug: "mnzl - ones sent down"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنزَل", "منزل"]
 ---
 
 # mnzl - ones sent down
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>lf - thousand` · `أَلْف` · 1 shared ayah
+- `>md - reinforces you` · `أَمَدَّ` · 1 shared ayah
+- `kfY - sufficient` · `كَفَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>lf - thousand` · `ألف` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `brk - blessed` · `برك` · 1 shared ayah
 
 ## Graph connections
 

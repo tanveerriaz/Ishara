@@ -2,12 +2,50 @@
 type: word
 lemma: "أَقامَ"
 slug: ">qAm - establish"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 28
 ayah_count: 53
+occurrence_count: 54
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقامَ", "أقام"]
 ---
 
 # >qAm - establish
+
+## At a glance
+
+- **Counts:** 28 surahs · 53 ayahs · 54 occurrences · 22 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+- `qA}m - standing` · `قائِم` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 40 shared ayahs
+- `AtY - give` · `آتَى` · 22 shared ayahs
+- `zkAp - zakah` · `زَكاة` · 21 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Slw - prayer` · `صلو` · 40 shared ayahs
+- `allah - God` · `الله` · 27 shared ayahs
+- `>ty - give` · `أتي` · 26 shared ayahs
+- `zkw - purify` · `زكو` · 22 shared ayahs
+- `>mn - believe` · `أمن` · 11 shared ayahs
 
 ## Graph connections
 

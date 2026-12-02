@@ -2,12 +2,48 @@
 type: word
 lemma: "طاعَة"
 slug: "TAEp - obedience"
+root: "TwE"
+root_ar: "طوع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طاعَة", "طاعة"]
 ---
 
 # TAEp - obedience
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `طوع` — across all its lemmas the root occurs in 118 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>TAE - obey` · `أَطاعَ` · 64 ayahs
+- `AstTAE - they able` · `اسْتَطاعَ` · 41 ayahs
+- `TwE - willingly` · `طَوْع` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>qsm - i swear` · `أَقْسَمُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Erf - fair manner` · `عرف` · 2 shared ayahs
+- `Eml - do` · `عمل` · 1 shared ayah
 
 ## Graph connections
 

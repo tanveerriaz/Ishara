@@ -2,12 +2,47 @@
 type: word
 lemma: "كِتاب"
 slug: "ktAb - book"
+root: "ktb"
+root_ar: "كتب"
 surah_count: 58
 ayah_count: 236
+occurrence_count: 260
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كِتاب", "كتاب"]
 ---
 
 # ktAb - book
+
+## At a glance
+
+- **Counts:** 58 surahs · 236 ayahs · 260 occurrences · 42 written forms
+- **Root:** `كتب` — across all its lemmas the root occurs in 279 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ktb - prescribed` · `كَتَبَ` · 39 ayahs
+- `kAtb - scribe` · `كاتِب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 64 shared ayahs
+- `kAn - is` · `كانَ` · 55 shared ayahs
+- `qAl - say` · `قالَ` · 50 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 42 shared ayahs
+- `Amn - believe` · `آمَنَ` · 38 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 102 shared ayahs
+- `>ty - give` · `أتي` · 75 shared ayahs
+- `nzl - was revealed` · `نزل` · 58 shared ayahs
+- `kwn - is` · `كون` · 56 shared ayahs
+- `Elm - knowledge` · `علم` · 55 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "سُلْطان"
 slug: "slTAn - authority"
+root: "slT"
+root_ar: "سلط"
 surah_count: 26
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُلْطان", "سلطان"]
 ---
 
 # slTAn - authority
+
+## At a glance
+
+- **Counts:** 26 surahs · 37 ayahs · 37 occurrences · 17 written forms
+- **Root:** `سلط` — across all its lemmas the root occurs in 39 ayahs (27 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mbyn - clear` · `مُبِين` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `>tY - comes them` · `أَتَى` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 18 shared ayahs
+- `byn - clear` · `بين` · 13 shared ayahs
+- `>ty - give` · `أتي` · 9 shared ayahs
+- `nzl - was revealed` · `نزل` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خُطُوَة"
 slug: "xTwp - footsteps"
+root: "xTw"
+root_ar: "خطو"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُطُوَة", "خطوة"]
 ---
 
 # xTwp - footsteps
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 5 occurrences · 1 written form
+- **Root:** `خطو` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 4 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `Edw - enemy` · `عَدُوّ` · 3 shared ayahs
+- `mbyn - clear` · `مُبِين` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 4 shared ayahs
+- `tbE - follow` · `تبع` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `Edw - enemy` · `عدو` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
 
 ## Graph connections
 

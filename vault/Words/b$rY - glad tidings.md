@@ -2,12 +2,50 @@
 type: word
 lemma: "بُشْرَى"
 slug: "b$rY - glad tidings"
+root: "b$r"
+root_ar: "بشر"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُشْرَى", "بشرى"]
 ---
 
 # b$rY - glad tidings
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 15 occurrences · 7 written forms
+- **Root:** `بشر` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b$r - give tidings` · `بُشِّرَ` · 37 ayahs
+- `b$r - man` · `بَشَر` · 37 ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 9 ayahs
+- `b$yr - bearer glad tidings` · `بَشِير` · 8 ayahs
+- `ystb$r - rejoice` · `يَسْتَبْشِرُ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `jA' - came them` · `جاءَ` · 5 shared ayahs
+- `hdY - guidance` · `هُدًى` · 4 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `nzl - sends down` · `نَزَّلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `jy> - came them` · `جيأ` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 4 shared ayahs
 
 ## Graph connections
 

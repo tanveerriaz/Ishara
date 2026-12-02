@@ -2,12 +2,46 @@
 type: word
 lemma: "بُكْرَة"
 slug: "bkrp - morning"
+root: "bkr"
+root_ar: "بكر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُكْرَة", "بكرة"]
 ---
 
 # bkrp - morning
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 2 written forms
+- **Root:** `بكر` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bkr - virgins` · `بِكْر` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Syl - evening` · `أَصِيل` · 4 shared ayahs
+- `sbH - glorify` · `سَبَّحَ` · 3 shared ayahs
+- `E$y - evening` · `عَشِيّ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>mlY - dictated` · `أَمْلَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Sl - evening` · `أصل` · 4 shared ayahs
+- `sbH - glory` · `سبح` · 3 shared ayahs
+- `E$w - evening` · `عشو` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

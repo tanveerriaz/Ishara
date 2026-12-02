@@ -2,12 +2,47 @@
 type: word
 lemma: "حَضَرَ"
 slug: "HDr - approaches"
+root: "HDr"
+root_ar: "حضر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَضَرَ", "حضر"]
 ---
 
 # HDr - approaches
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `حضر` — across all its lemmas the root occurs in 25 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHDr - will brought` · `مُحْضَر` · 10 ayahs
+- `>HDrt - swayed` · `أَحْضَرَتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mwt - death` · `مَوْت` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 3 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>Hd - anyone` · `أحد` · 3 shared ayahs
+- `qrb - near` · `قرب` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 2 shared ayahs
 
 ## Graph connections
 

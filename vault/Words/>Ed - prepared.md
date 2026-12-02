@@ -2,12 +2,50 @@
 type: word
 lemma: "أَعَدَّ"
 slug: ">Ed - prepared"
+root: "Edd"
+root_ar: "عدد"
 surah_count: 11
 ayah_count: 20
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعَدَّ", "أعد"]
 ---
 
 # >Ed - prepared
+
+## At a glance
+
+- **Counts:** 11 surahs · 20 ayahs · 20 occurrences · 5 written forms
+- **Root:** `عدد` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edp - number` · `عِدَّة` · 9 ayahs
+- `Ed - you count` · `عَدَّ` · 7 ayahs
+- `Edd - number` · `عَدَد` · 6 ayahs
+- `mEdwdp - numbered` · `مَعْدُودَة` · 6 ayahs
+- `Ed - number` · `عَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 7 shared ayahs
+- `EZym - great` · `عَظِيم` · 6 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 5 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 4 shared ayahs
+- `lEn - curse them` · `لَعَنَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `E*b - punishment` · `عذب` · 8 shared ayahs
+- `EZm - great` · `عظم` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

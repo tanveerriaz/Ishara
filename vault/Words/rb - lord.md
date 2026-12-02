@@ -2,12 +2,42 @@
 type: word
 lemma: "رَبّ"
 slug: "rb - lord"
+root: "rbb"
+root_ar: "ربب"
 surah_count: 94
 ayah_count: 866
+occurrence_count: 975
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَبّ", "رب"]
 ---
 
 # rb - lord
+
+## At a glance
+
+- **Counts:** 94 surahs · 866 ayahs · 975 occurrences · 170 written forms
+- **Root:** `ربب` — across all its lemmas the root occurs in 871 ayahs (94 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 320 shared ayahs
+- `kAn - is` · `كانَ` · 154 shared ayahs
+- `Amn - believe` · `آمَنَ` · 90 shared ayahs
+- `qwm - people` · `قَوْم` · 67 shared ayahs
+- `End - near` · `عِند` · 61 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 327 shared ayahs
+- `allah - God` · `الله` · 194 shared ayahs
+- `kwn - is` · `كون` · 155 shared ayahs
+- `Elm - knowledge` · `علم` · 128 shared ayahs
+- `>mn - believe` · `أمن` · 112 shared ayahs
 
 ## Graph connections
 

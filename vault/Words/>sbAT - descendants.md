@@ -2,12 +2,42 @@
 type: word
 lemma: "أَسْباط"
 slug: ">sbAT - descendants"
+root: "sbT"
+root_ar: "سبط"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْباط", "أسباط"]
 ---
 
 # >sbAT - descendants
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سبط` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `nb> - prophet` · `نبأ` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

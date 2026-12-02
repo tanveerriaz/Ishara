@@ -2,12 +2,42 @@
 type: word
 lemma: "أُنثَى"
 slug: ">nvY - female"
+root: ">nv"
+root_ar: "أنث"
 surah_count: 16
 ayah_count: 22
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُنثَى", "أنثى"]
 ---
 
 # >nvY - female
+
+## At a glance
+
+- **Counts:** 16 surahs · 22 ayahs · 24 occurrences · 12 written forms
+- **Root:** `أنث` — across all its lemmas the root occurs in 26 ayahs (17 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - male` · `ذَكَر` · 12 shared ayahs
+- `xlq - created` · `خَلَقَ` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `mlk - angels` · `مَلَك` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 12 shared ayahs
+- `xlq - create` · `خلق` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
 
 ## Graph connections
 

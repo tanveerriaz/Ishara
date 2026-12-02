@@ -2,12 +2,50 @@
 type: word
 lemma: "مُقِيم"
 slug: "mqym - lasting"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُقِيم", "مقيم"]
 ---
 
 # mqym - lasting
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `>xzy - disgrace me` · `أَخْزَيْ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `Slw - prayer` · `صلو` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

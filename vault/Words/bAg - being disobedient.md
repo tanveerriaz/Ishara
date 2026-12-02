@@ -2,12 +2,50 @@
 type: word
 lemma: "باغ"
 slug: "bAg - being disobedient"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["باغ"]
 ---
 
 # bAg - being disobedient
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtgY - seek` · `ابْتَغَى` · 33 ayahs
+- `bgY - seek it` · `بَغَى` · 24 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `bgy - rebellion` · `بَغْي` · 11 ayahs
+- `ynbgy - appropriate` · `يَنۢبَغِي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - dedicated` · `أُهِلَّ` · 3 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 3 shared ayahs
+- `EAd - transgressor` · `عاد` · 3 shared ayahs
+- `dm - blood` · `دَم` · 3 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Drr - adversity` · `ضرر` · 3 shared ayahs
+- `Edw - enemy` · `عدو` · 3 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `dmw - blood` · `دمو` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "يَقْبَلُ"
 slug: "yqbl - will accepted"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَقْبَلُ", "يقبل"]
 ---
 
 # yqbl - will accepted
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 9 occurrences · 5 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qbl - before` · `قَبْل` · 235 ayahs
+- `>qbl - will approach` · `أَقْبَلَ` · 9 ayahs
+- `tqbl - accept` · `تَقَبَّلَ` · 8 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+- `qbl - towards` · `قِبَل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `twbp - repentance` · `تَوْبَة` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `$fAEp - intercession` · `شَفاعَة` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `nSr - christians` · `نصر` · 3 shared ayahs
+- `twb - repent` · `توب` · 3 shared ayahs
+- `$fE - intercession` · `شفع` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

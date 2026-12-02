@@ -2,12 +2,47 @@
 type: word
 lemma: "مُرِيب"
 slug: "mryb - suspicious"
+root: "ryb"
+root_ar: "ريب"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُرِيب", "مريب"]
 ---
 
 # mryb - suspicious
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `ريب` — across all its lemmas the root occurs in 35 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ryb - doubt` · `رَيْب` · 18 ayahs
+- `ArtAb - you doubt` · `ارْتابَ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$k - doubt` · `شَكّ` · 6 shared ayahs
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+- `klmp - words` · `كَلِمَة` · 3 shared ayahs
+- `ktAb - book` · `كِتاب` · 3 shared ayahs
+- `qDY - surely` · `قَضَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$kk - doubt` · `شكك` · 6 shared ayahs
+- `byn - clear` · `بين` · 5 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `klm - words` · `كلم` · 3 shared ayahs
+- `ktb - book` · `كتب` · 3 shared ayahs
 
 ## Graph connections
 

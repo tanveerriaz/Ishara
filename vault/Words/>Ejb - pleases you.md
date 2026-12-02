@@ -2,12 +2,47 @@
 type: word
 lemma: "أَعْجَبَ"
 slug: ">Ejb - pleases you"
+root: "Ejb"
+root_ar: "عجب"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْجَبَ", "أعجب"]
 ---
 
 # >Ejb - pleases you
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 11 occurrences · 9 written forms
+- **Root:** `عجب` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ejb - you wonder` · `عَجِبُ` · 8 ayahs
+- `Ejb - wonder` · `عَجَب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 4 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 4 shared ayahs
+- `HyAp - life` · `حَياة` · 3 shared ayahs
+- `mAl - wealth` · `مال` · 3 shared ayahs
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `dnw - world` · `دنو` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
+- `Hyy - life` · `حيي` · 3 shared ayahs
 
 ## Graph connections
 

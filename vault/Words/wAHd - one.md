@@ -2,12 +2,47 @@
 type: word
 lemma: "واحِد"
 slug: "wAHd - one"
+root: "wHd"
+root_ar: "وحد"
 surah_count: 21
 ayah_count: 30
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واحِد", "واحد"]
 ---
 
 # wAHd - one
+
+## At a glance
+
+- **Counts:** 21 surahs · 30 ayahs · 30 occurrences · 10 written forms
+- **Root:** `وحد` — across all its lemmas the root occurs in 67 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAHdp - single` · `واحِدَة` · 31 ayahs
+- `wHd - alone` · `وَحْد` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<lh - god` · `إِلٰه` · 17 shared ayahs
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `qhAr - irresistible` · `قَهّار` · 6 shared ayahs
+- `$Y' - thing` · `شَىْء` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lh - god` · `أله` · 17 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `$rk - polytheists` · `شرك` · 6 shared ayahs
 
 ## Graph connections
 

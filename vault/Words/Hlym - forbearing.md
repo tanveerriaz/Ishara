@@ -2,12 +2,46 @@
 type: word
 lemma: "حَلِيم"
 slug: "Hlym - forbearing"
+root: "Hlm"
+root_ar: "حلم"
 surah_count: 12
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَلِيم", "حليم"]
 ---
 
 # Hlym - forbearing
+
+## At a glance
+
+- **Counts:** 12 surahs · 15 ayahs · 15 occurrences · 7 written forms
+- **Root:** `حلم` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hlm - dreams` · `حُلُم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gfwr - oft-forgiving` · `غَفُور` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 9 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "نُبُوَّة"
 slug: "nbwp - prophethood"
+root: "nb>"
+root_ar: "نبأ"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُبُوَّة", "نبوة"]
 ---
 
 # nbwp - prophethood
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `نبأ` — across all its lemmas the root occurs in 151 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nby - prophet` · `نَبِيّ` · 72 ayahs
+- `nb> - inform them` · `نَبَّأَ` · 43 ayahs
+- `nb> - news` · `نَبَأ` · 29 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 5 shared ayahs
+- `AtY - give` · `آتَى` · 4 shared ayahs
+- `Hkm - judgment` · `حُكْم` · 3 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ktb - book` · `كتب` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `Hkm - all-wise` · `حكم` · 3 shared ayahs
+- `*rr - offspring` · `ذرر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

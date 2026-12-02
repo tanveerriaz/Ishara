@@ -2,12 +2,42 @@
 type: word
 lemma: "يَسْتَعْتِبُ"
 slug: "ystEtb - will asked make"
+root: "Etb"
+root_ar: "عتب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَعْتِبُ", "يستعتب"]
 ---
 
 # ystEtb - will asked make
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `عتب` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `$hyd - witness` · `شَهِيد` · 1 shared ayah
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
 
 ## Graph connections
 

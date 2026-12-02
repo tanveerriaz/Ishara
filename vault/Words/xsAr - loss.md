@@ -2,12 +2,50 @@
 type: word
 lemma: "خَسار"
 slug: "xsAr - loss"
+root: "xsr"
+root_ar: "خسر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَسار", "خسار"]
 ---
 
 # xsAr - loss
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `خسر` — across all its lemmas the root occurs in 60 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAsr - losers` · `خاسِر` · 32 ayahs
+- `xsr - lost` · `خَسِرَ` · 16 ayahs
+- `>xsr - greatest losers` · `أَخْسَر` · 4 ayahs
+- `xsrAn - loss` · `خُسْران` · 3 ayahs
+- `xsr - loss` · `خُسْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `zAd - increase` · `زادَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$fA' - healing` · `شِفاء` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `zyd - increase` · `زيد` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$fy - healing` · `شفي` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

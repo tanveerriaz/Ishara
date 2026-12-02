@@ -2,12 +2,46 @@
 type: word
 lemma: "أَسْرَفَ"
 slug: ">srf - extravagant"
+root: "srf"
+root_ar: "سرف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْرَفَ", "أسرف"]
 ---
 
 # >srf - extravagant
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `سرف` — across all its lemmas the root occurs in 21 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `msrf - transgressors` · `مُسْرِف` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

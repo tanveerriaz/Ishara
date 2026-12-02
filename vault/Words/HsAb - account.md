@@ -2,12 +2,50 @@
 type: word
 lemma: "حِساب"
 slug: "HsAb - account"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 20
 ayah_count: 37
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِساب", "حساب"]
 ---
 
 # HsAb - account
+
+## At a glance
+
+- **Counts:** 20 surahs · 37 ayahs · 39 occurrences · 13 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+- `HsbAn - reckoning` · `حُسْبان` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `sryE - swift` · `سَرِيع` · 8 shared ayahs
+- `gyr - without` · `غَيْر` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `End - near` · `عِند` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `rbb - Lord` · `ربب` · 14 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
+- `srE - swift` · `سرع` · 8 shared ayahs
+- `gyr - without` · `غير` · 7 shared ayahs
 
 ## Graph connections
 

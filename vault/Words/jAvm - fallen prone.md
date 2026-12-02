@@ -2,12 +2,42 @@
 type: word
 lemma: "جاثِم"
 slug: "jAvm - fallen prone"
+root: "jvm"
+root_ar: "جثم"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاثِم", "جاثم"]
 ---
 
 # jAvm - fallen prone
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `جثم` — across all its lemmas the root occurs in 5 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SbH - they became` · `أَصْبَحَ` · 5 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 5 shared ayahs
+- `dAr - home` · `دار` · 5 shared ayahs
+- `SyHp - shout` · `صَيْحَة` · 2 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 5 shared ayahs
+- `SbH - morning` · `صبح` · 5 shared ayahs
+- `dwr - home` · `دور` · 5 shared ayahs
+- `rjf - say` · `رجف` · 3 shared ayahs
+- `SyH - shout` · `صيح` · 2 shared ayahs
 
 ## Graph connections
 

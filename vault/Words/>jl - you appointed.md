@@ -2,12 +2,46 @@
 type: word
 lemma: "أَجَّلَ"
 slug: ">jl - you appointed"
+root: ">jl"
+root_ar: "أجل"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَجَّلَ", "أجل"]
 ---
 
 # >jl - you appointed
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `أجل` — across all its lemmas the root occurs in 48 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>jl - term` · `أَجَل` · 45 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `<ns - men` · `إِنس` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Astkvr - acquire more` · `اسْتَكْثَرْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `E$r - ten` · `عشر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "حَوارِيّ"
 slug: "HwAry - disciples"
+root: "Hwr"
+root_ar: "حور"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَوارِيّ", "حواري"]
 ---
 
 # HwAry - disciples
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 5 occurrences · 3 written forms
+- **Root:** `حور` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hwr - fair ones` · `حُور` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
 
 ## Graph connections
 

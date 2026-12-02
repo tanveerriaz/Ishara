@@ -2,12 +2,47 @@
 type: word
 lemma: "هاجَرَ"
 slug: "hAjr - emigrated"
+root: "hjr"
+root_ar: "هجر"
 surah_count: 9
 ayah_count: 14
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هاجَرَ", "هاجر"]
 ---
 
 # hAjr - emigrated
+
+## At a glance
+
+- **Counts:** 9 surahs · 14 ayahs · 16 occurrences · 8 written forms
+- **Root:** `هجر` — across all its lemmas the root occurs in 27 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mhAjr - emigrants` · `مُهاجِر` · 7 ayahs
+- `Ahjr - forsake them` · `اهْجُرْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbyl - way` · `سَبِيل` · 8 shared ayahs
+- `jAhd - strive` · `جاهَدَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `nfs - themselves` · `نَفْس` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `sbl - way` · `سبل` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `jhd - strive` · `جهد` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
 
 ## Graph connections
 

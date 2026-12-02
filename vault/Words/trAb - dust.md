@@ -2,12 +2,46 @@
 type: word
 lemma: "تُراب"
 slug: "trAb - dust"
+root: "trb"
+root_ar: "ترب"
 surah_count: 15
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تُراب", "تراب"]
 ---
 
 # trAb - dust
+
+## At a glance
+
+- **Counts:** 15 surahs · 17 ayahs · 17 occurrences · 8 written forms
+- **Root:** `ترب` — across all its lemmas the root occurs in 22 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>trAb - well-matched` · `أَتْراب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `mAt - died` · `ماتَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `xlq - created` · `خَلَقَ` · 6 shared ayahs
+- `EZAm - bones` · `عِظام` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 12 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `xlq - create` · `خلق` · 7 shared ayahs
+- `mwt - death` · `موت` · 6 shared ayahs
+- `EZm - great` · `عظم` · 5 shared ayahs
 
 ## Graph connections
 

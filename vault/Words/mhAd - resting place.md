@@ -2,12 +2,46 @@
 type: word
 lemma: "مِهاد"
 slug: "mhAd - resting place"
+root: "mhd"
+root_ar: "مهد"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِهاد", "مهاد"]
 ---
 
 # mhAd - resting place
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `مهد` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mhd - cradle` · `مَهْد` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `m>wY - abode` · `مَأْوَى` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `b>s - wretched` · `بأس` · 5 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>wy - abode` · `أوي` · 2 shared ayahs
+- `Hsb - account` · `حسب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

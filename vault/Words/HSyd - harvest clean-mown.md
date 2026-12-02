@@ -2,12 +2,42 @@
 type: word
 lemma: "حَصِيد"
 slug: "HSyd - harvest clean-mown"
+root: "HSd"
+root_ar: "حصد"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَصِيد", "حصيد"]
 ---
 
 # HSyd - harvest clean-mown
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `حصد` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `mA' - water` · `ماء` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `>gnY - availed` · `أَغْنَى` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `mwh - water` · `موه` · 2 shared ayahs
+- `nbt - grows` · `نبت` · 2 shared ayahs
+- `nzl - was revealed` · `نزل` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

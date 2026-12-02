@@ -2,12 +2,46 @@
 type: word
 lemma: "مِحْراب"
 slug: "mHrAb - prayer chamber"
+root: "Hrb"
+root_ar: "حرب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِحْراب", "محراب"]
 ---
 
 # mHrAb - prayer chamber
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حرب` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hrb - war` · `حَرْب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>nbt - grows` · `أَنۢبَتَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>wHY - we revealed` · `أَوْحَى` · 1 shared ayah
+- `E$y - evening` · `عَشِيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `nb> - prophet` · `نبأ` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

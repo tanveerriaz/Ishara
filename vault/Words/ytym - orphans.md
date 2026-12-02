@@ -2,12 +2,42 @@
 type: word
 lemma: "يَتِيم"
 slug: "ytym - orphans"
+root: "ytm"
+root_ar: "يتم"
 surah_count: 12
 ayah_count: 22
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتِيم", "يتيم"]
 ---
 
 # ytym - orphans
+
+## At a glance
+
+- **Counts:** 12 surahs · 22 ayahs · 23 occurrences · 11 written forms
+- **Root:** `يتم` — across all its lemmas the root occurs in 22 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `mskyn - needy` · `مِسْكِين` · 8 shared ayahs
+- `qrbY - relatives` · `قُرْبَى` · 7 shared ayahs
+- `mAl - wealth` · `مال` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `qrb - near` · `قرب` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `skn - needy` · `سكن` · 8 shared ayahs
+- `bny - son` · `بني` · 6 shared ayahs
 
 ## Graph connections
 

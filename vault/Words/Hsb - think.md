@@ -2,12 +2,50 @@
 type: word
 lemma: "حَسِبَ"
 slug: "Hsb - think"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 24
 ayah_count: 43
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَسِبَ", "حسب"]
 ---
 
 # Hsb - think
+
+## At a glance
+
+- **Counts:** 24 surahs · 43 ayahs · 44 occurrences · 26 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+- `HsbAn - reckoning` · `حُسْبان` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 5 shared ayahs
+- `r>Y - you see` · `رَأَى` · 5 shared ayahs
+- `End - near` · `عِند` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 18 shared ayahs
+- `Eml - do` · `عمل` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
 
 ## Graph connections
 

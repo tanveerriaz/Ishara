@@ -2,12 +2,42 @@
 type: word
 lemma: "أَصْنام"
 slug: ">SnAm - idols"
+root: "Snm"
+root_ar: "صنم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصْنام", "أصنام"]
 ---
 
 # >SnAm - idols
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `صنم` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 2 shared ayahs
+- `bnY - children` · `بُنَىّ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `Ekf - devoted` · `عكف` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
 
 ## Graph connections
 

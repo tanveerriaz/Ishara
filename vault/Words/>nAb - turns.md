@@ -2,12 +2,46 @@
 type: word
 lemma: "أَنابَ"
 slug: ">nAb - turns"
+root: "nwb"
+root_ar: "نوب"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنابَ", "أناب"]
 ---
 
 # >nAb - turns
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 7 written forms
+- **Root:** `نوب` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mnyb - turning` · `مُنِيب` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `twkl - put trust` · `تَوَكَّلْ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

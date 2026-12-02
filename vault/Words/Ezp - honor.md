@@ -2,12 +2,47 @@
 type: word
 lemma: "عِزَّة"
 slug: "Ezp - honor"
+root: "Ezz"
+root_ar: "عزز"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِزَّة", "عزة"]
 ---
 
 # Ezp - honor
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 11 occurrences · 6 written forms
+- **Root:** `عزز` — across all its lemmas the root occurs in 117 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ezyz - all-mighty` · `عَزِيز` · 101 ayahs
+- `>Ez - mightier` · `أَعَزّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `jmyE - all` · `جَمِيع` · 3 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `$qAq - dissension` · `شِقاق` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `jmE - all` · `جمع` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
 
 ## Graph connections
 

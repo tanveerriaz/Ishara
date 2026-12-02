@@ -2,12 +2,46 @@
 type: word
 lemma: "حَدِيد"
 slug: "Hdyd - iron"
+root: "Hdd"
+root_ar: "حدد"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَدِيد", "حديد"]
 ---
 
 # Hdyd - iron
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `حدد` — across all its lemmas the root occurs in 20 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hdwd - limits` · `حُدُود` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>frg - pour` · `أَفْرِغْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "وَقْت"
 slug: "wqt - time"
+root: "wqt"
+root_ar: "وقت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَقْت", "وقت"]
 ---
 
 # wqt - time
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `وقت` — across all its lemmas the root occurs in 13 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `myqAt - appointment` · `مِيقات` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mElwm - known` · `مَعْلُوم` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

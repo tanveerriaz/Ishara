@@ -2,12 +2,47 @@
 type: word
 lemma: "سُرُر"
 slug: "srr - thrones"
+root: "srr"
+root_ar: "سرر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُرُر", "سرر"]
 ---
 
 # srr - thrones
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `سرر` — across all its lemmas the root occurs in 43 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sr - they conceal` · `أَسَرَّ` · 18 ayahs
+- `sr - secretly` · `سِرّ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mtqAbl - facing each other` · `مُتَقابِل` · 2 shared ayahs
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `Eyn - large eyes` · `عِين` · 1 shared ayah
+- `Hwr - fair ones` · `حُور` · 1 shared ayah
+- `Sdr - breasts` · `صَدْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `wk> - reclining` · `وكأ` · 2 shared ayahs
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `Eyn - eyes` · `عين` · 1 shared ayah
+- `Hwr - disciples` · `حور` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "حَقّ"
 slug: "Hq - truth"
+root: "Hqq"
+root_ar: "حقق"
 surah_count: 57
 ayah_count: 231
+occurrence_count: 247
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَقّ", "حق"]
 ---
 
 # Hq - truth
+
+## At a glance
+
+- **Counts:** 57 surahs · 231 ayahs · 247 occurrences · 40 written forms
+- **Root:** `حقق` — across all its lemmas the root occurs in 263 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hq - was obligated` · `حَقَّ` · 20 ayahs
+- `>Hq - more worthy` · `أَحَقّ` · 10 ayahs
+- `yHq - justify` · `يُحِقَّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 69 shared ayahs
+- `rb - lord` · `رَبّ` · 59 shared ayahs
+- `kAn - is` · `كانَ` · 56 shared ayahs
+- `jA' - came them` · `جاءَ` · 39 shared ayahs
+- `Amn - believe` · `آمَنَ` · 36 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 107 shared ayahs
+- `qwl - say` · `قول` · 72 shared ayahs
+- `rbb - Lord` · `ربب` · 59 shared ayahs
+- `kwn - is` · `كون` · 56 shared ayahs
+- `>mn - believe` · `أمن` · 46 shared ayahs
 
 ## Graph connections
 

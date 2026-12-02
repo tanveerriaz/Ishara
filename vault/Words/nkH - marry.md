@@ -2,12 +2,47 @@
 type: word
 lemma: "نَكَحَ"
 slug: "nkH - marry"
+root: "nkH"
+root_ar: "نكح"
 surah_count: 5
 ayah_count: 11
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَكَحَ", "نكح"]
 ---
 
 # nkH - marry
+
+## At a glance
+
+- **Counts:** 5 surahs · 11 ayahs · 14 occurrences · 12 written forms
+- **Root:** `نكح` — across all its lemmas the root occurs in 19 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nkAH - marriage` · `نِكاح` · 5 ayahs
+- `tnkH - marry` · `تُنكِحُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 4 shared ayahs
+- `nsA' - women` · `نِساء` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "قَنَطُ"
 slug: "qnT - despair"
+root: "qnT"
+root_ar: "قنط"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَنَطُ", "قنط"]
 ---
 
 # qnT - despair
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `قنط` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rHmp - mercy` · `رَحْمَة` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>*Aq - surely` · `أَذاقَ` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rHm - mercy` · `رحم` · 4 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

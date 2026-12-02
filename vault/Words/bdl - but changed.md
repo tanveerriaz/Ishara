@@ -2,12 +2,49 @@
 type: word
 lemma: "بَدَّلَ"
 slug: "bdl - but changed"
+root: "bdl"
+root_ar: "بدل"
 surah_count: 17
 ayah_count: 21
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَدَّلَ", "بدل"]
 ---
 
 # bdl - but changed
+
+## At a glance
+
+- **Counts:** 17 surahs · 21 ayahs · 23 occurrences · 19 written forms
+- **Root:** `بدل` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tbdyl - change` · `تَبْدِيل` · 7 ayahs
+- `ybdl - would change them` · `يُبْدِلَ` · 3 ayahs
+- `ystbdl - would you exchange` · `يَسْتَبْدِلْ` · 3 ayahs
+- `ytbdl - exchange` · `يَتَبَدَّلِ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `gyr - without` · `غَيْر` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `gyr - without` · `غير` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
 
 ## Graph connections
 

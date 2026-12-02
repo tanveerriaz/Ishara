@@ -2,12 +2,46 @@
 type: word
 lemma: "اسْتَمْسَكَ"
 slug: "Astmsk - he grasped"
+root: "msk"
+root_ar: "مسك"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَمْسَكَ", "استمسك"]
 ---
 
 # Astmsk - he grasped
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `مسك` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>msk - he withholds` · `أَمْسَكَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>slm - submits` · `أَسْلَمَ` · 1 shared ayah
+- `>wHY - we revealed` · `أَوْحَى` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `EAqbp - end` · `عاقِبَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Erw - loop handle` · `عرو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `wvq - covenant` · `وثق` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "فِراش"
 slug: "frA$ - couches"
+root: "fr$"
+root_ar: "فرش"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فِراش", "فراش"]
 ---
 
 # frA$ - couches
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فرش` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>ndAd - rivals` · `أَنداد` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `bTn - bellies` · `بطن` · 1 shared ayah
+- `bny - son` · `بني` · 1 shared ayah
 
 ## Graph connections
 

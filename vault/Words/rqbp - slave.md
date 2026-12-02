@@ -2,12 +2,47 @@
 type: word
 lemma: "رَقَبَة"
 slug: "rqbp - slave"
+root: "rqb"
+root_ar: "رقب"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَقَبَة", "رقبة"]
 ---
 
 # rqbp - slave
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 9 occurrences · 4 written forms
+- **Root:** `رقب` — across all its lemmas the root occurs in 20 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rqyb - watcher` · `رَقِيب` · 5 ayahs
+- `Artqb - watch` · `ارْتَقِبْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+- `tHryr - then freeing` · `تَحْرِير` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `Hrr - heat` · `حرر` · 3 shared ayahs
+- `Sdq - truthful` · `صدق` · 3 shared ayahs
+- `sbl - way` · `سبل` · 3 shared ayahs
 
 ## Graph connections
 

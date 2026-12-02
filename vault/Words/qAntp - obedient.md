@@ -2,12 +2,46 @@
 type: word
 lemma: "قانِتَة"
 slug: "qAntp - obedient"
+root: "qnt"
+root_ar: "قنت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قانِتَة", "قانتة"]
 ---
 
 # qAntp - obedient
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قنت` — across all its lemmas the root occurs in 12 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qAnt - devoutly obedient` · `قانِت` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m&mnp - believing women` · `مُؤْمِنَة` · 2 shared ayahs
+- `mslmp - submissive` · `مُسْلِمَة` · 2 shared ayahs
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>jr - reward` · `أَجْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `HfZ - guardian` · `حفظ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `slm - peace` · `سلم` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

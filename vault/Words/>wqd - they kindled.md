@@ -2,12 +2,46 @@
 type: word
 lemma: "أَوْقَدُ"
 slug: ">wqd - they kindled"
+root: "wqd"
+root_ar: "وقد"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوْقَدُ", "أوقد"]
 ---
 
 # >wqd - they kindled
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `وقد` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wqwd - fuel` · `وَقُود` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `Drb - strike` · `ضَرَبَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nwr - fire` · `نور` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `$jr - tree` · `شجر` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

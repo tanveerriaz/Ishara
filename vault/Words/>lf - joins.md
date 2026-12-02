@@ -2,12 +2,46 @@
 type: word
 lemma: "أَلَّفَ"
 slug: ">lf - joins"
+root: ">lf"
+root_ar: "ألف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلَّفَ", "ألف"]
 ---
 
 # >lf - joins
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 5 occurrences · 5 written forms
+- **Root:** `ألف` — across all its lemmas the root occurs in 19 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lf - thousand` · `أَلْف` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `jmyE - all` · `جَمِيع` · 2 shared ayahs
+- `qlb - hearts` · `قَلْب` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `jmE - all` · `جمع` · 2 shared ayahs
+- `qlb - hearts` · `قلب` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

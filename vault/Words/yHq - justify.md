@@ -2,12 +2,48 @@
 type: word
 lemma: "يُحِقَّ"
 slug: "yHq - justify"
+root: "Hqq"
+root_ar: "حقق"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُحِقَّ", "يحق"]
 ---
 
 # yHq - justify
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حقق` — across all its lemmas the root occurs in 263 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hq - truth` · `حَقّ` · 231 ayahs
+- `Hq - was obligated` · `حَقَّ` · 20 ayahs
+- `>Hq - more worthy` · `أَحَقّ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `klmp - words` · `كَلِمَة` · 3 shared ayahs
+- `bATl - falsehood` · `باطِل` · 2 shared ayahs
+- `krh - dislike it` · `كَرِهَ` · 2 shared ayahs
+- `mjrm - criminals` · `مُجْرِم` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `klm - words` · `كلم` · 3 shared ayahs
+- `bTl - falsehood` · `بطل` · 2 shared ayahs
+- `jrm - crime` · `جرم` · 2 shared ayahs
+- `krh - dislike it` · `كره` · 2 shared ayahs
 
 ## Graph connections
 

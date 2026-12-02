@@ -2,12 +2,42 @@
 type: word
 lemma: "طُور"
 slug: "Twr - mount"
+root: "Twr"
+root_ar: "طور"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طُور", "طور"]
 ---
 
 # Twr - mount
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 10 occurrences · 5 written forms
+- **Root:** `طور` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jAnb - side` · `جانِب` · 4 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+- `fwq - above them` · `فَوْق` · 3 shared ayahs
+- `myvAq - covenant` · `مِيثاق` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `jnb - side` · `جنب` · 4 shared ayahs
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `fwq - above them` · `فوق` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

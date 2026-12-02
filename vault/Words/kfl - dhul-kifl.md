@@ -2,12 +2,46 @@
 type: word
 lemma: "كِفْل"
 slug: "kfl - dhul-kifl"
+root: "kfl"
+root_ar: "كفل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كِفْل", "كفل"]
 ---
 
 # kfl - dhul-kifl
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `كفل` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ykfl - takes charge` · `يَكْفُلُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$fAEp - intercession` · `شَفاعَة` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$fE - intercession` · `شفع` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

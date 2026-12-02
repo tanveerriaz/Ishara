@@ -2,12 +2,47 @@
 type: word
 lemma: "عَفْو"
 slug: "Efw - surplus"
+root: "Efw"
+root_ar: "عفو"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَفْو", "عفو"]
 ---
 
 # Efw - surplus
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `عفو` — across all its lemmas the root occurs in 31 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EfA - pardon` · `عَفا` · 25 ayahs
+- `Efw - oft-pardoning` · `عَفُوّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>kbr - greater` · `أَكْبَر` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>vm - sin` · `أثم` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

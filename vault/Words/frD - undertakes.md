@@ -2,12 +2,46 @@
 type: word
 lemma: "فَرَضَ"
 slug: "frD - undertakes"
+root: "frD"
+root_ar: "فرض"
 surah_count: 5
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرَضَ", "فرض"]
 ---
 
 # frD - undertakes
+
+## At a glance
+
+- **Counts:** 5 surahs · 8 ayahs · 9 occurrences · 5 written forms
+- **Root:** `فرض` — across all its lemmas the root occurs in 14 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fryDp - obligation` · `فَرِيضَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Hrj - any blame` · `حَرَج` · 2 shared ayahs
+- `Tlq - you divorce` · `طَلَّقَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ms - touches` · `مَسَّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Hll - lawful` · `حلل` · 2 shared ayahs
 
 ## Graph connections
 

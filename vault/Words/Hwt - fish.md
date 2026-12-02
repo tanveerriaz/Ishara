@@ -2,12 +2,42 @@
 type: word
 lemma: "حُوت"
 slug: "Hwt - fish"
+root: "Hwt"
+root_ar: "حوت"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُوت", "حوت"]
 ---
 
 # Hwt - fish
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `حوت` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bHr - sea` · `بَحْر` · 3 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nsy - they forgot` · `نَسِيَ` · 2 shared ayahs
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bHr - sea` · `بحر` · 3 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nsy - they forgot` · `نسي` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
 
 ## Graph connections
 

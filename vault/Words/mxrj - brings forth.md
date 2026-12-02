@@ -2,12 +2,50 @@
 type: word
 lemma: "مُخْرِج"
 slug: "mxrj - brings forth"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخْرِج", "مخرج"]
 ---
 
 # mxrj - brings forth
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>fk - they deluded` · `أُفِكَ` · 1 shared ayah
+- `Asthz} - mock` · `اسْتُهْزِئَ` · 1 shared ayah
+- `Hb - grain` · `حَبّ` · 1 shared ayah
+- `Hy - living` · `حَيّ` · 1 shared ayah
+- `kAn - is` · `كانَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>fk - lie` · `أفك` · 1 shared ayah
+- `H*r - beware` · `حذر` · 1 shared ayah
+- `Hbb - love` · `حبب` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
 
 ## Graph connections
 

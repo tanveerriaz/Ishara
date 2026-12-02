@@ -2,12 +2,42 @@
 type: word
 lemma: "صُحُف"
 slug: "SHf - scriptures"
+root: "SHf"
+root_ar: "صحف"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صُحُف", "صحف"]
 ---
 
 # SHf - scriptures
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `صحف` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wl - first` · `أَوَّل` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Amr} - person` · `امْرِئ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `>wl - first` · `أول` · 2 shared ayahs
+- `n$r - resurrection` · `نشر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Thr - purer` · `طهر` · 1 shared ayah
 
 ## Graph connections
 

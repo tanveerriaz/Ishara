@@ -2,12 +2,42 @@
 type: word
 lemma: "ثُقِفُ"
 slug: "vqf - they found"
+root: "vqf"
+root_ar: "ثقف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثُقِفُ", "ثقف"]
 ---
 
 # vqf - they found
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `ثقف` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qtl - kill` · `قَتَلَ` · 3 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `Hyv - wherever` · `حَيْث` · 2 shared ayahs
+- `ftnp - trial` · `فِتْنَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qtl - kill` · `قتل` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `Edw - enemy` · `عدو` · 2 shared ayahs
+- `Hyv - wherever` · `حيث` · 2 shared ayahs
 
 ## Graph connections
 

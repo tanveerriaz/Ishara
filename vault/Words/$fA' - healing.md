@@ -2,12 +2,42 @@
 type: word
 lemma: "شِفاء"
 slug: "$fA' - healing"
+root: "$fy"
+root_ar: "شفي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شِفاء", "شفاء"]
 ---
 
 # $fA' - healing
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `شفي` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `hdY - guidance` · `هُدًى` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `qr'An - quran` · `قُرْءان` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `hdy - guide` · `هدي` · 2 shared ayahs
+- `qr> - quran` · `قرأ` · 2 shared ayahs
 
 ## Graph connections
 

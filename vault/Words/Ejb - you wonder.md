@@ -2,12 +2,47 @@
 type: word
 lemma: "عَجِبُ"
 slug: "Ejb - you wonder"
+root: "Ejb"
+root_ar: "عجب"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَجِبُ", "عجب"]
 ---
 
 # Ejb - you wonder
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `عجب` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Ejb - pleases you` · `أَعْجَبَ` · 10 ayahs
+- `Ejb - wonder` · `عَجَب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `>n*r - warn` · `أَنذَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jy> - came them` · `جيأ` · 4 shared ayahs
+- `n*r - warner` · `نذر` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

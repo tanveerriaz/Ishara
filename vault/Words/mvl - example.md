@@ -2,12 +2,46 @@
 type: word
 lemma: "مَثَل"
 slug: "mvl - example"
+root: "mvl"
+root_ar: "مثل"
 surah_count: 28
 ayah_count: 70
+occurrence_count: 88
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَثَل", "مثل"]
 ---
 
 # mvl - example
+
+## At a glance
+
+- **Counts:** 28 surahs · 70 ayahs · 88 occurrences · 38 written forms
+- **Root:** `مثل` — across all its lemmas the root occurs in 148 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mvl - like` · `مِثْل` · 74 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Drb - strike` · `ضَرَبَ` · 29 shared ayahs
+- `nAs - people` · `ناس` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `kl - every` · `كُلّ` · 11 shared ayahs
+- `$Y' - thing` · `شَىْء` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 33 shared ayahs
+- `Drb - strike` · `ضرب` · 29 shared ayahs
+- `kfr - disbelieve` · `كفر` · 16 shared ayahs
+- `>ns - people` · `أنس` · 15 shared ayahs
+- `$y> - thing` · `شيأ` · 14 shared ayahs
 
 ## Graph connections
 

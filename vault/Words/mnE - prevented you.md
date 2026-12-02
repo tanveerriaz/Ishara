@@ -2,12 +2,42 @@
 type: word
 lemma: "مَنَعَ"
 slug: "mnE - prevented you"
+root: "mnE"
+root_ar: "منع"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَنَعَ", "منع"]
 ---
 
 # mnE - prevented you
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 9 written forms
+- **Root:** `منع` — across all its lemmas the root occurs in 17 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `>wl - first` · `أَوَّل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

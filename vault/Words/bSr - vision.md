@@ -2,12 +2,49 @@
 type: word
 lemma: "بَصَر"
 slug: "bSr - vision"
+root: "bSr"
+root_ar: "بصر"
 surah_count: 29
 ayah_count: 44
+occurrence_count: 48
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَصَر", "بصر"]
 ---
 
 # bSr - vision
+
+## At a glance
+
+- **Counts:** 29 surahs · 44 ayahs · 48 occurrences · 30 written forms
+- **Root:** `بصر` — across all its lemmas the root occurs in 139 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bSyr - all-seer` · `بَصِير` · 51 ayahs
+- `>bSr - see` · `أَبْصَرَ` · 26 ayahs
+- `bSyrp - enlightenment` · `بَصِيرَة` · 7 ayahs
+- `mbSr - giving visibility` · `مُبْصِر` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smE - hearing` · `سَمْع` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `qlb - hearts` · `قَلْب` · 8 shared ayahs
+- `f&Ad - hearts` · `فُؤاد` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `smE - all-hearer` · `سمع` · 16 shared ayahs
+- `qlb - hearts` · `قلب` · 11 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "ضُحًى"
 slug: "DHY - its brightness"
+root: "DHw"
+root_ar: "ضحو"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضُحًى", "ضحى"]
 ---
 
 # DHY - its brightness
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `ضحو` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>mn - you secure` · `أَمِنَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

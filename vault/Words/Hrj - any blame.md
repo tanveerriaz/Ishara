@@ -2,12 +2,42 @@
 type: word
 lemma: "حَرَج"
 slug: "Hrj - any blame"
+root: "Hrj"
+root_ar: "حرج"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرَج", "حرج"]
 ---
 
 # Hrj - any blame
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 15 occurrences · 6 written forms
+- **Root:** `حرج` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `mryD - sick` · `مَرِيض` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `mrD - disease` · `مرض` · 4 shared ayahs
+- `nfs - themselves` · `نفس` · 4 shared ayahs
 
 ## Graph connections
 

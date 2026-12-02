@@ -2,12 +2,49 @@
 type: word
 lemma: "فَصْل"
 slug: "fSl - judgment"
+root: "fSl"
+root_ar: "فصل"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَصْل", "فصل"]
 ---
 
 # fSl - judgment
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `فصل` — across all its lemmas the root occurs in 42 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fSl - we explain` · `فَصَّلَ` · 17 ayahs
+- `fSl - will judge` · `فَصَلَ` · 5 ayahs
+- `tfSyl - explanation` · `تَفْصِيل` · 5 ayahs
+- `fSAl - weaning` · `فِصال` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `myqAt - appointment` · `مِيقات` · 2 shared ayahs
+- `$dd - we strengthened` · `شَدَدْ` · 1 shared ayah
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 6 shared ayahs
+- `jmE - all` · `جمع` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `wqt - appointment` · `وقت` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "مَرَدّ"
 slug: "mrd - return"
+root: "rdd"
+root_ar: "ردد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرَدّ", "مرد"]
 ---
 
 # mrd - return
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `ردد` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rd - returned` · `رَدَّ` · 35 ayahs
+- `Artd - turns away` · `ارْتَدَّ` · 8 ayahs
+- `rd - repel it` · `رَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

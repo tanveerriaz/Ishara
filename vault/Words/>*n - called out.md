@@ -2,12 +2,49 @@
 type: word
 lemma: "أَذَّنَ"
 slug: ">*n - called out"
+root: ">*n"
+root_ar: "أذن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَذَّنَ", "أذن"]
 ---
 
 # >*n - called out
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أذن` — across all its lemmas the root occurs in 90 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<*n - by permission` · `إِذْن` · 35 ayahs
+- `>*n - permits` · `أَذِنَ` · 23 ayahs
+- `>*n - ears` · `أُذُن` · 16 ayahs
+- `Ast>*n - ask permission` · `اسْتَأْذَنَ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Hj - by hajj` · `حَجّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Hjj - argument` · `حجج` · 1 shared ayah
 
 ## Graph connections
 

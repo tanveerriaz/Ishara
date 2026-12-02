@@ -2,12 +2,46 @@
 type: word
 lemma: "أَصْل"
 slug: ">Sl - its root"
+root: ">Sl"
+root_ar: "أصل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصْل", "أصل"]
 ---
 
 # >Sl - its root
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أصل` — across all its lemmas the root occurs in 10 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Syl - evening` · `أَصِيل` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$jrp - tree` · `شَجَرَة` · 2 shared ayahs
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>xzy - disgrace me` · `أَخْزَيْ` · 1 shared ayah
+- `Drb - strike` · `ضَرَبَ` · 1 shared ayah
+- `Tybp - good things` · `طَيِّبَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$jr - tree` · `شجر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `Drb - strike` · `ضرب` · 1 shared ayah
+- `Tyb - good things` · `طيب` · 1 shared ayah
 
 ## Graph connections
 

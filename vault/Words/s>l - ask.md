@@ -2,12 +2,48 @@
 type: word
 lemma: "سَأَلَ"
 slug: "s>l - ask"
+root: "s>l"
+root_ar: "سأل"
 surah_count: 42
 ayah_count: 96
+occurrence_count: 106
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَأَلَ", "سأل"]
 ---
 
 # s>l - ask
+
+## At a glance
+
+- **Counts:** 42 surahs · 96 ayahs · 106 occurrences · 58 written forms
+- **Root:** `سأل` — across all its lemmas the root occurs in 118 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ytsA'l - you ask` · `يَتَساءَلُ` · 9 ayahs
+- `sA}l - ask` · `سائِل` · 7 ayahs
+- `ms}wl - questioned` · `مَسْئُول` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 37 shared ayahs
+- `kAn - is` · `كانَ` · 21 shared ayahs
+- `>jr - reward` · `أَجْر` · 19 shared ayahs
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 37 shared ayahs
+- `allah - God` · `الله` · 33 shared ayahs
+- `Elm - knowledge` · `علم` · 25 shared ayahs
+- `kwn - is` · `كون` · 21 shared ayahs
+- `>jr - reward` · `أجر` · 19 shared ayahs
 
 ## Graph connections
 

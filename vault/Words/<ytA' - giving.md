@@ -2,12 +2,48 @@
 type: word
 lemma: "إِيتاء"
 slug: "<ytA' - giving"
+root: ">ty"
+root_ar: "أتي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِيتاء", "إيتاء"]
 ---
 
 # <ytA' - giving
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أتي` — across all its lemmas the root occurs in 486 ayahs (72 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>tY - comes them` · `أَتَى` · 240 ayahs
+- `AtY - give` · `آتَى` · 240 ayahs
+- `Aty - surely coming` · `آتِي` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 2 shared ayahs
+- `zkAp - zakah` · `زَكاة` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `<HsAn - good` · `إِحْسان` · 1 shared ayah
+- `<mAm - leaders` · `إِمام` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Slw - prayer` · `صلو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

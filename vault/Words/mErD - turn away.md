@@ -2,12 +2,49 @@
 type: word
 lemma: "مُعْرِض"
 slug: "mErD - turn away"
+root: "ErD"
+root_ar: "عرض"
 surah_count: 15
 ayah_count: 19
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُعْرِض", "معرض"]
 ---
 
 # mErD - turn away
+
+## At a glance
+
+- **Counts:** 15 surahs · 19 ayahs · 19 occurrences · 3 written forms
+- **Root:** `عرض` — across all its lemmas the root occurs in 72 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 30 ayahs
+- `ErD - will presented` · `عَرَضَ` · 11 ayahs
+- `ErD - goods` · `عَرَض` · 5 ayahs
+- `ErD - its width` · `عَرْض` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 8 shared ayahs
+- `*kr - reminder` · `ذكر` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "نادَى"
 slug: "nAdY - he called"
+root: "ndy"
+root_ar: "ندي"
 surah_count: 23
 ayah_count: 44
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نادَى", "نادى"]
 ---
 
 # nAdY - he called
+
+## At a glance
+
+- **Counts:** 23 surahs · 44 ayahs · 44 occurrences · 24 written forms
+- **Root:** `ندي` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 17 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 17 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `ywm - day` · `يوم` · 7 shared ayahs
 
 ## Graph connections
 

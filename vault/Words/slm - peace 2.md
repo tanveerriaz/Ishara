@@ -2,12 +2,50 @@
 type: word
 lemma: "سَلْم"
 slug: "slm - peace 2"
+root: "slm"
+root_ar: "سلم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَلْم", "سلم"]
 ---
 
 # slm - peace 2
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+- `Eml - deeds` · `عَمَل` · 1 shared ayah
+- `dEA - call` · `دَعا` · 1 shared ayah
+- `smyE - all-hearer` · `سَمِيع` · 1 shared ayah
+- `twkl - put trust` · `تَوَكَّلْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Elw - high` · `علو` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `dEw - call` · `دعو` · 1 shared ayah
 
 ## Graph connections
 

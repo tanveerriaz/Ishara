@@ -2,12 +2,42 @@
 type: word
 lemma: "جَحَدُ"
 slug: "jHd - they reject"
+root: "jHd"
+root_ar: "جحد"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَحَدُ", "جحد"]
 ---
 
 # jHd - they reject
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 4 written forms
+- **Root:** `جحد` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `EAd - aad` · `عاد` · 2 shared ayahs
+- `ZAlm - wrongdoers` · `ظالِم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 10 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "نَفَر"
 slug: "nfr - men"
+root: "nfr"
+root_ar: "نفر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفَر", "نفر"]
 ---
 
 # nfr - men
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `نفر` — across all its lemmas the root occurs in 16 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nfr - go forth` · `نَفَرَ` · 6 ayahs
+- `nfwr - aversion` · `نُفُور` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `AstmE - listen` · `اسْتَمَعَ` · 2 shared ayahs
+- `jn - gardens` · `جِنّ` · 2 shared ayahs
+- `qr'An - quran` · `قُرْءان` · 2 shared ayahs
+- `>Ez - mightier` · `أَعَزّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `qr> - quran` · `قرأ` · 2 shared ayahs
+- `smE - all-hearer` · `سمع` · 2 shared ayahs
+- `Ejb - pleases you` · `عجب` · 1 shared ayah
 
 ## Graph connections
 

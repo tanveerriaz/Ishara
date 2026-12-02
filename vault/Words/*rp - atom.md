@@ -2,12 +2,46 @@
 type: word
 lemma: "ذَرَّة"
 slug: "*rp - atom"
+root: "*rr"
+root_ar: "ذرر"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَرَّة", "ذرة"]
 ---
 
 # *rp - atom
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `ذرر` — across all its lemmas the root occurs in 36 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*ryp - offspring` · `ذُرِّيَّة` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mvqAl - weight` · `مِثْقال` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>kbr - greater` · `أَكْبَر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `vql - heavy` · `ثقل` · 6 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

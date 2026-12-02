@@ -2,12 +2,46 @@
 type: word
 lemma: "لَيْل"
 slug: "lyl - night"
+root: "lyl"
+root_ar: "ليل"
 surah_count: 48
 ayah_count: 75
+occurrence_count: 84
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَيْل", "ليل"]
 ---
 
 # lyl - night
+
+## At a glance
+
+- **Counts:** 48 surahs · 75 ayahs · 84 occurrences · 15 written forms
+- **Root:** `ليل` — across all its lemmas the root occurs in 81 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lylp - nights` · `لَيْلَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nhAr - day` · `نَهار` · 42 shared ayahs
+- `Ayp - signs` · `آيَة` · 17 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 16 shared ayahs
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `$ms - sun` · `شَمْس` · 12 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nhr - day` · `نهر` · 42 shared ayahs
+- `qwm - upright` · `قوم` · 21 shared ayahs
+- `>yy - signs` · `أيي` · 17 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `jEl - we made` · `جعل` · 16 shared ayahs
 
 ## Graph connections
 

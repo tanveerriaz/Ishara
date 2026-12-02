@@ -2,12 +2,46 @@
 type: word
 lemma: "حَرْب"
 slug: "Hrb - war"
+root: "Hrb"
+root_ar: "حرب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرْب", "حرب"]
 ---
 
 # Hrb - war
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `حرب` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHrAb - prayer chamber` · `مِحْراب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `$dd - we strengthened` · `شَدَدْ` · 1 shared ayah
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَشِير"
 slug: "b$yr - bearer glad tidings"
+root: "b$r"
+root_ar: "بشر"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَشِير", "بشير"]
 ---
 
 # b$yr - bearer glad tidings
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 9 occurrences · 5 written forms
+- **Root:** `بشر` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b$r - give tidings` · `بُشِّرَ` · 37 ayahs
+- `b$r - man` · `بَشَر` · 37 ayahs
+- `b$rY - glad tidings` · `بُشْرَى` · 15 ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 9 ayahs
+- `ystb$r - rejoice` · `يَسْتَبْشِرُ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `n*yr - warner` · `نَذِير` · 7 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `n*r - warner` · `نذر` · 7 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `kvr - them` · `كثر` · 3 shared ayahs
 
 ## Graph connections
 

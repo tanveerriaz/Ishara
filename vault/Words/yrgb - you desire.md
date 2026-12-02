@@ -2,12 +2,46 @@
 type: word
 lemma: "يَرْغَبُ"
 slug: "yrgb - you desire"
+root: "rgb"
+root_ar: "رغب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَرْغَبُ", "يرغب"]
 ---
 
 # yrgb - you desire
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `رغب` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rAgb - turn hopes` · `راغِب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ktb - prescribed` · `كَتَبَ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
 
 ## Graph connections
 

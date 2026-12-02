@@ -2,12 +2,50 @@
 type: word
 lemma: "أَجْمَعُ"
 slug: ">jmE - agreed"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَجْمَعُ", "أجمع"]
 ---
 
 # >jmE - agreed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jmyE - all` · `جَمِيع` · 50 ayahs
+- `>jmE - all` · `أَجْمَع` · 26 ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 22 ayahs
+- `jmE - two hosts` · `جَمْع` · 13 ayahs
+- `jAmE - will gather` · `جامِع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 3 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nb> - news` · `نَبَأ` · 2 shared ayahs
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `nb> - prophet` · `نبأ` · 3 shared ayahs
+- `gyb - unseen` · `غيب` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `wHy - we revealed` · `وحي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,44 @@
 type: word
 lemma: "خُلُق"
 slug: "xlq - custom"
+root: "xlq"
+root_ar: "خلق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُلُق", "خلق"]
 ---
 
 # xlq - custom
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `خلق` — across all its lemmas the root occurs in 218 ayahs (75 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xlq - created` · `خَلَقَ` · 168 ayahs
+- `xlq - creation` · `خَلْق` · 46 ayahs
+- `xAlq - creator` · `خالِق` · 12 ayahs
+- `xlAq - portion` · `خَلاق` · 4 ayahs
+- `xlAq - creator` · `خَلّاق` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>wl - first` · `أول` · 1 shared ayah
+- `EZm - great` · `عظم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "فاكِه"
 slug: "fAkh - amusement"
+root: "fkh"
+root_ar: "فكه"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فاكِه", "فاكه"]
 ---
 
 # fAkh - amusement
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فكه` — across all its lemmas the root occurs in 19 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fAkhp - fruits` · `فاكِهَة` · 11 ayahs
+- `fwAkh - fruits` · `فَواكِه` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `jHym - hellfire` · `جَحِيم` · 1 shared ayah
+- `jnp - gardens` · `جَنَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `SHb - companion` · `صحب` · 1 shared ayah
+- `jHm - hellfire` · `جحم` · 1 shared ayah
+- `jnn - gardens` · `جنن` · 1 shared ayah
 
 ## Graph connections
 

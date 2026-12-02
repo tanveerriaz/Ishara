@@ -2,12 +2,46 @@
 type: word
 lemma: "مَلَأ"
 slug: "ml> - chiefs"
+root: "ml>"
+root_ar: "ملأ"
 surah_count: 12
 ayah_count: 30
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَلَأ", "ملأ"]
 ---
 
 # ml> - chiefs
+
+## At a glance
+
+- **Counts:** 12 surahs · 30 ayahs · 30 occurrences · 11 written forms
+- **Root:** `ملأ` — across all its lemmas the root occurs in 40 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ml}t - surely` · `مُلِئَتْ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 21 shared ayahs
+- `qwm - people` · `قَوْم` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `r>Y - you see` · `رَأَى` · 6 shared ayahs
+- `>y - o you` · `أَيّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 21 shared ayahs
+- `qwm - upright` · `قوم` · 15 shared ayahs
+- `>yy - signs` · `أيي` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
 
 ## Graph connections
 

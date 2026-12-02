@@ -2,12 +2,50 @@
 type: word
 lemma: "نَذِير"
 slug: "n*yr - warner"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 27
 ayah_count: 54
+occurrence_count: 58
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَذِير", "نذير"]
 ---
 
 # n*yr - warner
+
+## At a glance
+
+- **Counts:** 27 surahs · 54 ayahs · 58 occurrences · 21 written forms
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>n*r - warn` · `أَنذَرَ` · 40 ayahs
+- `mn*r - warners` · `مُنذِر` · 15 ayahs
+- `mn*r - were warned` · `مُنذَر` · 5 ayahs
+- `n*r - you vow` · `نَذَرْ` · 4 ayahs
+- `n*r - vows` · `نَذْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 12 shared ayahs
+- `mbyn - clear` · `مُبِين` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 16 shared ayahs
+- `byn - clear` · `بين` · 15 shared ayahs
+- `rsl - messenger` · `رسل` · 15 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `b$r - man` · `بشر` · 12 shared ayahs
 
 ## Graph connections
 

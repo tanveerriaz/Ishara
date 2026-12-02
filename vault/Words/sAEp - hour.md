@@ -2,12 +2,42 @@
 type: word
 lemma: "ساعَة"
 slug: "sAEp - hour"
+root: "swE"
+root_ar: "سوع"
 surah_count: 26
 ayah_count: 43
+occurrence_count: 48
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ساعَة", "ساعة"]
 ---
 
 # sAEp - hour
+
+## At a glance
+
+- **Counts:** 26 surahs · 43 ayahs · 48 occurrences · 15 written forms
+- **Root:** `سوع` — across all its lemmas the root occurs in 44 ayahs (27 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `ywm - day` · `يَوْم` · 10 shared ayahs
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `>tY - comes them` · `أَتَى` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `>ty - give` · `أتي` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 10 shared ayahs
+- `ywm - day` · `يوم` · 10 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "صَيْحَة"
 slug: "SyHp - shout"
+root: "SyH"
+root_ar: "صيح"
 surah_count: 9
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَيْحَة", "صيحة"]
 ---
 
 # SyHp - shout
+
+## At a glance
+
+- **Counts:** 9 surahs · 13 ayahs · 13 occurrences · 4 written forms
+- **Root:** `صيح` — across all its lemmas the root occurs in 13 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 7 shared ayahs
+- `wAHdp - single` · `واحِدَة` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 3 shared ayahs
+- `>SbH - they became` · `أَصْبَحَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 7 shared ayahs
+- `wHd - one` · `وحد` · 5 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `SbH - morning` · `صبح` · 3 shared ayahs
 
 ## Graph connections
 

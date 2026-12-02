@@ -2,12 +2,47 @@
 type: word
 lemma: "غَرُور"
 slug: "grwr - deceiver"
+root: "grr"
+root_ar: "غرر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَرُور", "غرور"]
 ---
 
 # grwr - deceiver
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `غرر` — across all its lemmas the root occurs in 21 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gr - deceive you` · `غَرَّ` · 12 ayahs
+- `grwr - delusion` · `غُرُور` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `HyAp - life` · `حَياة` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "ادّارَكَ"
 slug: "AdArk - arrested"
+root: "drk"
+root_ar: "درك"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ادّارَكَ", "ادارك"]
 ---
 
 # AdArk - arrested
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `درك` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>drk - overtakes him` · `أَدْرَكَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$k - doubt` · `شَكّ` · 1 shared ayah
+- `<ns - men` · `إِنس` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$kk - doubt` · `شكك` · 1 shared ayah
+- `*mm - disgraced` · `ذمم` · 1 shared ayah
 
 ## Graph connections
 

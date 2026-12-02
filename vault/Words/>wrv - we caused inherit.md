@@ -2,12 +2,47 @@
 type: word
 lemma: "أَوْرَثَ"
 slug: ">wrv - we caused inherit"
+root: "wrv"
+root_ar: "ورث"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوْرَثَ", "أورث"]
 ---
 
 # >wrv - we caused inherit
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 9 written forms
+- **Root:** `ورث` — across all its lemmas the root occurs in 34 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wrv - will inherit` · `وَرِثَ` · 12 ayahs
+- `wArv - inheritors` · `وارِث` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 4 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 3 shared ayahs
+- `bnY - children` · `بُنَىّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `jnn - gardens` · `جنن` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
 
 ## Graph connections
 

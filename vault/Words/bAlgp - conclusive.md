@@ -2,12 +2,50 @@
 type: word
 lemma: "بالِغَة"
 slug: "bAlgp - conclusive"
+root: "blg"
+root_ar: "بلغ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بالِغَة", "بالغة"]
 ---
 
 # bAlgp - conclusive
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بلغ` — across all its lemmas the root occurs in 73 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blg - he reached` · `بَلَغَ` · 38 ayahs
+- `blAg - conveyance` · `بَلاغ` · 15 ayahs
+- `bAlg - reaching` · `بالِغ` · 6 ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 5 ayahs
+- `blg - convey` · `بَلَّغْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>gnt - will avail` · `أَغْنَتْ` · 1 shared ayah
+- `>jmE - all` · `أَجْمَع` · 1 shared ayah
+- `Hjp - argument` · `حُجَّة` · 1 shared ayah
+- `Hkm - judge` · `حَكَمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hkm - all-wise` · `حكم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `Hjj - argument` · `حجج` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `gny - will avail` · `غني` · 1 shared ayah
 
 ## Graph connections
 

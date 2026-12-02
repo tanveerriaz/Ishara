@@ -2,12 +2,41 @@
 type: word
 lemma: "مُصَلّي"
 slug: "mSly - pray"
+root: "Slw"
+root_ar: "صلو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُصَلّي", "مصلي"]
 ---
 
 # mSly - pray
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `صلو` — across all its lemmas the root occurs in 90 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 78 ayahs
+- `SlY - send blessings` · `صَلَّى` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 1 shared ayah
+- `qAl - say` · `قالَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 1 shared ayah
+- `qwl - say` · `قول` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "مَطَر"
 slug: "mTr - rain"
+root: "mTr"
+root_ar: "مطر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَطَر", "مطر"]
 ---
 
 # mTr - rain
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 7 occurrences · 4 written forms
+- **Root:** `مطر` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mTrt - we rained` · `أُمْطِرَتْ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `mn*r - were warned` · `مُنذَر` · 2 shared ayahs
+- `sA' - evil` · `ساءَ` · 2 shared ayahs
+- `>*Y - hurt` · `أَذًى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `sw> - evil` · `سوأ` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `n*r - warner` · `نذر` · 2 shared ayahs
+- `>*y - hurt` · `أذي` · 1 shared ayah
 
 ## Graph connections
 

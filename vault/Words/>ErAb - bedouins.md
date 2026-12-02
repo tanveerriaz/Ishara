@@ -2,12 +2,46 @@
 type: word
 lemma: "أَعْراب"
 slug: ">ErAb - bedouins"
+root: "Erb"
+root_ar: "عرب"
 surah_count: 4
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْراب", "أعراب"]
 ---
 
 # >ErAb - bedouins
+
+## At a glance
+
+- **Counts:** 4 surahs · 10 ayahs · 10 occurrences · 2 written forms
+- **Root:** `عرب` — across all its lemmas the root occurs in 22 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Erby - arabic` · `عَرَبِيّ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 5 shared ayahs
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `rsl - messenger` · `رسل` · 5 shared ayahs
+- `nfq - hypocrites` · `نفق` · 4 shared ayahs
+- `>hl - people` · `أهل` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
 
 ## Graph connections
 

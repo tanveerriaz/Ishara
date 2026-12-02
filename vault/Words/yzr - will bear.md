@@ -2,12 +2,47 @@
 type: word
 lemma: "يَزِرُ"
 slug: "yzr - will bear"
+root: "wzr"
+root_ar: "وزر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَزِرُ", "يزر"]
 ---
 
 # yzr - will bear
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 2 written forms
+- **Root:** `وزر` — across all its lemmas the root occurs in 14 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wzr - burden` · `وِزْر` · 11 ayahs
+- `wAzrp - bearer burdens` · `وازِرَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - other` · `آخَر` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Hml - will bear` · `حَمَلَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Hml - will bear` · `حمل` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
 
 ## Graph connections
 

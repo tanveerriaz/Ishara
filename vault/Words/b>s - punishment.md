@@ -2,12 +2,47 @@
 type: word
 lemma: "بَأْس"
 slug: "b>s - punishment"
+root: "b>s"
+root_ar: "بأس"
 surah_count: 15
 ayah_count: 24
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَأْس", "بأس"]
 ---
 
 # b>s - punishment
+
+## At a glance
+
+- **Counts:** 15 surahs · 24 ayahs · 25 occurrences · 17 written forms
+- **Root:** `بأس` — across all its lemmas the root occurs in 70 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 39 ayahs
+- `b>sA' - adversity` · `بَأْساء` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 6 shared ayahs
+- `jA' - came them` · `جاءَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qwm - people` · `قَوْم` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `qwm - upright` · `قوم` · 8 shared ayahs
+- `$dd - severe` · `شدد` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
 
 ## Graph connections
 

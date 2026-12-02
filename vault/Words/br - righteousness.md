@@ -2,12 +2,46 @@
 type: word
 lemma: "بِرّ"
 slug: "br - righteousness"
+root: "brr"
+root_ar: "برر"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بِرّ", "بر"]
 ---
 
 # br - righteousness
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 8 occurrences · 4 written forms
+- **Root:** `برر` — across all its lemmas the root occurs in 30 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `br - land` · `بَرّ` · 22 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 3 shared ayahs
+- `<vm - sin` · `إِثْم` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `EdwAn - transgression` · `عُدْوان` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `wqy - fear` · `وقي` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

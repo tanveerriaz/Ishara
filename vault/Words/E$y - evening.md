@@ -2,12 +2,42 @@
 type: word
 lemma: "عَشِيّ"
 slug: "E$y - evening"
+root: "E$w"
+root_ar: "عشو"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَشِيّ", "عشي"]
 ---
 
 # E$y - evening
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 4 written forms
+- **Root:** `عشو` — across all its lemmas the root occurs in 14 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `sbH - glorify` · `سَبَّحَ` · 4 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `ErD - will presented` · `عَرَضَ` · 2 shared ayahs
+- `Hmd - all praise` · `حَمْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bkr - morning` · `بكر` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `sbH - glory` · `سبح` · 4 shared ayahs
+- `gdw - tomorrow` · `غدو` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
 
 ## Graph connections
 

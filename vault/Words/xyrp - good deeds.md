@@ -2,12 +2,48 @@
 type: word
 lemma: "خَيْرَة"
 slug: "xyrp - good deeds"
+root: "xyr"
+root_ar: "خير"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَيْرَة", "خيرة"]
 ---
 
 # xyrp - good deeds
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 10 occurrences · 5 written forms
+- **Root:** `خير` — across all its lemmas the root occurs in 178 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xyr - better` · `خَيْر` · 162 ayahs
+- `AxtAr - chose` · `اخْتارَ` · 4 ayahs
+- `xyrp - choice` · `خِيَرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `ysArE - hasten` · `يُسارِعُ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Astbq - so race` · `اسْتَبَقَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `sbq - preceded` · `سبق` · 4 shared ayahs
+- `srE - swift` · `سرع` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

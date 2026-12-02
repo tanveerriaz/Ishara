@@ -2,12 +2,50 @@
 type: word
 lemma: "تَنزِيل"
 slug: "tnzyl - revelation"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 14
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَنزِيل", "تنزيل"]
 ---
 
 # tnzyl - revelation
+
+## At a glance
+
+- **Counts:** 14 surahs · 15 ayahs · 15 occurrences · 6 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+- `nzl - descends` · `نَزَلَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ezyz - all-mighty` · `عَزِيز` · 5 shared ayahs
+- `ktAb - book` · `كِتاب` · 5 shared ayahs
+- `EAlm - worlds` · `عالَم` · 4 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `Ezz - all-mighty` · `عزز` · 5 shared ayahs
+- `ktb - book` · `كتب` · 5 shared ayahs
+- `Hkm - all-wise` · `حكم` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
 
 ## Graph connections
 

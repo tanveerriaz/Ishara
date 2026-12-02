@@ -2,12 +2,46 @@
 type: word
 lemma: "لِباس"
 slug: "lbAs - garments"
+root: "lbs"
+root_ar: "لبس"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لِباس", "لباس"]
 ---
 
 # lbAs - garments
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 10 occurrences · 6 written forms
+- **Root:** `لبس` — across all its lemmas the root occurs in 20 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lbs - mix` · `لَبَسْ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `lyl - night` · `لَيْل` · 3 shared ayahs
+- `*hb - gold` · `ذَهَب` · 2 shared ayahs
+- `>sAwr - bracelets` · `أَساوِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `lyl - night` · `ليل` · 3 shared ayahs
 
 ## Graph connections
 

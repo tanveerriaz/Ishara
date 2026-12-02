@@ -2,12 +2,47 @@
 type: word
 lemma: "مُنِير"
 slug: "mnyr - enlightening"
+root: "nwr"
+root_ar: "نور"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنِير", "منير"]
 ---
 
 # mnyr - enlightening
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `نور` — across all its lemmas the root occurs in 174 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nAr - fire` · `نار` · 138 ayahs
+- `nwr - light` · `نُور` · 33 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 4 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 2 shared ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 2 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `hdY - guidance` · `هُدًى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ktb - book` · `كتب` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

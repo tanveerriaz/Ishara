@@ -2,12 +2,50 @@
 type: word
 lemma: "مَعْدُودَة"
 slug: "mEdwdp - numbered"
+root: "Edd"
+root_ar: "عدد"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعْدُودَة", "معدودة"]
 ---
 
 # mEdwdp - numbered
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `عدد` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Ed - prepared` · `أَعَدَّ` · 20 ayahs
+- `Edp - number` · `عِدَّة` · 9 ayahs
+- `Ed - you count` · `عَدَّ` · 7 ayahs
+- `Edd - number` · `عَدَد` · 6 ayahs
+- `Ed - number` · `عَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `ms - touches` · `مَسَّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

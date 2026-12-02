@@ -2,12 +2,49 @@
 type: word
 lemma: "مُشْرِك"
 slug: "m$rk - polytheists"
+root: "$rk"
+root_ar: "شرك"
 surah_count: 19
 ayah_count: 43
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُشْرِك", "مشرك"]
 ---
 
 # m$rk - polytheists
+
+## At a glance
+
+- **Counts:** 19 surahs · 43 ayahs · 44 occurrences · 13 written forms
+- **Root:** `شرك` — across all its lemmas the root occurs in 143 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 67 ayahs
+- `$ryk - partners` · `شَرِيك` · 34 ayahs
+- `$rk - associating partners` · `شِرْك` · 5 ayahs
+- `m$rkp - polytheist women` · `مُشْرِكَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 18 shared ayahs
+- `Hnyf - upright` · `حَنِيف` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `dyn - religion` · `دِين` · 7 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 25 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
+- `Hnf - upright` · `حنف` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `qwm - upright` · `قوم` · 9 shared ayahs
 
 ## Graph connections
 

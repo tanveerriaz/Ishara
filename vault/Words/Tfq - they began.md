@@ -2,12 +2,42 @@
 type: word
 lemma: "طَفِقَ"
 slug: "Tfq - they began"
+root: "Tfq"
+root_ar: "طفق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَفِقَ", "طفق"]
 ---
 
 # Tfq - they began
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `طفق` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bdA - will appear` · `بَدا` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sw'p - shame` · `سَوْءَة` · 2 shared ayahs
+- `wrq - leaves` · `وَرَق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bdw - you reveal` · `بدو` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
+- `wrq - leaves` · `ورق` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "يَمّ"
 slug: "ym - sea"
+root: "ymm"
+root_ar: "يمم"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَمّ", "يم"]
 ---
 
 # ym - sea
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 8 occurrences · 3 written forms
+- **Root:** `يمم` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tymm - aim at` · `تَيَمَّمُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+- `jnd - hosts` · `جُند` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nZr - see` · `نَظَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `jnd - hosts` · `جند` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
+- `nZr - see` · `نظر` · 2 shared ayahs
 
 ## Graph connections
 

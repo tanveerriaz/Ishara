@@ -2,12 +2,48 @@
 type: word
 lemma: "أَشَدّ"
 slug: ">$d - stronger"
+root: "$dd"
+root_ar: "شدد"
 surah_count: 18
 ayah_count: 29
+occurrence_count: 31
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَشَدّ", "أشد"]
 ---
 
 # >$d - stronger
+
+## At a glance
+
+- **Counts:** 18 surahs · 29 ayahs · 31 occurrences · 5 written forms
+- **Root:** `شدد` — across all its lemmas the root occurs in 99 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$dyd - severe` · `شَدِيد` · 56 ayahs
+- `>$d - maturity` · `أَشُدّ` · 8 ayahs
+- `$dd - we strengthened` · `شَدَدْ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qwp - strength` · `قُوَّة` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `qbl - before` · `قَبْل` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `qwy - strength` · `قوي` · 9 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `qbl - before` · `قبل` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

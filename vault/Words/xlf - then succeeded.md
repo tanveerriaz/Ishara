@@ -2,12 +2,50 @@
 type: word
 lemma: "خَلَفَ"
 slug: "xlf - then succeeded"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَلَفَ", "خلف"]
 ---
 
 # xlf - then succeeded
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>x - brother` · `أَخ` · 2 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
 
 ## Graph connections
 

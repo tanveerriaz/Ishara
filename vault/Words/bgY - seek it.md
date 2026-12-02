@@ -2,12 +2,50 @@
 type: word
 lemma: "بَغَى"
 slug: "bgY - seek it"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 17
 ayah_count: 24
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَغَى", "بغى"]
 ---
 
 # bgY - seek it
+
+## At a glance
+
+- **Counts:** 17 surahs · 24 ayahs · 25 occurrences · 21 written forms
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtgY - seek` · `ابْتَغَى` · 33 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `bgy - rebellion` · `بَغْي` · 11 ayahs
+- `ynbgy - appropriate` · `يَنۢبَغِي` · 6 ayahs
+- `bAg - being disobedient` · `باغ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `sbyl - way` · `سَبِيل` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `Ewj - crookedness` · `عِوَج` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `sbl - way` · `سبل` · 7 shared ayahs
+- `>xr - hereafter` · `أخر` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
 
 ## Graph connections
 

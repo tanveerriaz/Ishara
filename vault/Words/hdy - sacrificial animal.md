@@ -2,12 +2,50 @@
 type: word
 lemma: "هَدْي"
 slug: "hdy - sacrificial animal"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هَدْي", "هدي"]
 ---
 
 # hdy - sacrificial animal
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 7 occurrences · 6 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `hdY - guidance` · `هُدًى` · 77 ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 36 ayahs
+- `mhtdy - guided ones` · `مُهْتَدي` · 17 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HrAm - al-haraam` · `حَرام` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `msjd - al-masjid` · `مَسْجِد` · 3 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hrm - al-haraam` · `حرم` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Hll - lawful` · `حلل` · 3 shared ayahs
 
 ## Graph connections
 

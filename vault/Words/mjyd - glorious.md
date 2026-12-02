@@ -2,12 +2,42 @@
 type: word
 lemma: "مَجِيد"
 slug: "mjyd - glorious"
+root: "mjd"
+root_ar: "مجد"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَجِيد", "مجيد"]
 ---
 
 # mjyd - glorious
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `مجد` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qr'An - quran` · `قُرْءان` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `Ejb - you wonder` · `عَجِبُ` · 1 shared ayah
+- `Er$ - throne` · `عَرْش` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qr> - quran` · `قرأ` · 2 shared ayahs
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `Ejb - pleases you` · `عجب` · 1 shared ayah
+- `Er$ - throne` · `عرش` · 1 shared ayah
 
 ## Graph connections
 

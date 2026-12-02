@@ -2,12 +2,42 @@
 type: word
 lemma: "ماء"
 slug: "mA' - water"
+root: "mwh"
+root_ar: "موه"
 surah_count: 41
 ayah_count: 60
+occurrence_count: 63
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ماء"]
 ---
 
 # mA' - water
+
+## At a glance
+
+- **Counts:** 41 surahs · 60 ayahs · 63 occurrences · 22 written forms
+- **Root:** `موه` — across all its lemmas the root occurs in 60 ayahs (41 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 27 shared ayahs
+- `>rD - earth` · `أَرْض` · 23 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 22 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 11 shared ayahs
+- `kl - every` · `كُلّ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 28 shared ayahs
+- `nzl - was revealed` · `نزل` · 27 shared ayahs
+- `>rD - earth` · `أرض` · 23 shared ayahs
+- `allah - God` · `الله` · 18 shared ayahs
+- `xrj - brings forth` · `خرج` · 12 shared ayahs
 
 ## Graph connections
 

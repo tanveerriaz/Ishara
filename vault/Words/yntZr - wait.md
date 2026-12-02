@@ -2,12 +2,50 @@
 type: word
 lemma: "يَنتَظِرُ"
 slug: "yntZr - wait"
+root: "nZr"
+root_ar: "نظر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَنتَظِرُ", "ينتظر"]
 ---
 
 # yntZr - wait
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 6 written forms
+- **Root:** `نظر` — across all its lemmas the root occurs in 115 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nZr - see` · `نَظَرَ` · 83 ayahs
+- `ynZr - will reprieved` · `يُنظَرُ` · 12 ayahs
+- `mnZr - given respite` · `مُنظَر` · 6 ayahs
+- `mntZr - ones wait` · `مُنتَظِر` · 6 ayahs
+- `nAZr - observers` · `ناظِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

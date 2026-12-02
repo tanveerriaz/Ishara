@@ -2,12 +2,42 @@
 type: word
 lemma: "عام"
 slug: "EAm - years"
+root: "Ewm"
+root_ar: "عوم"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عام"]
 ---
 
 # EAm - years
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 9 occurrences · 5 written forms
+- **Root:** `عوم` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `lbv - you remained` · `لَبِثَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

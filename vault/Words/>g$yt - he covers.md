@@ -2,12 +2,47 @@
 type: word
 lemma: "أُغْشِيَتْ"
 slug: ">g$yt - he covers"
+root: "g$w"
+root_ar: "غشو"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُغْشِيَتْ", "أغشيت"]
 ---
 
 # >g$yt - he covers
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `غشو` — across all its lemmas the root occurs in 26 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `g$y - overcoming` · `غَشِيَ` · 11 ayahs
+- `gA$yp - overwhelming` · `غاشِيَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lyl - night` · `لَيْل` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `nhAr - day` · `نَهار` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lyl - night` · `ليل` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `nhr - day` · `نهر` · 2 shared ayahs
 
 ## Graph connections
 

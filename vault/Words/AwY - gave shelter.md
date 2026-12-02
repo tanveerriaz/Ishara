@@ -2,12 +2,46 @@
 type: word
 lemma: "آوَى"
 slug: "AwY - gave shelter"
+root: ">wy"
+root_ar: "أوي"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آوَى", "آوى"]
 ---
 
 # AwY - gave shelter
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 7 written forms
+- **Root:** `أوي` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `m>wY - abode` · `مَأْوَى` · 22 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `dxl - enter` · `دَخَلَ` · 2 shared ayahs
+- `hAjr - emigrated` · `هاجَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `nSr - christians` · `نصر` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

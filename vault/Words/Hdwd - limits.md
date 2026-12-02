@@ -2,12 +2,46 @@
 type: word
 lemma: "حُدُود"
 slug: "Hdwd - limits"
+root: "Hdd"
+root_ar: "حدد"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُدُود", "حدود"]
 ---
 
 # Hdwd - limits
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 14 occurrences · 4 written forms
+- **Root:** `حدد` — across all its lemmas the root occurs in 20 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hdyd - iron` · `حَدِيد` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `ytEd - transgresses` · `يَتَعَدَّ` · 3 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 2 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `Edw - enemy` · `عدو` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Hll - lawful` · `حلل` · 3 shared ayahs
 
 ## Graph connections
 

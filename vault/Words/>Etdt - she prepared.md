@@ -2,12 +2,42 @@
 type: word
 lemma: "أَعْتَدَتْ"
 slug: ">Etdt - she prepared"
+root: "Etd"
+root_ar: "عتد"
 surah_count: 9
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْتَدَتْ", "أعتدت"]
 ---
 
 # >Etdt - she prepared
+
+## At a glance
+
+- **Counts:** 9 surahs · 14 ayahs · 14 occurrences · 3 written forms
+- **Root:** `عتد` — across all its lemmas the root occurs in 16 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 7 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 7 shared ayahs
+- `>lym - painful` · `أَلِيم` · 4 shared ayahs
+- `sEyr - blaze` · `سَعِير` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
+- `E*b - punishment` · `عذب` · 7 shared ayahs
+- `>lm - painful` · `ألم` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
 
 ## Graph connections
 

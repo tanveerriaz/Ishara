@@ -2,12 +2,42 @@
 type: word
 lemma: "لَيْسَ"
 slug: "lys - not"
+root: "lys"
+root_ar: "ليس"
 surah_count: 33
 ayah_count: 85
+occurrence_count: 89
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَيْسَ", "ليس"]
 ---
 
 # lys - not
+
+## At a glance
+
+- **Counts:** 33 surahs · 85 ayahs · 89 occurrences · 19 written forms
+- **Root:** `ليس` — across all its lemmas the root occurs in 85 ayahs (33 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 29 shared ayahs
+- `kAn - is` · `كانَ` · 24 shared ayahs
+- `rb - lord` · `رَبّ` · 15 shared ayahs
+- `$Y' - thing` · `شَىْء` · 10 shared ayahs
+- `Amn - believe` · `آمَنَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 49 shared ayahs
+- `qwl - say` · `قول` · 29 shared ayahs
+- `Elm - knowledge` · `علم` · 27 shared ayahs
+- `kwn - is` · `كون` · 24 shared ayahs
+- `kfr - disbelieve` · `كفر` · 15 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "بَكَتْ"
 slug: "bkt - weeping"
+root: "bky"
+root_ar: "بكي"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَكَتْ", "بكت"]
 ---
 
 # bkt - weeping
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `بكي` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `DHkt - laugh` · `ضَحِكَتْ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>b - father` · `أَب` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `jA' - came them` · `جاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `DHk - laugh` · `ضحك` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `E$w - evening` · `عشو` · 1 shared ayah
 
 ## Graph connections
 

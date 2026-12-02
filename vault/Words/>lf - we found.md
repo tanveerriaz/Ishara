@@ -2,12 +2,42 @@
 type: word
 lemma: "أَلْفَ"
 slug: ">lf - we found"
+root: "lfw"
+root_ar: "لفو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْفَ", "ألف"]
 ---
 
 # >lf - we found
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `لفو` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AbA' - forefathers` · `آباء` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>lym - painful` · `أَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>bw - forefathers` · `أبو` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>lm - painful` · `ألم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "عُصْبَة"
 slug: "ESbp - group"
+root: "ESb"
+root_ar: "عصب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُصْبَة", "عصبة"]
 ---
 
 # ESbp - group
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `عصب` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `<fk - lie` · `إِفْك` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>fk - lie` · `أفك` · 1 shared ayah
 
 ## Graph connections
 

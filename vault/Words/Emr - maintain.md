@@ -2,12 +2,47 @@
 type: word
 lemma: "عَمَرُ"
 slug: "Emr - maintain"
+root: "Emr"
+root_ar: "عمر"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَمَرُ", "عمر"]
 ---
 
 # Emr - maintain
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عمر` — across all its lemmas the root occurs in 19 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Emr - life` · `عُمُر` · 7 ayahs
+- `yEmr - granted life` · `يُعَمَّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `msjd - al-masjid` · `مَسْجِد` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$Ahd - witnesses` · `شاهِد` · 1 shared ayah
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `sjd - prostrate` · `سجد` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

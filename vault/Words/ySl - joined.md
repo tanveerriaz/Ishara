@@ -2,12 +2,42 @@
 type: word
 lemma: "يَصِلُ"
 slug: "ySl - joined"
+root: "wSl"
+root_ar: "وصل"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَصِلُ", "يصل"]
 ---
 
 # ySl - joined
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 10 occurrences · 5 written forms
+- **Root:** `وصل` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `myvAq - covenant` · `مِيثاق` · 3 shared ayahs
+- `>fsd - spread corruption` · `أَفْسَدُ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `qTE - cut off` · `قطع` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "سِيقَ"
 slug: "syq - will driven"
+root: "swq"
+root_ar: "سوق"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِيقَ", "سيق"]
 ---
 
 # syq - will driven
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `سوق` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `swq - markets` · `سُوق` · 4 ayahs
+- `sAq - shins` · `ساق` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+- `bAb - gate` · `باب` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `bEd - after` · `بعد` · 2 shared ayahs
 
 ## Graph connections
 

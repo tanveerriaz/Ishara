@@ -2,12 +2,48 @@
 type: word
 lemma: "أَزْكَى"
 slug: ">zkY - purer"
+root: "zkw"
+root_ar: "زكو"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَزْكَى", "أزكى"]
 ---
 
 # >zkY - purer
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `زكو` — across all its lemmas the root occurs in 56 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zkAp - zakah` · `زَكاة` · 32 ayahs
+- `zkY - purify them` · `زَكَّى` · 11 ayahs
+- `tzkY - purifies himself` · `تَزَكَّى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

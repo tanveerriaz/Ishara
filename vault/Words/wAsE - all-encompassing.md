@@ -2,12 +2,49 @@
 type: word
 lemma: "واسِع"
 slug: "wAsE - all-encompassing"
+root: "wsE"
+root_ar: "وسع"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واسِع", "واسع"]
 ---
 
 # wAsE - all-encompassing
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 3 written forms
+- **Root:** `وسع` — across all its lemmas the root occurs in 29 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wsE - encompasses` · `وَسِعَ` · 6 ayahs
+- `sEp - abundance` · `سَعَة` · 5 ayahs
+- `wsE - its capacity` · `وُسْع` · 5 ayahs
+- `wAsEp - spacious` · `واسِعَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 7 shared ayahs
+- `$A' - he wills` · `شاءَ` · 4 shared ayahs
+- `fDl - bounty` · `فَضْل` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `fDl - bounty` · `فضل` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

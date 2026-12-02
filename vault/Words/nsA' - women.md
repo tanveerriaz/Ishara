@@ -2,12 +2,42 @@
 type: word
 lemma: "نِساء"
 slug: "nsA' - women"
+root: "nsw"
+root_ar: "نسو"
 surah_count: 16
 ayah_count: 53
+occurrence_count: 59
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نِساء", "نساء"]
 ---
 
 # nsA' - women
+
+## At a glance
+
+- **Counts:** 16 surahs · 53 ayahs · 59 occurrences · 31 written forms
+- **Root:** `نسو` — across all its lemmas the root occurs in 53 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `qAl - say` · `قالَ` · 18 shared ayahs
+- `Abn - son` · `ابْن` · 11 shared ayahs
+- `rjAl - men` · `رِجال` · 11 shared ayahs
+- `nfs - themselves` · `نَفْس` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 36 shared ayahs
+- `kwn - is` · `كون` · 20 shared ayahs
+- `qwl - say` · `قول` · 18 shared ayahs
+- `Elm - knowledge` · `علم` · 17 shared ayahs
+- `bny - son` · `بني` · 13 shared ayahs
 
 ## Graph connections
 

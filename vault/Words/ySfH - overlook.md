@@ -2,12 +2,42 @@
 type: word
 lemma: "يَصْفَحُ"
 slug: "ySfH - overlook"
+root: "SfH"
+root_ar: "صفح"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَصْفَحُ", "يصفح"]
 ---
 
 # ySfH - overlook
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `صفح` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EfA - pardon` · `عَفا` · 4 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `gfr - forgive` · `غَفَرَ` · 2 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Efw - pardon` · `عفو` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
 
 ## Graph connections
 

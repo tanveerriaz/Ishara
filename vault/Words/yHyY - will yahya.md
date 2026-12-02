@@ -2,12 +2,50 @@
 type: word
 lemma: "يَحْيَى"
 slug: "yHyY - will yahya"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَحْيَى", "يحيى"]
 ---
 
 # yHyY - will yahya
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `>HyA - gives life` · `أَحْيا` · 47 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 8 ayahs
+- `HY - we live` · `حَىَّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SAlH - righteous` · `صالِح` · 2 shared ayahs
+- `b$r - give tidings` · `بُشِّرَ` · 2 shared ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `Asm - name` · `اسْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SlH - righteous deeds` · `صلح` · 3 shared ayahs
+- `b$r - man` · `بشر` · 2 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `HSr - confine` · `حصر` · 1 shared ayah
 
 ## Graph connections
 

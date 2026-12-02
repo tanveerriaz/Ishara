@@ -2,12 +2,46 @@
 type: word
 lemma: "ثَمانِيَة"
 slug: "vmAnyp - eight"
+root: "vmn"
+root_ar: "ثمن"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَمانِيَة", "ثمانية"]
 ---
 
 # vmAnyp - eight
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `ثمن` — across all its lemmas the root occurs in 19 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vmn - price` · `ثَمَن` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `zwj - wives` · `زَوْج` · 2 shared ayahs
+- `*kr - male` · `ذَكَر` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `zwj - wives` · `زوج` · 2 shared ayahs
+- `$ml - left` · `شمل` · 1 shared ayah
 
 ## Graph connections
 

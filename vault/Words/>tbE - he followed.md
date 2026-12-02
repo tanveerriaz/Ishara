@@ -2,12 +2,48 @@
 type: word
 lemma: "أَتْبَعَ"
 slug: ">tbE - he followed"
+root: "tbE"
+root_ar: "تبع"
 surah_count: 12
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَتْبَعَ", "أتبع"]
 ---
 
 # >tbE - he followed
+
+## At a glance
+
+- **Counts:** 12 surahs · 15 ayahs · 15 occurrences · 11 written forms
+- **Root:** `تبع` — across all its lemmas the root occurs in 156 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 123 ayahs
+- `tbE - follows` · `تَبِعَ` · 9 ayahs
+- `tbE - followers` · `تَبَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lEnp - curse` · `لَعْنَة` · 3 shared ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 3 shared ayahs
+- `sbb - course` · `سَبَب` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `$hAb - burning flame` · `شِهاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `lEn - curse` · `لعن` · 3 shared ayahs
+- `sbb - course` · `سبب` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `$hb - burning flame` · `شهب` · 2 shared ayahs
 
 ## Graph connections
 

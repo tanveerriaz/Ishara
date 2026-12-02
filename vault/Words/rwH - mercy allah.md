@@ -2,12 +2,47 @@
 type: word
 lemma: "رَوْح"
 slug: "rwH - mercy allah"
+root: "rwH"
+root_ar: "روح"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَوْح", "روح"]
 ---
 
 # rwH - mercy allah
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 3 occurrences · 2 written forms
+- **Root:** `روح` — across all its lemmas the root occurs in 52 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ryH - wind` · `رِيح` · 28 ayahs
+- `rwH - spirit` · `رُوح` · 20 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `bnY - children` · `بُنَىّ` · 1 shared ayah
+- `jnp - gardens` · `جَنَّة` · 1 shared ayah
+- `kAfr - disbelievers` · `كافِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `Hss - perceived` · `حسس` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `bny - son` · `بني` · 1 shared ayah
 
 ## Graph connections
 

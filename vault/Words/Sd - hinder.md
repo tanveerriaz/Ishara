@@ -2,12 +2,46 @@
 type: word
 lemma: "صَدَّ"
 slug: "Sd - hinder"
+root: "Sdd"
+root_ar: "صدد"
 surah_count: 21
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدَّ", "صد"]
 ---
 
 # Sd - hinder
+
+## At a glance
+
+- **Counts:** 21 surahs · 37 ayahs · 37 occurrences · 23 written forms
+- **Root:** `صدد` — across all its lemmas the root occurs in 41 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Sd - hindering` · `صَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbyl - way` · `سَبِيل` · 22 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 28 shared ayahs
+- `sbl - way` · `سبل` · 22 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `kfr - disbelieve` · `كفر` · 12 shared ayahs
+- `Eml - do` · `عمل` · 9 shared ayahs
 
 ## Graph connections
 

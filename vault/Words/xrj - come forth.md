@@ -2,12 +2,50 @@
 type: word
 lemma: "خَرَجَ"
 slug: "xrj - come forth"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 33
 ayah_count: 51
+occurrence_count: 53
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَرَجَ", "خرج"]
 ---
 
 # xrj - come forth
+
+## At a glance
+
+- **Counts:** 33 surahs · 51 ayahs · 53 occurrences · 23 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `qwm - people` · `قَوْم` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `qwl - say` · `قول` · 18 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `qwm - upright` · `قوم` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 9 shared ayahs
 
 ## Graph connections
 

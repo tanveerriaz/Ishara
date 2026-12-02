@@ -2,12 +2,49 @@
 type: word
 lemma: "كارِه"
 slug: "kArh - averse"
+root: "krh"
+root_ar: "كره"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كارِه", "كاره"]
 ---
 
 # kArh - averse
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `كره` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krh - dislike it` · `كَرِهَ` · 16 ayahs
+- `krh - unwillingly` · `كَرْه` · 5 ayahs
+- `>krh - compel` · `أُكْرِهَ` · 4 ayahs
+- `krh - hardship` · `كُرْه` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hqq - truth` · `حقق` · 4 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

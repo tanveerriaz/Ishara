@@ -2,12 +2,50 @@
 type: word
 lemma: "ناظِر"
 slug: "nAZr - observers"
+root: "nZr"
+root_ar: "نظر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ناظِر", "ناظر"]
 ---
 
 # nAZr - observers
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `نظر` — across all its lemmas the root occurs in 115 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nZr - see` · `نَظَرَ` · 83 ayahs
+- `ynZr - will reprieved` · `يُنظَرُ` · 12 ayahs
+- `yntZr - wait` · `يَنتَظِرُ` · 7 ayahs
+- `mnZr - given respite` · `مُنظَر` · 6 ayahs
+- `mntZr - ones wait` · `مُنتَظِر` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>byD - white` · `أَبْيَض` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `nzE - stripping` · `نَزَعَ` · 2 shared ayahs
+- `yd - hands` · `يَد` · 2 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byD - white` · `بيض` · 2 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
+- `nzE - stripping` · `نزع` · 2 shared ayahs
+- `ydy - hands` · `يدي` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

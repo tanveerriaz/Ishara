@@ -2,12 +2,50 @@
 type: word
 lemma: "آمَنَ"
 slug: "Amn - believe"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 73
 ayah_count: 478
+occurrence_count: 537
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آمَنَ", "آمن"]
 ---
 
 # Amn - believe
+
+## At a glance
+
+- **Counts:** 73 surahs · 478 ayahs · 537 occurrences · 71 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+- `Amn - secure` · `آمِن` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 131 shared ayahs
+- `kAn - is` · `كانَ` · 109 shared ayahs
+- `>y - o you` · `أَيّ` · 100 shared ayahs
+- `rb - lord` · `رَبّ` · 90 shared ayahs
+- `Eml - do` · `عَمِلَ` · 77 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 252 shared ayahs
+- `qwl - say` · `قول` · 138 shared ayahs
+- `>yy - signs` · `أيي` · 137 shared ayahs
+- `kwn - is` · `كون` · 112 shared ayahs
+- `kfr - disbelieve` · `كفر` · 92 shared ayahs
 
 ## Graph connections
 

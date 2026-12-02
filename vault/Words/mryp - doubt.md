@@ -2,12 +2,48 @@
 type: word
 lemma: "مِرْيَة"
 slug: "mryp - doubt"
+root: "mry"
+root_ar: "مري"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِرْيَة", "مرية"]
 ---
 
 # mryp - doubt
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `مري` — across all its lemmas the root occurs in 19 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ymtr - doubt` · `يَمْتَرُ` · 5 ayahs
+- `mmtry - doubters` · `مُمْتَري` · 4 ayahs
+- `tmAr - dispute` · `تَمارَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+- `lqA' - meeting` · `لِقاء` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
 
 ## Graph connections
 

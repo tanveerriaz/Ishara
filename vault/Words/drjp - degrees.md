@@ -2,12 +2,42 @@
 type: word
 lemma: "دَرَجَة"
 slug: "drjp - degrees"
+root: "drj"
+root_ar: "درج"
 surah_count: 14
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَرَجَة", "درجة"]
 ---
 
 # drjp - degrees
+
+## At a glance
+
+- **Counts:** 14 surahs · 18 ayahs · 18 occurrences · 10 written forms
+- **Root:** `درج` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 6 shared ayahs
+- `rfE - we raised` · `رَفَعَ` · 6 shared ayahs
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `$A' - he wills` · `شاءَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `rfE - we raised` · `رفع` · 7 shared ayahs
+- `Eml - do` · `عمل` · 6 shared ayahs
+- `>ty - give` · `أتي` · 5 shared ayahs
 
 ## Graph connections
 

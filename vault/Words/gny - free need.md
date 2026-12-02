@@ -2,12 +2,48 @@
 type: word
 lemma: "غَنِيّ"
 slug: "gny - free need"
+root: "gny"
+root_ar: "غني"
 surah_count: 18
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَنِيّ", "غني"]
 ---
 
 # gny - free need
+
+## At a glance
+
+- **Counts:** 18 surahs · 24 ayahs · 24 occurrences · 11 written forms
+- **Root:** `غني` — across all its lemmas the root occurs in 72 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gnt - will avail` · `أَغْنَتْ` · 28 ayahs
+- `>gnY - availed` · `أَغْنَى` · 15 ayahs
+- `AstgnY - self-sufficient` · `اسْتَغْنَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hmyd - praiseworthy` · `حَمِيد` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 7 shared ayahs
+- `fqyr - poor` · `فَقِير` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 22 shared ayahs
+- `Hmd - praise` · `حمد` · 10 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `>rD - earth` · `أرض` · 7 shared ayahs
 
 ## Graph connections
 

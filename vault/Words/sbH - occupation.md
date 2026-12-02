@@ -2,12 +2,40 @@
 type: word
 lemma: "سَبْح"
 slug: "sbH - occupation"
+root: "sbH"
+root_ar: "سبح"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبْح", "سبح"]
 ---
 
 # sbH - occupation
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `سبح` — across all its lemmas the root occurs in 87 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbHAn - glory` · `سُبْحان` · 41 ayahs
+- `sbH - glorify` · `سَبَّحَ` · 40 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nhAr - day` · `نَهار` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Twl - then` · `طول` · 1 shared ayah
+- `nhr - day` · `نهر` · 1 shared ayah
 
 ## Graph connections
 

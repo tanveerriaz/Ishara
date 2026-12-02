@@ -2,12 +2,48 @@
 type: word
 lemma: "مَتَّعْ"
 slug: "mtE - then i will"
+root: "mtE"
+root_ar: "متع"
 surah_count: 13
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَتَّعْ", "متع"]
 ---
 
 # mtE - then i will
+
+## At a glance
+
+- **Counts:** 13 surahs · 18 ayahs · 18 occurrences · 16 written forms
+- **Root:** `متع` — across all its lemmas the root occurs in 65 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtAE - enjoyment` · `مَتاع` · 35 ayahs
+- `tmtE - enjoy yourselves` · `تَمَتَّعَ` · 11 ayahs
+- `AstmtE - you benefited` · `اسْتَمْتَعَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `HyAp - life` · `حَياة` · 4 shared ayahs
+- `dnyA - world` · `دُنْيا` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Hyy - life` · `حيي` · 4 shared ayahs
+- `dnw - world` · `دنو` · 4 shared ayahs
 
 ## Graph connections
 

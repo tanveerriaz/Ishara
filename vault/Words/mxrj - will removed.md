@@ -2,12 +2,50 @@
 type: word
 lemma: "مُخْرَج"
 slug: "mxrj - will removed"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخْرَج", "مخرج"]
 ---
 
 # mxrj - will removed
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `trAb - dust` · `تُراب` · 2 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 1 shared ayah
+- `AbA' - forefathers` · `آباء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `trb - dust` · `ترب` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `EZm - great` · `عظم` · 1 shared ayah
 
 ## Graph connections
 

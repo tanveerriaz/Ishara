@@ -2,12 +2,47 @@
 type: word
 lemma: "وارِد"
 slug: "wArd - water drawer"
+root: "wrd"
+root_ar: "ورد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وارِد", "وارد"]
 ---
 
 # wArd - water drawer
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ورد` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wrd - he came` · `وَرَدَ` · 2 ayahs
+- `wrd - place` · `وِرْد` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+- `>sr - they conceal` · `أَسَرَّ` · 1 shared ayah
+- `Ebd - worship` · `عَبَدَ` · 1 shared ayah
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `HSb - storm stones` · `حصب` · 1 shared ayah
 
 ## Graph connections
 

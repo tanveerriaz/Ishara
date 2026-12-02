@@ -2,12 +2,46 @@
 type: word
 lemma: "طالَ"
 slug: "TAl - then"
+root: "Twl"
+root_ar: "طول"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طالَ", "طال"]
 ---
 
 # TAl - then
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `طول` — across all its lemmas the root occurs in 10 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Twl - afford` · `طَوْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>md - was distance` · `أَمَد` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>sf - grieved` · `أَسِف` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>md - was distance` · `أمد` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

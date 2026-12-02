@@ -2,12 +2,50 @@
 type: word
 lemma: "سَيِّئ"
 slug: "sy} - evil"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَيِّئ", "سيئ"]
 ---
 
 # sy} - evil
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 53 ayahs
+- `sw' - evil` · `سُوء` · 50 ayahs
+- `sA' - evil` · `ساءَ` · 30 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `sw'p - shame` · `سَوْءَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `AEtrf - have acknowledged` · `اعْتَرَفُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

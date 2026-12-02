@@ -2,12 +2,47 @@
 type: word
 lemma: "إِفْك"
 slug: "<fk - lie"
+root: ">fk"
+root_ar: "أفك"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِفْك", "إفك"]
 ---
 
 # <fk - lie
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 7 written forms
+- **Root:** `أفك` — across all its lemmas the root occurs in 29 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>fk - they deluded` · `أُفِكَ` · 15 ayahs
+- `m&tfkp - overturned cities` · `مُؤْتَفِكَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `dwn - besides` · `دُون` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `dwn - besides` · `دون` · 3 shared ayahs
+- `fry - invent` · `فري` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
 
 ## Graph connections
 

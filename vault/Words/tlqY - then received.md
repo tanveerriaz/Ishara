@@ -2,12 +2,50 @@
 type: word
 lemma: "تَلَقَّى"
 slug: "tlqY - then received"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَلَقَّى", "تلقى"]
 ---
 
 # tlqY - then received
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$mAl - left` · `شِمال` · 1 shared ayah
+- `>fwAh - mouths` · `أَفْواه` · 1 shared ayah
+- `>kbr - greater` · `أَكْبَر` · 1 shared ayah
+- `Adm - o adam` · `آدَم` · 1 shared ayah
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ml - left` · `شمل` · 1 shared ayah
+- `>dm - o adam` · `أدم` · 1 shared ayah
+- `EZm - great` · `عظم` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
 
 ## Graph connections
 

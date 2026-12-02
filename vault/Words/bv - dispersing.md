@@ -2,12 +2,42 @@
 type: word
 lemma: "بَثَّ"
 slug: "bv - dispersing"
+root: "bvv"
+root_ar: "بثث"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَثَّ", "بث"]
 ---
 
 # bv - dispersing
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `بثث` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dAbp - moving creature` · `دابَّة` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `xlq - creation` · `خَلْق` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `dbb - moving creature` · `دبب` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
 
 ## Graph connections
 

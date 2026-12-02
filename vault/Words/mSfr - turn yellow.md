@@ -2,12 +2,42 @@
 type: word
 lemma: "مُصْفَرّ"
 slug: "mSfr - turn yellow"
+root: "Sfr"
+root_ar: "صفر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُصْفَرّ", "مصفر"]
 ---
 
 # mSfr - turn yellow
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `صفر` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `r>Y - you see` · `رَأَى` · 3 shared ayahs
+- `HTAm - debris` · `حُطام` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `*krY - reminder` · `ذِكْرَى` · 1 shared ayah
+- `>Ejb - pleases you` · `أَعْجَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `HTm - debris` · `حطم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

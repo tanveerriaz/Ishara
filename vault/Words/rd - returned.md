@@ -2,12 +2,48 @@
 type: word
 lemma: "رَدَّ"
 slug: "rd - returned"
+root: "rdd"
+root_ar: "ردد"
 surah_count: 20
 ayah_count: 35
+occurrence_count: 36
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَدَّ", "رد"]
 ---
 
 # rd - returned
+
+## At a glance
+
+- **Counts:** 20 surahs · 35 ayahs · 36 occurrences · 25 written forms
+- **Root:** `ردد` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Artd - turns away` · `ارْتَدَّ` · 8 ayahs
+- `mrd - return` · `مَرَدّ` · 6 ayahs
+- `rd - repel it` · `رَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `bEd - after` · `بَعْد` · 7 shared ayahs
+- `rswl - messenger` · `رَسُول` · 7 shared ayahs
+- `>tY - comes them` · `أَتَى` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `>mn - believe` · `أمن` · 12 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `Elm - knowledge` · `علم` · 11 shared ayahs
 
 ## Graph connections
 

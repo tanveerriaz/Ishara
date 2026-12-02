@@ -2,12 +2,42 @@
 type: word
 lemma: "مَضَى"
 slug: "mDY - preceded"
+root: "mDy"
+root_ar: "مضي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَضَى", "مضى"]
 ---
 
 # mDY - preceded
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `مضي` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wl - first` · `أَوَّل` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>brH - will i leave` · `أَبْرَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>wl - first` · `أول` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

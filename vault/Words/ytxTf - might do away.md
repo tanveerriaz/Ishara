@@ -2,12 +2,46 @@
 type: word
 lemma: "يَتَخَطَّفَ"
 slug: "ytxTf - might do away"
+root: "xTf"
+root_ar: "خطف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَخَطَّفَ", "يتخطف"]
 ---
 
 # ytxTf - might do away
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `خطف` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xTf - snatches away` · `خَطِفَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Amn - secure` · `آمِن` · 2 shared ayahs
+- `HrAm - al-haraam` · `حَرام` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `rzq - provision` · `رزق` · 2 shared ayahs
 
 ## Graph connections
 

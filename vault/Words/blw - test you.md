@@ -2,12 +2,47 @@
 type: word
 lemma: "بَلَوْ"
 slug: "blw - test you"
+root: "blw"
+root_ar: "بلو"
 surah_count: 15
 ayah_count: 18
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلَوْ", "بلو"]
 ---
 
 # blw - test you
+
+## At a glance
+
+- **Counts:** 15 surahs · 18 ayahs · 20 occurrences · 18 written forms
+- **Root:** `بلو` — across all its lemmas the root occurs in 35 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtlY - tried` · `ابْتَلَى` · 8 ayahs
+- `blA' - was trial` · `بَلاء` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 4 shared ayahs
+- `Eml - deeds` · `عَمَل` · 4 shared ayahs
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
 
 ## Graph connections
 

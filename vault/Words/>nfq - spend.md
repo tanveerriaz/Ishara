@@ -2,12 +2,47 @@
 type: word
 lemma: "أَنفَقَ"
 slug: ">nfq - spend"
+root: "nfq"
+root_ar: "نفق"
 surah_count: 24
 ayah_count: 55
+occurrence_count: 68
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنفَقَ", "أنفق"]
 ---
 
 # >nfq - spend
+
+## At a glance
+
+- **Counts:** 24 surahs · 55 ayahs · 68 occurrences · 21 written forms
+- **Root:** `نفق` — across all its lemmas the root occurs in 86 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mnAfq - hypocrites` · `مُنافِق` · 25 ayahs
+- `mnAfqp - hypocrite women` · `مُنافِقَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rzq - provides you` · `رَزَقَ` · 14 shared ayahs
+- `Amn - believe` · `آمَنَ` · 12 shared ayahs
+- `sbyl - way` · `سَبِيل` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 39 shared ayahs
+- `rzq - provision` · `رزق` · 16 shared ayahs
+- `qwm - upright` · `قوم` · 14 shared ayahs
+- `>mn - believe` · `أمن` · 13 shared ayahs
+- `sbl - way` · `سبل` · 12 shared ayahs
 
 ## Graph connections
 

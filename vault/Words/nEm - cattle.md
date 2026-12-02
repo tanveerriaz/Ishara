@@ -2,12 +2,50 @@
 type: word
 lemma: "نَعَم"
 slug: "nEm - cattle"
+root: "nEm"
+root_ar: "نعم"
 surah_count: 22
 ayah_count: 31
+occurrence_count: 33
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَعَم", "نعم"]
 ---
 
 # nEm - cattle
+
+## At a glance
+
+- **Counts:** 22 surahs · 31 ayahs · 33 occurrences · 19 written forms
+- **Root:** `نعم` — across all its lemmas the root occurs in 128 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nEmp - favor` · `نِعْمَة` · 49 ayahs
+- `nEym - delight` · `نَعِيم` · 17 ayahs
+- `>nEm - i bestowed` · `أَنْعَمَ` · 16 ayahs
+- `nEm - excellent` · `نِعْمَ` · 16 ayahs
+- `nEmp - pleasant things` · `نَعْمَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 9 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 8 shared ayahs
+- `xlq - created` · `خَلَقَ` · 5 shared ayahs
+- `bTn - bellies` · `بَطْن` · 4 shared ayahs
+- `mtAE - enjoyment` · `مَتاع` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `>kl - eat` · `أكل` · 9 shared ayahs
+- `jEl - we made` · `جعل` · 8 shared ayahs
+- `xlq - create` · `خلق` · 6 shared ayahs
+- `>ns - people` · `أنس` · 5 shared ayahs
 
 ## Graph connections
 

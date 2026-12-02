@@ -2,12 +2,48 @@
 type: word
 lemma: "مُبارَكَة"
 slug: "mbArkp - blessed"
+root: "brk"
+root_ar: "برك"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبارَكَة", "مباركة"]
 ---
 
 # mbArkp - blessed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `برك` — across all its lemmas the root occurs in 32 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tbArk - blessed` · `تَبارَكَ` · 9 ayahs
+- `bArk - we blessed` · `بارَكَ` · 8 ayahs
+- `mbArk - blessed` · `مُبارَك` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$jrp - tree` · `شَجَرَة` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>EmY - blind` · `أَعْمَى` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$jr - tree` · `شجر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `$kw - complain show grief` · `شكو` · 1 shared ayah
+- `$rq - east` · `شرق` · 1 shared ayah
 
 ## Graph connections
 

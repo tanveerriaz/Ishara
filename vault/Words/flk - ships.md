@@ -2,12 +2,46 @@
 type: word
 lemma: "فُلْك"
 slug: "flk - ships"
+root: "flk"
+root_ar: "فلك"
 surah_count: 19
 ayah_count: 23
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُلْك", "فلك"]
 ---
 
 # flk - ships
+
+## At a glance
+
+- **Counts:** 19 surahs · 23 ayahs · 23 occurrences · 5 written forms
+- **Root:** `فلك` — across all its lemmas the root occurs in 25 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `flk - orbit` · `فَلَك` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bHr - sea` · `بَحْر` · 9 shared ayahs
+- `jry - flow` · `جَرَيْ` · 7 shared ayahs
+- `Ayp - signs` · `آيَة` · 6 shared ayahs
+- `kl - every` · `كُلّ` · 6 shared ayahs
+- `>mr - command` · `أَمْر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bHr - sea` · `بحر` · 9 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `jry - flow` · `جري` · 7 shared ayahs
+- `kll - every` · `كلل` · 7 shared ayahs
+- `$kr - gratitude` · `شكر` · 6 shared ayahs
 
 ## Graph connections
 

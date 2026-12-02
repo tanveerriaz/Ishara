@@ -2,12 +2,46 @@
 type: word
 lemma: "غَلَبُ"
 slug: "glb - overcame"
+root: "glb"
+root_ar: "غلب"
 surah_count: 10
 ayah_count: 13
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَلَبُ", "غلب"]
 ---
 
 # glb - overcame
+
+## At a glance
+
+- **Counts:** 10 surahs · 13 ayahs · 15 occurrences · 12 written forms
+- **Root:** `غلب` — across all its lemmas the root occurs in 28 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gAlb - victorious` · `غالِب` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 4 shared ayahs
+- `SAbr - patient ones` · `صابِر` · 3 shared ayahs
+- `<*n - by permission` · `إِذْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Sbr - patient` · `صبر` · 3 shared ayahs
 
 ## Graph connections
 

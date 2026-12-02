@@ -2,12 +2,42 @@
 type: word
 lemma: "يَعْمَهُ"
 slug: "yEmh - wandering blindly"
+root: "Emh"
+root_ar: "عمه"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَعْمَهُ", "يعمه"]
 ---
 
 # yEmh - wandering blindly
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 1 written form
+- **Root:** `عمه` — across all its lemmas the root occurs in 7 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `TgyAn - transgression` · `طُغْيان` · 5 shared ayahs
+- `y*r - leave` · `يَذَرَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Tgy - transgression` · `طغي` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `w*r - leave` · `وذر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
 
 ## Graph connections
 

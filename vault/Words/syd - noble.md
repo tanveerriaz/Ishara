@@ -2,12 +2,42 @@
 type: word
 lemma: "سَيِّد"
 slug: "syd - noble"
+root: "swd"
+root_ar: "سود"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَيِّد", "سيد"]
 ---
 
 # syd - noble
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `سود` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>lf - we found` · `أَلْفَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>lm - painful` · `ألم` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

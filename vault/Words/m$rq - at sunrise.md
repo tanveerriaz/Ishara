@@ -2,12 +2,42 @@
 type: word
 lemma: "مُشْرِق"
 slug: "m$rq - at sunrise"
+root: "$rq"
+root_ar: "شرق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُشْرِق", "مشرق"]
 ---
 
 # m$rq - at sunrise
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `شرق` — across all its lemmas the root occurs in 17 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `m$rq - east` · `مَشْرِق` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tbE - he followed` · `أَتْبَعَ` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `SyHp - shout` · `صَيْحَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `SyH - shout` · `صيح` · 1 shared ayah
+- `tbE - follow` · `تبع` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَيَّنُ"
 slug: "byn - makes clear"
+root: "byn"
+root_ar: "بين"
 surah_count: 12
 ayah_count: 35
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيَّنُ", "بين"]
 ---
 
 # byn - makes clear
+
+## At a glance
+
+- **Counts:** 12 surahs · 35 ayahs · 35 occurrences · 16 written forms
+- **Root:** `بين` — across all its lemmas the root occurs in 454 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byn - between them` · `بَيْن` · 217 ayahs
+- `mbyn - clear` · `مُبِين` · 119 ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 69 ayahs
+- `tbyn - became clear` · `تَبَيَّنَ` · 17 ayahs
+- `mbynp - clear` · `مُبَيِّنَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+- `bEd - after` · `بَعْد` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 25 shared ayahs
+- `>yy - signs` · `أيي` · 17 shared ayahs
+- `Elm - knowledge` · `علم` · 13 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
 
 ## Graph connections
 

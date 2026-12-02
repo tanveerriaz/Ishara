@@ -2,12 +2,49 @@
 type: word
 lemma: "عَرَفَ"
 slug: "Erf - they recognize"
+root: "Erf"
+root_ar: "عرف"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرَفَ", "عرف"]
 ---
 
 # Erf - they recognize
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 20 occurrences · 14 written forms
+- **Root:** `عرف` — across all its lemmas the root occurs in 63 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mErwf - fair manner` · `مَعْرُوف` · 35 ayahs
+- `AEtrf - have acknowledged` · `اعْتَرَفُ` · 3 ayahs
+- `Erf - good` · `عُرْف` · 2 ayahs
+- `Erf - he has made` · `عَرَّفَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `symA - by marks` · `سِيما` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ktAb - book` · `كِتاب` · 3 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `swm - by marks` · `سوم` · 5 shared ayahs
+- `ktb - book` · `كتب` · 4 shared ayahs
+- `nkr - wrong` · `نكر` · 4 shared ayahs
 
 ## Graph connections
 

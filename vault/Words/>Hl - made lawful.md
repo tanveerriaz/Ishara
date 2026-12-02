@@ -2,12 +2,49 @@
 type: word
 lemma: "أَحَلَّ"
 slug: ">Hl - made lawful"
+root: "Hll"
+root_ar: "حلل"
 surah_count: 11
 ayah_count: 18
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحَلَّ", "أحل"]
 ---
 
 # >Hl - made lawful
+
+## At a glance
+
+- **Counts:** 11 surahs · 18 ayahs · 20 occurrences · 14 written forms
+- **Root:** `حلل` — across all its lemmas the root occurs in 43 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hll - lawful` · `حَلَلْ` · 13 ayahs
+- `HlAl - lawful` · `حَلال` · 6 ayahs
+- `Hl - lawful` · `حِلّ` · 4 ayahs
+- `mHl - its destination` · `مَحِلّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hrm - made unlawful` · `حَرَّمَ` · 8 shared ayahs
+- `>y - o you` · `أَيّ` · 5 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 5 shared ayahs
+- `Tybp - good things` · `طَيِّبَة` · 5 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 11 shared ayahs
+- `>yy - signs` · `أيي` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `Tyb - good things` · `طيب` · 5 shared ayahs
 
 ## Graph connections
 

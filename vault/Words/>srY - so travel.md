@@ -2,12 +2,42 @@
 type: word
 lemma: "أَسْرَى"
 slug: ">srY - so travel"
+root: "sry"
+root_ar: "سري"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسْرَى", "أسرى"]
 ---
 
 # >srY - so travel
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `سري` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 4 shared ayahs
+- `lyl - night` · `لَيْل` · 4 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ebd - worship` · `عبد` · 4 shared ayahs
+- `lyl - night` · `ليل` · 4 shared ayahs
+- `tbE - follow` · `تبع` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
 
 ## Graph connections
 

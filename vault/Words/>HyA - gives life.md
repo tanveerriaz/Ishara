@@ -2,12 +2,50 @@
 type: word
 lemma: "أَحْيا"
 slug: ">HyA - gives life"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 28
 ayah_count: 47
+occurrence_count: 51
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحْيا", "أحيا"]
 ---
 
 # >HyA - gives life
+
+## At a glance
+
+- **Counts:** 28 surahs · 47 ayahs · 51 occurrences · 29 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 8 ayahs
+- `HY - we live` · `حَىَّ` · 6 ayahs
+- `tHyp - greeting` · `تَحِيَّة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mAt - causes death` · `أَماتَ` · 19 shared ayahs
+- `>rD - earth` · `أَرْض` · 17 shared ayahs
+- `myt - dead` · `مَيِّت` · 13 shared ayahs
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `bEd - after` · `بَعْد` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 42 shared ayahs
+- `allah - God` · `الله` · 23 shared ayahs
+- `>rD - earth` · `أرض` · 17 shared ayahs
+- `>yy - signs` · `أيي` · 13 shared ayahs
+- `qwl - say` · `قول` · 13 shared ayahs
 
 ## Graph connections
 

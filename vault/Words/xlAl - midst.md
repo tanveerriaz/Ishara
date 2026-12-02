@@ -2,12 +2,46 @@
 type: word
 lemma: "خِلال"
 slug: "xlAl - midst"
+root: "xll"
+root_ar: "خلل"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خِلال", "خلال"]
 ---
 
 # xlAl - midst
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `خلل` — across all its lemmas the root occurs in 13 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xlyl - as friend` · `خَلِيل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `nhr - rivers` · `نَهَر` · 3 shared ayahs
+- `xrj - come forth` · `خَرَجَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `Ebd - worship` · `عبد` · 3 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `nhr - day` · `نهر` · 3 shared ayahs
 
 ## Graph connections
 

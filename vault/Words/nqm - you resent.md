@@ -2,12 +2,48 @@
 type: word
 lemma: "نَقَمُ"
 slug: "nqm - you resent"
+root: "nqm"
+root_ar: "نقم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَقَمُ", "نقم"]
 ---
 
 # nqm - you resent
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `نقم` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Antqm - so we took` · `انتَقَمْ` · 6 ayahs
+- `AntqAm - retribution` · `انتِقام` · 4 ayahs
+- `mntqm - will take retribution` · `مُنتَقِم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 1 shared ayah
+- `>frg - pour` · `أَفْرِغْ` · 1 shared ayah
+- `>gnY - availed` · `أَغْنَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `slm - peace` · `سلم` · 2 shared ayahs
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

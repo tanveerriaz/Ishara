@@ -2,12 +2,42 @@
 type: word
 lemma: "قِرَدَة"
 slug: "qrdp - apes"
+root: "qrd"
+root_ar: "قرد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِرَدَة", "قردة"]
 ---
 
 # qrdp - apes
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قرد` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `xAs} - despised` · `خاسِئ` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `>Dl - more astray` · `أَضَلّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `xs> - despised` · `خسأ` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
 
 ## Graph connections
 

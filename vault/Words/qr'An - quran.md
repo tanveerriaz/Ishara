@@ -2,12 +2,46 @@
 type: word
 lemma: "قُرْءان"
 slug: "qr'An - quran"
+root: "qr>"
+root_ar: "قرأ"
 surah_count: 38
 ayah_count: 69
+occurrence_count: 70
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُرْءان", "قرءان"]
 ---
 
 # qr'An - quran
+
+## At a glance
+
+- **Counts:** 38 surahs · 69 ayahs · 70 occurrences · 24 written forms
+- **Root:** `قرأ` — across all its lemmas the root occurs in 79 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qr> - read` · `قَرَأَ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 17 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `nAs - people` · `ناس` · 9 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 17 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `*kr - reminder` · `ذكر` · 11 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `byn - clear` · `بين` · 11 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "كَفَّ"
 slug: "kf - restrain"
+root: "kff"
+root_ar: "كفف"
 surah_count: 4
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَفَّ", "كف"]
 ---
 
 # kf - restrain
+
+## At a glance
+
+- **Counts:** 4 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `كفف` — across all its lemmas the root occurs in 14 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kAfp - all together` · `كافَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yd - hands` · `يَد` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `ydy - hands` · `يدي` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
 
 ## Graph connections
 

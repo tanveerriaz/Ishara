@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَكْثَرْ"
 slug: "Astkvr - acquire more"
+root: "kvr"
+root_ar: "كثر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَكْثَرْ", "استكثر"]
 ---
 
 # Astkvr - acquire more
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `كثر` — across all its lemmas the root occurs in 162 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>kvr - them` · `أَكْثَر` · 79 ayahs
+- `kvyr - many` · `كَثِير` · 60 ayahs
+- `kvyrp - many` · `كَثِيرَة` · 11 ayahs
+- `>kvr - made much` · `أَكْثَرُ` · 2 ayahs
+- `kvr - much` · `كَثُرَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<ns - men` · `إِنس` · 1 shared ayah
+- `>jl - term` · `أَجَل` · 1 shared ayah
+- `>jl - you appointed` · `أَجَّلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>jl - term` · `أجل` · 1 shared ayah
 
 ## Graph connections
 

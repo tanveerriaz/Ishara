@@ -2,12 +2,49 @@
 type: word
 lemma: "تَفْصِيل"
 slug: "tfSyl - explanation"
+root: "fSl"
+root_ar: "فصل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَفْصِيل", "تفصيل"]
 ---
 
 # tfSyl - explanation
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `فصل` — across all its lemmas the root occurs in 42 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fSl - we explain` · `فَصَّلَ` · 17 ayahs
+- `fSl - judgment` · `فَصْل` · 9 ayahs
+- `fSl - will judge` · `فَصَلَ` · 5 ayahs
+- `fSAl - weaning` · `فِصال` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `AftrY - invent` · `افْتَرَى` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `kll - every` · `كلل` · 4 shared ayahs
+- `ktb - book` · `كتب` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

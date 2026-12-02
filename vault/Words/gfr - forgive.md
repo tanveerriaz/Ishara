@@ -2,12 +2,49 @@
 type: word
 lemma: "غَفَرَ"
 slug: "gfr - forgive"
+root: "gfr"
+root_ar: "غفر"
 surah_count: 33
 ayah_count: 62
+occurrence_count: 65
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَفَرَ", "غفر"]
 ---
 
 # gfr - forgive
+
+## At a glance
+
+- **Counts:** 33 surahs · 62 ayahs · 65 occurrences · 23 written forms
+- **Root:** `غفر` — across all its lemmas the root occurs in 202 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gfwr - oft-forgiving` · `غَفُور` · 91 ayahs
+- `Astgfr - ask forgiveness` · `اسْتَغْفَرَ` · 36 ayahs
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 28 ayahs
+- `gfAr - oft-forgiving` · `غَفّار` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 24 shared ayahs
+- `rb - lord` · `رَبّ` · 22 shared ayahs
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `*nb - sins` · `ذَنب` · 13 shared ayahs
+- `Amn - believe` · `آمَنَ` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 32 shared ayahs
+- `qwl - say` · `قول` · 24 shared ayahs
+- `rbb - Lord` · `ربب` · 22 shared ayahs
+- `rHm - mercy` · `رحم` · 20 shared ayahs
+- `>mn - believe` · `أمن` · 16 shared ayahs
 
 ## Graph connections
 

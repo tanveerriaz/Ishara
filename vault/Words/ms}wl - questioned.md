@@ -2,12 +2,48 @@
 type: word
 lemma: "مَسْئُول"
 slug: "ms}wl - questioned"
+root: "s>l"
+root_ar: "سأل"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسْئُول", "مسئول"]
 ---
 
 # ms}wl - questioned
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سأل` — across all its lemmas the root occurs in 118 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `s>l - ask` · `سَأَلَ` · 96 ayahs
+- `ytsA'l - you ask` · `يَتَساءَلُ` · 9 ayahs
+- `sA}l - ask` · `سائِل` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Ehd - covenant` · `عَهْد` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>$d - maturity` · `أَشُدّ` · 1 shared ayah
+- `>Hsn - best` · `أَحْسَن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Ehd - covenant` · `عهد` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "طائِف"
 slug: "TA}f - circumambulate"
+root: "Twf"
+root_ar: "طوف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طائِف", "طائف"]
 ---
 
 # TA}f - circumambulate
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `طوف` — across all its lemmas the root occurs in 35 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TA}fp - group` · `طائِفَة` · 19 ayahs
+- `TAf - will circulated` · `طافَ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Thr - purify you` · `طَهَّرَ` · 2 shared ayahs
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+- `rAkE - bow down` · `راكِع` · 2 shared ayahs
+- `sjwd - prostrate` · `سُجُود` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Thr - purer` · `طهر` · 2 shared ayahs
+- `byt - houses` · `بيت` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `rkE - bow down` · `ركع` · 2 shared ayahs
+- `sjd - prostrate` · `سجد` · 2 shared ayahs
 
 ## Graph connections
 

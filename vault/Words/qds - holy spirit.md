@@ -2,12 +2,42 @@
 type: word
 lemma: "قُدُس"
 slug: "qds - holy spirit"
+root: "qds"
+root_ar: "قدس"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُدُس", "قدس"]
 ---
 
 # qds - holy spirit
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `قدس` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rwH - spirit` · `رُوح` · 4 shared ayahs
+- `>yd - supports` · `أَيَّدَ` · 3 shared ayahs
+- `Abn - son` · `ابْن` · 3 shared ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rwH - wind` · `روح` · 4 shared ayahs
+- `>yd - supports` · `أيد` · 3 shared ayahs
+- `bny - son` · `بني` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
 
 ## Graph connections
 

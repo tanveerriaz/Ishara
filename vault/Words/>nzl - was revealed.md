@@ -2,12 +2,50 @@
 type: word
 lemma: "أَنزَلَ"
 slug: ">nzl - was revealed"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 50
 ayah_count: 162
+occurrence_count: 183
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنزَلَ", "أنزل"]
 ---
 
 # >nzl - was revealed
+
+## At a glance
+
+- **Counts:** 50 surahs · 162 ayahs · 183 occurrences · 27 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+- `nzl - descends` · `نَزَلَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 48 shared ayahs
+- `ktAb - book` · `كِتاب` · 42 shared ayahs
+- `kAn - is` · `كانَ` · 38 shared ayahs
+- `rb - lord` · `رَبّ` · 37 shared ayahs
+- `Amn - believe` · `آمَنَ` · 32 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 86 shared ayahs
+- `qwl - say` · `قول` · 48 shared ayahs
+- `ktb - book` · `كتب` · 47 shared ayahs
+- `>mn - believe` · `أمن` · 38 shared ayahs
+- `kwn - is` · `كون` · 38 shared ayahs
 
 ## Graph connections
 

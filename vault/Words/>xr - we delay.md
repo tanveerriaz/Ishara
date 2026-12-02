@@ -2,12 +2,49 @@
 type: word
 lemma: "أَخَّرَ"
 slug: ">xr - we delay"
+root: ">xr"
+root_ar: "أخر"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخَّرَ", "أخر"]
 ---
 
 # >xr - we delay
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 15 occurrences · 13 written forms
+- **Root:** `أخر` — across all its lemmas the root occurs in 242 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axr - hereafter` · `آخِر` · 153 ayahs
+- `Axr - other` · `آخَر` · 68 ayahs
+- `yst>xr - seek delay` · `يَسْتَأْخِرُ` · 6 ayahs
+- `t>xr - delays` · `تَأَخَّرَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jl - term` · `أَجَل` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jl - term` · `أجل` · 9 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>ns - people` · `أنس` · 5 shared ayahs
 
 ## Graph connections
 

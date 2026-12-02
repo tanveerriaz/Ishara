@@ -2,12 +2,46 @@
 type: word
 lemma: "دَفَعْ"
 slug: "dfE - repel"
+root: "dfE"
+root_ar: "دفع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَفَعْ", "دفع"]
 ---
 
 # dfE - repel
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `دفع` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dfE - repelling` · `دَفْع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Elm - knowing` · `أَعْلَم` · 2 shared ayahs
+- `>Hsn - best` · `أَحْسَن` · 2 shared ayahs
+- `sy}p - evil deeds` · `سَيِّئَة` · 2 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+- `>$hd - take witness` · `أَشْهَدَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
 
 ## Graph connections
 

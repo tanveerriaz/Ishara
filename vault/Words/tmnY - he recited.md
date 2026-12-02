@@ -2,12 +2,48 @@
 type: word
 lemma: "تَمَنَّى"
 slug: "tmnY - he recited"
+root: "mny"
+root_ar: "مني"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَمَنَّى", "تمنى"]
 ---
 
 # tmnY - he recited
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `مني` — across all its lemmas the root occurs in 19 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ytmn - then wish` · `يَتَمَنَّ` · 6 ayahs
+- `>mnyt - wishful thinking` · `أُمْنِيَّت` · 5 ayahs
+- `ymnY - it emitted` · `يُمْنَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+- `>flH - successful` · `أَفْلَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

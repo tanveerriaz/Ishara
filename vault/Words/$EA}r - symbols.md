@@ -2,12 +2,48 @@
 type: word
 lemma: "شَعائِر"
 slug: "$EA}r - symbols"
+root: "$Er"
+root_ar: "شعر"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَعائِر", "شعائر"]
 ---
 
 # $EA}r - symbols
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `شعر` — across all its lemmas the root occurs in 40 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `y$Er - perceive` · `يَشْعُرُ` · 25 ayahs
+- `$AEr - poet` · `شاعِر` · 5 ayahs
+- `y$Er - let aware` · `يُشْعِرُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+- `tqwY - righteousness` · `تَقْوَى` · 2 shared ayahs
+- `xyr - better` · `خَيْر` · 2 shared ayahs
+- `$Akr - grateful` · `شاكِر` · 1 shared ayah
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `byt - houses` · `بيت` · 2 shared ayahs
+- `wqy - fear` · `وقي` · 2 shared ayahs
+- `xyr - better` · `خير` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "كِيدُ"
 slug: "kyd - surely"
+root: "kyd"
+root_ar: "كيد"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كِيدُ", "كيد"]
 ---
 
 # kyd - surely
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `كيد` — across all its lemmas the root occurs in 29 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kyd - plot` · `كَيْد` · 25 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `ynZr - will reprieved` · `يُنظَرُ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nZr - see` · `نظر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

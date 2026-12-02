@@ -2,12 +2,49 @@
 type: word
 lemma: "تَقَطَّعَ"
 slug: "tqTE - cut pieces"
+root: "qTE"
+root_ar: "قطع"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَقَطَّعَ", "تقطع"]
 ---
 
 # tqTE - cut pieces
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `قطع` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 12 ayahs
+- `qTE - they cut` · `قُطِعَ` · 12 ayahs
+- `qTE - part` · `قِطْع` · 2 ayahs
+- `qTE - pieces` · `قِطَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `$fyE - any intercessor` · `شَفِيع` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `$fE - intercession` · `شفع` · 1 shared ayah
 
 ## Graph connections
 

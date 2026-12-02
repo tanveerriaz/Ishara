@@ -2,12 +2,49 @@
 type: word
 lemma: "فَرَقْ"
 slug: "frq - we parted"
+root: "frq"
+root_ar: "فرق"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرَقْ", "فرق"]
 ---
 
 # frq - we parted
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `فرق` — across all its lemmas the root occurs in 66 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fryq - party` · `فَرِيق` · 28 ayahs
+- `frq - they differentiate` · `فَرَّقُ` · 9 ayahs
+- `tfrq - divided` · `تَفَرَّقَ` · 8 ayahs
+- `frqAn - criterion` · `فُرْقان` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `>grq - we drowned` · `أُغْرِقُ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>njY - we saved` · `أَنجَى` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

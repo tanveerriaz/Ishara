@@ -2,12 +2,42 @@
 type: word
 lemma: "مَغْرِب"
 slug: "mgrb - west"
+root: "grb"
+root_ar: "غرب"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَغْرِب", "مغرب"]
 ---
 
 # mgrb - west
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `غرب` — across all its lemmas the root occurs in 17 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m$rq - east` · `مَشْرِق` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rq - east` · `شرق` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

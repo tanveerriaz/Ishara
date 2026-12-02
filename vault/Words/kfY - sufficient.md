@@ -2,12 +2,42 @@
 type: word
 lemma: "كَفَى"
 slug: "kfY - sufficient"
+root: "kfy"
+root_ar: "كفي"
 surah_count: 14
 ayah_count: 31
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَفَى", "كفى"]
 ---
 
 # kfY - sufficient
+
+## At a glance
+
+- **Counts:** 14 surahs · 31 ayahs · 32 occurrences · 9 written forms
+- **Root:** `كفي` — across all its lemmas the root occurs in 32 ayahs (15 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hyd - witness` · `شَهِيد` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `wkyl - guardian` · `وَكِيل` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `$hd - witness` · `شهد` · 10 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `byn - clear` · `بين` · 7 shared ayahs
 
 ## Graph connections
 

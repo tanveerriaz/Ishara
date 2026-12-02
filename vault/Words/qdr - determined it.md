@@ -2,12 +2,50 @@
 type: word
 lemma: "قَدَّرَ"
 slug: "qdr - determined it"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدَّرَ", "قدر"]
 ---
 
 # qdr - determined it
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 16 occurrences · 12 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+- `qdr - power` · `قَدْر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `xlq - created` · `خَلَقَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Amr>t - wife` · `امْرَأَت` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `qtl - kill` · `قتل` · 3 shared ayahs
+- `xlq - create` · `خلق` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

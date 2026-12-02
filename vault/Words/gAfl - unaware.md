@@ -2,12 +2,46 @@
 type: word
 lemma: "غافِل"
 slug: "gAfl - unaware"
+root: "gfl"
+root_ar: "غفل"
 surah_count: 14
 ayah_count: 27
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غافِل", "غافل"]
 ---
 
 # gAfl - unaware
+
+## At a glance
+
+- **Counts:** 14 surahs · 27 ayahs · 27 occurrences · 8 written forms
+- **Root:** `غفل` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gflp - heedlessness` · `غَفْلَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `Eml - do` · `عَمِلَ` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `Eml - do` · `عمل` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
 
 ## Graph connections
 

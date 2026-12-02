@@ -2,12 +2,47 @@
 type: word
 lemma: "عاهَدَ"
 slug: "EAhd - they took"
+root: "Ehd"
+root_ar: "عهد"
 surah_count: 6
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاهَدَ", "عاهد"]
 ---
 
 # EAhd - they took
+
+## At a glance
+
+- **Counts:** 6 surahs · 11 ayahs · 11 occurrences · 6 written forms
+- **Root:** `عهد` — across all its lemmas the root occurs in 36 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ehd - covenant` · `عَهْد` · 26 ayahs
+- `Ehd - i enjoin` · `عَهِدَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `m$rk - polytheists` · `مُشْرِك` · 3 shared ayahs
+- `mtqy - righteous` · `مُتَّقي` · 3 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `wqy - fear` · `وقي` · 4 shared ayahs
+- `$rk - polytheists` · `شرك` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

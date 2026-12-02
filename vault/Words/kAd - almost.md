@@ -2,12 +2,42 @@
 type: word
 lemma: "كادَ"
 slug: "kAd - almost"
+root: "kwd"
+root_ar: "كود"
 surah_count: 19
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كادَ", "كاد"]
 ---
 
 # kAd - almost
+
+## At a glance
+
+- **Counts:** 19 surahs · 24 ayahs · 24 occurrences · 10 written forms
+- **Root:** `كود` — across all its lemmas the root occurs in 24 ayahs (19 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `kll - every` · `كلل` · 6 shared ayahs
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
 
 ## Graph connections
 

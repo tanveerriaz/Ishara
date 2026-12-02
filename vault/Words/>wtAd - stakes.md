@@ -2,12 +2,42 @@
 type: word
 lemma: "أَوْتاد"
 slug: ">wtAd - stakes"
+root: "wtd"
+root_ar: "وتد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوْتاد", "أوتاد"]
 ---
 
 # >wtAd - stakes
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `وتد` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EAd - aad` · `عاد` · 1 shared ayah
+- `jbl - mountains` · `جَبَل` · 1 shared ayah
+- `k*b - denied` · `كَذَّبَ` · 1 shared ayah
+- `qbl - before` · `قَبْل` · 1 shared ayah
+- `qwm - people` · `قَوْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ewd - aad` · `عود` · 1 shared ayah
+- `jbl - mountains` · `جبل` · 1 shared ayah
+- `k*b - denied` · `كذب` · 1 shared ayah
+- `qbl - before` · `قبل` · 1 shared ayah
+- `qwm - upright` · `قوم` · 1 shared ayah
 
 ## Graph connections
 

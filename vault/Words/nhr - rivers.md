@@ -2,12 +2,46 @@
 type: word
 lemma: "نَهَر"
 slug: "nhr - rivers"
+root: "nhr"
+root_ar: "نهر"
 surah_count: 32
 ayah_count: 51
+occurrence_count: 54
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَهَر", "نهر"]
 ---
 
 # nhr - rivers
+
+## At a glance
+
+- **Counts:** 32 surahs · 51 ayahs · 54 occurrences · 12 written forms
+- **Root:** `نهر` — across all its lemmas the root occurs in 102 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nhAr - day` · `نَهار` · 50 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 42 shared ayahs
+- `jry - flow` · `جَرَيْ` · 41 shared ayahs
+- `tHt - underneath it` · `تَحْت` · 40 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 22 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnn - gardens` · `جنن` · 42 shared ayahs
+- `jry - flow` · `جري` · 41 shared ayahs
+- `tHt - underneath it` · `تحت` · 40 shared ayahs
+- `allah - God` · `الله` · 29 shared ayahs
+- `xld - abiding forever` · `خلد` · 22 shared ayahs
 
 ## Graph connections
 

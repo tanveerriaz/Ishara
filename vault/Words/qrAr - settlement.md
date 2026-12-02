@@ -2,12 +2,50 @@
 type: word
 lemma: "قَرار"
 slug: "qrAr - settlement"
+root: "qrr"
+root_ar: "قرر"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَرار", "قرار"]
 ---
 
 # qrAr - settlement
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `قرر` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mstqr - dwelling place` · `مُسْتَقَرّ` · 10 ayahs
+- `tqr - may cooled` · `تَقَرَّ` · 5 ayahs
+- `>qrr - you ratified` · `أَقْرَرْ` · 3 ayahs
+- `mstqr - placed` · `مُسْتَقِرّ` · 3 ayahs
+- `qrp - comfort` · `قُرَّة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 2 shared ayahs
+- `mkyn - firmly established` · `مَكِين` · 2 shared ayahs
+- `$jrp - tree` · `شَجَرَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `b>s - wretched` · `بأس` · 2 shared ayahs
 
 ## Graph connections
 

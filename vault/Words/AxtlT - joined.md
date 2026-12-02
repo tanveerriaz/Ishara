@@ -2,12 +2,42 @@
 type: word
 lemma: "اخْتَلَطَ"
 slug: "AxtlT - joined"
+root: "xlT"
+root_ar: "خلط"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْتَلَطَ", "اختلط"]
 ---
 
 # AxtlT - joined
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خلط` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `HyAp - life` · `حَياة` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `mvl - example` · `مثل` · 2 shared ayahs
 
 ## Graph connections
 

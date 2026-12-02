@@ -2,12 +2,49 @@
 type: word
 lemma: "اسْتَعْجَلَ"
 slug: "AstEjl - seek hasten"
+root: "Ejl"
+root_ar: "عجل"
 surah_count: 13
 ayah_count: 19
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَعْجَلَ", "استعجل"]
 ---
 
 # AstEjl - seek hasten
+
+## At a glance
+
+- **Counts:** 13 surahs · 19 ayahs · 19 occurrences · 10 written forms
+- **Root:** `عجل` — across all its lemmas the root occurs in 44 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ejl - calf` · `عِجْل` · 10 ayahs
+- `Ejl - hasten` · `عَجِلَ` · 5 ayahs
+- `Ejl - hastens` · `عَجَّلَ` · 5 ayahs
+- `EAjlp - immediate` · `عاجِلَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `End - near` · `عِند` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 7 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `r>y - you see` · `رأي` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

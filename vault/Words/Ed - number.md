@@ -2,12 +2,44 @@
 type: word
 lemma: "عَدّ"
 slug: "Ed - number"
+root: "Edd"
+root_ar: "عدد"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَدّ", "عد"]
 ---
 
 # Ed - number
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `عدد` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Ed - prepared` · `أَعَدَّ` · 20 ayahs
+- `Edp - number` · `عِدَّة` · 9 ayahs
+- `Ed - you count` · `عَدَّ` · 7 ayahs
+- `Edd - number` · `عَدَد` · 6 ayahs
+- `mEdwdp - numbered` · `مَعْدُودَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>HSY - best calculated` · `أَحْصَى` · 1 shared ayah
+- `Ejl - hasten` · `عَجِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ejl - calf` · `عجل` · 1 shared ayah
+- `HSy - best calculated` · `حصي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "ضَعُفَ"
 slug: "DEf - they weakened"
+root: "DEf"
+root_ar: "ضعف"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَعُفَ", "ضعف"]
 ---
 
 # DEf - they weakened
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `ضعف` — across all its lemmas the root occurs in 45 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `DEf - double` · `ضِعْف` · 9 ayahs
+- `yDAEf - will doubled` · `يُضاعِفُ` · 9 ayahs
+- `AstDEf - were oppressed` · `اسْتَضْعَفُ` · 8 ayahs
+- `DEyf - weak` · `ضَعِيف` · 8 ayahs
+- `DEf - weakness` · `ضَعْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `AstmE - listen` · `اسْتَمَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Drb - strike` · `ضرب` · 1 shared ayah
 
 ## Graph connections
 

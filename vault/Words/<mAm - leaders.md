@@ -2,12 +2,48 @@
 type: word
 lemma: "إِمام"
 slug: "<mAm - leaders"
+root: ">mm"
+root_ar: "أمم"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِمام", "إمام"]
 ---
 
 # <mAm - leaders
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 8 written forms
+- **Root:** `أمم` — across all its lemmas the root occurs in 107 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mp - nation` · `أُمَّة` · 57 ayahs
+- `>m - mother` · `أُمّ` · 30 ayahs
+- `>my - unlettered` · `أُمِّيّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ktAb - book` · `كِتاب` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 6 shared ayahs
+- `ktb - book` · `كتب` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
 
 ## Graph connections
 

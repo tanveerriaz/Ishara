@@ -2,12 +2,47 @@
 type: word
 lemma: "يُحْدِثُ"
 slug: "yHdv - i present"
+root: "Hdv"
+root_ar: "حدث"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُحْدِثُ", "يحدث"]
 ---
 
 # yHdv - i present
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حدث` — across all its lemmas the root occurs in 36 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hdyv - statement` · `حَدِيث` · 28 ayahs
+- `tHdv - narrate` · `تُحَدِّثُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>HSY - best calculated` · `أَحْصَى` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `wqy - fear` · `وقي` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

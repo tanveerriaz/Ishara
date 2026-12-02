@@ -2,12 +2,42 @@
 type: word
 lemma: "أَبَدًا"
 slug: ">bdA - ever"
+root: ">bd"
+root_ar: "أبد"
 surah_count: 15
 ayah_count: 28
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبَدًا", "أبدا"]
 ---
 
 # >bdA - ever
+
+## At a glance
+
+- **Counts:** 15 surahs · 28 ayahs · 28 occurrences · 6 written forms
+- **Root:** `أبد` — across all its lemmas the root occurs in 28 ayahs (15 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xAld - abiding forever` · `خالِد` · 11 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 7 shared ayahs
+- `jry - flow` · `جَرَيْ` · 7 shared ayahs
+- `nhr - rivers` · `نَهَر` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 19 shared ayahs
+- `xld - abiding forever` · `خلد` · 11 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
+- `jnn - gardens` · `جنن` · 8 shared ayahs
+- `dxl - enter` · `دخل` · 7 shared ayahs
 
 ## Graph connections
 

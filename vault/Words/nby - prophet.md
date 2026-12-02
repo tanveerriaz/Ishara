@@ -2,12 +2,48 @@
 type: word
 lemma: "نَبِيّ"
 slug: "nby - prophet"
+root: "nb>"
+root_ar: "نبأ"
 surah_count: 20
 ayah_count: 72
+occurrence_count: 75
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَبِيّ", "نبي"]
 ---
 
 # nby - prophet
+
+## At a glance
+
+- **Counts:** 20 surahs · 72 ayahs · 75 occurrences · 24 written forms
+- **Root:** `نبأ` — across all its lemmas the root occurs in 151 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nb> - inform them` · `نَبَّأَ` · 43 ayahs
+- `nb> - news` · `نَبَأ` · 29 ayahs
+- `nbwp - prophethood` · `نُبُوَّة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 27 shared ayahs
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `>y - o you` · `أَيّ` · 18 shared ayahs
+- `Amn - believe` · `آمَنَ` · 17 shared ayahs
+- `AtY - give` · `آتَى` · 12 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 44 shared ayahs
+- `kwn - is` · `كون` · 27 shared ayahs
+- `>yy - signs` · `أيي` · 26 shared ayahs
+- `>mn - believe` · `أمن` · 24 shared ayahs
+- `qwl - say` · `قول` · 23 shared ayahs
 
 ## Graph connections
 

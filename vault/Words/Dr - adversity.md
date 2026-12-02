@@ -2,12 +2,49 @@
 type: word
 lemma: "ضُرّ"
 slug: "Dr - adversity"
+root: "Drr"
+root_ar: "ضرر"
 surah_count: 10
 ayah_count: 16
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضُرّ", "ضر"]
 ---
 
 # Dr - adversity
+
+## At a glance
+
+- **Counts:** 10 surahs · 16 ayahs · 19 occurrences · 10 written forms
+- **Root:** `ضرر` — across all its lemmas the root occurs in 70 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yDr - harms them` · `يَضُرَّ` · 19 ayahs
+- `Dr - any harm` · `ضَرّ` · 10 ayahs
+- `DrA' - hardship` · `ضَرّاء` · 9 ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ms - touches` · `مَسَّ` · 10 shared ayahs
+- `dEA - call` · `دَعا` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `<nsAn - man` · `إِنسان` · 4 shared ayahs
+- `k$f - we removed` · `كَشَفَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mss - touches` · `مسس` · 10 shared ayahs
+- `k$f - we removed` · `كشف` · 8 shared ayahs
+- `dEw - call` · `دعو` · 7 shared ayahs
+- `rHm - mercy` · `رحم` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
 
 ## Graph connections
 

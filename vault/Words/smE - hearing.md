@@ -2,12 +2,49 @@
 type: word
 lemma: "سَمْع"
 slug: "smE - hearing"
+root: "smE"
+root_ar: "سمع"
 surah_count: 17
 ayah_count: 21
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَمْع", "سمع"]
 ---
 
 # smE - hearing
+
+## At a glance
+
+- **Counts:** 17 surahs · 21 ayahs · 22 occurrences · 12 written forms
+- **Root:** `سمع` — across all its lemmas the root occurs in 163 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 70 ayahs
+- `smyE - all-hearer` · `سَمِيع` · 47 ayahs
+- `AstmE - listen` · `اسْتَمَعَ` · 15 ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `f&Ad - hearts` · `فُؤاد` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `qlb - hearts` · `قَلْب` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bSr - all-seer` · `بصر` · 15 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `f>d - hearts` · `فأد` · 6 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
 
 ## Graph connections
 

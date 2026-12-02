@@ -2,12 +2,50 @@
 type: word
 lemma: "ضَعِيف"
 slug: "DEyf - weak"
+root: "DEf"
+root_ar: "ضعف"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَعِيف", "ضعيف"]
 ---
 
 # DEyf - weak
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ضعف` — across all its lemmas the root occurs in 45 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `DEf - double` · `ضِعْف` · 9 ayahs
+- `yDAEf - will doubled` · `يُضاعِفُ` · 9 ayahs
+- `AstDEf - were oppressed` · `اسْتَضْعَفُ` · 8 ayahs
+- `DEf - they weakened` · `ضَعُفَ` · 2 ayahs
+- `DEf - weakness` · `ضَعْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `kbr - great` · `كبر` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 
