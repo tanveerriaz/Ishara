@@ -1259,10 +1259,15 @@ button.linkish.inline {
     background: color-mix(in srgb, var(--accent) 80%, var(--ink));
   }
 
+  /* Keyboard focus rings the pill itself, not the whole row (which would collide with the accent edge). */
   .bsheet__grip:focus-visible {
+    outline: none;
+  }
+
+  .bsheet__grip:focus-visible span {
+    width: 56px;
     outline: 2px solid var(--accent);
-    outline-offset: -3px;
-    border-radius: 10px;
+    outline-offset: 5px;
   }
 
   .bsheet__header {
