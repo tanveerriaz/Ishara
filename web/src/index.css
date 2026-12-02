@@ -124,6 +124,13 @@ a:focus-visible {
   color: var(--accent);
 }
 
+.header-actions button.dim-toggle {
+  min-width: 44px;
+  padding: 0 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
 .header-actions button.back-btn:disabled {
   opacity: 0.35;
   cursor: default;

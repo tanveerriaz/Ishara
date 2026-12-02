@@ -24,6 +24,8 @@ export type GraphViewProps = {
   animate?: boolean
   /** Arabic lemma of the focused node (from the evidence panel); shown on 3D labels. */
   focusLemma?: string
+  /** True while something else animates (the bottom sheet is dragged): 3D skips frame-time judging. */
+  measurePaused?: boolean
 }
 
 export type VisibleGraph = { nodes: GraphNode[]; links: GraphLink[] }

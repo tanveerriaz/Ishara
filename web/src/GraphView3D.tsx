@@ -31,6 +31,7 @@ import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
 import { linkMaterialFor, SCENE_BG } from './graph3d/materials'
 import { createNodeObject, hitMinFor, nodeRadius, type Node3D } from './graph3d/nodeObjects'
+import { initialStep, readDevice, settingsFor, type QualitySettings } from './graph3d/quality'
 
 type Props = GraphViewProps & {
   /** The WebGL context was lost; the wrapper falls back to the 2D view. */
@@ -44,11 +45,12 @@ type ForceTuner = {
 }
 
 // Fewer nodes and links than 2D: each node is a mesh + glow sprite, each link a draw call.
-const CAPS_DESKTOP: GraphCaps = {
+// The small budget is a quality-ladder step (graph3d/quality.ts), not a "this is a phone" guess.
+const CAPS_FULL: GraphCaps = {
   localMax: 120,
   global: { words: 200, roots: 80, surahs: 114, maxLinks: 1100 },
 }
-const CAPS_LOW_POWER: GraphCaps = {
+const CAPS_REDUCED: GraphCaps = {
   localMax: 70,
   global: { words: 70, roots: 30, surahs: 40, maxLinks: 380 },
 }
@@ -60,6 +62,21 @@ const TAP_SLOP_PX = 6
 const DOUBLE_TAP_MS = 340
 const DOUBLE_TAP_SLOP_PX = 42
 const HOVER_PARTICLE_DELAY_MS = 140
+
+/** Phone-sized layout (narrow viewport or touch-first pointer). Drives label sizing only. */
+const COMPACT_MQ = '(max-width: 900px), (pointer: coarse)'
+
+function useCompactViewport(): boolean {
+  const [compact, setCompact] = useState(() => window.matchMedia(COMPACT_MQ).matches)
+  useEffect(() => {
+    const mq = window.matchMedia(COMPACT_MQ)
+    const sync = () => setCompact(mq.matches)
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+  return compact
+}
 
 function usePrefersReducedMotion(): boolean {
   const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -162,6 +179,7 @@ export default function GraphView3D({
   lowPower = false,
   animate = true,
   focusLemma,
+  measurePaused = false,
   onFatal,
 }: Props) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
@@ -178,6 +196,13 @@ export default function GraphView3D({
   const reducedMotion = usePrefersReducedMotion()
   const live = animate && !reducedMotion
   const coarsePointer = useMemo(() => window.matchMedia('(pointer: coarse)').matches, [])
+  const compact = useCompactViewport()
+  // Where on the quality ladder this device starts; GraphScene then adapts it to measured
+  // frame times and reports tier changes back here (node budget, particles).
+  const startStep = useMemo(() => initialStep(readDevice()), [])
+  const [quality, setQuality] = useState<QualitySettings>(() =>
+    settingsFor(startStep, { dpr: window.devicePixelRatio || 1, area: 0, compact }),
+  )
   const onSelectRef = useRef(onSelect)
   onSelectRef.current = onSelect
   const onFatalRef = useRef(onFatal)
@@ -197,11 +222,14 @@ export default function GraphView3D({
     const fg = fgRef.current
     if (!fg) return
     const scene = new GraphScene({
-      lowPower,
+      compact,
       live,
       reducedMotion,
       coarsePointer,
+      container: containerRef.current,
+      startStep,
       onContextLost: () => onFatalRef.current?.(),
+      onQualityChange: setQuality,
     })
     scene.attach(fg)
     sceneRef.current = scene
@@ -215,8 +243,12 @@ export default function GraphView3D({
   }, [])
 
   useEffect(() => {
-    sceneRef.current?.setOptions({ lowPower, live, reducedMotion })
-  }, [lowPower, live, reducedMotion])
+    sceneRef.current?.setOptions({ compact, live, reducedMotion })
+  }, [compact, live, reducedMotion])
+
+  useEffect(() => {
+    sceneRef.current?.setMeasurePaused(measurePaused)
+  }, [measurePaused])
 
   const adj = useMemo(() => buildAdj(graph.links), [graph.links])
   const degree = useMemo(() => degreeMap(graph.links), [graph.links])
@@ -231,9 +263,9 @@ export default function GraphView3D({
         focusId,
         mode,
         lowPower,
-        caps: lowPower ? CAPS_LOW_POWER : CAPS_DESKTOP,
+        caps: quality.reducedGraph ? CAPS_REDUCED : CAPS_FULL,
       }),
-    [quran, graph.links, adj, focusId, mode, lowPower],
+    [quran, graph.links, adj, focusId, mode, lowPower, quality.reducedGraph],
   )
 
   const data = useMemo(
@@ -275,8 +307,9 @@ export default function GraphView3D({
   }, [])
 
   const particleSet = useMemo(
-    () => (live ? particleLinks(data.links, focusId, particleHover) : new Set<Link3D>()),
-    [live, data.links, focusId, particleHover],
+    () =>
+      live && quality.particles ? particleLinks(data.links, focusId, particleHover) : new Set<Link3D>(),
+    [live, quality.particles, data.links, focusId, particleHover],
   )
   const linkParticles = useCallback((link: object) => (particleSet.has(link as Link3D) ? 2 : 0), [particleSet])
 

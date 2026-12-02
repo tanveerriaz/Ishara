@@ -38,18 +38,31 @@ function isQuranNode(n: GraphNode): boolean {
   return n.type === 'word' || n.type === 'root' || n.type === 'surah'
 }
 
+function saveDataOn(): boolean {
+  return (
+    typeof navigator !== 'undefined' &&
+    'connection' in navigator &&
+    Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData)
+  )
+}
+
 function detectLowPower(): boolean {
   if (typeof window === 'undefined') return false
   const narrow = window.matchMedia('(max-width: 900px)').matches
   const coarse = window.matchMedia('(pointer: coarse)').matches
-  const saveData =
-    'connection' in navigator &&
-    Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData)
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  return narrow || coarse || saveData || reduceMotion
+  return narrow || coarse || saveDataOn() || prefersReducedMotion()
 }
 
-/** Saved choice wins; otherwise 3D on capable desktops, flat 2D on low-power/mobile. */
+function prefersReducedMotion(): boolean {
+  return typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
+}
+
+/**
+ * 3D wherever WebGL works — iPhone, Safari, the home-screen PWA and Android phones
+ * included. How heavy the 3D scene is gets decided (and adapted to measured frame
+ * times) by graph3d/quality.ts, not by guessing "mobile = flat". A saved choice wins;
+ * without WebGL the flat 2D view is the only option.
+ */
 function readGraphDim(): GraphDim {
   if (!supportsWebGL()) return '2d'
   try {
@@ -58,7 +71,7 @@ function readGraphDim(): GraphDim {
   } catch {
     /* ignore */
   }
-  return detectLowPower() ? '2d' : '3d'
+  return '3d'
 }
 
 function readStoredPx(key: string, fallback: number): number {
@@ -452,7 +465,10 @@ export default function App() {
     } catch {
       /* ignore */
     }
-    return !detectLowPower()
+    // Animation (idle drift, link particles) is on by default everywhere; only a
+    // reduced-motion preference (or Save-Data) opts out. The 2D view still holds
+    // itself back on low-power devices (see GraphView2D).
+    return !prefersReducedMotion() && !saveDataOn()
   })
   const [versesLoading, setVersesLoading] = useState(false)
 
@@ -833,25 +849,15 @@ export default function App() {
   }
 
   const effectiveDim: GraphDim = webglFailed ? '2d' : graphDim
+  const dimTitle = webglFailed
+    ? '3D needs WebGL, which is unavailable here'
+    : effectiveDim === '3d'
+      ? 'Showing the 3D graph — switch to flat 2D'
+      : 'Showing the flat 2D graph — switch to 3D'
+  // The 2D/3D switch is its own header button (`dim-toggle`, below) on every layout, so
+  // it stays one tap away on a phone instead of hiding in the Graph menu.
   const graphControls = (
     <>
-      <button
-        type="button"
-        className={effectiveDim === '3d' ? 'active' : ''}
-        onClick={toggleGraphDim}
-        disabled={webglFailed}
-        title={
-          webglFailed
-            ? '3D needs WebGL, which is unavailable here'
-            : effectiveDim === '3d'
-              ? 'Showing the 3D graph — switch to flat 2D'
-              : 'Showing the flat 2D graph — switch to 3D'
-        }
-        aria-label="3D graph view"
-        aria-pressed={effectiveDim === '3d'}
-      >
-        3D
-      </button>
       <button
         type="button"
         className={animate ? 'active' : ''}
@@ -898,6 +904,17 @@ export default function App() {
           >
             ← Back
             {prevTrail ? <span className="back-trail">{prevTrail}</span> : null}
+          </button>
+          <button
+            type="button"
+            className={`dim-toggle${effectiveDim === '3d' ? ' active' : ''}`}
+            onClick={toggleGraphDim}
+            disabled={webglFailed}
+            title={dimTitle}
+            aria-label="3D graph view"
+            aria-pressed={effectiveDim === '3d'}
+          >
+            3D
           </button>
           <div className="header-actions-desktop">{graphControls}</div>
           <div className="header-actions-mobile">
@@ -1001,6 +1018,7 @@ export default function App() {
               mode={mode}
               lowPower={lowPower}
               animate={animate}
+              measurePaused={sheetDragging}
               dim={effectiveDim}
               onFallback={() => setWebglFailed(true)}
               focusLemma={note && note.id === focusId ? note.lemma : undefined}

@@ -50,6 +50,13 @@ import {
   type NodeVisual,
 } from './nodeObjects'
 import { BloomPipeline } from './pipeline'
+import {
+  PerfOverlay,
+  QualityController,
+  readDevice,
+  wantsPerfOverlay,
+  type QualitySettings,
+} from './quality'
 import { disposeProtected, glowTexture, protect, ringTexture } from './resources'
 import { createLighting, createStarfield } from './scenery'
 
@@ -66,11 +73,18 @@ export type Link3D = {
 }
 
 export type SceneOptions = {
-  lowPower: boolean
+  /** Phone-sized layout: smaller labels, fewer neighbour labels. (GPU load is `quality`'s job.) */
+  compact: boolean
   live: boolean
   reducedMotion: boolean
   coarsePointer: boolean
+  /** Receives `data-quality` / `data-dpr` and the `?perf=1` overlay. */
+  container: HTMLElement | null
+  /** Where on the quality ladder to begin; see `initialStep`. */
+  startStep: number
   onContextLost: () => void
+  /** The tier, particle or node budget changed (not fired for pixel-ratio-only tweaks). */
+  onQualityChange: (settings: QualitySettings) => void
 }
 
 /** Idle time before the slow orbit resumes after the user lets go. */
@@ -87,6 +101,8 @@ const FILL_GLOBAL = 0.8
 const MIN_FRAME_RADIUS = 30
 /** Ease-in/out duration of the move to a new focus. */
 const FLY_MS = 900
+/** Frame times in the opening of a camera fly say nothing about the device; skip them. */
+const FLY_QUALITY_PAUSE_MS = 300
 /** After the layout stops, keep tracking its final extent this long. */
 const SETTLE_MS = 700
 /** Safety stop for the follower if the simulation never reports it has cooled. */
@@ -155,6 +171,10 @@ export class GraphScene {
   private stars: Points | null = null
   private bloom: BloomPipeline | null = null
   private controls: OrbitControls | null = null
+  private quality: QualityController | null = null
+  private overlay: PerfOverlay | null = null
+  private reported: QualitySettings | null = null
+  private bloomApplied: boolean | null = null
 
   private raf = 0
   private lastT = 0
@@ -194,18 +214,27 @@ export class GraphScene {
     const camera = fg.camera() as PerspectiveCamera
     const canvas = renderer.domElement
 
+    const device = readDevice()
+    const size = renderer.getSize(this.viewport)
+    this.quality = new QualityController({
+      startStep: this.opts.startStep,
+      env: { dpr: device.dpr, area: size.x * size.y, compact: this.opts.compact },
+      onApply: (settings) => this.applyQuality(settings),
+    })
+    if (this.opts.container && wantsPerfOverlay()) this.overlay = new PerfOverlay(this.opts.container)
+
     fg.lights(this.lighting.lights)
     // A background Color (not just the clear colour) is converted per render target by
     // three.js; UnrealBloomPass otherwise leaves a stale sRGB-encoded clear colour behind
     // that later float-target clears reuse, lifting the near-black to mid grey.
     fg.scene().background = new Color(SCENE_BG)
-    this.stars = createStarfield(this.opts.lowPower ? 220 : 520)
+    this.stars = createStarfield(this.quality.settings.reducedGraph ? 220 : 520)
     fg.scene().add(this.stars)
     for (const m of [this.aura, this.focusRing, this.hoverRing]) fg.scene().add(m)
 
     this.bloom = new BloomPipeline(fg.postProcessingComposer(), renderer, camera)
     this.configureControls(fg.controls() as OrbitControls)
-    this.syncRenderQuality()
+    this.quality.begin()
 
     const lost = (e: Event) => {
       e.preventDefault()
@@ -223,6 +252,9 @@ export class GraphScene {
     this.follow = null
     for (const undo of this.cleanups) undo()
     this.cleanups = []
+    this.quality?.dispose()
+    this.overlay?.dispose()
+    this.overlay = null
 
     const renderer = this.fg?.renderer()
     this.controls?.removeEventListener('start', this.onControlsStart)
@@ -270,10 +302,9 @@ export class GraphScene {
 
   // ───────────────────────────── options ─────────────────────────────
 
-  setOptions(next: Partial<Pick<SceneOptions, 'lowPower' | 'live' | 'reducedMotion'>>): void {
-    const before = this.opts
-    this.opts = { ...before, ...next }
-    if (next.lowPower !== undefined && next.lowPower !== before.lowPower) this.syncRenderQuality()
+  setOptions(next: Partial<Pick<SceneOptions, 'compact' | 'live' | 'reducedMotion'>>): void {
+    this.opts = { ...this.opts, ...next }
+    if (next.compact !== undefined) this.quality?.setEnv({ compact: next.compact })
     if (next.reducedMotion !== undefined && this.controls) {
       this.controls.enableDamping = !next.reducedMotion
     }
@@ -281,27 +312,57 @@ export class GraphScene {
     this.requestLabels()
   }
 
-  /** Pixel ratio and bloom follow the low-power flag (no bloom, DPR ≤ 1.5). */
-  private syncRenderQuality(): void {
+  /** Pause frame-time judging while something else (the bottom sheet) is animating. */
+  setMeasurePaused(paused: boolean): void {
+    this.quality?.setPaused('sheet', paused)
+  }
+
+  /**
+   * Push a quality step into the renderer: pixel ratio, bloom (on / lite / off) and its
+   * MSAA. Tier-level changes (particles, node budget) are React's business and are
+   * reported through `onQualityChange`.
+   */
+  private applyQuality(settings: QualitySettings): void {
     const fg = this.fg
     if (!fg || !this.bloom) return
-    const { lowPower } = this.opts
-    const dpr = window.devicePixelRatio || 1
-    const ratio = lowPower ? Math.min(1.5, dpr) : Math.min(2, dpr)
-    fg.renderer().setPixelRatio(ratio)
-    fg.postProcessingComposer().setPixelRatio(ratio)
+    const bloomChanged = this.bloomApplied !== settings.bloom
 
-    if (lowPower) {
-      this.bloom.disable()
-      setLabelColorSpace(SRGBColorSpace)
-      fg.scene().add(this.labels.group)
-    } else {
-      this.bloom.enable()
+    if (settings.bloom) {
+      this.bloom.enable({ samples: settings.msaa, scale: settings.bloomScale })
       this.bloom.setDense(this.dense)
-      setLabelColorSpace(NoColorSpace)
-      this.bloom.labelScene.add(this.labels.group)
+    } else {
+      this.bloom.disable()
     }
-    this.labels.refresh()
+    if (bloomChanged) {
+      this.bloomApplied = settings.bloom
+      // Labels are drawn after the bloom, in linear space; without bloom they join the main scene.
+      setLabelColorSpace(settings.bloom ? NoColorSpace : SRGBColorSpace)
+      if (settings.bloom) this.bloom.labelScene.add(this.labels.group)
+      else fg.scene().add(this.labels.group)
+      this.labels.refresh()
+    }
+    // Last, so the composer resizes every pass (and its targets) once, at the final ratio.
+    fg.renderer().setPixelRatio(settings.pixelRatio)
+    fg.postProcessingComposer().setPixelRatio(settings.pixelRatio)
+    this.dirty = true
+
+    const el = this.opts.container
+    if (el) {
+      el.dataset.quality = settings.tier
+      el.dataset.qualityStep = String(settings.step)
+      el.dataset.dpr = settings.pixelRatio.toFixed(2)
+    }
+
+    const prev = this.reported
+    this.reported = settings
+    if (
+      !prev ||
+      prev.tier !== settings.tier ||
+      prev.particles !== settings.particles ||
+      prev.reducedGraph !== settings.reducedGraph
+    ) {
+      this.opts.onQualityChange(settings)
+    }
   }
 
   refreshLabels(): void {
@@ -334,6 +395,9 @@ export class GraphScene {
     if (this.controls) this.controls.autoRotateSpeed = mode === 'global' ? 0.9 : 0.6
     if (this.framed) this.lastInteraction = performance.now() // let the new view read before drifting
     this.beginFollow()
+    // A new graph means a layout settling and a camera fly: load that is not the device's fault.
+    this.quality?.noteTransient()
+    if (nodes.length > 0) this.quality?.start()
   }
 
   setFocus(id: string | null, lemma: string | undefined): void {
@@ -405,7 +469,10 @@ export class GraphScene {
     this.updateAutoRotate(now)
 
     const size = fg.renderer().getSize(this.viewport)
-    const phone = this.opts.lowPower
+    this.quality?.frame(now)
+    this.quality?.setEnv({ area: size.x * size.y })
+    if (this.overlay && this.quality) this.overlay.update(now, this.quality.snapshot())
+    const phone = this.opts.compact
     this.labels.update(dt, {
       camera,
       width: size.x,
@@ -547,7 +614,7 @@ export class GraphScene {
     if (hoverId) add(hoverId, true)
     if (focusId) {
       add(focusId, true)
-      const cap = this.opts.lowPower ? NEIGHBOUR_LABELS.phone : NEIGHBOUR_LABELS.desktop
+      const cap = this.opts.compact ? NEIGHBOUR_LABELS.phone : NEIGHBOUR_LABELS.desktop
       const typeRank = { root: 0, word: 1, surah: 2 } as const
       const ranked = [...(this.adj.get(focusId) ?? [])]
         .map((id) => this.nodeById.get(id))
@@ -695,6 +762,7 @@ export class GraphScene {
     }
     this.lastFollowT = now
     this.framed = true
+    if (!first) this.quality?.pauseFor(FLY_QUALITY_PAUSE_MS, now)
   }
 
   /**
@@ -763,6 +831,8 @@ export class GraphScene {
     const next = Math.max(controls.minDistance * 1.5, distance / 1.65)
     const pos = camera.position.clone().sub(point).normalize().multiplyScalar(next).add(point)
     this.flyUntil = performance.now() + 360
+    this.quality?.noteTransient()
+    this.quality?.pauseFor(FLY_QUALITY_PAUSE_MS)
     fg.cameraPosition({ x: pos.x, y: pos.y, z: pos.z }, { x: point.x, y: point.y, z: point.z }, this.opts.reducedMotion ? 0 : 360)
   }
 
