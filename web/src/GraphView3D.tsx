@@ -176,6 +176,8 @@ export default function GraphView3D({
   animate = true,
   focusLemma,
   measurePaused = false,
+  insets,
+  onBackgroundTap,
   onFatal,
 }: Props) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
@@ -200,6 +202,8 @@ export default function GraphView3D({
   onSelectRef.current = onSelect
   const onFatalRef = useRef(onFatal)
   onFatalRef.current = onFatal
+  const onBackgroundTapRef = useRef(onBackgroundTap)
+  onBackgroundTapRef.current = onBackgroundTap
 
   useEffect(() => {
     const el = containerRef.current
@@ -238,6 +242,7 @@ export default function GraphView3D({
       onContextLost: () => onFatalRef.current?.(),
       onQualityChange: setQuality,
       onSelect: (id) => onSelectRef.current(id),
+      onBackgroundTap: () => onBackgroundTapRef.current?.(),
       onHover: (id) => {
         window.clearTimeout(hoverTimer.current)
         hoverTimer.current = window.setTimeout(() => setParticleHover(id), HOVER_PARTICLE_DELAY_MS)
@@ -261,6 +266,13 @@ export default function GraphView3D({
   useEffect(() => {
     sceneRef.current?.setMeasurePaused(measurePaused)
   }, [measurePaused])
+
+  // The covered parts of the pane (search bar, bottom sheet) arrive without a React render per frame.
+  useEffect(() => {
+    if (!insets) return
+    sceneRef.current?.setInsets(insets.get())
+    return insets.subscribe((v) => sceneRef.current?.setInsets(v))
+  }, [insets])
 
   const adj = useMemo(() => buildAdj(graph.links), [graph.links])
   const degree = useMemo(() => degreeMap(graph.links), [graph.links])

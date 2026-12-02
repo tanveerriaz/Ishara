@@ -155,6 +155,11 @@ export class HandControls {
   readonly quaternion = new Quaternion()
   /** Where the pivot sits on screen: x right, y up, in half-viewport-heights. */
   readonly pan = new Vector2()
+  /**
+   * The scene shifts the lens up by this many CSS px (so the pivot sits above a bottom sheet). It is not
+   * part of the pose; it only moves the virtual ball's centre so a grab still follows the finger 1:1.
+   */
+  viewShiftY = 0
   /** Depth of the pivot in front of the camera. Eased toward `goal`; see `setDistance`. */
   distance = 400
   private goal = 400
@@ -434,7 +439,7 @@ export class HandControls {
     const min = Math.min(rect.width, rect.height)
     return {
       cx: rect.left + rect.width / 2 + this.pan.x * half,
-      cy: rect.top + half - this.pan.y * half,
+      cy: rect.top + half - this.pan.y * half - this.viewShiftY,
       rho: Math.max(8, clamp(screenR, BALL_MIN_FRAC * min, BALL_MAX_FRAC * min)),
     }
   }

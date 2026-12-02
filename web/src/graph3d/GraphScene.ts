@@ -86,6 +86,8 @@ export type SceneOptions = {
   onSelect: (id: string) => void
   /** The mouse moved onto (or off) a node. Never fires for touch. */
   onHover: (id: string | null) => void
+  /** A tap landed on empty space and no second tap followed (so not a double-tap, never a drag). */
+  onBackgroundTap?: () => void
 }
 
 /** Idle time before the slow orbit resumes after the user lets go. */
@@ -116,6 +118,10 @@ const GHOST_FULL_SPEED = 0.9
 const FILL_LOCAL = 0.7
 const FILL_GLOBAL = 0.8
 const MIN_FRAME_RADIUS = 30
+/** Time constant of the slide that recentres the view when the covered part of the pane changes (≈ 250 ms to settle). */
+const VIEW_SHIFT_TAU_S = 0.075
+/** A tap on empty space waits this long for a second tap before it counts as a background tap. */
+const BG_TAP_WAIT_MS = 330
 /** Ease-in/out duration of the move to a new focus. */
 const FLY_MS = 900
 /** Double-tap / double-click: glide back to the framed view. */
@@ -212,6 +218,14 @@ export class GraphScene {
   private lastInteraction = 0
   private userActive = false
   private sheetDragging = false
+  /** Parts of the pane the search bar (top) and bottom sheet (bottom) cover, CSS px. */
+  private insets = { top: 0, bottom: 0 }
+  private settledInsets = { top: 0, bottom: 0 }
+  /** Lens shift (CSS px, + = scene moves up) that puts the pivot in the middle of the uncovered area. */
+  private viewShift = 0
+  private viewShiftGoal = 0
+  private lastView = { w: 0, h: 0, shift: Number.NaN }
+  private bgTapTimer = 0
   private lastTickAt = 0
   private lastCamT = 0
   private fixedDt: number | null = null
@@ -297,6 +311,7 @@ export class GraphScene {
 
   dispose(): void {
     this.disposed = true
+    window.clearTimeout(this.bgTapTimer)
     cancelAnimationFrame(this.raf)
     this.follow = null
     for (const undo of this.cleanups) undo()
@@ -346,6 +361,22 @@ export class GraphScene {
   }
 
   /** Pause frame-time judging while something else (the bottom sheet) is animating. */
+  /**
+   * The part of the pane that is covered (search bar on top, bottom sheet below). The view slides so the
+   * pivot sits in the middle of what is left; when the covered area has come to rest at a new size
+   * (`settled`), the cluster is also re-fitted to the visible height.
+   */
+  setInsets(next: { top: number; bottom: number; settled: boolean }): void {
+    this.insets = { top: next.top, bottom: next.bottom }
+    this.viewShiftGoal = (next.bottom - next.top) / 2
+    this.dirty = true
+    if (!next.settled) return
+    const prev = this.settledInsets
+    if (Math.abs(prev.bottom - next.bottom) < 1 && Math.abs(prev.top - next.top) < 1) return
+    this.settledInsets = { top: next.top, bottom: next.bottom }
+    if (this.framed && this.nodes.length && !this.userActive && this.focusId) this.beginFollow()
+  }
+
   setMeasurePaused(paused: boolean): void {
     this.quality?.setPaused('sheet', paused)
     // Dragging the bottom sheet is not "idle": no drift under the user's thumb.
@@ -499,6 +530,7 @@ export class GraphScene {
     this.stepFollow(now)
     this.updateAutoRotate(now)
     hand.update(dt)
+    this.stepViewShift(dt, camera)
     this.trackCameraSpeed(dt)
     this.reRankNeighbours(now)
     this.lighting.follow(camera, hand.target)
@@ -512,6 +544,23 @@ export class GraphScene {
       scale: { focus: 1, other: 1 }, // sizes are baked into the label textures (see `contentFor`)
       locate: (id) => this.locate(id),
     })
+  }
+
+  /** Slide the lens so the pivot stays centred in the uncovered part of the pane (see `setInsets`). */
+  private stepViewShift(dt: number, camera: PerspectiveCamera): void {
+    const hand = this.hand
+    if (!hand || !this.fg) return
+    const size = this.fg.renderer().getSize(this.viewport)
+    const gap = this.viewShiftGoal - this.viewShift
+    if (this.opts.reducedMotion || Math.abs(gap) < 0.05) this.viewShift = this.viewShiftGoal
+    else this.viewShift += gap * (1 - Math.exp(-dt / VIEW_SHIFT_TAU_S))
+    hand.viewShiftY = this.viewShift
+    const v = this.lastView
+    if (v.shift === this.viewShift && v.w === size.x && v.h === size.y) return
+    if (Math.abs(this.viewShift) < 0.05) camera.clearViewOffset()
+    else camera.setViewOffset(size.x, size.y, 0, this.viewShift, size.x, size.y)
+    this.lastView = { w: size.x, h: size.y, shift: this.viewShift }
+    this.dirty = true
   }
 
   private step = (now: number): void => {
@@ -776,6 +825,7 @@ export class GraphScene {
   /** What the hand-held controller needs from the scene. */
   private readonly handCallbacks: HandCallbacks = {
     gestureStart: () => {
+      window.clearTimeout(this.bgTapTimer)
       this.userActive = true
       this.flyUntil = 0
       this.follow = null // the user took the wheel: any fly-to or settling follow stops dead
@@ -819,11 +869,18 @@ export class GraphScene {
   /** Tap / click: select the node under the finger (nothing happens on empty space). */
   private onTap(x: number, y: number, kind: PointerKind): void {
     const id = this.pickNode(x, y, kind)
-    if (id) this.opts.onSelect(id)
+    window.clearTimeout(this.bgTapTimer)
+    if (id) {
+      this.opts.onSelect(id)
+      return
+    }
+    // Empty space. It is a background tap only if no second tap follows (that would be a double-tap, which re-centres).
+    this.bgTapTimer = window.setTimeout(() => this.opts.onBackgroundTap?.(), BG_TAP_WAIT_MS)
   }
 
   /** Double-tap / double-click: on a different node it is just a second tap; otherwise re-centre. */
   private onDoubleTap(x: number, y: number, kind: PointerKind): void {
+    window.clearTimeout(this.bgTapTimer)
     const id = this.pickNode(x, y, kind)
     if (id && id !== this.focusId) this.opts.onSelect(id)
     else this.recentre()
@@ -900,6 +957,13 @@ export class GraphScene {
     }
   }
 
+  /** Share of the canvas height that is not covered by the search bar or the sheet (never below half). */
+  private visibleFraction(): number {
+    const h = this.fg?.renderer().getSize(this.viewport).y || 0
+    if (h <= 0) return 1
+    return clamp((h - this.insets.top - this.insets.bottom) / h, 0.5, 1)
+  }
+
   /**
    * Camera distance at which a sphere of `radius` fills `FILL_*` of the *narrower*
    * viewport dimension (width on a phone, height on a desktop pane), from the fov and aspect.
@@ -907,7 +971,7 @@ export class GraphScene {
   private fitDistance(radius: number): number {
     const camera = this.fg?.camera() as PerspectiveCamera | undefined
     if (!camera) return radius * 3
-    const tanV = Math.tan((camera.fov * Math.PI) / 360)
+    const tanV = Math.tan((camera.fov * Math.PI) / 360) * this.visibleFraction()
     const tanNarrow = Math.min(tanV, tanV * camera.aspect)
     const fill = this.mode === 'global' ? FILL_GLOBAL : FILL_LOCAL
     return clamp(radius / Math.sin(Math.atan(fill * tanNarrow)), 60, 2000)
@@ -925,8 +989,9 @@ export class GraphScene {
     const camera = this.fg?.camera() as PerspectiveCamera | undefined
     const placed = this.nodes.filter((n) => n.x !== undefined)
     if (!camera || placed.length < 4) return sphereDist
-    const tanV = Math.tan((camera.fov * Math.PI) / 360)
-    const tanH = tanV * camera.aspect
+    const tanFull = Math.tan((camera.fov * Math.PI) / 360)
+    const tanV = tanFull * this.visibleFraction() // the cluster must fit the uncovered height
+    const tanH = tanFull * camera.aspect
     const fill = this.mode === 'global' ? FILL_GLOBAL : FILL_LOCAL
     const dir = this.dirVec.set(0, 0, 1).applyQuaternion(q) // toward the camera
     const right = this.rightVec.set(1, 0, 0).applyQuaternion(q) // the camera's real axes: the view may be rolled
@@ -1054,7 +1119,7 @@ export class GraphScene {
       const depth = -v.z
       if (depth < camera.near) continue // behind the camera
       const sx = rect.left + (v.x / (depth * tanHalf * camera.aspect) * 0.5 + 0.5) * rect.width
-      const sy = rect.top + (-v.y / (depth * tanHalf) * 0.5 + 0.5) * rect.height
+      const sy = rect.top + (-v.y / (depth * tanHalf) * 0.5 + 0.5) * rect.height - this.viewShift
       const dx = sx - clientX
       const dy = sy - clientY
       if (Math.abs(dx) > 120 || Math.abs(dy) > 120) continue
@@ -1099,6 +1164,8 @@ export class GraphScene {
           pan: [hand.pan.x, hand.pan.y],
           angularSpeed: hand.angularSpeed,
           wheel: hand.wheelInfo(),
+          viewShift: this.viewShift,
+          insets: { ...this.insets },
           pointers: hand.pointerCount,
           following: this.follow !== null,
           autoRotating: hand.autoRotate,
