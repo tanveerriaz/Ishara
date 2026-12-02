@@ -7,9 +7,9 @@ export function TouchGuide() {
         <span className="touch-guide__node" />
       </div>
       <p>
-        <span>Pinch or double-tap to zoom</span>
-        <span>Drag to move</span>
-        <span>Tap a node to read</span>
+        <span>Drag to turn it in your hand</span>
+        <span>Pinch to zoom, two fingers to move</span>
+        <span>Tap a node to read, double-tap to re-centre</span>
       </p>
     </div>
   )

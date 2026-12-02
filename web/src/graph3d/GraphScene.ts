@@ -9,6 +9,7 @@ import {
   AdditiveBlending,
   Color,
   NoColorSpace,
+  Quaternion,
   Raycaster,
   SRGBColorSpace,
   Sprite,
@@ -20,9 +21,9 @@ import {
   type PerspectiveCamera,
   type Points,
 } from 'three'
-import type { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import { spacedRoot } from '../display'
 import { displayLabel, linkEndId, NODE_COLORS, type GraphMode } from '../graphShared'
+import { HandControls, lookFromQuaternion, type HandCallbacks, type PointerKind } from './handControls'
 import {
   LabelLayer,
   setLabelColorSpace,
@@ -85,6 +86,10 @@ export type SceneOptions = {
   onContextLost: () => void
   /** The tier, particle or node budget changed (not fired for pixel-ratio-only tweaks). */
   onQualityChange: (settings: QualitySettings) => void
+  /** A tap / click landed on a node. */
+  onSelect: (id: string) => void
+  /** The mouse moved onto (or off) a node. Never fires for touch. */
+  onHover: (id: string | null) => void
 }
 
 /** Idle time before the slow orbit resumes after the user lets go. */
@@ -101,6 +106,12 @@ const FILL_GLOBAL = 0.8
 const MIN_FRAME_RADIUS = 30
 /** Ease-in/out duration of the move to a new focus. */
 const FLY_MS = 900
+/** Double-tap / double-click: glide back to the framed view. */
+const RECENTRE_MS = 800
+/** Cluster-sized rotation speed of the idle drift, rad/s about the camera's up axis. */
+const DRIFT_RATE = { local: 0.063, global: 0.094 } as const
+/** A gentle three-quarter view: depth reads from the first frame, and it is where a reset lands. */
+const HOME_DIR = new Vector3(0.22, 0.14, 1).normalize()
 /** Frame times in the opening of a camera fly say nothing about the device; skip them. */
 const FLY_QUALITY_PAUSE_MS = 300
 /** After the layout stops, keep tracking its final extent this long. */
@@ -121,9 +132,11 @@ type Follow = {
   startedAt: number
   /** Ease-in/out length; 0 snaps straight to the fit (first view, reduced motion). */
   duration: number
-  from: { target: Vector3; dist: number }
+  from: { target: Vector3; dist: number; pan: Vector2; q: Quaternion }
   until: number
   snapPending: boolean
+  /** Set by a double-tap: also turn (slerp) to this view direction, not just re-centre. */
+  toQuat?: Quaternion
 }
 
 function marker(texture: SpriteMaterial['map'], color: string, opacity: number): Sprite {
@@ -170,7 +183,7 @@ export class GraphScene {
   private readonly hoverRing = marker(ringTexture(), IVORY, 0.7)
   private stars: Points | null = null
   private bloom: BloomPipeline | null = null
-  private controls: OrbitControls | null = null
+  private hand: HandControls | null = null
   private quality: QualityController | null = null
   private overlay: PerfOverlay | null = null
   private reported: QualitySettings | null = null
@@ -185,6 +198,15 @@ export class GraphScene {
 
   private lastInteraction = 0
   private userActive = false
+  private sheetDragging = false
+  private lastTickAt = 0
+  private lastCamT = 0
+  private fixedDt: number | null = null
+  /** Latest mouse position waiting to be picked (null = left the canvas, undefined = nothing pending). */
+  private hoverPoint: { x: number; y: number } | null | undefined = undefined
+  private readonly homeQuat = lookFromQuaternion(HOME_DIR)
+  private sphereCache: { at: number; focusId: string | null; nodes: Node3D[]; value: { center: Vector3; radius: number } } | null =
+    null
   private flyUntil = 0
   private framed = false
   private follow: Follow | null = null
@@ -193,12 +215,11 @@ export class GraphScene {
   private readonly raycaster = new Raycaster()
   private readonly ndc = new Vector2()
   private readonly viewport = new Vector2()
-  private readonly origin = new Vector3()
   private readonly scratch = new Vector3()
   private readonly dirVec = new Vector3()
-  private readonly posVec = new Vector3()
   private readonly targetVec = new Vector3()
-  private readonly relVec = new Vector3()
+  private readonly rightVec = new Vector3()
+  private readonly upVec = new Vector3()
 
   constructor(opts: SceneOptions) {
     this.opts = opts
@@ -233,7 +254,14 @@ export class GraphScene {
     for (const m of [this.aura, this.focusRing, this.hoverRing]) fg.scene().add(m)
 
     this.bloom = new BloomPipeline(fg.postProcessingComposer(), renderer, camera)
-    this.configureControls(fg.controls() as OrbitControls)
+    // The library's own OrbitControls stay constructed but switched off (the React wrapper also
+    // passes `enableNavigationControls={false}`); the hand-held controller below replaces them.
+    ;(fg.controls() as { enabled: boolean }).enabled = false
+    this.hand = new HandControls(camera, canvas, this.handCallbacks, { inertia: !this.opts.reducedMotion })
+    // Tick from inside the library's render so camera, labels and nodes are all from the same
+    // instant (a rAF callback registered after the library's would draw one frame late).
+    fg.scene().onBeforeRender = this.onBeforeRender
+    this.exposeDebug()
     this.quality.begin()
 
     const lost = (e: Event) => {
@@ -257,11 +285,13 @@ export class GraphScene {
     this.overlay = null
 
     const renderer = this.fg?.renderer()
-    this.controls?.removeEventListener('start', this.onControlsStart)
-    this.controls?.removeEventListener('end', this.onControlsEnd)
-    if (this.controls) this.controls.autoRotate = false
-
-    if (this.fg) this.fg.scene().background = null
+    this.hand?.dispose()
+    this.hand = null
+    if (this.fg) {
+      this.fg.scene().onBeforeRender = () => {}
+      this.fg.scene().background = null
+    }
+    this.removeDebug()
     this.bloom?.dispose()
     this.labels.dispose()
     for (const m of [this.aura, this.focusRing, this.hoverRing]) m.removeFromParent()
@@ -285,36 +315,22 @@ export class GraphScene {
     this.fg = null
   }
 
-  private configureControls(controls: OrbitControls): void {
-    this.controls = controls
-    controls.enableDamping = !this.opts.reducedMotion
-    controls.dampingFactor = 0.09
-    controls.rotateSpeed = 0.7
-    controls.zoomSpeed = 0.9
-    controls.panSpeed = 0.8
-    controls.screenSpacePanning = true
-    controls.minDistance = 24
-    controls.maxDistance = 2200
-    controls.autoRotateSpeed = 0.6
-    controls.addEventListener('start', this.onControlsStart)
-    controls.addEventListener('end', this.onControlsEnd)
-  }
-
   // ───────────────────────────── options ─────────────────────────────
 
   setOptions(next: Partial<Pick<SceneOptions, 'compact' | 'live' | 'reducedMotion'>>): void {
     this.opts = { ...this.opts, ...next }
     if (next.compact !== undefined) this.quality?.setEnv({ compact: next.compact })
-    if (next.reducedMotion !== undefined && this.controls) {
-      this.controls.enableDamping = !next.reducedMotion
-    }
-    if (!this.opts.live && this.controls) this.controls.autoRotate = false
+    if (next.reducedMotion !== undefined) this.hand?.setOptions({ inertia: !next.reducedMotion })
+    if (!this.opts.live && this.hand) this.hand.autoRotate = false
     this.requestLabels()
   }
 
   /** Pause frame-time judging while something else (the bottom sheet) is animating. */
   setMeasurePaused(paused: boolean): void {
     this.quality?.setPaused('sheet', paused)
+    // Dragging the bottom sheet is not "idle": no drift under the user's thumb.
+    this.sheetDragging = paused
+    if (!paused) this.lastInteraction = performance.now()
   }
 
   /**
@@ -392,7 +408,7 @@ export class GraphScene {
     applyLinkDensity(dense)
     this.dense = dense
     this.bloom?.setDense(dense)
-    if (this.controls) this.controls.autoRotateSpeed = mode === 'global' ? 0.9 : 0.6
+    if (this.hand) this.hand.autoRotateRate = mode === 'global' ? DRIFT_RATE.global : DRIFT_RATE.local
     if (this.framed) this.lastInteraction = performance.now() // let the new view read before drifting
     this.beginFollow()
     // A new graph means a layout settling and a camera fly: load that is not the device's fault.
@@ -446,16 +462,53 @@ export class GraphScene {
 
   // ───────────────────────────── per frame ─────────────────────────────
 
+  /**
+   * Called by three.js at the start of the main scene's render, so the camera pose, the
+   * lighting and the label layout are all computed for the instant that is about to be drawn.
+   * Only things that are safe inside a render call live here; anything that can resize
+   * targets or swap composer passes (the quality controller) waits for `step`.
+   */
+  private onBeforeRender = (): void => {
+    if (!this.disposed) this.cameraStep(performance.now())
+  }
+
+  private cameraStep(now: number): void {
+    const fg = this.fg
+    const hand = this.hand
+    if (!fg || !hand) return
+    const dt = this.fixedDt !== null ? this.fixedDt / 1000 : this.lastCamT ? clamp((now - this.lastCamT) / 1000, 0.001, 0.25) : 0.016
+    this.lastCamT = now
+    this.lastTickAt = now
+    const camera = fg.camera() as PerspectiveCamera
+
+    this.flushHover()
+    this.stepFollow(now)
+    this.updateAutoRotate(now)
+    hand.update(dt)
+    this.lighting.follow(camera, hand.target)
+
+    const size = fg.renderer().getSize(this.viewport)
+    const phone = this.opts.compact
+    this.labels.update(dt, {
+      camera,
+      width: size.x,
+      height: size.y,
+      refDistance: Math.max(60, hand.distance),
+      scale: { focus: phone ? PHONE_FOCUS_LABEL_SCALE : 1, other: 1 },
+      locate: (id) => this.locate(id),
+    })
+  }
+
   private step = (now: number): void => {
     if (this.disposed) return
     this.raf = requestAnimationFrame(this.step)
     const fg = this.fg
     if (!fg) return
-    const dt = clamp((now - this.lastT) / 1000 || 0.016, 0.001, 0.05)
+    const dt = this.fixedDt !== null ? this.fixedDt / 1000 : clamp((now - this.lastT) / 1000 || 0.016, 0.001, 0.25)
     this.lastT = now
-    const camera = fg.camera() as PerspectiveCamera
-    const controls = this.controls
-    const target = controls?.target ?? this.origin
+    // The library normally renders (and so runs `cameraStep`) before this callback; if it did
+    // not (animation paused), keep the camera alive from here.
+    if (performance.now() - this.lastTickAt > 80) this.cameraStep(performance.now())
 
     this.syncVisuals()
     if (this.needTargets) {
@@ -463,24 +516,12 @@ export class GraphScene {
       this.recomputeTargets()
     }
     if (this.dirty) this.ease(dt)
-    this.stepFollow(now)
     this.syncMarkers(now)
-    this.lighting.follow(camera, target)
-    this.updateAutoRotate(now)
 
     const size = fg.renderer().getSize(this.viewport)
     this.quality?.frame(now)
     this.quality?.setEnv({ area: size.x * size.y })
     if (this.overlay && this.quality) this.overlay.update(now, this.quality.snapshot())
-    const phone = this.opts.compact
-    this.labels.update(dt, {
-      camera,
-      width: size.x,
-      height: size.y,
-      refDistance: Math.max(60, camera.position.distanceTo(target)),
-      scale: { focus: phone ? PHONE_FOCUS_LABEL_SCALE : 1, other: 1 },
-      locate: (id) => this.locate(id),
-    })
   }
 
   private locate(id: string): LabelAnchor | null {
@@ -647,28 +688,78 @@ export class GraphScene {
 
   // ───────────────────────────── camera ─────────────────────────────
 
-  private onControlsStart = (): void => {
-    this.userActive = true
-    this.flyUntil = 0
-    this.follow = null // the user took the wheel
-    if (this.controls) this.controls.autoRotate = false
-  }
-
-  private onControlsEnd = (): void => {
-    this.userActive = false
-    this.lastInteraction = performance.now()
+  /** What the hand-held controller needs from the scene. */
+  private readonly handCallbacks: HandCallbacks = {
+    gestureStart: () => {
+      this.userActive = true
+      this.flyUntil = 0
+      this.follow = null // the user took the wheel: any fly-to or settling follow stops dead
+      this.hoverPoint = null
+      this.lastInteraction = performance.now()
+    },
+    gestureEnd: () => {
+      this.userActive = false
+      this.lastInteraction = performance.now()
+    },
+    activity: () => {
+      this.flyUntil = 0
+      this.follow = null
+      this.lastInteraction = performance.now()
+    },
+    tap: (x, y, kind) => this.onTap(x, y, kind),
+    doubleTap: (x, y, kind) => this.onDoubleTap(x, y, kind),
+    hover: (x, y) => {
+      this.hoverPoint = { x, y }
+    },
+    hoverEnd: () => {
+      this.hoverPoint = null
+    },
+    limits: () => this.limits(),
   }
 
   private updateAutoRotate(now: number): void {
-    const controls = this.controls
-    if (!controls) return
+    const hand = this.hand
+    if (!hand) return
     const idle = now - this.lastInteraction > IDLE_MS && now > this.flyUntil + 400
-    controls.autoRotate =
-      this.opts.live && !this.opts.reducedMotion && !this.userActive && !this.hoverId && !this.follow && idle
+    hand.autoRotate =
+      this.opts.live &&
+      !this.opts.reducedMotion &&
+      !this.userActive &&
+      !this.sheetDragging &&
+      !this.hoverId &&
+      !this.follow &&
+      idle
+  }
+
+  /** Tap / click: select the node under the finger (nothing happens on empty space). */
+  private onTap(x: number, y: number, kind: PointerKind): void {
+    const id = this.pickNode(x, y, kind)
+    if (id) this.opts.onSelect(id)
+  }
+
+  /** Double-tap / double-click: on a different node it is just a second tap; otherwise re-centre. */
+  private onDoubleTap(x: number, y: number, kind: PointerKind): void {
+    const id = this.pickNode(x, y, kind)
+    if (id && id !== this.focusId) this.opts.onSelect(id)
+    else this.recentre()
+  }
+
+  /** Mouse hover is resolved once per frame, however many pointermoves arrived. */
+  private flushHover(): void {
+    const point = this.hoverPoint
+    if (point === undefined) return
+    this.hoverPoint = undefined
+    const id = point && !this.hand?.gestureActive ? this.pickNode(point.x, point.y, 'mouse') : null
+    this.hand?.setHoverPointer(id !== null)
+    if (id !== this.hoverId) {
+      this.setHover(id)
+      this.opts.onHover(id)
+    }
   }
 
   /**
-   * Bounding sphere of the visible nodes, in world units. The few outermost nodes
+   * Bounding sphere of the visible nodes, in world units, centred on the focused node (the
+   * thing the user is holding) or, with no focus, on the cluster. The few outermost nodes
    * (4% each side) are trimmed so one stray surah cannot shrink the whole cluster.
    */
   private boundingSphere(): { center: Vector3; radius: number } | null {
@@ -682,15 +773,46 @@ export class GraphScene {
       return sorted[Math.min(sorted.length - 1, Math.max(0, Math.round(p * (sorted.length - 1))))]
     }
     const mid = (values: number[]) => (pick(values, lo) + pick(values, hi)) / 2
-    const center = new Vector3(
-      mid(placed.map((n) => n.x ?? 0)),
-      mid(placed.map((n) => n.y ?? 0)),
-      mid(placed.map((n) => n.z ?? 0)),
-    )
+    const focus = this.focusId ? this.nodeById.get(this.focusId) : undefined
+    const center =
+      focus && focus.x !== undefined
+        ? new Vector3(focus.x, focus.y ?? 0, focus.z ?? 0)
+        : new Vector3(
+            mid(placed.map((n) => n.x ?? 0)),
+            mid(placed.map((n) => n.y ?? 0)),
+            mid(placed.map((n) => n.z ?? 0)),
+          )
     const reach = placed.map(
       (n) => this.scratch.set(n.x ?? 0, n.y ?? 0, n.z ?? 0).distanceTo(center) + (n.__baseR ?? 3) * this.sizeMul,
     )
     return { center, radius: Math.max(MIN_FRAME_RADIUS, pick(reach, hi)) }
+  }
+
+  /** `boundingSphere` at most ~4 times a second: gestures ask for it on every event. */
+  private sphereNow(): { center: Vector3; radius: number } | null {
+    const now = performance.now()
+    const c = this.sphereCache
+    if (c && c.focusId === this.focusId && c.nodes === this.nodes && now - c.at < 250) return c.value
+    const value = this.boundingSphere()
+    this.sphereCache = value ? { at: now, focusId: this.focusId, nodes: this.nodes, value } : null
+    return value
+  }
+
+  /**
+   * Zoom limits for the controller. Never closer than the cluster's radius × 0.35 plus a
+   * node's own radius, so a node can never clip through the camera. The far limit is 6 × the
+   * radius, but never tighter than 2.4 × the framed distance: on a portrait phone the framed
+   * distance alone is ~5.5 × the radius, and a literal 6× would leave no room to zoom out.
+   */
+  private limits(): { min: number; max: number; radius: number } {
+    const sphere = this.sphereNow()
+    const radius = sphere?.radius ?? 100
+    const margin = FOCUS_R * this.sizeMul + 4
+    return {
+      min: radius * 0.35 + margin,
+      max: Math.max(radius * 6, this.fitDistance(radius) * 2.4),
+      radius,
+    }
   }
 
   /**
@@ -707,35 +829,31 @@ export class GraphScene {
   }
 
   /**
-   * Tighter than the sphere: the distance at which the nodes' *projected* extent (from
-   * the current view direction) fills the same fraction of each screen axis. A flat or
+   * Tighter than the sphere: the distance at which the nodes' *projected* extent (seen from
+   * the view orientation `q`) fills the same fraction of each screen axis. A flat or
    * elongated cluster is smaller on screen than its bounding sphere, so the sphere alone
    * would leave it floating in empty space. The sphere distance stays the upper bound,
    * and the fit never goes closer than 82% of it, so rotating to reveal the long axis
    * keeps every node in frame.
    */
-  private projectedFit(sphere: { center: Vector3; radius: number }, dir: Vector3, sphereDist: number): number {
+  private projectedFit(sphere: { center: Vector3; radius: number }, q: Quaternion, sphereDist: number): number {
     const camera = this.fg?.camera() as PerspectiveCamera | undefined
     const placed = this.nodes.filter((n) => n.x !== undefined)
     if (!camera || placed.length < 4) return sphereDist
     const tanV = Math.tan((camera.fov * Math.PI) / 360)
     const tanH = tanV * camera.aspect
     const fill = this.mode === 'global' ? FILL_GLOBAL : FILL_LOCAL
-    const right = this.scratch.set(0, 1, 0).cross(dir).normalize() // camera looks along -dir
-    const rx = right.x
-    const ry = right.y
-    const rz = right.z
-    const upX = dir.y * rz - dir.z * ry
-    const upY = dir.z * rx - dir.x * rz
-    const upZ = dir.x * ry - dir.y * rx
+    const dir = this.dirVec.set(0, 0, 1).applyQuaternion(q) // toward the camera
+    const right = this.rightVec.set(1, 0, 0).applyQuaternion(q) // the camera's real axes: the view may be rolled
+    const up = this.upVec.set(0, 1, 0).applyQuaternion(q)
     const needs = placed.map((n) => {
       const px = (n.x ?? 0) - sphere.center.x
       const py = (n.y ?? 0) - sphere.center.y
       const pz = (n.z ?? 0) - sphere.center.z
       const r = (n.__baseR ?? 3) * this.sizeMul
-      const depth = px * dir.x + py * dir.y + pz * dir.z // toward the camera
-      const across = Math.abs(px * rx + py * ry + pz * rz) + r
-      const vertical = Math.abs(px * upX + py * upY + pz * upZ) + r
+      const depth = px * dir.x + py * dir.y + pz * dir.z
+      const across = Math.abs(px * right.x + py * right.y + pz * right.z) + r
+      const vertical = Math.abs(px * up.x + py * up.y + pz * up.z) + r
       return depth + Math.max(across / (fill * tanH), vertical / (fill * tanV))
     })
     needs.sort((a, b) => a - b)
@@ -744,21 +862,23 @@ export class GraphScene {
   }
 
   /** Start following the cluster from wherever the camera is now (first view snaps; later ones ease). */
-  private beginFollow(): void {
-    const camera = this.fg?.camera()
-    const controls = this.controls
-    if (!camera || !controls || !this.nodes.length) {
+  private beginFollow(toQuat?: Quaternion, duration = FLY_MS): void {
+    const hand = this.hand
+    if (!hand || !this.nodes.length) {
       this.follow = null
       return
     }
     const now = performance.now()
     const first = !this.framed
+    if (first) hand.quaternion.copy(this.homeQuat)
+    const snap = first || this.opts.reducedMotion
     this.follow = {
       startedAt: now,
-      duration: first || this.opts.reducedMotion ? 0 : FLY_MS,
-      from: { target: controls.target.clone(), dist: camera.position.distanceTo(controls.target) },
-      until: now + FOLLOW_MAX_MS,
-      snapPending: first || this.opts.reducedMotion,
+      duration: snap ? 0 : duration,
+      from: { target: hand.target.clone(), dist: hand.distance, pan: hand.pan.clone(), q: hand.quaternion.clone() },
+      until: now + (toQuat ? duration + 500 : FOLLOW_MAX_MS),
+      snapPending: snap,
+      toQuat,
     }
     this.lastFollowT = now
     this.framed = true
@@ -767,73 +887,59 @@ export class GraphScene {
 
   /**
    * One frame of the follower. The view direction is kept (so rotation and the user's
-   * angle survive); only the pivot and distance move — ease-in/out toward a goal that is
-   * itself still moving as the layout settles. The camera is never allowed inside the
-   * cluster's bounding sphere, so a fly-to always approaches from outside.
+   * angle survive); the pivot (the focused node, or the cluster) and distance move —
+   * ease-in/out toward a goal that is itself still moving as the layout settles, with any
+   * pan eased back to centre. A double-tap's follower also slerps to the home orientation.
+   * The camera is never allowed inside the cluster's bounding sphere.
    */
   private stepFollow(now: number): void {
     const follow = this.follow
-    const fg = this.fg
-    const controls = this.controls
-    if (!follow || !fg || !controls) return
+    const hand = this.hand
+    if (!follow || !hand) return
     if (this.userActive || now > follow.until) {
       this.follow = null
       return
     }
     const sphere = this.boundingSphere()
     if (!sphere) return
-    const camera = fg.camera()
     const wallDt = clamp((now - this.lastFollowT) / 1000, 0, 0.25)
     this.lastFollowT = now
 
-    const dir = this.dirVec.copy(camera.position).sub(controls.target)
-    const curDist = dir.length()
-    if (curDist < 1e-3) dir.set(0.35, 0.22, 1)
-    dir.normalize()
-    const goalDist = this.projectedFit(sphere, dir, this.fitDistance(sphere.radius))
+    const goalQ = follow.toQuat ?? hand.quaternion
+    const goalDist = this.projectedFit(sphere, goalQ, this.fitDistance(sphere.radius))
+    const curDist = hand.distance
 
     const target = this.targetVec
     let dist: number
     const t = follow.duration > 0 ? clamp((now - follow.startedAt) / follow.duration, 0, 1) : 1
     if (t < 1) {
-      const s = smootherstep(t)
-      target.lerpVectors(follow.from.target, sphere.center, s)
-      dist = follow.from.dist + (goalDist - follow.from.dist) * s
+      const e = smootherstep(t)
+      target.lerpVectors(follow.from.target, sphere.center, e)
+      dist = follow.from.dist + (goalDist - follow.from.dist) * e
+      hand.pan.copy(follow.from.pan).multiplyScalar(1 - e)
+      if (follow.toQuat) hand.quaternion.slerpQuaternions(follow.from.q, follow.toQuat, e)
     } else {
       const k = follow.snapPending ? 1 : 1 - Math.exp(-wallDt / FOLLOW_TAU_S)
       follow.snapPending = false
-      target.copy(controls.target).lerp(sphere.center, k)
+      target.copy(hand.target).lerp(sphere.center, k)
       dist = curDist + (goalDist - curDist) * k
+      hand.pan.multiplyScalar(1 - k)
+      if (follow.toQuat) hand.quaternion.copy(follow.toQuat)
     }
-
-    const pos = this.posVec.copy(target).addScaledVector(dir, dist)
-    const rel = this.relVec.copy(pos).sub(sphere.center)
-    const clearance = sphere.radius * 1.1
-    if (rel.length() < clearance) {
-      if (rel.lengthSq() < 1e-6) rel.copy(dir)
-      pos.copy(sphere.center).addScaledVector(rel.normalize(), clearance)
-    }
-    controls.target.copy(target)
-    camera.position.copy(pos)
+    // Approaching a pivot that is off the sphere's centre: still stay outside the sphere.
+    dist = Math.max(dist, sphere.radius * 1.1 - target.distanceTo(sphere.center))
+    hand.target.copy(target)
+    hand.setDistance(dist)
+    hand.stopInertia()
+    hand.apply()
   }
 
-  /** Double-tap on empty space: glide toward that point, like the 2D view's zoom. */
-  zoomToward(clientX: number, clientY: number): void {
-    const fg = this.fg
-    const controls = this.controls
-    if (!fg || !controls) return
-    const camera = fg.camera() as PerspectiveCamera
-    this.follow = null
-    this.pointerNdc(clientX, clientY)
-    this.raycaster.setFromCamera(this.ndc, camera)
-    const distance = camera.position.distanceTo(controls.target)
-    const point = this.raycaster.ray.at(distance, new Vector3())
-    const next = Math.max(controls.minDistance * 1.5, distance / 1.65)
-    const pos = camera.position.clone().sub(point).normalize().multiplyScalar(next).add(point)
-    this.flyUntil = performance.now() + 360
+  /** Double-tap: glide back to the framed view — pivot on the focus, home orientation, no pan. */
+  recentre(): void {
+    this.hand?.stopInertia()
     this.quality?.noteTransient()
     this.quality?.pauseFor(FLY_QUALITY_PAUSE_MS)
-    fg.cameraPosition({ x: pos.x, y: pos.y, z: pos.z }, { x: point.x, y: point.y, z: point.z }, this.opts.reducedMotion ? 0 : 360)
+    this.beginFollow(this.homeQuat.clone(), RECENTRE_MS)
   }
 
   // ───────────────────────────── picking ─────────────────────────────
@@ -845,7 +951,7 @@ export class GraphScene {
   }
 
   /** Fresh raycast at click time (the library's hover pick can be a frame stale on touch). */
-  pickNode(clientX: number, clientY: number): string | null {
+  pickNode(clientX: number, clientY: number, _kind: PointerKind = 'mouse'): string | null {
     const fg = this.fg
     if (!fg) return null
     this.hitCache ??= [...this.visuals.values()].map((v) => v.hit)
@@ -853,5 +959,92 @@ export class GraphScene {
     this.raycaster.setFromCamera(this.ndc, fg.camera())
     const hit = this.raycaster.intersectObjects(this.hitCache, false)[0]
     return hit ? String(hit.object.userData.id) : null
+  }
+
+  // ───────────────────────────── debug hook ─────────────────────────────
+
+  /**
+   * `?debug=1` exposes `window.__ishara3d` so test scripts can check the navigation
+   * numerically (camera pose, where a node is on screen, spin speed). Off by default; it
+   * only reads state, except `setFixedDt`, which pins the frame step for deterministic runs.
+   */
+  private exposeDebug(): void {
+    if (new URLSearchParams(window.location.search).get('debug') !== '1') return
+    const toArr = (v: { x: number; y: number; z: number }) => [v.x, v.y, v.z]
+    const api = {
+      getCameraState: () => {
+        const hand = this.hand
+        const camera = this.fg?.camera()
+        if (!hand || !camera) return null
+        const up = new Vector3(0, 1, 0).applyQuaternion(camera.quaternion)
+        const q = camera.quaternion
+        return {
+          position: toArr(camera.position),
+          quaternion: [q.x, q.y, q.z, q.w],
+          up: toArr(up),
+          target: toArr(hand.target),
+          distance: hand.distance,
+          goalDistance: hand.goalDistance,
+          pan: [hand.pan.x, hand.pan.y],
+          angularSpeed: hand.angularSpeed,
+          pointers: hand.pointerCount,
+          following: this.follow !== null,
+          autoRotating: hand.autoRotate,
+          focusId: this.focusId,
+          hoverId: this.hoverId,
+          limits: this.limits(),
+          ball: hand.ballNow(),
+          fov: (camera as PerspectiveCamera).fov,
+          aspect: (camera as PerspectiveCamera).aspect,
+          home: [this.homeQuat.x, this.homeQuat.y, this.homeQuat.z, this.homeQuat.w],
+          focusWorld: this.focusWorld(),
+          sphereCenter: this.sphereNow() ? toArr(this.sphereNow()!.center) : null,
+          t: performance.now(),
+        }
+      },
+      projectNode: (id: string) => this.screenOf(id),
+      nodes: () => {
+        const out: Array<{ id: string; x: number; y: number; r: number; depth: number; type: string }> = []
+        for (const id of this.visuals.keys()) {
+          const p = this.screenOf(id)
+          const node = this.nodeById.get(id)
+          if (p && node) out.push({ id, ...p, type: node.type })
+        }
+        return out
+      },
+      setFixedDt: (ms: number | null) => {
+        this.fixedDt = ms
+      },
+    }
+    ;(window as unknown as { __ishara3d?: typeof api }).__ishara3d = api
+  }
+
+  private focusWorld(): number[] | null {
+    const vis = this.focusId ? this.visuals.get(this.focusId) : undefined
+    return vis ? [vis.group.position.x, vis.group.position.y, vis.group.position.z] : null
+  }
+
+  private removeDebug(): void {
+    delete (window as unknown as { __ishara3d?: unknown }).__ishara3d
+  }
+
+  /** Screen position of a node in client CSS px, its on-screen radius and depth; null if behind the camera. */
+  private screenOf(id: string): { x: number; y: number; r: number; depth: number } | null {
+    const fg = this.fg
+    const vis = this.visuals.get(id)
+    if (!fg || !vis || vis.group.parent === null) return null
+    const camera = fg.camera() as PerspectiveCamera
+    const rect = fg.renderer().domElement.getBoundingClientRect()
+    camera.updateMatrixWorld()
+    const p = this.scratch.copy(vis.group.position).project(camera)
+    if (p.z > 1) return null
+    const depth = camera.position.distanceTo(vis.group.position)
+    const worldPerPx = (2 * depth * Math.tan((camera.fov * Math.PI) / 360)) / rect.height
+    return {
+      x: rect.left + (p.x * 0.5 + 0.5) * rect.width,
+      y: rect.top + (-p.y * 0.5 + 0.5) * rect.height,
+      r: (vis.baseR * vis.scale) / worldPerPx,
+      depth,
+    }
   }
 }
