@@ -3,9 +3,7 @@
 > Branch `feat/knowledge-base-v2` (GitHub issue #7). Two goals: **search results never look identical**, and
 > **Word/Root notes carry real, checkable counts and related items** — without making the Obsidian vault slower.
 
-<!-- TODO: capture — the search dropdown showing `good · Hsn · حَسَن` vs `good · Hsn · حُسْن`.
-     Not captured: this was built in a sandbox with no browser. Run `npm --prefix web run dev`,
-     type "good", and screenshot the result list into docs/images/. -->
+![Search dropdown for "good" showing `good · Hsn · حَسَن` vs the sense-split entries](img/kb-search-good.png)
 
 ## 🎯 What changed
 
@@ -451,8 +449,8 @@ Regenerate with `python3 scripts/verify_kb_notes.py --brief`.
 4. **Surah-hub contents changed** (determinism fix): hubs now list each surah's most frequent words by true count. 274
    surah→word links were dropped and 684 added, plus 42 surah→`allah - God` links. Counts stay at 25 words per hub, so the
    wikilink total is unchanged.
-5. **Not viewed in a browser.** The label UI is verified by `tsc`, `oxlint`, `vite build`, and exact parity with the audit,
-   not by looking at it; there is no screenshot (see the TODO at the top). The Arabic lemma is wrapped in a
+5. **Browser check was minimal.** The label UI is verified by `tsc`, `oxlint`, `vite build`, and exact parity with the audit,
+   and a headless-browser screenshot of the dropdown (top of this file). The Arabic lemma is wrapped in a
    `dir="rtl" lang="ar"` span with the existing Arabic font variable.
 6. **Obsidian was not opened.** `cssclasses` have no matching CSS snippet yet, and no Bases view was created, so those
    properties enable Bases/graph colouring but nothing uses them. `aliases` are untested in the quick switcher. Existing
