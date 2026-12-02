@@ -10,6 +10,7 @@ import {
   type PointerEvent as ReactPointerEvent,
 } from 'react'
 import MiniSearch from 'minisearch'
+import { dataUrl } from './dataUrl'
 import { trailLabel } from './display'
 import { GraphView, type GraphDim } from './GraphView'
 import { NotePanel } from './NotePanel'
@@ -378,7 +379,7 @@ export default function App() {
   useEffect(() => {
     let cancelled = false
 
-    fetch(`${import.meta.env.BASE_URL}data/search.json`)
+    fetch(dataUrl('search.json'))
       .then((r) => {
         if (!r.ok) throw new Error(`search.json ${r.status}`)
         return r.json()
@@ -482,7 +483,7 @@ export default function App() {
     setNoteLoading(true)
     setVersesLoading(false)
     try {
-      const r = await fetch(`${import.meta.env.BASE_URL}data/notes/${id}.json`)
+      const r = await fetch(dataUrl(`notes/${id}.json`))
       if (!r.ok) throw new Error('note missing')
       const data = (await r.json()) as NoteData
       setNote({ ...data, versesLoaded: !data.versesFile })
@@ -496,7 +497,7 @@ export default function App() {
   const loadAllVersesNow = useCallback(() => {
     if (!note?.versesFile || note.versesLoaded) return
     setVersesLoading(true)
-    void fetch(`${import.meta.env.BASE_URL}data/notes/${note.versesFile}`)
+    void fetch(dataUrl(`notes/${note.versesFile}`))
       .then((r) => (r.ok ? r.json() : null))
       .then((verses: NoteData['verses']) => {
         if (!verses) return
@@ -525,7 +526,7 @@ export default function App() {
     setGraphLoading(true)
     setGraphError(null)
     try {
-      const r = await fetch(`${import.meta.env.BASE_URL}data/neighborhoods/${id}.json`)
+      const r = await fetch(dataUrl(`neighborhoods/${id}.json`))
       if (!r.ok) throw new Error(`neighborhood ${r.status}`)
       const g = normalizeGraph((await r.json()) as GraphData)
       localGraphCache.current.set(id, g)
@@ -545,7 +546,7 @@ export default function App() {
     if (fullGraphRequest.current) return fullGraphRequest.current
     setGraphLoading(true)
     setGraphError(null)
-    const request = fetch(`${import.meta.env.BASE_URL}data/graph.json`)
+    const request = fetch(dataUrl('graph.json'))
       .then((r) => {
         if (!r.ok) throw new Error(`graph.json ${r.status}`)
         return r.json() as Promise<GraphData>

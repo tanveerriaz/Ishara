@@ -1457,3 +1457,71 @@ button.linkish.inline {
     gap: 0.72rem;
   }
 }
+
+/* ── "Updated — tap to reload" notice (see pwa.ts) ────────────────────── */
+
+.update-toast-region {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 4.75rem);
+  z-index: 60;
+  display: flex;
+  justify-content: center;
+  padding: 0 calc(0.75rem + env(safe-area-inset-right, 0px)) 0 calc(0.75rem + env(safe-area-inset-left, 0px));
+  pointer-events: none;
+}
+
+.update-toast {
+  display: flex;
+  align-items: stretch;
+  max-width: 100%;
+  pointer-events: auto;
+  border: 1px solid color-mix(in srgb, var(--accent) 60%, var(--line));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--bg-elevated) 96%, #000);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+  animation: update-toast-in 260ms cubic-bezier(.16, 1, .3, 1) both;
+}
+
+.update-toast button {
+  min-height: 44px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.update-toast__action {
+  padding: 0 0.95rem;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.update-toast__dismiss {
+  min-width: 44px;
+  border-left: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  border-radius: 0 11px 11px 0;
+  color: var(--muted);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+@keyframes update-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .update-toast {
+    animation: none;
+  }
+}
