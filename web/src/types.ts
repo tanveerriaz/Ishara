@@ -12,6 +12,8 @@ export type GraphNode = {
   surahCount?: number
   ayahCount?: number
   surah?: number
+  /** Direct links of this node in the FULL graph (not just those drawn). Exported by the build. */
+  degree?: number
 }
 
 export type GraphLink = {
@@ -67,4 +69,6 @@ export type NoteData = {
   versesTotal?: number
   versesFile?: string
   versesLoaded?: boolean
+  /** Direct links in the full graph, when the note file carries it; otherwise read from the graph node. */
+  degree?: number
 }

@@ -210,6 +210,82 @@ a:focus-visible {
   justify-content: flex-start;
 }
 
+/* Local graph scope: "Direct · N" | "+ Related · M" (segmented control). */
+.scope-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.header-actions .scope-toggle button {
+  min-height: 38px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.header-actions .scope-toggle button + button {
+  border-left: 1px solid var(--line);
+}
+
+.header-actions .scope-toggle button:hover {
+  background: #323232;
+}
+
+.header-actions .scope-toggle button.active,
+.header-actions .scope-toggle button.active:hover {
+  background: color-mix(in srgb, var(--accent) 16%, var(--bg-elevated));
+  color: var(--accent);
+}
+
+/* In the narrow mobile menu the two options stack, so "+ Related · 53" is never truncated. */
+.graph-menu .scope-toggle {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.graph-menu .scope-toggle button {
+  width: 100%;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.header-actions .graph-menu .scope-toggle button + button {
+  border-left: 0;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 900px) {
+  .header-actions .scope-toggle button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/*
+ * Extra chips in the graph legend (GraphLegend.tsx): the related-tier key and "showing N of M direct
+ * links". They are ordinary .legend__chip pills, so they inherit the sheet-aware, safe-area-aware
+ * placement of the legend and fade out with it when the bottom sheet is open.
+ */
+.legend__chip i.legend-dim {
+  width: 0.5rem;
+  height: 0.5rem;
+  margin: 0 0.125rem;
+  background: color-mix(in srgb, var(--muted) 45%, transparent);
+}
+
+.legend__chip.legend-note {
+  color: var(--accent-soft);
+}
+
+.note-graph-line strong {
+  color: var(--accent-soft);
+}
+
 .results-empty,
 .results-recent {
   padding: 0.85rem;
@@ -1083,19 +1159,21 @@ button.linkish.inline {
     white-space: nowrap;
   }
 
+  /* Above the search box (4) and the note sheet (6), so the open Graph menu is never painted under them. */
+  .header {
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Only "Back" and "Graph" live here on a phone, so it never needs to scroll; `overflow-x: auto` would
+     also turn overflow-y into `auto` and clip the absolutely positioned Graph menu to the 44px row. */
   .header-actions {
     flex: 0 0 auto;
     width: auto;
     flex-wrap: nowrap;
     gap: 0.28rem;
-    overflow-x: auto;
+    overflow: visible;
     padding-bottom: 0.05rem;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .header-actions::-webkit-scrollbar {
-    display: none;
   }
 
   .header-actions button {
@@ -1640,7 +1718,7 @@ button.linkish.inline {
   .header-actions {
     display: flex;
     flex-wrap: nowrap;
-    overflow-x: auto;
+    overflow: visible; /* a scroll box here would clip the Graph menu (see the 860px block) */
     flex: 0 0 auto;
     width: auto;
   }

@@ -21,7 +21,18 @@ import {
   type Points,
 } from 'three'
 import { spacedRoot } from '../display'
-import { displayLabel, linkEndId, NODE_COLORS, type GraphMode } from '../graphShared'
+import { hideChip, newChipState, showChip, type ChipRect } from '../chipDom'
+import {
+  displayLabel,
+  GHOST_CAP,
+  linkEndId,
+  NODE_COLORS,
+  pairKey,
+  planExpansion,
+  type GraphMode,
+} from '../graphShared'
+import { findNode, type IsharaDebug } from '../debugHooks'
+import type { GraphNode } from '../types'
 import { HandControls, lookFromQuaternion, type HandCallbacks, type PointerKind } from './handControls'
 import {
   LabelLayer,
@@ -47,6 +58,7 @@ import {
   type Node3D,
   type NodeVisual,
 } from './nodeObjects'
+import { HoverOverlay } from './hoverOverlay'
 import { BloomPipeline } from './pipeline'
 import {
   PerfOverlay,
@@ -97,6 +109,8 @@ const LABEL_CAPACITY = 16
 const HIT_MIN_RADIUS_PX: Record<PointerKind, number> = { touch: 22, pen: 18, mouse: 12 }
 /** Neighbour labels shown besides the focus and hovered node. */
 const NEIGHBOUR_LABELS = { desktop: 10, phone: 6 } as const
+/** The related tier (two hops from the focus): smaller, about half as bright, with dimmer links. */
+const RING2 = { emph: 0.34, scale: 0.72, link: 0.5 } as const
 /**
  * Phones get larger labels, rasterised at the larger size: the focus label's English line is
  * 16 x 1.15 = 18.4 px (Arabic 32 px, 1.75x), neighbours 14 x 1.08 = 15 px.
@@ -192,8 +206,17 @@ export class GraphScene {
   private focusId: string | null = null
   private focusLemma: string | undefined
   private hoverId: string | null = null
+  /** Every Qur'an node (drawn or not): ghost neighbours and labels are looked up here. */
+  private lookup = new Map<string, GraphNode>()
+  private drawnLinkKeys = new Set<string>()
+  /** The graph changed since the expansion was last planned. */
+  private planStale = true
+  private chip: HTMLElement | null = null
+  private readonly chipState = newChipState()
+  private chipRect: ChipRect | null = null
 
   private readonly labels = new LabelLayer(LABEL_CAPACITY)
+  private readonly hoverOverlay = new HoverOverlay()
   private readonly lighting = createLighting()
   private readonly aura = marker(glowTexture(), IVORY, 0.2)
   private readonly focusRing = marker(ringTexture(), RING_BRIGHT, 1)
@@ -287,6 +310,7 @@ export class GraphScene {
     this.stars = createStarfield(this.quality.settings.reducedGraph ? 220 : 520)
     fg.scene().add(this.stars)
     for (const m of [this.aura, this.focusRing, this.ghostRing, this.hoverRing]) fg.scene().add(m)
+    fg.scene().add(this.hoverOverlay.group)
 
     this.bloom = new BloomPipeline(fg.postProcessingComposer(), renderer, camera)
     // The library's own OrbitControls stay constructed but switched off (the React wrapper also
@@ -330,6 +354,7 @@ export class GraphScene {
     this.removeDebug()
     this.bloom?.dispose()
     this.labels.dispose()
+    this.hoverOverlay.dispose()
     for (const m of [this.aura, this.focusRing, this.ghostRing, this.hoverRing]) m.removeFromParent()
     if (this.stars) {
       this.stars.removeFromParent()
@@ -445,6 +470,8 @@ export class GraphScene {
     this.adj = adj
     this.mode = mode
     this.nodeById = new Map(nodes.map((n) => [n.id, n]))
+    this.drawnLinkKeys = new Set(links.map((l) => pairKey(linkEndId(l.source), linkEndId(l.target))))
+    this.planStale = true
     for (const id of [...this.visuals.keys()]) {
       if (!this.nodeById.has(id)) this.visuals.delete(id)
     }
@@ -471,6 +498,15 @@ export class GraphScene {
     this.focusLemma = lemma
     this.needTargets = true
     this.dirty = true
+  }
+
+  /** All nodes of the loaded graph, so neighbours that are not drawn can still be named. */
+  setLookup(nodes: GraphNode[]): void {
+    this.lookup = new Map(nodes.map((n) => [n.id, n]))
+  }
+
+  setChip(el: HTMLElement | null): void {
+    this.chip = el
   }
 
   setHover(id: string | null): void {
@@ -536,6 +572,10 @@ export class GraphScene {
     this.lighting.follow(camera, hand.target)
 
     const size = fg.renderer().getSize(this.viewport)
+    // Explore all: the hovered/selected node's ghost neighbours and its "N direct links" chip ride on
+    // this frame's camera, and the labels keep clear of the chip.
+    this.hoverOverlay.update(dt, this.nodePosition, size.x, size.y)
+    this.chipRect = this.updateChip(camera, size.x, size.y)
     this.labels.update(dt, {
       camera,
       width: size.x,
@@ -543,6 +583,7 @@ export class GraphScene {
       refDistance: Math.max(60, hand.distance),
       scale: { focus: 1, other: 1 }, // sizes are baked into the label textures (see `contentFor`)
       locate: (id) => this.locate(id),
+      avoid: this.chipRect ? [this.chipRect] : undefined,
     })
   }
 
@@ -589,6 +630,8 @@ export class GraphScene {
   }
 
   private locate(id: string): LabelAnchor | null {
+    const ghost = this.hoverOverlay.ghostAnchor(id)
+    if (ghost) return { position: ghost.position, radius: ghost.radius, emphasis: 1 }
     const vis = this.visuals.get(id)
     if (!vis || vis.group.parent === null) return null
     // Labels sit outside the focus / hover ring, not just outside the sphere.
@@ -596,9 +639,65 @@ export class GraphScene {
     return { position: vis.group.position, radius: vis.baseR * vis.scale * ring, emphasis: vis.emph }
   }
 
+  /**
+   * The node whose neighbourhood is spotlighted: the hovered one, else — in Explore all only —
+   * the selected one (touch has no hover). In the local view the focus is always lit anyway.
+   */
+  private probeId(): string | null {
+    return this.hoverId ?? (this.mode === 'global' ? this.focusId : null)
+  }
+
+  /** 0 focus, 1 direct neighbour, 2 related (two hops), 9 = no tiers (Explore all / no focus). */
+  private ringOf(id: string): 0 | 1 | 2 | 9 {
+    if (this.mode !== 'local' || !this.focusId) return 9
+    if (id === this.focusId) return 0
+    return this.adj.get(this.focusId)?.has(id) ? 1 : 2
+  }
+
+  private readonly nodePosition = (id: string): Vector3 | null => {
+    const n = this.nodeById.get(id)
+    return n && n.x !== undefined ? this.scratchPos.set(n.x, n.y ?? 0, n.z ?? 0) : null
+  }
+  private readonly scratchPos = new Vector3()
+
+  /** Show all direct links of the probed node as transient ghosts + highlight lines (Explore all). */
+  private syncExpansion(probe: string | null): void {
+    const fg = this.fg
+    const node = probe ? this.nodeById.get(probe) : undefined
+    if (!fg || !probe || !node || this.mode !== 'global') {
+      this.hoverOverlay.setPlan(null)
+      return
+    }
+    const cur = this.hoverOverlay.current
+    if (cur && cur.id === probe && !this.planStale) return
+    // Phone-sized layouts and the reduced quality tiers get the smaller ghost budget (#12's tier feeds #11's cap).
+    const lean = this.opts.compact || (this.quality?.settings.reducedGraph ?? false)
+    const degreeOf = (id: string) => this.lookup.get(id)?.degree ?? this.adj.get(id)?.size ?? 0
+    const plan = planExpansion({
+      id: probe,
+      adj: this.adj,
+      drawnNodes: new Set(this.nodeById.keys()),
+      drawnLinks: this.drawnLinkKeys,
+      degreeOf,
+      ghostCap: lean ? GHOST_CAP.lowPower : GHOST_CAP.desktop,
+    })
+    const anchor = this.nodePosition(probe)?.clone() ?? null
+    this.hoverOverlay.setPlan(plan, {
+      camera: fg.camera() as PerspectiveCamera,
+      height: fg.renderer().getSize(this.viewport).y,
+      lowPower: lean,
+      lookup: (id) => this.lookup.get(id),
+      degreeOf,
+    }, anchor)
+    this.planStale = false
+  }
+
   private recomputeTargets(): void {
     const { hoverId, focusId } = this
-    const near = hoverId ? this.adj.get(hoverId) : undefined
+    const probe = this.probeId()
+    const near = probe ? this.adj.get(probe) : undefined
+    // A hub's many highlighted base links would add up to a white wash; the next rung down keeps them readable.
+    const crowded = (near?.size ?? 0) > 40
     // Bigger clusters sit farther from the camera once fitted; grow nodes with them
     // (≈ cube root of the node count, since layouts fill a volume).
     this.sizeMul = this.mode === 'local' ? clamp(Math.cbrt(this.nodes.length / 34), 1, 1.55) : 1
@@ -609,22 +708,29 @@ export class GraphScene {
         applyEmphasis(vis)
         applyScale(vis)
       }
-      // The focus stays at full brightness even while something else is hovered.
-      vis.emphTarget = focused || !hoverId ? 1 : vis.id === hoverId || near?.has(vis.id) ? 1 : 0
+      // The focus stays at full brightness even while something else is hovered; the related tier rests dimmer.
+      const ring = this.ringOf(vis.id)
+      vis.emphTarget = focused ? 1 : !probe ? (ring === 2 ? RING2.emph : 1) : vis.id === probe || near?.has(vis.id) ? 1 : 0
       const grow = focused ? Math.max(1, FOCUS_R / vis.baseR) : vis.id === hoverId ? HOVER_GROW : 1
-      vis.scaleTarget = grow * this.sizeMul
+      const tier = ring === 2 && vis.id !== hoverId ? RING2.scale : 1
+      vis.scaleTarget = grow * this.sizeMul * tier
     }
     for (const link of this.links) {
       const s = linkEndId(link.source)
       const t = linkEndId(link.target)
-      link.__target = hoverId
-        ? s === hoverId || t === hoverId
-          ? LINK_EMPHASIS.active
+      link.__target = probe
+        ? s === probe || t === probe
+          ? crowded
+            ? LINK_EMPHASIS.focus * 0.8
+            : LINK_EMPHASIS.active
           : LINK_EMPHASIS.dim
         : focusId && (s === focusId || t === focusId)
           ? LINK_EMPHASIS.focus
-          : LINK_EMPHASIS.idle
+          : this.ringOf(s) === 2 || this.ringOf(t) === 2
+            ? LINK_EMPHASIS.idle * RING2.link
+            : LINK_EMPHASIS.idle
     }
+    this.syncExpansion(probe)
     this.requestLabels()
   }
 
@@ -790,14 +896,22 @@ export class GraphScene {
     const list: LabelRequest[] = []
     const seen = new Set<string>()
     const add = (id: string, must: boolean): boolean => {
-      const node = this.nodeById.get(id)
-      if (!node || seen.has(id) || !this.visuals.has(id)) return false
+      const ghost = this.hoverOverlay.isGhost(id)
+      const node = this.nodeById.get(id) ?? (ghost ? this.lookup.get(id) : undefined)
+      if (!node || seen.has(id) || !(ghost || this.visuals.has(id))) return false
       seen.add(id)
       list.push({ id, must, content: this.contentFor(node) })
       return true
     }
     // Priority order: hovered, focus, then the best-ranked neighbours.
     if (hoverId) add(hoverId, true)
+    // Explore all: name the highest-degree neighbours of the hovered/selected node, drawn or ghost.
+    const probe = this.probeId()
+    const expansion = this.hoverOverlay.current
+    if (probe && expansion && expansion.id === probe) {
+      add(probe, true)
+      for (const id of expansion.labelled) add(id, false)
+    }
     this.shownNeighbours = new Set()
     if (focusId) {
       add(focusId, true)
@@ -1090,6 +1204,83 @@ export class GraphScene {
     this.quality?.noteTransient()
     this.quality?.pauseFor(FLY_QUALITY_PAUSE_MS)
     this.beginFollow(this.homeQuat.clone(), RECENTRE_MS)
+  }
+
+  // ───────────────────────────── chip + debug ─────────────────────────────
+
+  /** The `<label> · N direct links` chip rides beside the probed node (hover, or selection in Explore all). */
+  private updateChip(camera: PerspectiveCamera, width: number, height: number): ChipRect | null {
+    const id = this.probeId()
+    const vis = id ? this.visuals.get(id) : undefined
+    const node = id ? this.nodeById.get(id) : undefined
+    if (!id || !vis || !node || vis.group.parent === null) {
+      hideChip(this.chip, this.chipState)
+      return null
+    }
+    const ndc = this.scratch.copy(vis.group.position).project(camera)
+    if (ndc.z > 1 || Math.abs(ndc.x) > 1.05 || Math.abs(ndc.y) > 1.05) {
+      hideChip(this.chip, this.chipState)
+      return null
+    }
+    const degree = node.degree ?? this.adj.get(id)?.size ?? 0
+    let shown = degree
+    if (this.hoverOverlay.current?.id === id && this.mode === 'global') shown = this.hoverOverlay.shownCount
+    else if (this.mode === 'local') shown = [...(this.adj.get(id) ?? [])].filter((n) => this.nodeById.has(n)).length
+    const dist = camera.position.distanceTo(vis.group.position)
+    const worldPerPx = (2 * dist * Math.tan((camera.fov * Math.PI) / 360)) / Math.max(1, height)
+    return showChip(this.chip, this.chipState, node, degree, shown, {
+      sx: (ndc.x * 0.5 + 0.5) * width,
+      sy: (-ndc.y * 0.5 + 0.5) * height,
+      rPx: (vis.baseR * vis.scale) / worldPerPx,
+      paneW: width,
+      paneH: height,
+      // Keep the chip out of the search bar (top) and the bottom sheet (bottom).
+      top: this.insets.top,
+      bottom: this.insets.bottom,
+    })
+  }
+
+  /** `window.__ishara` accessors (only installed with `?debug=1`). */
+  debug(): Omit<IsharaDebug, 'dim'> {
+    return {
+      nodeScreenPos: (key) => {
+        const fg = this.fg
+        const node = findNode(this.nodes, key, displayLabel)
+        const vis = node ? this.visuals.get(node.id) : undefined
+        if (!fg || !node || !vis) return null
+        const rect = fg.renderer().domElement.getBoundingClientRect()
+        const ndc = new Vector3().copy(vis.group.position).project(fg.camera())
+        return {
+          id: node.id,
+          x: rect.left + (ndc.x * 0.5 + 0.5) * rect.width,
+          y: rect.top + (-ndc.y * 0.5 + 0.5) * rect.height,
+        }
+      },
+      hoverId: () => this.hoverId,
+      setHover: (id) => this.setHover(id),
+      expansion: () => {
+        const e = this.hoverOverlay.current
+        if (!e) return null
+        return {
+          id: e.id,
+          degree: e.degree,
+          drawn: e.drawn.length,
+          ghosts: e.ghosts.length,
+          hidden: e.hidden,
+          highlighted: this.hoverOverlay.shownCount,
+          labelled: e.labelled.length,
+        }
+      },
+      highlightedLinkCount: () => this.hoverOverlay.shownCount,
+      stats: () => {
+        const ringCounts: Record<string, number> = {}
+        for (const n of this.nodes) {
+          const ring = String(this.ringOf(n.id))
+          ringCounts[ring] = (ringCounts[ring] ?? 0) + 1
+        }
+        return { nodes: this.nodes.length, links: this.links.length, ringCounts }
+      },
+    }
   }
 
   // ───────────────────────────── picking ─────────────────────────────

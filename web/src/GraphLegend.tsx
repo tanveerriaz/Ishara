@@ -5,7 +5,14 @@ const KINDS = [
   { label: 'Surahs', color: 'var(--surah)' },
 ] as const
 
-export function GraphLegend() {
+type Props = {
+  /** Local view "+ Related" tier: add the key for the dimmer two-hop nodes. */
+  related?: boolean
+  /** "showing 119 of 320 direct links" (Explore all / capped local view); omitted when nothing is hidden. */
+  note?: string | null
+}
+
+export function GraphLegend({ related = false, note = null }: Props) {
   return (
     <ul className="legend" aria-label="Node colours">
       {KINDS.map((k) => (
@@ -14,6 +21,13 @@ export function GraphLegend() {
           {k.label}
         </li>
       ))}
+      {related && (
+        <li className="legend__chip">
+          <i className="legend-dim" aria-hidden="true" />
+          Related · 2 hops
+        </li>
+      )}
+      {note && <li className="legend__chip legend-note">{note}</li>}
     </ul>
   )
 }

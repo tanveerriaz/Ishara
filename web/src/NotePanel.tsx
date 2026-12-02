@@ -8,6 +8,8 @@ type Props = {
   versesLoading?: boolean
   onNavigate: (slug: string) => void
   onNeedAllVerses?: () => void
+  /** Direct links of the note's node in the full graph (read from the graph node when the note lacks it). */
+  degree?: number
   /** Rendered inside the bottom sheet: the sheet's title card carries the headline, Back and Close. */
   inSheet?: boolean
 }
@@ -357,6 +359,7 @@ export function NotePanel({
   versesLoading,
   onNavigate,
   onNeedAllVerses,
+  degree,
   inSheet,
 }: Props) {
   const paneRef = useRef<HTMLElement>(null)
@@ -555,6 +558,11 @@ export function NotePanel({
                   <strong>{note.words?.length ?? 0}</strong> words
                 </li>
               </ul>
+            )}
+            {degree != null && (
+              <p className="note-graph-line">
+                <strong>Graph:</strong> {degree.toLocaleString('en-US')} direct link{degree === 1 ? '' : 's'}
+              </p>
             )}
             {note.type === 'word' && note.root && (
               <p>

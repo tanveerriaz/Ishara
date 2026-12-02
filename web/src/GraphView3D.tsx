@@ -17,14 +17,17 @@ import ForceGraph3D, { type ForceGraphMethods } from 'react-force-graph-3d'
 import {
   buildAdj,
   degreeMap,
+  capsFor,
+  directShownNote,
   hashId,
   linkEndId,
   quranNodes as selectQuranNodes,
   selectVisibleGraph,
-  type GraphCaps,
   type GraphViewProps,
   type VisibleGraph,
 } from './graphShared'
+import { installDebug } from './debugHooks'
+import { GraphChip } from './GraphChip'
 import { GraphLegend } from './GraphLegend'
 import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
@@ -41,17 +44,6 @@ type ForceTuner = {
   strength?: (n: number) => unknown
   distance?: (n: number) => unknown
   distanceMax?: (n: number) => unknown
-}
-
-// Fewer nodes and links than 2D: each node is a mesh + glow sprite, each link a draw call.
-// The small budget is a quality-ladder step (graph3d/quality.ts), not a "this is a phone" guess.
-const CAPS_FULL: GraphCaps = {
-  localMax: 120,
-  global: { words: 200, roots: 80, surahs: 114, maxLinks: 1100 },
-}
-const CAPS_REDUCED: GraphCaps = {
-  localMax: 70,
-  global: { words: 70, roots: 30, surahs: 40, maxLinks: 380 },
 }
 
 const RENDERER_CONFIG = { alpha: false, antialias: true, powerPreference: 'high-performance' } as const
@@ -175,6 +167,8 @@ export default function GraphView3D({
   lowPower = false,
   animate = true,
   focusLemma,
+  scope = 'direct',
+  onGraphBudget,
   measurePaused = false,
   insets,
   onBackgroundTap,
@@ -183,6 +177,7 @@ export default function GraphView3D({
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
   const sceneRef = useRef<GraphScene | null>(null)
   const containerRef = useRef<HTMLDivElement>(null)
+  const chipRef = useRef<HTMLDivElement>(null)
   const poolRef = useRef(new Map<string, Node3D>())
   const hasData = useRef(false)
   const hoverTimer = useRef(0)
@@ -204,6 +199,13 @@ export default function GraphView3D({
   onFatalRef.current = onFatal
   const onBackgroundTapRef = useRef(onBackgroundTap)
   onBackgroundTapRef.current = onBackgroundTap
+  const onGraphBudgetRef = useRef(onGraphBudget)
+  onGraphBudgetRef.current = onGraphBudget
+
+  // Tell the app which node budget is in force, so "Direct · N / + Related · M" count what is drawn.
+  useEffect(() => {
+    onGraphBudgetRef.current?.(quality.reducedGraph)
+  }, [quality.reducedGraph])
 
   useEffect(() => {
     const el = containerRef.current
@@ -249,6 +251,7 @@ export default function GraphView3D({
       },
     })
     scene.attach(fg)
+    scene.setChip(chipRef.current)
     sceneRef.current = scene
     void ensureLabelFonts().then(() => sceneRef.current?.refreshLabels())
     return () => {
@@ -278,6 +281,25 @@ export default function GraphView3D({
   const degree = useMemo(() => degreeMap(graph.links), [graph.links])
   const quran = useMemo(() => selectQuranNodes(graph), [graph])
 
+  // Explore all names neighbours that are not drawn (ghosts): the scene needs every node.
+  useLayoutEffect(() => {
+    sceneRef.current?.setLookup(quran)
+  }, [quran])
+
+  // Test hooks, only with `?debug=1`.
+  useEffect(() => {
+    const d = () => sceneRef.current?.debug()
+    return installDebug({
+      dim: '3d',
+      nodeScreenPos: (key) => d()?.nodeScreenPos(key) ?? null,
+      hoverId: () => d()?.hoverId() ?? null,
+      setHover: (id) => d()?.setHover(id),
+      expansion: () => d()?.expansion() ?? null,
+      highlightedLinkCount: () => d()?.highlightedLinkCount() ?? 0,
+      stats: () => d()?.stats() ?? { nodes: 0, links: 0, ringCounts: {} },
+    })
+  }, [])
+
   const visible = useMemo(
     () =>
       selectVisibleGraph({
@@ -286,10 +308,12 @@ export default function GraphView3D({
         adj,
         focusId,
         mode,
-        lowPower,
-        caps: quality.reducedGraph ? CAPS_REDUCED : CAPS_FULL,
+        // The tier (not the "phone-like" flag) decides the budget; it also picks the hub-link fallback.
+        lowPower: quality.reducedGraph,
+        caps: capsFor('3d', quality.reducedGraph),
+        scope,
       }),
-    [quran, graph.links, adj, focusId, mode, lowPower, quality.reducedGraph],
+    [quran, graph.links, adj, focusId, mode, quality.reducedGraph, scope],
   )
 
   const data = useMemo(
@@ -330,6 +354,10 @@ export default function GraphView3D({
   const linkParticles = useCallback((link: object) => (particleSet.has(link as Link3D) ? 2 : 0), [particleSet])
 
   const nodeCount = data.nodes.length
+  const directNote = useMemo(
+    () => directShownNote(focusId, mode, quran.find((n) => n.id === focusId), adj, visible.nodes),
+    [focusId, mode, quran, adj, visible.nodes],
+  )
 
   return (
     <div
@@ -339,6 +367,7 @@ export default function GraphView3D({
       aria-label={`3D meaning graph with ${nodeCount} nodes. Drag anywhere to turn it like an object in your hand, pinch or scroll to zoom, two fingers or right-drag to move it, double-tap to re-centre, tap a node to focus it.`}
       data-node-count={nodeCount}
       data-dim="3d"
+      data-scope={mode === 'local' ? scope : undefined}
     >
       {!focusId && mode === 'local' && (
         <div className="hint">Click a node (or search) — Local graph opens like Obsidian, with details on the side.</div>
@@ -375,7 +404,8 @@ export default function GraphView3D({
         onEngineStop={() => sceneRef.current?.onEngineStop()}
       />
       <div className="graph3d-vignette" aria-hidden="true" />
-      <GraphLegend />
+      <GraphChip chipRef={chipRef} />
+      <GraphLegend related={mode === 'local' && scope === 'related' && !!focusId} note={directNote} />
     </div>
   )
 }
