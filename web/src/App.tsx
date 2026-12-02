@@ -11,15 +11,17 @@ import {
 } from 'react'
 import MiniSearch from 'minisearch'
 import { trailLabel } from './display'
-import { GraphView } from './GraphView'
+import { GraphView, type GraphDim } from './GraphView'
 import { NotePanel } from './NotePanel'
 import { ResizeHandle } from './ResizeHandle'
 import { buildResultLabels, searchDisplayLabel } from './searchLabels'
 import { TouchGuide } from './TouchGuide'
 import type { GraphData, GraphNode, NoteData, SearchDoc } from './types'
 import { useFocusHistory, type FocusSnap } from './useFocusHistory'
+import { supportsWebGL } from './webgl'
 
 const STACK_MQ = '(max-width: 860px)'
+const LS_GRAPH_DIM = 'ishara-graph-dim'
 const LS_NOTE_WIDTH = 'ishara-note-width'
 const LS_NOTE_HEIGHT = 'ishara-note-height-v8'
 const LS_TOUCH_GUIDE = 'ishara-touch-guide-v2'
@@ -45,6 +47,18 @@ function detectLowPower(): boolean {
     Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData)
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   return narrow || coarse || saveData || reduceMotion
+}
+
+/** Saved choice wins; otherwise 3D on capable desktops, flat 2D on low-power/mobile. */
+function readGraphDim(): GraphDim {
+  if (!supportsWebGL()) return '2d'
+  try {
+    const saved = localStorage.getItem(LS_GRAPH_DIM)
+    if (saved === '2d' || saved === '3d') return saved
+  } catch {
+    /* ignore */
+  }
+  return detectLowPower() ? '2d' : '3d'
 }
 
 function readStoredPx(key: string, fallback: number): number {
@@ -134,6 +148,8 @@ export default function App() {
   const [query, setQuery] = useState('')
   const deferredQuery = useDeferredValue(query)
   const [lowPower, setLowPower] = useState(detectLowPower)
+  const [graphDim, setGraphDim] = useState<GraphDim>(readGraphDim)
+  const [webglFailed, setWebglFailed] = useState(() => !supportsWebGL())
   const [mode, setMode] = useState<'local' | 'global'>('global')
   const [resultsOpen, setResultsOpen] = useState(false)
   const [loadError, setLoadError] = useState<string | null>(null)
@@ -765,6 +781,18 @@ export default function App() {
     })
   }, [])
 
+  const toggleGraphDim = useCallback(() => {
+    setGraphDim((d) => {
+      const next: GraphDim = d === '3d' ? '2d' : '3d'
+      try {
+        localStorage.setItem(LS_GRAPH_DIM, next)
+      } catch {
+        /* ignore */
+      }
+      return next
+    })
+  }, [])
+
   const navigateSlug = useCallback(
     (slug: string) => {
       const id = bySlug.get(slug)
@@ -804,8 +832,26 @@ export default function App() {
     return <div className="loading">Could not load graph: {loadError}</div>
   }
 
+  const effectiveDim: GraphDim = webglFailed ? '2d' : graphDim
   const graphControls = (
     <>
+      <button
+        type="button"
+        className={effectiveDim === '3d' ? 'active' : ''}
+        onClick={toggleGraphDim}
+        disabled={webglFailed}
+        title={
+          webglFailed
+            ? '3D needs WebGL, which is unavailable here'
+            : effectiveDim === '3d'
+              ? 'Showing the 3D graph — switch to flat 2D'
+              : 'Showing the flat 2D graph — switch to 3D'
+        }
+        aria-label="3D graph view"
+        aria-pressed={effectiveDim === '3d'}
+      >
+        3D
+      </button>
       <button
         type="button"
         className={animate ? 'active' : ''}
@@ -955,6 +1001,9 @@ export default function App() {
               mode={mode}
               lowPower={lowPower}
               animate={animate}
+              dim={effectiveDim}
+              onFallback={() => setWebglFailed(true)}
+              focusLemma={note && note.id === focusId ? note.lemma : undefined}
               onSelect={(id) => {
                 ignoreNextGraphClick.current = true
                 window.setTimeout(() => {

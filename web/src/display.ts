@@ -24,6 +24,12 @@ export function displaySlug(slug: string): string {
   return meaning || slug
 }
 
+/** Space Arabic root letters for display: عذب → ع ذ ب */
+export function spacedRoot(arabic: string): string {
+  const letters = [...arabic.replace(/\s+/g, '')].filter((ch) => /[\u0621-\u064A]/.test(ch))
+  return letters.join(' ')
+}
+
 /** Short trail label for history chrome. */
 export function trailLabel(slugOrTitle: string, meaning?: string): string {
   if (meaning && meaning.trim()) return meaning.trim()
