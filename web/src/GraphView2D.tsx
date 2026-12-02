@@ -241,13 +241,8 @@ export function GraphView2D({
       ctx.fillRect(box.x1, box.y1 - 2 / scale, box.x2 - box.x1, box.y2 - box.y1)
       ctx.fillStyle = `rgba(250,242,214,${isFocus || isHover ? 0.96 : ring <= 1 ? 0.82 : 0.56})`
       ctx.fillText(label, x, y + r + 6 / scale)
-
-      if ((isFocus || isHover) && node.lemma) {
-        ctx.font = `${17 / scale}px Amiri, "Noto Naskh Arabic", serif`
-        ctx.fillStyle = 'rgba(232,212,154,0.9)'
-        ctx.textBaseline = 'bottom'
-        ctx.fillText(node.lemma, x, y - r - 8 / scale)
-      }
+      // `node.lemma` (Arabic, now exported on word/root nodes) is deliberately not
+      // drawn here: the 2D view keeps its English-only labels; only the 3D view shows it.
     },
     [firstNodeId, focusId, liveAnimate, lowPower, mode],
   )

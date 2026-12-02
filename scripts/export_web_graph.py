@@ -302,13 +302,17 @@ def neighborhood_ids(
         if node_type(nid) == "surah" and nid not in surahs:
             surahs.append(nid)
 
-    for nid in direct:
+    # `direct`, `keep` and the adjacency values are sets of str, whose iteration order
+    # changes with PYTHONHASHSEED. The surah budget cuts this walk short, so an
+    # unordered walk picked a different surah subset on every run. Walk them sorted
+    # (same selection intent: the focus's own surahs first, then surahs of kept words).
+    for nid in sorted(direct):
         add_surah(nid)
     if len(surahs) < NEIGHBORHOOD_SURAH_BUDGET:
-        for kept_id in list(keep):
+        for kept_id in sorted(keep):
             if node_type(kept_id) != "word":
                 continue
-            for nid in adj.get(kept_id, set()):
+            for nid in sorted(adj.get(kept_id, set())):
                 add_surah(nid)
                 if len(surahs) >= NEIGHBORHOOD_SURAH_BUDGET:
                     break
@@ -641,19 +645,21 @@ def main() -> None:
                 semantic_aliases(slug, lemma, meaning),
             ]
         )
-        nodes.append(
-            {
-                "id": nid,
-                "slug": slug,
-                "type": "word",
-                "label": label,
-                "title": slug,
-                "color": COLORS["word"],
-                "searchText": search,
-                "surahCount": int(meta.get("surah_count") or 0),
-                "ayahCount": int(meta.get("ayah_count") or 0),
-            }
-        )
+        word_node = {
+            "id": nid,
+            "slug": slug,
+            "type": "word",
+            "label": label,
+            "title": slug,
+            "color": COLORS["word"],
+            "searchText": search,
+            "surahCount": int(meta.get("surah_count") or 0),
+            "ayahCount": int(meta.get("ayah_count") or 0),
+        }
+        # Uthmani lemma straight from the note front matter; the key is omitted when unknown.
+        if lemma:
+            word_node["lemma"] = lemma
+        nodes.append(word_node)
         note = {
             "id": nid,
             "slug": slug,
@@ -730,29 +736,31 @@ def main() -> None:
         surah_from_verse = sorted(surah_set)
         surah_count = len(surah_set)
         ayah_count = len(ayah_set)
-        nodes.append(
-            {
-                "id": nid,
-                "slug": slug,
-                "type": "root",
-                "label": label,
-                "title": slug,
-                "color": COLORS["root"],
-                "searchText": " ".join(
-                    [
-                        ROOT_SEARCH_TERMS,
-                        slug,
-                        arabic,
-                        sense,
-                        extended_sense,
-                        bw_part,
-                        semantic_aliases(slug, arabic, sense),
-                    ]
-                ),
-                "surahCount": surah_count,
-                "ayahCount": ayah_count,
-            }
-        )
+        root_node = {
+            "id": nid,
+            "slug": slug,
+            "type": "root",
+            "label": label,
+            "title": slug,
+            "color": COLORS["root"],
+            "searchText": " ".join(
+                [
+                    ROOT_SEARCH_TERMS,
+                    slug,
+                    arabic,
+                    sense,
+                    extended_sense,
+                    bw_part,
+                    semantic_aliases(slug, arabic, sense),
+                ]
+            ),
+            "surahCount": surah_count,
+            "ayahCount": ayah_count,
+        }
+        # `arabic_root` is the genuine root string from the vault (e.g. ربب); never derived.
+        if arabic:
+            root_node["lemma"] = arabic
+        nodes.append(root_node)
         note = {
             "id": nid,
             "slug": slug,
