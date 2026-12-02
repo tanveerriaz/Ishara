@@ -12,6 +12,8 @@ export type GraphNode = {
   surahCount?: number
   ayahCount?: number
   surah?: number
+  /** Direct links of this node in the FULL graph (not just those drawn). Exported by the build. */
+  degree?: number
 }
 
 export type GraphLink = {

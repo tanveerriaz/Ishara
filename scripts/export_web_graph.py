@@ -364,6 +364,44 @@ def write_neighborhoods(nodes: list[dict], links: list[dict], meta: dict) -> Non
         )
 
 
+def annotate_degree(nodes: list[dict], links: list[dict]) -> None:
+    """Give every node its `degree`: how many direct links it has in the FULL graph.
+
+    The viewer draws only a capped subset of links in "Explore all" and a clipped
+    cluster in neighbourhood files, so a node's drawn links under-count its real ones.
+    `degree` is the honest number ("Al-Kafirun · 10 direct links") and also lets the
+    UI keep each hub's best links when it has to thin the picture. Every node gets an
+    integer (0 for an isolated node), written last so existing key order is unchanged.
+    """
+    degree: dict[str, int] = {}
+    for link in links:
+        for end in (str(link["source"]), str(link["target"])):
+            degree[end] = degree.get(end, 0) + 1
+    for node in nodes:
+        node["degree"] = degree.get(str(node["id"]), 0)
+
+
+def write_graph_outputs(nodes: list[dict], links: list[dict]) -> dict:
+    """Write graph.json and neighborhoods/*.json. Separate from `main` so the node/link
+    outputs can be rebuilt from an existing graph without re-parsing the vault."""
+    annotate_degree(nodes, links)
+    graph_meta = {
+        "nodeCount": len(nodes),
+        "linkCount": len(links),
+        "attribution": "See /ATTRIBUTION.md — data from Quran.com, Sahih International, Jalandhari, Quranic Arabic Corpus, Lane lexicon.",
+    }
+    graph = {
+        "nodes": [slim_node(n) for n in nodes],
+        "links": links,
+        "colors": COLORS,
+        "meta": graph_meta,
+    }
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "graph.json").write_text(json.dumps(graph, ensure_ascii=False), encoding="utf-8")
+    write_neighborhoods(nodes, links, graph_meta)
+    return graph_meta
+
+
 # Fields that live only in the compact search index, not in graph.json / neighborhoods.
 # (`lemma` stays in graph.json / neighborhoods: the 3D view draws Arabic labels from it.)
 SEARCH_ONLY_FIELDS = {"searchText"}
@@ -879,19 +917,7 @@ def main() -> None:
             if dst:
                 add_edge(src, dst)
 
-    graph_meta = {
-        "nodeCount": len(nodes),
-        "linkCount": len(links),
-        "attribution": "See /ATTRIBUTION.md — data from Quran.com, Sahih International, Jalandhari, Quranic Arabic Corpus, Lane lexicon.",
-    }
-    graph = {
-        "nodes": [slim_node(n) for n in nodes],
-        "links": links,
-        "colors": COLORS,
-        "meta": graph_meta,
-    }
-    (OUT / "graph.json").write_text(json.dumps(graph, ensure_ascii=False), encoding="utf-8")
-    write_neighborhoods(nodes, links, graph_meta)
+    write_graph_outputs(nodes, links)
 
     # Compact search index (ids + searchText only) — full graph also works.
     # `lemma` (Arabic lemma / root from vault front matter) is optional: the UI uses it
