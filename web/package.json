@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "test:quality": "node --test scripts/quality.test.mjs",
     "test:wheel": "node --test scripts/wheelKind.test.mjs",
+    "test:sheet": "node --test scripts/sheetPhysics.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -6,35 +6,31 @@ import {
   useRef,
   useState,
   type CSSProperties,
-  type MouseEvent as ReactMouseEvent,
-  type PointerEvent as ReactPointerEvent,
 } from 'react'
 import MiniSearch from 'minisearch'
+import { BottomSheet } from './BottomSheet'
 import { dataUrl } from './dataUrl'
 import { trailLabel } from './display'
 import { GraphView, type GraphDim } from './GraphView'
-import { NotePanel } from './NotePanel'
+import { NotePanel, NoteSheetHeader } from './NotePanel'
 import { ResizeHandle } from './ResizeHandle'
 import { buildResultLabels, searchDisplayLabel } from './searchLabels'
+import { openingSnap, type Snap } from './sheetPhysics'
 import { TouchGuide } from './TouchGuide'
 import type { GraphData, GraphNode, NoteData, SearchDoc } from './types'
 import { useFocusHistory, type FocusSnap } from './useFocusHistory'
+import { InsetStore } from './visibleInsets'
 import { supportsWebGL } from './webgl'
 
 const STACK_MQ = '(max-width: 860px)'
 const LS_GRAPH_DIM = 'ishara-graph-dim'
 const LS_NOTE_WIDTH = 'ishara-note-width'
-const LS_NOTE_HEIGHT = 'ishara-note-height-v8'
+const LS_SHEET_SNAP = 'ishara-sheet-snap'
 const LS_TOUCH_GUIDE = 'ishara-touch-guide-v2'
 const LS_RECENT = 'ishara-recent-searches'
 const MIN_NOTE_PX = 160
 const MAX_NOTE_FRAC = 0.82
 const DEFAULT_NOTE_WIDTH = 380
-const DEFAULT_NOTE_HEIGHT_FRAC = 0.64
-const MOBILE_SHEET_PEEK_PX = 52
-/** The 36 px drag handle is centred on the sheet's top edge, so 18 px of it stands above the peek. */
-const SHEET_HANDLE_OVERHANG_PX = 18
-const MOBILE_SHEET_TOP_GAP_PX = 104
 const MAX_RECENT = 8
 
 function isQuranNode(n: GraphNode): boolean {
@@ -107,12 +103,12 @@ function clampNoteSize(size: number, containerSize: number, minFrac = 0): number
   return Math.round(Math.min(Math.max(size, min), Math.max(min, max)))
 }
 
-function mobileSheetMax(containerHeight: number): number {
-  return Math.max(MOBILE_SHEET_PEEK_PX, Math.round(containerHeight - MOBILE_SHEET_TOP_GAP_PX))
-}
-
-function clampMobileSheet(size: number, containerHeight: number): number {
-  return Math.round(Math.min(Math.max(size, MOBILE_SHEET_PEEK_PX), mobileSheetMax(containerHeight)))
+function readRememberedSnap(): string | null {
+  try {
+    return localStorage.getItem(LS_SHEET_SNAP)
+  } catch {
+    return null
+  }
 }
 
 function normalizeGraph(g: GraphData): GraphData {
@@ -155,6 +151,10 @@ function rankResults(results: SearchDoc[], query: string, docs: SearchDoc[]): Se
 }
 
 export default function App() {
+  if (new URLSearchParams(window.location.search).get('debug') === '1') {
+    const w = window as unknown as { __isharaApp?: { renders: number } }
+    w.__isharaApp = { renders: (w.__isharaApp?.renders ?? 0) + 1 }
+  }
   const [fullGraph, setFullGraph] = useState<GraphData | null>(null)
   const [localGraph, setLocalGraph] = useState<GraphData | null>(null)
   const [searchDocs, setSearchDocs] = useState<SearchDoc[]>([])
@@ -171,7 +171,7 @@ export default function App() {
   const [loadError, setLoadError] = useState<string | null>(null)
   const [graphError, setGraphError] = useState<string | null>(null)
   const [graphLoading, setGraphLoading] = useState(false)
-  const [sheetOpen, setSheetOpen] = useState(false)
+  const [sheetSnap, setSheetSnap] = useState<Snap>('peek')
   const [sheetDragging, setSheetDragging] = useState(false)
   const [touchGuideVisible, setTouchGuideVisible] = useState(false)
   const [graphMenuOpen, setGraphMenuOpen] = useState(false)
@@ -180,28 +180,17 @@ export default function App() {
     typeof window !== 'undefined' ? window.matchMedia(STACK_MQ).matches : false,
   )
   const [noteWidth, setNoteWidth] = useState(() => readStoredPx(LS_NOTE_WIDTH, DEFAULT_NOTE_WIDTH))
-  const [noteHeight, setNoteHeight] = useState(() => {
-    if (typeof window === 'undefined') return 280
-    const fallback = Math.round(window.innerHeight * DEFAULT_NOTE_HEIGHT_FRAC)
-    return readStoredPx(LS_NOTE_HEIGHT, fallback)
-  })
-  const [noteMaxHeight, setNoteMaxHeight] = useState(() =>
-    typeof window === 'undefined' ? 640 : mobileSheetMax(window.innerHeight),
-  )
   const mainRef = useRef<HTMLDivElement>(null)
   const searchWrapRef = useRef<HTMLDivElement>(null)
   const noteWidthRef = useRef(noteWidth)
-  const noteHeightRef = useRef(noteHeight)
   noteWidthRef.current = noteWidth
-  noteHeightRef.current = noteHeight
   const applyNoteWidth = useCallback((next: number) => {
     noteWidthRef.current = next
     setNoteWidth(next)
   }, [])
-  const applyNoteHeight = useCallback((next: number) => {
-    noteHeightRef.current = next
-    setNoteHeight(next)
-  }, [])
+  const sheetSnapRef = useRef<Snap>('peek')
+  /** What the sheet reports about the graph it covers; the graph views read it without a React render. */
+  const insets = useMemo(() => new InsetStore(), [])
   const focusIdRef = useRef(focusId)
   const modeRef = useRef(mode)
   const queryRef = useRef(query)
@@ -214,19 +203,7 @@ export default function App() {
   const localGraphRequest = useRef(0)
   const fullGraphRequest = useRef<Promise<GraphData | null> | null>(null)
   const initialUrlHandled = useRef(false)
-  const ignoreNextGraphClick = useRef(false)
-  const graphTapRef = useRef<{ x: number; y: number; moved: boolean } | null>(null)
-  const lastOpenHeightRef = useRef(noteHeight)
   const byIdRef = useRef(new Map<string, SearchDoc | GraphNode>())
-  const heightInitialized = useRef(
-    (() => {
-      try {
-        return localStorage.getItem(LS_NOTE_HEIGHT) != null
-      } catch {
-        return false
-      }
-    })(),
-  )
 
   const rememberRecent = useCallback((q: string) => {
     const trimmed = q.trim()
@@ -258,125 +235,84 @@ export default function App() {
     return () => mq.removeEventListener('change', sync)
   }, [])
 
+  // The search bar floats over the top of the graph on a phone; tell the graph so it centres below it.
+  useEffect(() => {
+    const host = mainRef.current
+    const wrap = searchWrapRef.current
+    if (!stacked || !host || !wrap) {
+      insets.set({ top: 0 })
+      return
+    }
+    const apply = () =>
+      insets.set({ top: Math.max(0, Math.round(wrap.getBoundingClientRect().bottom - host.getBoundingClientRect().top + 6)) })
+    apply()
+    const ro = new ResizeObserver(apply)
+    ro.observe(wrap)
+    ro.observe(host)
+    return () => ro.disconnect()
+  }, [insets, stacked])
+
+  // Desktop: keep the side panel's width inside the window.
   useEffect(() => {
     const el = mainRef.current
     if (!el) return
-
     const applyClamp = () => {
-      const { width, height } = el.getBoundingClientRect()
-      if (stacked && height > 0) {
-        const max = mobileSheetMax(height)
-        setNoteMaxHeight(max)
-        if (!heightInitialized.current) {
-          heightInitialized.current = true
-          const initial = clampMobileSheet(height * DEFAULT_NOTE_HEIGHT_FRAC, height)
-          lastOpenHeightRef.current = initial
-          applyNoteHeight(sheetOpen ? initial : MOBILE_SHEET_PEEK_PX)
-        } else {
-          const next = sheetOpen ? clampMobileSheet(noteHeightRef.current, height) : MOBILE_SHEET_PEEK_PX
-          if (sheetOpen) lastOpenHeightRef.current = next
-          applyNoteHeight(next)
-        }
-      } else if (!heightInitialized.current && height > 0) {
-        heightInitialized.current = true
-        applyNoteHeight(clampNoteSize(height * DEFAULT_NOTE_HEIGHT_FRAC, height))
-      } else {
-        applyNoteHeight(clampNoteSize(noteHeightRef.current, height))
-      }
+      const { width } = el.getBoundingClientRect()
       applyNoteWidth(clampNoteSize(noteWidthRef.current, width))
     }
-
     applyClamp()
     const ro = new ResizeObserver(applyClamp)
     ro.observe(el)
     return () => ro.disconnect()
-  }, [applyNoteHeight, applyNoteWidth, fullGraph, localGraph, sheetOpen, stacked])
+  }, [applyNoteWidth, fullGraph, localGraph])
 
   const persistNoteSize = useCallback(() => {
     try {
       localStorage.setItem(LS_NOTE_WIDTH, String(noteWidthRef.current))
-      localStorage.setItem(LS_NOTE_HEIGHT, String(noteHeightRef.current))
     } catch {
       /* ignore quota / private mode */
     }
   }, [])
 
+  /** Desktop: drag the gutter to resize the side panel. (The phone's sheet is BottomSheet.) */
   const onNoteResize = useCallback(
     (deltaPx: number) => {
       const el = mainRef.current
       if (!el) return
-      const { width, height } = el.getBoundingClientRect()
-      if (stacked) {
-        setSheetOpen(true)
-        applyNoteHeight(clampMobileSheet(noteHeightRef.current + deltaPx, height))
-      } else {
-        applyNoteWidth(clampNoteSize(noteWidthRef.current + deltaPx, width))
-      }
+      const { width } = el.getBoundingClientRect()
+      applyNoteWidth(clampNoteSize(noteWidthRef.current + deltaPx, width))
     },
-    [applyNoteHeight, applyNoteWidth, stacked],
+    [applyNoteWidth],
   )
-
-  const collapseSheet = useCallback(() => {
-    if (noteHeightRef.current > MOBILE_SHEET_PEEK_PX) {
-      lastOpenHeightRef.current = noteHeightRef.current
-    }
-    setSheetOpen(false)
-    applyNoteHeight(MOBILE_SHEET_PEEK_PX)
-  }, [applyNoteHeight])
-
-  const openSheet = useCallback(() => {
-    const el = mainRef.current
-    if (!stacked || !el) return
-    const { height } = el.getBoundingClientRect()
-    const readingHeight = clampMobileSheet(
-      Math.max(lastOpenHeightRef.current, height * DEFAULT_NOTE_HEIGHT_FRAC),
-      height,
-    )
-    lastOpenHeightRef.current = readingHeight
-    applyNoteHeight(readingHeight)
-    setSheetOpen(true)
-  }, [applyNoteHeight, stacked])
 
   const onNoteResizeEnd = useCallback(() => {
     setSheetDragging(false)
-    const el = mainRef.current
-    if (!stacked || !el) {
-      persistNoteSize()
-      return
-    }
-    const { height } = el.getBoundingClientRect()
-    const max = mobileSheetMax(height)
-    const reading = clampMobileSheet(height * DEFAULT_NOTE_HEIGHT_FRAC, height)
-    const current = noteHeightRef.current
-    const snaps = [MOBILE_SHEET_PEEK_PX, reading, max]
-    const target = snaps.reduce((best, value) =>
-      Math.abs(value - current) < Math.abs(best - current) ? value : best,
-    )
-    if (target === MOBILE_SHEET_PEEK_PX) {
-      collapseSheet()
-      return
-    }
-    setSheetOpen(true)
-    applyNoteHeight(target)
-    lastOpenHeightRef.current = target
-    window.setTimeout(persistNoteSize, 340)
-  }, [applyNoteHeight, collapseSheet, persistNoteSize, stacked])
+    persistNoteSize()
+  }, [persistNoteSize])
 
-  const onNoteHandleActivate = useCallback(() => {
-    if (!stacked) return
-    if (!sheetOpen) {
-      openSheet()
-      return
+  /** Move the phone sheet to a snap. The last non-peek snap is remembered for the next selection. */
+  const setSnap = useCallback((next: Snap) => {
+    sheetSnapRef.current = next
+    setSheetSnap(next)
+    if (next !== 'peek') {
+      try {
+        localStorage.setItem(LS_SHEET_SNAP, next)
+      } catch {
+        /* ignore quota / private mode */
+      }
     }
-    const el = mainRef.current
-    if (!el) return
-    const { height } = el.getBoundingClientRect()
-    const max = mobileSheetMax(height)
-    const reading = clampMobileSheet(height * DEFAULT_NOTE_HEIGHT_FRAC, height)
-    const target = noteHeightRef.current > max * 0.82 ? reading : max
-    applyNoteHeight(target)
-    lastOpenHeightRef.current = target
-  }, [applyNoteHeight, openSheet, sheetOpen, stacked])
+  }, [])
+
+  const collapseSheet = useCallback(() => {
+    if (sheetSnapRef.current !== 'peek') setSnap('peek')
+  }, [setSnap])
+
+  /** A word was selected: show its title card, or the open sheet if the reader has used it before. */
+  const openSheet = useCallback(() => {
+    if (!stacked || sheetSnapRef.current !== 'peek') return
+    const next = openingSnap(readRememberedSnap())
+    if (next !== 'peek') setSnap(next)
+  }, [setSnap, stacked])
 
   useEffect(() => {
     let cancelled = false
@@ -689,55 +625,23 @@ export default function App() {
     if (focusIdRef.current) void loadLocalGraph(focusIdRef.current)
   }, [loadLocalGraph, pushFocus, replaceFocus])
 
-  const shouldIgnoreGraphTap = (target: EventTarget | null) => {
-    const el = target as HTMLElement | null
-    return Boolean(el?.closest('.search-wrap') || el?.closest('.sheet-dimmer') || el?.closest('.note-pane'))
-  }
-
   const displayGraph = mode === 'global' ? fullGraph : localGraph
   const nodeCount = fullGraph?.meta.nodeCount ?? searchDocs.length
-  const mobileSheetVisible = stacked && sheetOpen && (noteLoading || !!note)
   const mobileSheetReady = stacked && (noteLoading || !!note)
+  const mobileSheetVisible = mobileSheetReady && sheetSnap !== 'peek'
   const trimmedQuery = deferredQuery.trim()
   const showEmptySearch = resultsOpen && trimmedQuery.length >= 2 && results.length === 0
   const showRecent = resultsOpen && !trimmedQuery && recentSearches.length > 0
 
-  const onGraphPointerDownCapture = useCallback(
-    (e: ReactPointerEvent<HTMLDivElement>) => {
-      if (touchGuideVisible) {
-        setTouchGuideVisible(false)
-        try {
-          localStorage.setItem(LS_TOUCH_GUIDE, '1')
-        } catch {
-          /* ignore */
-        }
-      }
-      if (!stacked || !sheetOpen || shouldIgnoreGraphTap(e.target)) return
-      graphTapRef.current = { x: e.clientX, y: e.clientY, moved: false }
-    },
-    [sheetOpen, stacked, touchGuideVisible],
-  )
-
-  const onGraphPointerMoveCapture = useCallback((e: ReactPointerEvent<HTMLDivElement>) => {
-    const tap = graphTapRef.current
-    if (!tap) return
-    if (Math.hypot(e.clientX - tap.x, e.clientY - tap.y) > 12) tap.moved = true
-  }, [])
-
-  const onGraphClickCapture = useCallback(
-    (e: ReactMouseEvent<HTMLDivElement>) => {
-      if (!stacked || !sheetOpen || shouldIgnoreGraphTap(e.target)) return
-      const tap = graphTapRef.current
-      graphTapRef.current = null
-      if (tap?.moved) return
-      if (ignoreNextGraphClick.current) {
-        ignoreNextGraphClick.current = false
-        return
-      }
-      collapseSheet()
-    },
-    [collapseSheet, sheetOpen, stacked],
-  )
+  const onGraphPointerDownCapture = useCallback(() => {
+    if (!touchGuideVisible) return
+    setTouchGuideVisible(false)
+    try {
+      localStorage.setItem(LS_TOUCH_GUIDE, '1')
+    } catch {
+      /* ignore */
+    }
+  }, [touchGuideVisible])
 
   useEffect(() => {
     if (!stacked || !displayGraph || mobileSheetVisible) return
@@ -942,23 +846,10 @@ export default function App() {
       <div
         className={`main${stacked ? ' main--stacked' : ' main--side'}${mobileSheetReady ? ' main--sheet-ready' : ''}${mobileSheetVisible ? ' main--sheet-open' : ''}${sheetDragging ? ' main--sheet-dragging' : ''}`}
         ref={mainRef}
-        style={
-          {
-            '--note-width': `${noteWidth}px`,
-            '--note-height': `${noteHeight}px`,
-            '--note-max-height': `${noteMaxHeight}px`,
-            // How far the collapsed bottom sheet (peek + its drag handle) rises from the screen edge;
-            // the graph legend sits above it.
-            '--sheet-peek-height': mobileSheetReady ? `${MOBILE_SHEET_PEEK_PX + SHEET_HANDLE_OVERHANG_PX}px` : '0px',
-          } as CSSProperties
-        }
+        // --sheet-height / --sheet-peek-height are written by BottomSheet itself (no React render per frame).
+        style={{ '--note-width': `${noteWidth}px` } as CSSProperties}
       >
-        <div
-          className="graph-host"
-          onPointerDownCapture={onGraphPointerDownCapture}
-          onPointerMoveCapture={onGraphPointerMoveCapture}
-          onClickCapture={onGraphClickCapture}
-        >
+        <div className="graph-host" onPointerDownCapture={onGraphPointerDownCapture}>
           <div className="search-wrap" ref={searchWrapRef}>
             <input
               value={query}
@@ -1028,13 +919,10 @@ export default function App() {
               dim={effectiveDim}
               onFallback={() => setWebglFailed(true)}
               focusLemma={note && note.id === focusId ? note.lemma : undefined}
-              onSelect={(id) => {
-                ignoreNextGraphClick.current = true
-                window.setTimeout(() => {
-                  ignoreNextGraphClick.current = false
-                }, 0)
-                void selectId(id, { openSheet: true })
-              }}
+              insets={insets}
+              onSelect={(id) => void selectId(id, { openSheet: true })}
+              // A tap on empty graph (never a drag: those rotate) folds the sheet back to its peek.
+              onBackgroundTap={collapseSheet}
             />
           ) : (
             <div className="graph-pane graph-loading">
@@ -1050,34 +938,53 @@ export default function App() {
             </div>
           )}
           {touchGuideVisible && <TouchGuide />}
-          {mobileSheetVisible && (
-            <button
-              type="button"
-              className="sheet-dimmer"
-              aria-label="Close details"
-              onClick={collapseSheet}
-            />
-          )}
         </div>
-        <ResizeHandle
-          orientation={stacked ? 'horizontal' : 'vertical'}
-          onResize={onNoteResize}
-          onResizeStart={() => setSheetDragging(true)}
-          onResizeEnd={onNoteResizeEnd}
-          onActivate={onNoteHandleActivate}
-          expanded={mobileSheetVisible}
-        />
-        <NotePanel
-          note={note}
-          loading={noteLoading}
-          versesLoading={versesLoading}
-          onNavigate={navigateSlug}
-          onNeedAllVerses={loadAllVersesNow}
-          onClose={stacked ? collapseSheet : undefined}
-          onBack={canGoBack ? goBack : undefined}
-          backTrail={prevTrail}
-          showSheetChrome={stacked}
-        />
+        {stacked ? (
+          <BottomSheet
+            snap={sheetSnap}
+            hidden={!mobileSheetReady}
+            onSnapChange={(next) => setSnap(next)}
+            onDragActive={setSheetDragging}
+            containerRef={mainRef}
+            insets={insets}
+            reducedMotion={prefersReducedMotion()}
+            header={
+              <NoteSheetHeader
+                note={note}
+                loading={noteLoading}
+                expanded={sheetSnap !== 'peek'}
+                onBack={canGoBack ? goBack : undefined}
+                backTrail={prevTrail}
+                onClose={collapseSheet}
+              />
+            }
+          >
+            <NotePanel
+              note={note}
+              loading={noteLoading}
+              versesLoading={versesLoading}
+              onNavigate={navigateSlug}
+              onNeedAllVerses={loadAllVersesNow}
+              inSheet
+            />
+          </BottomSheet>
+        ) : (
+          <>
+            <ResizeHandle
+              orientation="vertical"
+              onResize={onNoteResize}
+              onResizeStart={() => setSheetDragging(true)}
+              onResizeEnd={onNoteResizeEnd}
+            />
+            <NotePanel
+              note={note}
+              loading={noteLoading}
+              versesLoading={versesLoading}
+              onNavigate={navigateSlug}
+              onNeedAllVerses={loadAllVersesNow}
+            />
+          </>
+        )}
       </div>
 
       <footer className="footer">

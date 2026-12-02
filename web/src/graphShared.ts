@@ -5,6 +5,7 @@
  */
 import { formatSurahLabel } from './display'
 import type { GraphData, GraphLink, GraphNode, NodeType } from './types'
+import type { InsetStore } from './visibleInsets'
 
 export const NODE_COLORS: Record<NodeType, string> = {
   word: '#e15a2b',
@@ -26,6 +27,10 @@ export type GraphViewProps = {
   focusLemma?: string
   /** True while something else animates (the bottom sheet is dragged): 3D skips frame-time judging. */
   measurePaused?: boolean
+  /** How much of the pane the search bar and the bottom sheet cover; the graph centres in the rest. */
+  insets?: InsetStore
+  /** A tap on empty graph (not on a node, not the first half of a double-tap, never a drag). */
+  onBackgroundTap?: () => void
 }
 
 export type VisibleGraph = { nodes: GraphNode[]; links: GraphLink[] }
