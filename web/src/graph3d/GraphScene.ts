@@ -10,7 +10,6 @@ import {
   Color,
   NoColorSpace,
   Quaternion,
-  Raycaster,
   SRGBColorSpace,
   Sprite,
   SpriteMaterial,
@@ -45,8 +44,6 @@ import {
   applyScale,
   FOCUS_R,
   HOVER_GROW,
-  hitMinFor,
-  resetNodeResources,
   type Node3D,
   type NodeVisual,
 } from './nodeObjects'
@@ -78,7 +75,6 @@ export type SceneOptions = {
   compact: boolean
   live: boolean
   reducedMotion: boolean
-  coarsePointer: boolean
   /** Receives `data-quality` / `data-dpr` and the `?perf=1` overlay. */
   container: HTMLElement | null
   /** Where on the quality ladder to begin; see `initialStep`. */
@@ -95,6 +91,8 @@ export type SceneOptions = {
 /** Idle time before the slow orbit resumes after the user lets go. */
 const IDLE_MS = 6000
 const LABEL_CAPACITY = 16
+/** Pick radius floor in CSS px: 22 on touch (a 44 px target), 12 with a mouse (24 px). */
+const HIT_MIN_RADIUS_PX: Record<PointerKind, number> = { touch: 22, pen: 18, mouse: 12 }
 /** Neighbour labels shown besides the focus and hovered node. */
 const NEIGHBOUR_LABELS = { desktop: 10, phone: 5 } as const
 /** Phones get a smaller focus label so it stays in proportion to the graph. */
@@ -166,7 +164,6 @@ export class GraphScene {
   private nodeById = new Map<string, Node3D>()
   private adj = new Map<string, Set<string>>()
   private visuals = new Map<string, NodeVisual>()
-  private hitCache: Object3D[] | null = null
   private dense = false
   private mode: GraphMode = 'local'
   /** Many-node clusters get larger nodes so they stay legible at the fitted distance. */
@@ -212,8 +209,7 @@ export class GraphScene {
   private follow: Follow | null = null
   private lastFollowT = 0
 
-  private readonly raycaster = new Raycaster()
-  private readonly ndc = new Vector2()
+  private readonly pickVec = new Vector3()
   private readonly viewport = new Vector2()
   private readonly scratch = new Vector3()
   private readonly dirVec = new Vector3()
@@ -302,7 +298,6 @@ export class GraphScene {
     }
     disposeProtected()
     resetMaterialRamps()
-    resetNodeResources()
     this.visuals.clear()
 
     // React StrictMode runs a throwaway mount/unmount cycle in dev: only release
@@ -401,7 +396,6 @@ export class GraphScene {
       const vis = this.visuals.get(node.id)
       if (vis && node.__baseR) vis.baseR = node.__baseR
     }
-    this.hitCache = null
     this.needTargets = true
     this.dirty = true
     const dense = nodes.length > 200
@@ -445,7 +439,6 @@ export class GraphScene {
       }
     }
     if (added) {
-      this.hitCache = null
       this.needTargets = true
       this.dirty = true
     }
@@ -454,10 +447,6 @@ export class GraphScene {
   /** The layout has cooled: track its final extent for a moment, then let go. */
   onEngineStop(): void {
     if (this.follow) this.follow.until = performance.now() + SETTLE_MS
-  }
-
-  private hitMin(): number {
-    return hitMinFor(this.opts.coarsePointer)
   }
 
   // ───────────────────────────── per frame ─────────────────────────────
@@ -543,7 +532,7 @@ export class GraphScene {
       if (vis.focused !== focused) {
         vis.focused = focused
         applyEmphasis(vis)
-        applyScale(vis, this.hitMin())
+        applyScale(vis)
       }
       // The focus stays at full brightness even while something else is hovered.
       vis.emphTarget = focused || !hoverId ? 1 : vis.id === hoverId || near?.has(vis.id) ? 1 : 0
@@ -583,7 +572,7 @@ export class GraphScene {
         moving = true
       }
       applyEmphasis(vis)
-      applyScale(vis, this.hitMin())
+      applyScale(vis)
     }
 
     const ramp = linkMaterials()
@@ -944,21 +933,47 @@ export class GraphScene {
 
   // ───────────────────────────── picking ─────────────────────────────
 
-  private pointerNdc(clientX: number, clientY: number): void {
-    const rect = this.fg?.renderer().domElement.getBoundingClientRect()
-    if (!rect) return
-    this.ndc.set(((clientX - rect.left) / rect.width) * 2 - 1, -((clientY - rect.top) / rect.height) * 2 + 1)
-  }
-
-  /** Fresh raycast at click time (the library's hover pick can be a frame stale on touch). */
-  pickNode(clientX: number, clientY: number, _kind: PointerKind = 'mouse'): string | null {
+  /**
+   * Which node is under a press? Resolved in screen space rather than by ray-casting the
+   * small meshes: every node centre is projected, and the nearest one within its hit radius
+   * wins. The radius is the node's own on-screen size, but never under 22 px on touch
+   * (a 44 px target) or 12 px with a mouse (24 px), so a fingertip does not have to be
+   * pixel-accurate. Where discs overlap, the nearer-to-camera one (the one drawn on top)
+   * wins a close call. Used for tap/click selection and for mouse hover alike.
+   */
+  pickNode(clientX: number, clientY: number, kind: PointerKind = 'mouse'): string | null {
     const fg = this.fg
     if (!fg) return null
-    this.hitCache ??= [...this.visuals.values()].map((v) => v.hit)
-    this.pointerNdc(clientX, clientY)
-    this.raycaster.setFromCamera(this.ndc, fg.camera())
-    const hit = this.raycaster.intersectObjects(this.hitCache, false)[0]
-    return hit ? String(hit.object.userData.id) : null
+    const camera = fg.camera() as PerspectiveCamera
+    const rect = fg.renderer().domElement.getBoundingClientRect()
+    camera.updateMatrixWorld()
+    const tanHalf = Math.tan((camera.fov * Math.PI) / 360)
+    const minR = HIT_MIN_RADIUS_PX[kind]
+    let bestId: string | null = null
+    let bestScore = Infinity
+    let bestDepth = Infinity
+    for (const [id, vis] of this.visuals) {
+      if (vis.group.parent === null) continue
+      const v = this.pickVec.copy(vis.group.position).applyMatrix4(camera.matrixWorldInverse)
+      const depth = -v.z
+      if (depth < camera.near) continue // behind the camera
+      const sx = rect.left + (v.x / (depth * tanHalf * camera.aspect) * 0.5 + 0.5) * rect.width
+      const sy = rect.top + (-v.y / (depth * tanHalf) * 0.5 + 0.5) * rect.height
+      const dx = sx - clientX
+      const dy = sy - clientY
+      if (Math.abs(dx) > 120 || Math.abs(dy) > 120) continue
+      const rPx = (vis.baseR * vis.scale * rect.height) / (2 * depth * tanHalf)
+      const hitR = Math.max(rPx * 1.35, minR)
+      const d = Math.hypot(dx, dy)
+      if (d > hitR) continue
+      const score = d / hitR
+      if (score < bestScore - 0.15 || (score < bestScore + 0.15 && depth < bestDepth)) {
+        bestId = id
+        bestScore = Math.min(score, bestScore)
+        bestDepth = depth
+      }
+    }
+    return bestId
   }
 
   // ───────────────────────────── debug hook ─────────────────────────────

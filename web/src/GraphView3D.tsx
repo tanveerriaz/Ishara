@@ -28,7 +28,7 @@ import {
 import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
 import { linkMaterialFor, SCENE_BG } from './graph3d/materials'
-import { createNodeObject, hitMinFor, nodeRadius, type Node3D } from './graph3d/nodeObjects'
+import { createNodeObject, nodeRadius, type Node3D } from './graph3d/nodeObjects'
 import { initialStep, readDevice, settingsFor, type QualitySettings } from './graph3d/quality'
 
 type Props = GraphViewProps & {
@@ -188,7 +188,6 @@ export default function GraphView3D({
 
   const reducedMotion = usePrefersReducedMotion()
   const live = animate && !reducedMotion
-  const coarsePointer = useMemo(() => window.matchMedia('(pointer: coarse)').matches, [])
   const compact = useCompactViewport()
   // Where on the quality ladder this device starts; GraphScene then adapts it to measured
   // frame times and reports tier changes back here (node budget, particles).
@@ -218,7 +217,6 @@ export default function GraphView3D({
       compact,
       live,
       reducedMotion,
-      coarsePointer,
       container: containerRef.current,
       startStep,
       onContextLost: () => onFatalRef.current?.(),
@@ -293,8 +291,7 @@ export default function GraphView3D({
 
   // ───────────── force-graph accessors (kept referentially stable) ─────────────
 
-  const hitMin = hitMinFor(coarsePointer)
-  const nodeThreeObject = useCallback((node: object) => createNodeObject(node as Node3D, hitMin), [hitMin])
+  const nodeThreeObject = useCallback((node: object) => createNodeObject(node as Node3D), [])
   const linkMaterial = useCallback((link: object) => linkMaterialFor(link as Link3D), [])
 
   const particleSet = useMemo(

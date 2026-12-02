@@ -2,13 +2,15 @@
  * One graph node = a Group holding
  *   core  — sphere on the shared unit geometry + shared material ladder
  *   halo  — additive glow sprite (the only per-node material; shared texture)
- *   hit   — invisible, slightly larger sphere used for hover/click picking
+ *
+ * Picking is not done against these meshes: GraphScene projects node centres to the screen
+ * and takes the nearest one within a finger-sized radius (see `GraphScene.pickNode`).
  */
-import { AdditiveBlending, Group, Mesh, MeshBasicMaterial, Sprite, SpriteMaterial } from 'three'
+import { AdditiveBlending, Group, Mesh, Sprite, SpriteMaterial } from 'three'
 import { NODE_COLORS } from '../graphShared'
 import type { GraphNode, NodeType } from '../types'
 import { CORE_LEVELS, coreMaterials, focusCoreMaterial } from './materials'
-import { glowTexture, protect, unitSphere } from './resources'
+import { glowTexture, unitSphere } from './resources'
 
 export type NodeVisual = {
   id: string
@@ -18,7 +20,6 @@ export type NodeVisual = {
   core: Mesh
   halo: Sprite
   haloMat: SpriteMaterial
-  hit: Mesh
   haloBase: number
   /** The focused node gets a dedicated bright material and a stronger halo. */
   focused: boolean
@@ -59,16 +60,6 @@ const HALO_K_FOCUS = 5.4
 /** `NodeVisual.level` while showing the focus material (ramp rungs are >= 0). */
 const FOCUS_LEVEL = -2
 
-let hitMaterial: MeshBasicMaterial | null = null
-function sharedHitMaterial(): MeshBasicMaterial {
-  hitMaterial ??= protect(new MeshBasicMaterial({ visible: false }))
-  return hitMaterial
-}
-
-export function resetNodeResources(): void {
-  hitMaterial = null
-}
-
 /** sqrt-scaled importance in roughly [0, 10.7] from how widely a node occurs. */
 function importance(node: GraphNode, degree: number): number {
   if (node.type === 'surah') return Math.sqrt(Math.min(degree, 400)) / 2
@@ -82,19 +73,9 @@ export function nodeRadius(node: GraphNode, degree: number): number {
   return Math.min(R_MAX, Math.max(R_MIN, base + importance(node, degree) * 0.5))
 }
 
-/** Minimum pick radius in world units; larger for fingers than for a mouse. */
-export function hitMinFor(coarsePointer: boolean): number {
-  return coarsePointer ? 9 : 5.2
-}
-
-export function hitRadius(v: NodeVisual, hitMin: number): number {
-  return Math.max(v.baseR * v.scale * 1.4, hitMin)
-}
-
-export function applyScale(v: NodeVisual, hitMin: number): void {
+export function applyScale(v: NodeVisual): void {
   v.core.scale.setScalar(v.baseR * v.scale)
   v.halo.scale.setScalar(v.baseR * v.scale * (v.focused ? HALO_K_FOCUS : HALO_K))
-  v.hit.scale.setScalar(hitRadius(v, hitMin))
 }
 
 /** Push eased emphasis onto the material rung and halo opacity. */
@@ -112,20 +93,18 @@ export function applyEmphasis(v: NodeVisual): void {
  * force-graph may run its first digest before React has committed the effect that
  * creates the controller, which then adopts `node.__vis` on its next frame.
  */
-export function createNodeObject(node: Node3D, hitMin: number): Group {
-  const vis = createNodeVisual(node, hitMin)
+export function createNodeObject(node: Node3D): Group {
+  const vis = createNodeVisual(node)
   node.__vis = vis
   return vis.group
 }
 
-function createNodeVisual(node: Node3D, hitMin: number): NodeVisual {
+function createNodeVisual(node: Node3D): NodeVisual {
   const baseR = node.__baseR ?? R_MIN
   const type = node.type
   const group = new Group()
 
   const core = new Mesh(unitSphere(), coreMaterials(type)[0])
-  const hit = new Mesh(unitSphere(), sharedHitMaterial())
-  hit.userData.id = node.id
 
   const haloMat = new SpriteMaterial({
     map: glowTexture(),
@@ -139,7 +118,7 @@ function createNodeVisual(node: Node3D, hitMin: number): NodeVisual {
   halo.raycast = () => {} // the glow is decoration, never a pick target
   halo.renderOrder = 2
 
-  group.add(core, halo, hit)
+  group.add(core, halo)
 
   const visual: NodeVisual = {
     id: node.id,
@@ -149,7 +128,6 @@ function createNodeVisual(node: Node3D, hitMin: number): NodeVisual {
     core,
     halo,
     haloMat,
-    hit,
     haloBase: node.__dense ? 0.06 : 0.3,
     focused: false,
     // New nodes grow in from nothing; the scene sets their real targets next frame.
@@ -159,7 +137,7 @@ function createNodeVisual(node: Node3D, hitMin: number): NodeVisual {
     scale: 0.2,
     scaleTarget: 1,
   }
-  applyScale(visual, hitMin)
+  applyScale(visual)
   applyEmphasis(visual)
   return visual
 }
