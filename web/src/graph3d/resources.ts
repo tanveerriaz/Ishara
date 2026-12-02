@@ -77,13 +77,13 @@ export function ringTexture(): CanvasTexture {
   ring ??= paintedTexture(128, (ctx, size) => {
     const c = size / 2
     ctx.lineCap = 'round'
-    ctx.strokeStyle = 'rgba(255,255,255,0.16)'
-    ctx.lineWidth = size * 0.07
+    ctx.strokeStyle = 'rgba(255,255,255,0.22)'
+    ctx.lineWidth = size * 0.085
     ctx.beginPath()
     ctx.arc(c, c, size * 0.4, 0, Math.PI * 2)
     ctx.stroke()
-    ctx.strokeStyle = 'rgba(255,255,255,0.95)'
-    ctx.lineWidth = size * 0.02
+    ctx.strokeStyle = 'rgba(255,255,255,0.98)'
+    ctx.lineWidth = size * 0.03
     ctx.beginPath()
     ctx.arc(c, c, size * 0.4, 0, Math.PI * 2)
     ctx.stroke()
