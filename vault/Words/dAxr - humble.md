@@ -2,12 +2,42 @@
 type: word
 lemma: "داخِر"
 slug: "dAxr - humble"
+root: "dxr"
+root_ar: "دخر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["داخِر", "داخر"]
 ---
 
 # dAxr - humble
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `دخر` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$ml - left` · `شمل` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "دُون"
 slug: "dwn - besides"
+root: "dwn"
+root_ar: "دون"
 surah_count: 46
 ayah_count: 142
+occurrence_count: 144
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دُون", "دون"]
 ---
 
 # dwn - besides
+
+## At a glance
+
+- **Counts:** 46 surahs · 142 ayahs · 144 occurrences · 20 written forms
+- **Root:** `دون` — across all its lemmas the root occurs in 142 ayahs (46 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 39 shared ayahs
+- `kAn - is` · `كانَ` · 36 shared ayahs
+- `dEA - call` · `دَعا` · 34 shared ayahs
+- `wly - protector` · `وَلِيّ` · 33 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 32 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 102 shared ayahs
+- `qwl - say` · `قول` · 41 shared ayahs
+- `kwn - is` · `كون` · 36 shared ayahs
+- `dEw - call` · `دعو` · 35 shared ayahs
+- `wly - protector` · `ولي` · 35 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "كَثِير"
 slug: "kvyr - many"
+root: "kvr"
+root_ar: "كثر"
 surah_count: 27
 ayah_count: 60
+occurrence_count: 63
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَثِير", "كثير"]
 ---
 
 # kvyr - many
+
+## At a glance
+
+- **Counts:** 27 surahs · 60 ayahs · 63 occurrences · 12 written forms
+- **Root:** `كثر` — across all its lemmas the root occurs in 162 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>kvr - them` · `أَكْثَر` · 79 ayahs
+- `kvyrp - many` · `كَثِيرَة` · 11 ayahs
+- `Astkvr - acquire more` · `اسْتَكْثَرْ` · 3 ayahs
+- `>kvr - made much` · `أَكْثَرُ` · 2 ayahs
+- `kvr - much` · `كَثُرَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `nAs - people` · `ناس` · 12 shared ayahs
+- `Amn - believe` · `آمَنَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 35 shared ayahs
+- `>mn - believe` · `أمن` · 15 shared ayahs
+- `>ns - people` · `أنس` · 14 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `*kr - reminder` · `ذكر` · 12 shared ayahs
 
 ## Graph connections
 

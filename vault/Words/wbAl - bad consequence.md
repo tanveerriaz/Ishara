@@ -2,12 +2,42 @@
 type: word
 lemma: "وَبال"
 slug: "wbAl - bad consequence"
+root: "wbl"
+root_ar: "وبل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَبال", "وبال"]
 ---
 
 # wbAl - bad consequence
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `وبل` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*Aq - taste` · `ذاقُ` · 4 shared ayahs
+- `>mr - command` · `أَمْر` · 4 shared ayahs
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*wq - taste` · `ذوق` · 4 shared ayahs
+- `>mr - command` · `أمر` · 4 shared ayahs
+- `>lm - painful` · `ألم` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

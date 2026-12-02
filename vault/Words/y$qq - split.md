@@ -2,12 +2,48 @@
 type: word
 lemma: "يَشَّقَّقُ"
 slug: "y$qq - split"
+root: "$qq"
+root_ar: "شقق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَشَّقَّقُ", "يشقق"]
 ---
 
 # y$qq - split
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `شقق` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$qAq - dissension` · `شِقاق` · 7 ayahs
+- `$Aq - opposes` · `شاقُّ` · 5 ayahs
+- `An$q - splits asunder` · `انشَقَّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+- `H$r - gathering` · `حَشْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `H$r - will gathered` · `حشر` · 1 shared ayah
 
 ## Graph connections
 

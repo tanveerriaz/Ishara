@@ -2,12 +2,50 @@
 type: word
 lemma: "بَلاغ"
 slug: "blAg - conveyance"
+root: "blg"
+root_ar: "بلغ"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلاغ", "بلاغ"]
 ---
 
 # blAg - conveyance
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 15 occurrences · 6 written forms
+- **Root:** `بلغ` — across all its lemmas the root occurs in 73 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blg - he reached` · `بَلَغَ` · 38 ayahs
+- `bAlg - reaching` · `بالِغ` · 6 ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 5 ayahs
+- `blg - convey` · `بَلَّغْ` · 5 ayahs
+- `bAlgp - conclusive` · `بالِغَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rswl - messenger` · `رَسُول` · 8 shared ayahs
+- `mbyn - clear` · `مُبِين` · 7 shared ayahs
+- `twlY - turns away` · `تَوَلَّى` · 5 shared ayahs
+- `>TAE - obey` · `أَطاعَ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 9 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `byn - clear` · `بين` · 7 shared ayahs
+- `wly - protector` · `ولي` · 5 shared ayahs
+- `Ebd - worship` · `عبد` · 3 shared ayahs
 
 ## Graph connections
 

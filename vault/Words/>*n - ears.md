@@ -2,12 +2,49 @@
 type: word
 lemma: "أُذُن"
 slug: ">*n - ears"
+root: ">*n"
+root_ar: "أذن"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُذُن", "أذن"]
 ---
 
 # >*n - ears
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 18 occurrences · 11 written forms
+- **Root:** `أذن` — across all its lemmas the root occurs in 90 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<*n - by permission` · `إِذْن` · 35 ayahs
+- `>*n - permits` · `أَذِنَ` · 23 ayahs
+- `Ast>*n - ask permission` · `اسْتَأْذَنَ` · 9 ayahs
+- `>*n - called out` · `أَذَّنَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 7 shared ayahs
+- `qlb - hearts` · `قَلْب` · 6 shared ayahs
+- `wqr - deafness` · `وَقْر` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>knp - coverings` · `أَكِنَّة` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 7 shared ayahs
+- `qlb - hearts` · `قلب` · 6 shared ayahs
+- `wqr - deafness` · `وقر` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `smE - all-hearer` · `سمع` · 5 shared ayahs
 
 ## Graph connections
 

@@ -14,31 +14,31 @@ The Poets · 227 ayahs
 
 ## Words in this surah (graph)
 
-- [[>myn - trustworthy]] — `أَمِين` · trustworthy
-- [[gAwy - deviators]] — `غاوي` · deviators
-- [[ESA - staff]] — `عَصا` · staff
-- [[tnzlt - descend]] — `تَنَزَّلَتْ` · descend
-- [[gAlb - victorious]] — `غالِب` · victorious
-- [[mElwm - known]] — `مَعْلُوم` · known
-- [[AntSr - defend themselves]] — `انتَصَرَ` · defend themselves
-- [[>zlft - brought near]] — `أُزْلِفَتْ` · brought near
-- [[>md - reinforces you]] — `أَمَدَّ` · reinforces you
-- [[mn*r - warners]] — `مُنذِر` · warners
-- [[Zl - turns]] — `ظَلَّ` · turns
-- [[xTy}p - sins]] — `خَطِيئَة` · sins
-- [[DAl - astray]] — `ضالّ` · astray
-- [[yTmE - hope]] — `يَطْمَعُ` · hope
-- [[mE*b - will punished]] — `مُعَذَّب` · will punished
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[Enq - necks]] — `عُنُق` · necks
-- [[mErD - turn away]] — `مُعْرِض` · turn away
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[Ayp - signs]] — `آيَة` · signs
+- [[allah - God]] — `الله` · God
+- [[EAlm - worlds]] — `عالَم` · worlds
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[>TAE - obey]] — `أَطاعَ` · obey
+- [[>kvr - them]] — `أَكْثَر` · them
+- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[rHym - merciful]] — `رَحِيم` · merciful
+- [[ywm - day]] — `يَوْم` · day
+- [[qwm - people]] — `قَوْم` · people
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[nAqp - she-camel]] — `ناقَة` · she-camel
-- [[dEA - call]] — `دَعا` · call
-- [[AxfD - lower]] — `اخْفِضْ` · lower
-- [[byn - between them]] — `بَيْن` · between them
-- [[mn*r - were warned]] — `مُنذَر` · were warned
-- [[myqAt - appointment]] — `مِيقات` · appointment
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[>myn - trustworthy]] — `أَمِين` · trustworthy
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[bnY - children]] — `بُنَىّ` · children
+- [[kl - every]] — `كُلّ` · every
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[mrsl - messengers]] — `مُرْسَل` · messengers
 
 ## Roots
 

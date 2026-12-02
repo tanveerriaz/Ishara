@@ -2,12 +2,46 @@
 type: word
 lemma: "يَرْكَعُ"
 slug: "yrkE - bow down"
+root: "rkE"
+root_ar: "ركع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَرْكَعُ", "يركع"]
 ---
 
 # yrkE - bow down
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `ركع` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rAkE - bow down` · `راكِع` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sjd - prostrate` · `سَجَدَ` · 2 shared ayahs
+- `>flH - successful` · `أَفْلَحَ` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `sjd - prostrate` · `سجد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خَلا"
 slug: "xlA - passed away"
+root: "xlw"
+root_ar: "خلو"
 surah_count: 15
 ayah_count: 25
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَلا", "خلا"]
 ---
 
 # xlA - passed away
+
+## At a glance
+
+- **Counts:** 15 surahs · 25 ayahs · 25 occurrences · 6 written forms
+- **Root:** `خلو` — across all its lemmas the root occurs in 28 ayahs (18 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qbl - before` · `قَبْل` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `>mp - nation` · `أُمَّة` · 7 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qbl - before` · `قبل` · 15 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>mm - nation` · `أمم` · 8 shared ayahs
 
 ## Graph connections
 

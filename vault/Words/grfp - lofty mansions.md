@@ -2,12 +2,42 @@
 type: word
 lemma: "غُرْفَة"
 slug: "grfp - lofty mansions"
+root: "grf"
+root_ar: "غرف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غُرْفَة", "غرفة"]
 ---
 
 # grfp - lofty mansions
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `غرف` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nhr - rivers` · `نَهَر` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `jry - flow` · `جَرَيْ` · 2 shared ayahs
+- `tHt - underneath it` · `تَحْت` · 2 shared ayahs
+- `$rb - drink` · `شَرِبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nhr - day` · `نهر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jry - flow` · `جري` · 2 shared ayahs
 
 ## Graph connections
 

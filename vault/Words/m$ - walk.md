@@ -2,12 +2,42 @@
 type: word
 lemma: "مَشَ"
 slug: "m$ - walk"
+root: "m$y"
+root_ar: "مشي"
 surah_count: 13
 ayah_count: 18
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَشَ", "مش"]
 ---
 
 # m$ - walk
+
+## At a glance
+
+- **Counts:** 13 surahs · 18 ayahs · 21 occurrences · 11 written forms
+- **Root:** `مشي` — across all its lemmas the root occurs in 20 ayahs (14 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `jEl - we made` · `جعل` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
 
 ## Graph connections
 

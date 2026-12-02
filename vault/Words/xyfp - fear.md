@@ -2,12 +2,48 @@
 type: word
 lemma: "خِيفَة"
 slug: "xyfp - fear"
+root: "xwf"
+root_ar: "خوف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خِيفَة", "خيفة"]
 ---
 
 # xyfp - fear
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `خوف` — across all its lemmas the root occurs in 112 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAf - fear` · `خافَ` · 76 ayahs
+- `xwf - fear` · `خَوْف` · 25 ayahs
+- `yxwf - frightens you` · `يُخَوِّفُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wjs - felt apprehension` · `أَوْجَسَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `wjs - felt apprehension` · `وجس` · 3 shared ayahs
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

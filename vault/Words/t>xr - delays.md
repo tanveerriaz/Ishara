@@ -2,12 +2,49 @@
 type: word
 lemma: "تَأَخَّرَ"
 slug: "t>xr - delays"
+root: ">xr"
+root_ar: "أخر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَأَخَّرَ", "تأخر"]
 ---
 
 # t>xr - delays
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `أخر` — across all its lemmas the root occurs in 242 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axr - hereafter` · `آخِر` · 153 ayahs
+- `Axr - other` · `آخَر` · 68 ayahs
+- `>xr - we delay` · `أَخَّرَ` · 14 ayahs
+- `yst>xr - seek delay` · `يَسْتَأْخِرُ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>tm - complete` · `أَتَمَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `qdm - feet` · `قدم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `*nb - sin` · `ذنب` · 1 shared ayah
 
 ## Graph connections
 

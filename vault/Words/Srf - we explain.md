@@ -2,12 +2,46 @@
 type: word
 lemma: "صَرَّفْ"
 slug: "Srf - we explain"
+root: "Srf"
+root_ar: "صرف"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَرَّفْ", "صرف"]
 ---
 
 # Srf - we explain
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 4 written forms
+- **Root:** `صرف` — across all its lemmas the root occurs in 29 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Srf - averted` · `صَرَفَ` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `qr'An - quran` · `قُرْءان` · 4 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 3 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `qr> - quran` · `قرأ` · 4 shared ayahs
+- `*kr - reminder` · `ذكر` · 3 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `kvr - them` · `كثر` · 3 shared ayahs
 
 ## Graph connections
 

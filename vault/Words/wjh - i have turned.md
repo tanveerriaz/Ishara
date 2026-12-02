@@ -2,12 +2,46 @@
 type: word
 lemma: "وَجَّهْ"
 slug: "wjh - i have turned"
+root: "wjh"
+root_ar: "وجه"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَجَّهْ", "وجه"]
 ---
 
 # wjh - i have turned
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `وجه` — across all its lemmas the root occurs in 71 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wjh - faces` · `وَجْه` · 66 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>bkm - dumb` · `أَبْكَم` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

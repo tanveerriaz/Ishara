@@ -2,12 +2,42 @@
 type: word
 lemma: "عَقَرَ"
 slug: "Eqr - hamstrung"
+root: "Eqr"
+root_ar: "عقر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَقَرَ", "عقر"]
 ---
 
 # Eqr - hamstrung
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `عقر` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `k*b - denied` · `كذب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `wEd - promise` · `وعد` · 2 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
 
 ## Graph connections
 

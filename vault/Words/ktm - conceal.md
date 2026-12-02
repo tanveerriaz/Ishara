@@ -2,12 +2,42 @@
 type: word
 lemma: "كَتَمَ"
 slug: "ktm - conceal"
+root: "ktm"
+root_ar: "كتم"
 surah_count: 7
 ayah_count: 20
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَتَمَ", "كتم"]
 ---
 
 # ktm - conceal
+
+## At a glance
+
+- **Counts:** 7 surahs · 20 ayahs · 21 occurrences · 13 written forms
+- **Root:** `كتم` — across all its lemmas the root occurs in 20 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `ktAb - book` · `كِتاب` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `ktb - book` · `كتب` · 6 shared ayahs
 
 ## Graph connections
 

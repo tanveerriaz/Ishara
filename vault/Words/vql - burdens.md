@@ -2,12 +2,48 @@
 type: word
 lemma: "ثَقَل"
 slug: "vql - burdens"
+root: "vql"
+root_ar: "ثقل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَقَل", "ثقل"]
 ---
 
 # vql - burdens
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 6 occurrences · 6 written forms
+- **Root:** `ثقل` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mvqAl - weight` · `مِثْقال` · 8 ayahs
+- `vqyl - heavy` · `ثَقِيل` · 5 ayahs
+- `vqlt - heavy` · `ثَقُلَتْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hml - will bear` · `حَمَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hml - will bear` · `حمل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$qq - opposes` · `شقق` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

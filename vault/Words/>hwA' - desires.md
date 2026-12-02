@@ -2,12 +2,47 @@
 type: word
 lemma: "أَهْواء"
 slug: ">hwA' - desires"
+root: "hwy"
+root_ar: "هوي"
 surah_count: 11
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَهْواء", "أهواء"]
 ---
 
 # >hwA' - desires
+
+## At a glance
+
+- **Counts:** 11 surahs · 17 ayahs · 17 occurrences · 7 written forms
+- **Root:** `هوي` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hwA' - desire` · `هَواء` · 11 ayahs
+- `hwY - desire` · `هَوَى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 16 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `tbE - follow` · `تبع` · 16 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `Elm - knowledge` · `علم` · 9 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `Dll - astray` · `ضلل` · 5 shared ayahs
 
 ## Graph connections
 

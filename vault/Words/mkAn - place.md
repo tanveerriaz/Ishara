@@ -2,12 +2,47 @@
 type: word
 lemma: "مَكان"
 slug: "mkAn - place"
+root: "kwn"
+root_ar: "كون"
 surah_count: 15
 ayah_count: 27
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَكان", "مكان"]
 ---
 
 # mkAn - place
+
+## At a glance
+
+- **Counts:** 15 surahs · 27 ayahs · 27 occurrences · 12 written forms
+- **Root:** `كون` — across all its lemmas the root occurs in 1,176 ayahs (86 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kAn - is` · `كانَ` · 1,149 ayahs
+- `mkAnt - position` · `مَكانَت` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `r>Y - you see` · `رَأَى` · 5 shared ayahs
+- `$r - evil` · `شَرّ` · 4 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 4 shared ayahs
+- `bEyd - far` · `بَعِيد` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 11 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `r>y - you see` · `رأي` · 5 shared ayahs
+- `$rr - evil` · `شرر` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

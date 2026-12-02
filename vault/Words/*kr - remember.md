@@ -2,12 +2,50 @@
 type: word
 lemma: "ذَكَرَ"
 slug: "*kr - remember"
+root: "*kr"
+root_ar: "ذكر"
 surah_count: 32
 ayah_count: 79
+occurrence_count: 84
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَكَرَ", "ذكر"]
 ---
 
 # *kr - remember
+
+## At a glance
+
+- **Counts:** 32 surahs · 79 ayahs · 84 occurrences · 38 written forms
+- **Root:** `ذكر` — across all its lemmas the root occurs in 264 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 71 ayahs
+- `t*kr - remember` · `تَذَكَّرَ` · 50 ayahs
+- `*krY - reminder` · `ذِكْرَى` · 23 ayahs
+- `*kr - male` · `ذَكَر` · 18 ayahs
+- `*kr - they reminded` · `ذُكِّرَ` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `qAl - say` · `قالَ` · 19 shared ayahs
+- `rb - lord` · `رَبّ` · 18 shared ayahs
+- `Asm - name` · `اسْم` · 14 shared ayahs
+- `nEmp - favor` · `نِعْمَة` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 46 shared ayahs
+- `kwn - is` · `كون` · 21 shared ayahs
+- `qwl - say` · `قول` · 20 shared ayahs
+- `rbb - Lord` · `ربب` · 18 shared ayahs
+- `nEm - favor` · `نعم` · 16 shared ayahs
 
 ## Graph connections
 

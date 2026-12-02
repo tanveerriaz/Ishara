@@ -2,12 +2,47 @@
 type: word
 lemma: "جَرَم"
 slug: "jrm - doubt"
+root: "jrm"
+root_ar: "جرم"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَرَم", "جرم"]
 ---
 
 # jrm - doubt
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `جرم` — across all its lemmas the root occurs in 65 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mjrm - criminals` · `مُجْرِم` · 52 ayahs
+- `>jrm - committed crimes` · `أَجْرَمُ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - hereafter` · `آخِر` · 3 shared ayahs
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `>Eln - they declare` · `أَعْلَن` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `nwr - fire` · `نور` · 2 shared ayahs
+- `xsr - losers` · `خسر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

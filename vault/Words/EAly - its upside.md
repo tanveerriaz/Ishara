@@ -2,12 +2,50 @@
 type: word
 lemma: "عالِي"
 slug: "EAly - its upside"
+root: "Elw"
+root_ar: "علو"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عالِي", "عالي"]
 ---
 
 # EAly - its upside
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `Ely - high` · `عَلِيّ` · 11 ayahs
+- `>ElY - highest` · `أَعْلَى` · 9 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `ElA - exalt yourselves` · `عَلا` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mTrt - we rained` · `أُمْطِرَتْ` · 2 shared ayahs
+- `HjArp - stones` · `حِجارَة` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `sAfl - its downside` · `سافِل` · 2 shared ayahs
+- `sjyl - baked clay` · `سِجِّيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hjr - stones` · `حجر` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `mTr - rain` · `مطر` · 2 shared ayahs
+- `sfl - lowest` · `سفل` · 2 shared ayahs
+- `sjl - baked clay` · `سجل` · 2 shared ayahs
 
 ## Graph connections
 

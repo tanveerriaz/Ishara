@@ -2,12 +2,46 @@
 type: word
 lemma: "غالِب"
 slug: "gAlb - victorious"
+root: "glb"
+root_ar: "غلب"
 surah_count: 9
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غالِب", "غالب"]
 ---
 
 # gAlb - victorious
+
+## At a glance
+
+- **Counts:** 9 surahs · 13 ayahs · 13 occurrences · 5 written forms
+- **Root:** `غلب` — across all its lemmas the root occurs in 28 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `glb - overcame` · `غَلَبُ` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `sAHr - magician` · `ساحِر` · 3 shared ayahs
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `sHr - magic` · `سحر` · 3 shared ayahs
 
 ## Graph connections
 

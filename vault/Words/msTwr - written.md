@@ -2,12 +2,46 @@
 type: word
 lemma: "مَسْطُور"
 slug: "msTwr - written"
+root: "sTr"
+root_ar: "سطر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسْطُور", "مسطور"]
 ---
 
 # msTwr - written
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `سطر` — across all its lemmas the root occurs in 16 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sATyr - tales` · `أَساطِير` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>rHAm - wombs` · `أَرْحام` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ktb - book` · `كتب` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

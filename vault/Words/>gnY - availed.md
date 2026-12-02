@@ -2,12 +2,48 @@
 type: word
 lemma: "أَغْنَى"
 slug: ">gnY - availed"
+root: "gny"
+root_ar: "غني"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَغْنَى", "أغنى"]
 ---
 
 # >gnY - availed
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 15 occurrences · 5 written forms
+- **Root:** `غني` — across all its lemmas the root occurs in 72 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gnt - will avail` · `أَغْنَتْ` · 28 ayahs
+- `gny - free need` · `غَنِيّ` · 24 ayahs
+- `AstgnY - self-sufficient` · `اسْتَغْنَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `ksb - earn` · `كَسَبَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 8 shared ayahs
+- `ksb - earn` · `كسب` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "بِئْسَ"
 slug: "b}s - wretched"
+root: "b>s"
+root_ar: "بأس"
 surah_count: 24
 ayah_count: 39
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بِئْسَ", "بئس"]
 ---
 
 # b}s - wretched
+
+## At a glance
+
+- **Counts:** 24 surahs · 39 ayahs · 40 occurrences · 7 written forms
+- **Root:** `بأس` — across all its lemmas the root occurs in 70 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b>s - punishment` · `بَأْس` · 24 ayahs
+- `b>sA' - adversity` · `بَأْساء` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 12 shared ayahs
+- `mSyr - destination` · `مَصِير` · 11 shared ayahs
+- `m>wY - abode` · `مَأْوَى` · 9 shared ayahs
+- `nAr - fire` · `نار` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kfr - disbelieve` · `كفر` · 15 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `Syr - destination` · `صير` · 11 shared ayahs
+- `>wy - abode` · `أوي` · 9 shared ayahs
 
 ## Graph connections
 

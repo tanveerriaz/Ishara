@@ -2,12 +2,48 @@
 type: word
 lemma: "تَمارَ"
 slug: "tmAr - dispute"
+root: "mry"
+root_ar: "مري"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَمارَ", "تمار"]
 ---
 
 # tmAr - dispute
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `مري` — across all its lemmas the root occurs in 19 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mryp - doubt` · `مِرْيَة` · 5 ayahs
+- `ymtr - doubt` · `يَمْتَرُ` · 5 ayahs
+- `mmtry - doubters` · `مُمْتَري` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>n*r - warn` · `أَنذَرَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `AlA' - favors` · `آلاء` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AstEjl - seek hasten` · `اسْتَعْجَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$fq - fearful` · `شفق` · 1 shared ayah
+- `>lw - favors` · `ألو` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
 
 ## Graph connections
 

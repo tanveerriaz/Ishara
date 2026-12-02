@@ -2,12 +2,49 @@
 type: word
 lemma: "ارْتَضَى"
 slug: "ArtDY - he approves"
+root: "rDw"
+root_ar: "رضو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ارْتَضَى", "ارتضى"]
 ---
 
 # ArtDY - he approves
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `رضو` — across all its lemmas the root occurs in 64 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rDy - they pleased` · `رَضِيَ` · 31 ayahs
+- `rDwAn - pleasure` · `رِضْوان` · 13 ayahs
+- `mrDAt - pleasure` · `مَرْضات` · 5 ayahs
+- `rADyp - pleasant` · `راضِيَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `xlf - behind them` · `خَلْف` · 2 shared ayahs
+- `yd - hands` · `يَد` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlf - differ` · `خلف` · 3 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `ydy - hands` · `يدي` · 2 shared ayahs
+- `$fE - intercession` · `شفع` · 1 shared ayah
+- `$fq - fearful` · `شفق` · 1 shared ayah
 
 ## Graph connections
 

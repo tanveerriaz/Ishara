@@ -2,12 +2,47 @@
 type: word
 lemma: "تَأْوِيل"
 slug: "t>wyl - interpretation"
+root: ">wl"
+root_ar: "أول"
 surah_count: 7
 ayah_count: 15
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَأْوِيل", "تأويل"]
 ---
 
 # t>wyl - interpretation
+
+## At a glance
+
+- **Counts:** 7 surahs · 15 ayahs · 17 occurrences · 12 written forms
+- **Root:** `أول` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>wl - first` · `أَوَّل` · 82 ayahs
+- `Al - people` · `آل` · 23 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `qbl - before` · `قَبْل` · 5 shared ayahs
+- `Elm - he taught` · `عَلَّمَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 9 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
+- `>xr - hereafter` · `أخر` · 5 shared ayahs
+- `qbl - before` · `قبل` · 5 shared ayahs
 
 ## Graph connections
 

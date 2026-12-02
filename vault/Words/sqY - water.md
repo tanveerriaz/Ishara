@@ -2,12 +2,46 @@
 type: word
 lemma: "سَقَى"
 slug: "sqY - water"
+root: "sqy"
+root_ar: "سقي"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَقَى", "سقى"]
 ---
 
 # sqY - water
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 12 occurrences · 12 written forms
+- **Root:** `سقي` — across all its lemmas the root occurs in 24 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sqy - we give you` · `أَسْقَيْ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mA' - water` · `ماء` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>b - father` · `أَب` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwh - water` · `موه` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `$rb - drink` · `شرب` · 2 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
 
 ## Graph connections
 

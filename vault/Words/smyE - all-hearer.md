@@ -2,12 +2,49 @@
 type: word
 lemma: "سَمِيع"
 slug: "smyE - all-hearer"
+root: "smE"
+root_ar: "سمع"
 surah_count: 27
 ayah_count: 47
+occurrence_count: 47
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَمِيع", "سميع"]
 ---
 
 # smyE - all-hearer
+
+## At a glance
+
+- **Counts:** 27 surahs · 47 ayahs · 47 occurrences · 10 written forms
+- **Root:** `سمع` — across all its lemmas the root occurs in 163 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 70 ayahs
+- `smE - hearing` · `سَمْع` · 21 ayahs
+- `AstmE - listen` · `اسْتَمَعَ` · 15 ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 32 shared ayahs
+- `bSyr - all-seer` · `بَصِير` · 12 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 33 shared ayahs
+- `Elm - knowledge` · `علم` · 32 shared ayahs
+- `bSr - all-seer` · `بصر` · 12 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

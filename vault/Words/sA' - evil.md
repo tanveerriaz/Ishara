@@ -2,12 +2,50 @@
 type: word
 lemma: "ساءَ"
 slug: "sA' - evil"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 21
 ayah_count: 30
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ساءَ", "ساء"]
 ---
 
 # sA' - evil
+
+## At a glance
+
+- **Counts:** 21 surahs · 30 ayahs · 30 occurrences · 11 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 53 ayahs
+- `sw' - evil` · `سُوء` · 50 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `sw'p - shame` · `سَوْءَة` · 6 ayahs
+- `>sA' - does evil` · `أَساءَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `Eml - do` · `عَمِلَ` · 7 shared ayahs
+- `sbyl - way` · `سَبِيل` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 11 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `Eml - do` · `عمل` · 7 shared ayahs
+- `qwm - upright` · `قوم` · 6 shared ayahs
 
 ## Graph connections
 

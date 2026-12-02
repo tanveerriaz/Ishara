@@ -2,12 +2,46 @@
 type: word
 lemma: "طَرَف"
 slug: "Trf - its borders"
+root: "Trf"
+root_ar: "طرف"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَرَف", "طرف"]
 ---
 
 # Trf - its borders
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `طرف` — across all its lemmas the root occurs in 11 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Trf - glance` · `طَرْف` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `lyl - night` · `لَيْل` · 2 shared ayahs
+- `nhAr - day` · `نَهار` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `lyl - night` · `ليل` · 2 shared ayahs
+- `nhr - day` · `نهر` · 2 shared ayahs
+- `nqS - decrease` · `نقص` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "يَرْهَقُ"
 slug: "yrhq - will cover"
+root: "rhq"
+root_ar: "رهق"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَرْهَقُ", "يرهق"]
 ---
 
 # yrhq - will cover
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `رهق` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yrhq - hard me` · `يُرْهِقَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*lp - humiliation` · `ذِلَّة` · 4 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `wjh - faces` · `وَجْه` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*ll - humiliation` · `ذلل` · 4 shared ayahs
+- `SHb - companion` · `صحب` · 2 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qtr - emitting scent` · `قتر` · 2 shared ayahs
 
 ## Graph connections
 

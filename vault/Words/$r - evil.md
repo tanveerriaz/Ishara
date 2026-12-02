@@ -2,12 +2,42 @@
 type: word
 lemma: "شَرّ"
 slug: "$r - evil"
+root: "$rr"
+root_ar: "شرر"
 surah_count: 21
 ayah_count: 29
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَرّ", "شر"]
 ---
 
 # $r - evil
+
+## At a glance
+
+- **Counts:** 21 surahs · 29 ayahs · 30 occurrences · 13 written forms
+- **Root:** `شرر` — across all its lemmas the root occurs in 30 ayahs (22 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyr - better` · `خَيْر` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `<nsAn - man` · `إِنسان` · 4 shared ayahs
+- `mkAn - place` · `مَكان` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `xyr - better` · `خير` · 7 shared ayahs
+- `>ns - people` · `أنس` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
 
 ## Graph connections
 

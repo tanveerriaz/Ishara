@@ -2,12 +2,47 @@
 type: word
 lemma: "يَشْفَعُ"
 slug: "y$fE - intercedes"
+root: "$fE"
+root_ar: "شفع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَشْفَعُ", "يشفع"]
 ---
 
 # y$fE - intercedes
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `شفع` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$fAEp - intercession` · `شَفاعَة` · 12 ayahs
+- `$fyE - any intercessor` · `شَفِيع` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `xlf - behind them` · `خَلْف` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "كِبْر"
 slug: "kbr - greatness"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كِبْر", "كبر"]
 ---
 
 # kbr - greatness
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `<fk - lie` · `إِفْك` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Aktsb - they earned` · `اكْتَسَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `>fk - lie` · `أفك` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>vm - sin` · `أثم` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

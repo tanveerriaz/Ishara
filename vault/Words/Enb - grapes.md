@@ -2,12 +2,42 @@
 type: word
 lemma: "عِنَب"
 slug: "Enb - grapes"
+root: "Enb"
+root_ar: "عنب"
 surah_count: 10
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِنَب", "عنب"]
 ---
 
 # Enb - grapes
+
+## At a glance
+
+- **Counts:** 10 surahs · 11 ayahs · 11 occurrences · 9 written forms
+- **Root:** `عنب` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 7 shared ayahs
+- `nxyl - date-palms` · `نَخِيل` · 7 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nxl - date-palms` · `نخل` · 9 shared ayahs
+- `jnn - gardens` · `جنن` · 7 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `vmr - fruits` · `ثمر` · 4 shared ayahs
 
 ## Graph connections
 

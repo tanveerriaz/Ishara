@@ -2,12 +2,50 @@
 type: word
 lemma: "قَتْل"
 slug: "qtl - killing"
+root: "qtl"
+root_ar: "قتل"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَتْل", "قتل"]
 ---
 
 # qtl - killing
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 9 written forms
+- **Root:** `قتل` — across all its lemmas the root occurs in 122 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qtl - kill` · `قَتَلَ` · 67 ayahs
+- `qAtl - fight` · `قاتَلَ` · 41 ayahs
+- `qtAl - fighting` · `قِتال` · 10 ayahs
+- `qtl - they killed` · `قُتِّلُ` · 4 ayahs
+- `Aqttl - fight` · `اقْتَتَلَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Hqq - truth` · `حقق` · 4 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 3 shared ayahs
+- `gyr - without` · `غير` · 3 shared ayahs
 
 ## Graph connections
 

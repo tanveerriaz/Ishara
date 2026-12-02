@@ -2,12 +2,48 @@
 type: word
 lemma: "رَدّ"
 slug: "rd - repel it"
+root: "rdd"
+root_ar: "ردد"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَدّ", "رد"]
 ---
 
 # rd - repel it
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `ردد` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rd - returned` · `رَدَّ` · 35 ayahs
+- `Artd - turns away` · `ارْتَدَّ` · 8 ayahs
+- `mrd - return` · `مَرَدّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<SlAH - reconciliation` · `إِصْلاح` · 1 shared ayah
+- `>Hq - more worthy` · `أَحَقّ` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `>rHAm - wombs` · `أَرْحام` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Erf - fair manner` · `عرف` · 1 shared ayah
+- `Ezz - all-mighty` · `عزز` · 1 shared ayah
 
 ## Graph connections
 

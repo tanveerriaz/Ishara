@@ -2,12 +2,46 @@
 type: word
 lemma: "فِضَّة"
 slug: "fDp - silver"
+root: "fDD"
+root_ar: "فضض"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فِضَّة", "فضة"]
 ---
 
 # fDp - silver
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `فضض` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AnfD - they rushed` · `انفَضُّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `*hb - gold` · `ذَهَب` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$hwp - passions` · `شَهَوَة` · 1 shared ayah
+- `$rAb - drink` · `شَراب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `*hb - go` · `ذهب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qrr - comfort` · `قرر` · 2 shared ayahs
 
 ## Graph connections
 

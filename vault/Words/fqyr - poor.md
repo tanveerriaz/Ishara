@@ -2,12 +2,42 @@
 type: word
 lemma: "فَقِير"
 slug: "fqyr - poor"
+root: "fqr"
+root_ar: "فقر"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَقِير", "فقير"]
 ---
 
 # fqyr - poor
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 8 written forms
+- **Root:** `فقر` — across all its lemmas the root occurs in 14 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gny - free need` · `غَنِيّ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+- `xyr - better` · `خَيْر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `gny - will avail` · `غني` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `$hd - witness` · `شهد` · 3 shared ayahs
 
 ## Graph connections
 

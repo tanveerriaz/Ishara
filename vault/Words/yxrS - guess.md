@@ -2,12 +2,42 @@
 type: word
 lemma: "يَخْرُصُ"
 slug: "yxrS - guess"
+root: "xrS"
+root_ar: "خرص"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَخْرُصُ", "يخرص"]
 ---
 
 # yxrS - guess
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `خرص` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 3 shared ayahs
+- `Zn - assumption` · `ظَنّ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Znn - assumption` · `ظنن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `tbE - follow` · `تبع` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

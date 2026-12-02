@@ -2,12 +2,42 @@
 type: word
 lemma: "أَفْواه"
 slug: ">fwAh - mouths"
+root: "fwh"
+root_ar: "فوه"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَفْواه", "أفواه"]
 ---
 
 # >fwAh - mouths
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `فوه` — across all its lemmas the root occurs in 13 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `qlb - hearts` · `قَلْب` · 4 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 3 shared ayahs
+- `>Tf> - extinguish` · `أَطْفَأَ` · 2 shared ayahs
+- `>bY - he refused` · `أَبَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `kfr - disbelieve` · `كفر` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `qlb - hearts` · `قلب` · 4 shared ayahs
 
 ## Graph connections
 

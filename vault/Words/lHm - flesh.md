@@ -2,12 +2,42 @@
 type: word
 lemma: "لَحْم"
 slug: "lHm - flesh"
+root: "lHm"
+root_ar: "لحم"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَحْم", "لحم"]
 ---
 
 # lHm - flesh
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 8 written forms
+- **Root:** `لحم` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dm - blood` · `دَم` · 5 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 5 shared ayahs
+- `>hl - dedicated` · `أُهِلَّ` · 4 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 4 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `mwt - death` · `موت` · 6 shared ayahs
+- `bgy - seeking` · `بغي` · 5 shared ayahs
+- `dmw - blood` · `دمو` · 5 shared ayahs
+- `rHm - mercy` · `رحم` · 5 shared ayahs
 
 ## Graph connections
 

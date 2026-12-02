@@ -2,12 +2,46 @@
 type: word
 lemma: "نَخْل"
 slug: "nxl - date-palms"
+root: "nxl"
+root_ar: "نخل"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَخْل", "نخل"]
 ---
 
 # nxl - date-palms
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 9 written forms
+- **Root:** `نخل` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nxyl - date-palms` · `نَخِيل` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `TlE - its spathe` · `طَلْع` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `zrE - crops` · `زَرْع` · 3 shared ayahs
+- `zytwn - olives` · `زَيْتُون` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `TlE - discover` · `طلع` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `zrE - crops` · `زرع` · 3 shared ayahs
+- `zyt - olives` · `زيت` · 3 shared ayahs
+- `$bh - similar` · `شبه` · 2 shared ayahs
 
 ## Graph connections
 

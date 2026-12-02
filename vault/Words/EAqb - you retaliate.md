@@ -2,12 +2,48 @@
 type: word
 lemma: "عاقَبَ"
 slug: "EAqb - you retaliate"
+root: "Eqb"
+root_ar: "عقب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاقَبَ", "عاقب"]
 ---
 
 # EAqb - you retaliate
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 6 occurrences · 6 written forms
+- **Root:** `عقب` — across all its lemmas the root occurs in 74 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EAqbp - end` · `عاقِبَة` · 32 ayahs
+- `EqAb - penalty` · `عِقاب` · 20 ayahs
+- `Eqb - heels` · `عَقِب` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mvl - like` · `مِثْل` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mvl - example` · `مثل` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

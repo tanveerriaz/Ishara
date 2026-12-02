@@ -2,12 +2,42 @@
 type: word
 lemma: "يَصِفُ"
 slug: "ySf - they attribute"
+root: "wSf"
+root_ar: "وصف"
 surah_count: 7
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَصِفُ", "يصف"]
 ---
 
 # ySf - they attribute
+
+## At a glance
+
+- **Counts:** 7 surahs · 13 ayahs · 13 occurrences · 4 written forms
+- **Root:** `وصف` — across all its lemmas the root occurs in 14 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbHAn - glory` · `سُبْحان` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `k*b - lie` · `كَذِب` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `sbH - glory` · `سبح` · 6 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
 
 ## Graph connections
 

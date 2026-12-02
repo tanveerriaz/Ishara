@@ -2,12 +2,47 @@
 type: word
 lemma: "اهْجُرْ"
 slug: "Ahjr - forsake them"
+root: "hjr"
+root_ar: "هجر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اهْجُرْ", "اهجر"]
 ---
 
 # Ahjr - forsake them
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `هجر` — across all its lemmas the root occurs in 27 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hAjr - emigrated` · `هاجَرَ` · 14 ayahs
+- `mhAjr - emigrants` · `مُهاجِر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `AnthY - you desist` · `انتَهَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>lh - god` · `أله` · 1 shared ayah
+- `DjE - places death` · `ضجع` · 1 shared ayah
+- `Drb - strike` · `ضرب` · 1 shared ayah
 
 ## Graph connections
 

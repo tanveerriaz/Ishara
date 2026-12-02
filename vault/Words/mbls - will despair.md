@@ -2,12 +2,42 @@
 type: word
 lemma: "مُبْلِس"
 slug: "mbls - will despair"
+root: "bls"
+root_ar: "بلس"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبْلِس", "مبلس"]
 ---
 
 # mbls - will despair
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `بلس` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bAb - gate` · `باب` · 2 shared ayahs
+- `ftH - we opened` · `فَتَحَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `*kr - they reminded` · `ذُكِّرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bwb - gate` · `بوب` · 2 shared ayahs
+- `ftH - victory` · `فتح` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

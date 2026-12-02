@@ -2,12 +2,42 @@
 type: word
 lemma: "عُنُق"
 slug: "Enq - necks"
+root: "Enq"
+root_ar: "عنق"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُنُق", "عنق"]
 ---
 
 # Enq - necks
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 8 written forms
+- **Root:** `عنق` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gl - shackles` · `غِلّ` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gll - shackles` · `غلل` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

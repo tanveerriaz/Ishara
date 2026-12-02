@@ -2,12 +2,46 @@
 type: word
 lemma: "يُسارِعُ"
 slug: "ysArE - hasten"
+root: "srE"
+root_ar: "سرع"
 surah_count: 4
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُسارِعُ", "يسارع"]
 ---
 
 # ysArE - hasten
+
+## At a glance
+
+- **Counts:** 4 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `سرع` — across all its lemmas the root occurs in 23 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sryE - swift` · `سَرِيع` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyrp - good deeds` · `خَيْرَة` · 4 shared ayahs
+- `Axr - hereafter` · `آخِر` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `xyr - better` · `خير` · 4 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

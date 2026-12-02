@@ -2,12 +2,46 @@
 type: word
 lemma: "تَيَمَّمُ"
 slug: "tymm - aim at"
+root: "ymm"
+root_ar: "يمم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَيَمَّمُ", "تيمم"]
 ---
 
 # tymm - aim at
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `يمم` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ym - sea` · `يَمّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `SEyd - earth` · `صَعِيد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `Tyb - good things` · `طيب` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
 
 ## Graph connections
 

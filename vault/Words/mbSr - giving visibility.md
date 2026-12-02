@@ -2,12 +2,49 @@
 type: word
 lemma: "مُبْصِر"
 slug: "mbSr - giving visibility"
+root: "bSr"
+root_ar: "بصر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبْصِر", "مبصر"]
 ---
 
 # mbSr - giving visibility
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `بصر` — across all its lemmas the root occurs in 139 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bSyr - all-seer` · `بَصِير` · 51 ayahs
+- `bSr - vision` · `بَصَر` · 44 ayahs
+- `>bSr - see` · `أَبْصَرَ` · 26 ayahs
+- `bSyrp - enlightenment` · `بَصِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `lyl - night` · `لَيْل` · 3 shared ayahs
+- `nhAr - day` · `نَهار` · 3 shared ayahs
+- `skn - dwell` · `سَكَنَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `lyl - night` · `ليل` · 3 shared ayahs
+- `nhr - day` · `نهر` · 3 shared ayahs
+- `skn - needy` · `سكن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

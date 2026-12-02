@@ -14,31 +14,31 @@ The Pen · 52 ayahs
 
 ## Words in this surah (graph)
 
-- [[sjwd - prostrate]] — `سُجُود` · prostrate
-- [[gd - go early]] — `غَدَ` · go early
-- [[mjnwn - madman]] — `مَجْنُون` · madman
-- [[mSbH - morning]] — `مُصْبِح` · morning
+- [[rb - lord]] — `رَبّ` · lord
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[ywm - day]] — `يَوْم` · day
+- [[*kr - reminder]] — `ذِكْر` · reminder
 - [[>TAE - obey]] — `أَطاعَ` · obey
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[sAq - shins]] — `ساق` · shins
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[jEl - we made]] — `جَعَلَ` · we made
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>y - o you]] — `أَيّ` · o you
+- [[Elm - know]] — `عَلِمَ` · know
+- [[End - near]] — `عِند` · near
+- [[Hkm - judge]] — `حَكَمَ` · judge
+- [[bSr - vision]] — `بَصَر` · vision
 - [[dEA - call]] — `دَعا` · call
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[Hyv - wherever]] — `حَيْث` · wherever
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[tlY - recited]] — `تَلَى` · recited
-- [[AnTlq - proceed]] — `انطَلَقَ` · proceed
+- [[gd - go early]] — `غَدَ` · go early
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[mSbH - morning]] — `مُصْبِح` · morning
+- [[mjnwn - madman]] — `مَجْنُون` · madman
+- [[nEmp - favor]] — `نِعْمَة` · favor
+- [[s>l - ask]] — `سَأَلَ` · ask
+- [[sjwd - prostrate]] — `سُجُود` · prostrate
+- [[xyr - better]] — `خَيْر` · better
 - [[$ryk - partners]] — `شَرِيك` · partners
-- [[bEd - after]] — `بَعْد` · after
-- [[Hrv - harvest]] — `حَرْث` · harvest
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[mmnwn - ending]] — `مَمْنُون` · ending
-- [[mAl - wealth]] — `مال` · wealth
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[mtqy - righteous]] — `مُتَّقي` · righteous
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[blw - test you]] — `بَلَوْ` · test you
+- [[*lp - humiliation]] — `ذِلَّة` · humiliation
+- [[>Elm - knowing]] — `أَعْلَم` · knowing
 
 ## Roots
 

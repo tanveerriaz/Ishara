@@ -14,31 +14,31 @@ The Clear Proof · 8 ayahs
 
 ## Words in this surah (graph)
 
-- [[rb - lord]] — `رَبّ` · lord
-- [[SlAp - prayer]] — `صَلاة` · prayer
-- [[Amn - believe]] — `آمَنَ` · believe
 - [[ktAb - book]] — `كِتاب` · book
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[xyr - better]] — `خَيْر` · better
-- [[jzA' - recompense]] — `جَزاء` · recompense
-- [[m$rk - polytheists]] — `مُشْرِك` · polytheists
-- [[>bdA - ever]] — `أَبَدًا` · ever
-- [[Ebd - worship]] — `عَبَدَ` · worship
 - [[allah - God]] — `الله` · God
-- [[>mr - enjoin]] — `أَمَرَ` · enjoin
 - [[>hl - people]] — `أَهْل` · people
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[jA' - came them]] — `جاءَ` · came them
-- [[mxlS - being sincere]] — `مُخْلِص` · being sincere
-- [[tlY - recited]] — `تَلَى` · recited
-- [[zkAp - zakah]] — `زَكاة` · zakah
-- [[$r - evil]] — `شَرّ` · evil
 - [[AtY - give]] — `آتَى` · give
-- [[jnp - gardens]] — `جَنَّة` · gardens
-- [[bEd - after]] — `بَعْد` · after
-- [[nhr - rivers]] — `نَهَر` · rivers
+- [[bynp - clear proofs]] — `بَيِّنَة` · clear proofs
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[m$rk - polytheists]] — `مُشْرِك` · polytheists
+- [[xAld - abiding forever]] — `خالِد` · abiding forever
+- [[$r - evil]] — `شَرّ` · evil
+- [[>bdA - ever]] — `أَبَدًا` · ever
+- [[>mr - enjoin]] — `أَمَرَ` · enjoin
+- [[>qAm - establish]] — `أَقامَ` · establish
 - [[>tY - comes them]] — `أَتَى` · comes them
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[Eml - do]] — `عَمِلَ` · do
 - [[End - near]] — `عِند` · near
+- [[Hnyf - upright]] — `حَنِيف` · upright
+- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[SHf - scriptures]] — `صُحُف` · scriptures
+- [[SlAp - prayer]] — `صَلاة` · prayer
+- [[bEd - after]] — `بَعْد` · after
+- [[dyn - religion]] — `دِين` · religion
+- [[jA' - came them]] — `جاءَ` · came them
+- [[jnp - gardens]] — `جَنَّة` · gardens
 
 ## Roots
 

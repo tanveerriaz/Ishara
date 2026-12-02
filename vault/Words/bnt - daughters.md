@@ -2,12 +2,50 @@
 type: word
 lemma: "بِنْت"
 slug: "bnt - daughters"
+root: "bny"
+root_ar: "بني"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بِنْت", "بنت"]
 ---
 
 # bnt - daughters
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 17 occurrences · 13 written forms
+- **Root:** `بني` — across all its lemmas the root occurs in 150 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bnY - children` · `بُنَىّ` · 77 ayahs
+- `Abn - son` · `ابْن` · 57 ayahs
+- `bnY - construct` · `بَنَى` · 11 ayahs
+- `bnyAn - building` · `بُنْيان` · 6 ayahs
+- `bnA' - canopy` · `بِناء` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 3 shared ayahs
+- `rHym - merciful` · `رَحِيم` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 3 shared ayahs
 
 ## Graph connections
 

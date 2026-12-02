@@ -2,12 +2,48 @@
 type: word
 lemma: "أَطْهَر"
 slug: ">Thr - purer"
+root: "Thr"
+root_ar: "طهر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَطْهَر", "أطهر"]
 ---
 
 # >Thr - purer
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `طهر` — across all its lemmas the root occurs in 26 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Thr - purify you` · `طَهَّرَ` · 9 ayahs
+- `mThrp - purified` · `مُطَهَّرَة` · 5 ayahs
+- `tThr - they purified` · `تَطَهَّرْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `nkH - marry` · `نَكَحَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

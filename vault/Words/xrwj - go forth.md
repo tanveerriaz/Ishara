@@ -2,12 +2,50 @@
 type: word
 lemma: "خُرُوج"
 slug: "xrwj - go forth"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُرُوج", "خروج"]
 ---
 
 # xrwj - go forth
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>HyA - gives life` · `أَحْيا` · 2 shared ayahs
+- `qEd - sit` · `قَعَدَ` · 2 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `mwt - death` · `موت` · 2 shared ayahs
+- `qEd - sit` · `قعد` · 2 shared ayahs
 
 ## Graph connections
 

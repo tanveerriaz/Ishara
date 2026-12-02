@@ -2,12 +2,46 @@
 type: word
 lemma: "مَكَرَ"
 slug: "mkr - plotted"
+root: "mkr"
+root_ar: "مكر"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَكَرَ", "مكر"]
 ---
 
 # mkr - plotted
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 22 occurrences · 13 written forms
+- **Root:** `مكر` — across all its lemmas the root occurs in 23 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mkr - plan` · `مَكْر` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `y$Er - perceive` · `يَشْعُرُ` · 4 shared ayahs
+- `Hyv - wherever` · `حَيْث` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `$Er - perceive` · `شعر` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

@@ -563,6 +563,17 @@ button.linkish.inline {
   background: color-mix(in srgb, var(--accent) 7%, transparent);
 }
 
+/* Arabic lemma / sense number that tells apart otherwise identical result labels. */
+.results .result-lemma {
+  font-family: var(--font-ar);
+  font-size: 1.05em;
+  unicode-bidi: isolate;
+}
+
+.results .result-sense {
+  color: var(--muted);
+}
+
 .badge {
   font-family: var(--font-mono);
   font-size: 0.65rem;

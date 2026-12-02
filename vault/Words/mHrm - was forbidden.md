@@ -2,12 +2,48 @@
 type: word
 lemma: "مُحَرَّم"
 slug: "mHrm - was forbidden"
+root: "Hrm"
+root_ar: "حرم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُحَرَّم", "محرم"]
 ---
 
 # mHrm - was forbidden
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `حرم` — across all its lemmas the root occurs in 71 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hrm - made unlawful` · `حَرَّمَ` · 34 ayahs
+- `HrAm - al-haraam` · `حَرام` · 28 ayahs
+- `mHrwm - deprived` · `مَحْرُوم` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mytp - dead animals` · `مَيْتَة` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Edw - enemy` · `عدو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `gyr - without` · `غير` · 2 shared ayahs
+- `jzy - recompense` · `جزي` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

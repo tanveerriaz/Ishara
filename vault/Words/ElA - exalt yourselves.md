@@ -2,12 +2,50 @@
 type: word
 lemma: "عَلا"
 slug: "ElA - exalt yourselves"
+root: "Elw"
+root_ar: "علو"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلا", "علا"]
 ---
 
 # ElA - exalt yourselves
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `Ely - high` · `عَلِيّ` · 11 ayahs
+- `>ElY - highest` · `أَعْلَى` · 9 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `EAly - its upside` · `عالِي` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mrp - time` · `مَرَّة` · 2 shared ayahs
+- `$yEp - sects` · `شِيعَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
+- `fsd - corrupters` · `فسد` · 2 shared ayahs
 
 ## Graph connections
 

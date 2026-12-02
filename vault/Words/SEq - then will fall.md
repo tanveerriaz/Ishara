@@ -2,12 +2,46 @@
 type: word
 lemma: "صَعِقَ"
 slug: "SEq - then will fall"
+root: "SEq"
+root_ar: "صعق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَعِقَ", "صعق"]
 ---
 
 # SEq - then will fall
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صعق` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAEqp - thunderbolt` · `صاعِقَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+- `Swr - trumpet` · `صُور` · 1 shared ayah
+- `nZr - see` · `نَظَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Swr - trumpet` · `صور` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

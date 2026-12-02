@@ -2,12 +2,48 @@
 type: word
 lemma: "طَعام"
 slug: "TEAm - food"
+root: "TEm"
+root_ar: "طعم"
 surah_count: 16
 ayah_count: 23
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَعام", "طعام"]
 ---
 
 # TEAm - food
+
+## At a glance
+
+- **Counts:** 16 surahs · 23 ayahs · 24 occurrences · 16 written forms
+- **Root:** `طعم` — across all its lemmas the root occurs in 41 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>TEm - feed` · `أَطْعَمَ` · 11 ayahs
+- `TEm - taste it` · `طَعِمُ` · 5 ayahs
+- `<TEAm - feeding` · `إِطْعام` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `mskyn - needy` · `مِسْكِين` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `qbl - before` · `قَبْل` · 5 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 8 shared ayahs
+- `skn - needy` · `سكن` · 7 shared ayahs
+- `>yy - signs` · `أيي` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
 
 ## Graph connections
 

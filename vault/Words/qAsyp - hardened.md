@@ -2,12 +2,46 @@
 type: word
 lemma: "قاسِيَة"
 slug: "qAsyp - hardened"
+root: "qsw"
+root_ar: "قسو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قاسِيَة", "قاسية"]
 ---
 
 # qAsyp - hardened
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قسو` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qst - hardened` · `قَسَتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `$qAq - dissension` · `شِقاق` · 1 shared ayah
+- `$rH - he expands` · `شَرَحَ` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qlb - hearts` · `قلب` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
 
 ## Graph connections
 

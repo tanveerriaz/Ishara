@@ -2,12 +2,49 @@
 type: word
 lemma: "عُرْف"
 slug: "Erf - good"
+root: "Erf"
+root_ar: "عرف"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُرْف", "عرف"]
 ---
 
 # Erf - good
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `عرف` — across all its lemmas the root occurs in 63 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mErwf - fair manner` · `مَعْرُوف` · 35 ayahs
+- `Erf - they recognize` · `عَرَفَ` · 17 ayahs
+- `AEtrf - have acknowledged` · `اعْتَرَفُ` · 3 ayahs
+- `Erf - he has made` · `عَرَّفَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `Efw - surplus` · `عَفْو` · 1 shared ayah
+- `jAhl - ignorant` · `جاهِل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Efw - pardon` · `عفو` · 1 shared ayah
+- `ErD - turn away` · `عرض` · 1 shared ayah
+- `jhl - ignorant` · `جهل` · 1 shared ayah
 
 ## Graph connections
 

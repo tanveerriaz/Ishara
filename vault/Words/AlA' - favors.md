@@ -2,12 +2,42 @@
 type: word
 lemma: "آلاء"
 slug: "AlA' - favors"
+root: ">lw"
+root_ar: "ألو"
 surah_count: 3
 ayah_count: 34
+occurrence_count: 34
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آلاء"]
 ---
 
 # AlA' - favors
+
+## At a glance
+
+- **Counts:** 3 surahs · 34 ayahs · 34 occurrences · 2 written forms
+- **Root:** `ألو` — across all its lemmas the root occurs in 37 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 33 shared ayahs
+- `>y - o you` · `أَيّ` · 32 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 31 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 33 shared ayahs
+- `>yy - signs` · `أيي` · 32 shared ayahs
+- `k*b - denied` · `كذب` · 31 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

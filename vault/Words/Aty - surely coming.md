@@ -2,12 +2,48 @@
 type: word
 lemma: "آتِي"
 slug: "Aty - surely coming"
+root: ">ty"
+root_ar: "أتي"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آتِي", "آتي"]
 ---
 
 # Aty - surely coming
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 9 written forms
+- **Root:** `أتي` — across all its lemmas the root occurs in 486 ayahs (72 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>tY - comes them` · `أَتَى` · 240 ayahs
+- `AtY - give` · `آتَى` · 240 ayahs
+- `<ytA' - giving` · `إِيتاء` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sAEp - hour` · `ساعَة` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `ryb - doubt` · `رَيْب` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `swE - hour` · `سوع` · 4 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ryb - doubt` · `ريب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أَيّ"
 slug: ">y - o you"
+root: ">yy"
+root_ar: "أيي"
 surah_count: 57
 ayah_count: 214
+occurrence_count: 215
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَيّ", "أي"]
 ---
 
 # >y - o you
+
+## At a glance
+
+- **Counts:** 57 surahs · 214 ayahs · 215 occurrences · 23 written forms
+- **Root:** `أيي` — across all its lemmas the root occurs in 562 ayahs (78 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ayp - signs` · `آيَة` · 353 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 100 shared ayahs
+- `rb - lord` · `رَبّ` · 53 shared ayahs
+- `kAn - is` · `كانَ` · 45 shared ayahs
+- `qAl - say` · `قالَ` · 44 shared ayahs
+- `AlA' - favors` · `آلاء` · 32 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 109 shared ayahs
+- `allah - God` · `الله` · 105 shared ayahs
+- `rbb - Lord` · `ربب` · 53 shared ayahs
+- `kwn - is` · `كون` · 46 shared ayahs
+- `qwl - say` · `قول` · 45 shared ayahs
 
 ## Graph connections
 

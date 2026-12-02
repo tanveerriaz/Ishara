@@ -2,12 +2,50 @@
 type: word
 lemma: "قَلَّبُ"
 slug: "qlb - had upset"
+root: "qlb"
+root_ar: "قلب"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَلَّبُ", "قلب"]
 ---
 
 # qlb - had upset
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `قلب` — across all its lemmas the root occurs in 155 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qlb - hearts` · `قَلْب` · 124 ayahs
+- `Anqlb - turns back` · `انقَلَبَ` · 15 ayahs
+- `tqlb - movement` · `تَقَلُّب` · 5 ayahs
+- `mnqlb - will return` · `مُنقَلِب` · 3 ayahs
+- `mnqlb - as return` · `مُنقَلَب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$mAl - left` · `شِمال` · 1 shared ayah
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+- `>HAT - they encompass` · `أَحاطَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$ml - left` · `شمل` · 1 shared ayah
+- `$rk - polytheists` · `شرك` · 1 shared ayah
 
 ## Graph connections
 

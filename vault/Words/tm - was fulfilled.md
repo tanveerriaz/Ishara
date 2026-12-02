@@ -2,12 +2,46 @@
 type: word
 lemma: "تَمَّ"
 slug: "tm - was fulfilled"
+root: "tmm"
+root_ar: "تمم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَمَّ", "تم"]
 ---
 
 # tm - was fulfilled
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `تمم` — across all its lemmas the root occurs in 20 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>tm - complete` · `أَتَمَّ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `klmp - words` · `كَلِمَة` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+- `>jmE - all` · `أَجْمَع` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `klm - words` · `كلم` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$rq - east` · `شرق` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "مِيثاق"
 slug: "myvAq - covenant"
+root: "wvq"
+root_ar: "وثق"
 surah_count: 9
 ayah_count: 23
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِيثاق", "ميثاق"]
 ---
 
 # myvAq - covenant
+
+## At a glance
+
+- **Counts:** 9 surahs · 23 ayahs · 25 occurrences · 13 written forms
+- **Root:** `وثق` — across all its lemmas the root occurs in 29 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `>x* - take` · `أخذ` · 14 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `>ty - give` · `أتي` · 7 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يَغُضُّ"
 slug: "ygD - lower"
+root: "gDD"
+root_ar: "غضض"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَغُضُّ", "يغض"]
 ---
 
 # ygD - lower
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `غضض` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HfZ - guard` · `حَفِظَ` · 2 shared ayahs
+- `Swt - voice` · `صَوْت` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `frj - chastity` · `فَرْج` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `HfZ - guardian` · `حفظ` · 2 shared ayahs
+- `Swt - voice` · `صوت` · 2 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "كَتَبَ"
 slug: "ktb - prescribed"
+root: "ktb"
+root_ar: "كتب"
 surah_count: 18
 ayah_count: 39
+occurrence_count: 49
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَتَبَ", "كتب"]
 ---
 
 # ktb - prescribed
+
+## At a glance
+
+- **Counts:** 18 surahs · 39 ayahs · 49 occurrences · 21 written forms
+- **Root:** `كتب` — across all its lemmas the root occurs in 279 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ktAb - book` · `كِتاب` · 236 ayahs
+- `kAtb - scribe` · `كاتِب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `Amn - believe` · `آمَنَ` · 10 shared ayahs
+- `rswl - messenger` · `رَسُول` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `nfs - themselves` · `نَفْس` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `>mn - believe` · `أمن` · 12 shared ayahs
+- `rsl - messenger` · `رسل` · 9 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
 
 ## Graph connections
 

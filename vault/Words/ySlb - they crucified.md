@@ -2,12 +2,47 @@
 type: word
 lemma: "يُصَلَّبُ"
 slug: "ySlb - they crucified"
+root: "Slb"
+root_ar: "صلب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُصَلَّبُ", "يصلب"]
 ---
 
 # ySlb - they crucified
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `صلب` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Slb - loins` · `صُلْب` · 2 ayahs
+- `Slb - they crucified him` · `صَلَبُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 4 shared ayahs
+- `rjl - feet` · `رِجْل` · 4 shared ayahs
+- `xlAf - opposite sides` · `خِلاف` · 4 shared ayahs
+- `yd - hands` · `يَد` · 4 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qTE - cut off` · `قطع` · 4 shared ayahs
+- `rjl - men` · `رجل` · 4 shared ayahs
+- `xlf - differ` · `خلف` · 4 shared ayahs
+- `ydy - hands` · `يدي` · 4 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
 
 ## Graph connections
 

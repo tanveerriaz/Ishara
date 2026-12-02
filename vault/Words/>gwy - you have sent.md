@@ -2,12 +2,48 @@
 type: word
 lemma: "أَغْوَيْ"
 slug: ">gwy - you have sent"
+root: "gwy"
+root_ar: "غوي"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَغْوَيْ", "أغوي"]
 ---
 
 # >gwy - you have sent
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 8 occurrences · 7 written forms
+- **Root:** `غوي` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gAwy - deviators` · `غاوي` · 6 ayahs
+- `gy - error` · `غَيّ` · 4 ayahs
+- `gwY - erred` · `غَوَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>jmE - all` · `أَجْمَع` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `jmE - all` · `جمع` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

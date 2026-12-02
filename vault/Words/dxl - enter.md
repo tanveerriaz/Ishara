@@ -2,12 +2,48 @@
 type: word
 lemma: "دَخَلَ"
 slug: "dxl - enter"
+root: "dxl"
+root_ar: "دخل"
 surah_count: 31
 ayah_count: 67
+occurrence_count: 76
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَخَلَ", "دخل"]
 ---
 
 # dxl - enter
+
+## At a glance
+
+- **Counts:** 31 surahs · 67 ayahs · 76 occurrences · 38 written forms
+- **Root:** `دخل` — across all its lemmas the root occurs in 111 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>dxl - will admit` · `أُدْخِلَ` · 41 ayahs
+- `mdxl - entrance` · `مُدْخَل` · 3 ayahs
+- `dxl - as deception` · `دَخَل` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 33 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 19 shared ayahs
+- `bAb - gate` · `باب` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `$A' - he wills` · `شاءَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 33 shared ayahs
+- `allah - God` · `الله` · 25 shared ayahs
+- `jnn - gardens` · `جنن` · 20 shared ayahs
+- `>mn - believe` · `أمن` · 15 shared ayahs
+- `$y> - thing` · `شيأ` · 12 shared ayahs
 
 ## Graph connections
 

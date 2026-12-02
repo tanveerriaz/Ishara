@@ -2,12 +2,47 @@
 type: word
 lemma: "بَعِيد"
 slug: "bEyd - far"
+root: "bEd"
+root_ar: "بعد"
 surah_count: 14
 ayah_count: 25
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَعِيد", "بعيد"]
 ---
 
 # bEyd - far
+
+## At a glance
+
+- **Counts:** 14 surahs · 25 ayahs · 25 occurrences · 9 written forms
+- **Root:** `بعد` — across all its lemmas the root occurs in 223 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bEd - after` · `بَعْد` · 188 ayahs
+- `bEd - away` · `بُعْد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `DlAl - error` · `ضَلال` · 10 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `$qAq - dissension` · `شِقاق` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dll - astray` · `ضلل` · 11 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 6 shared ayahs
 
 ## Graph connections
 

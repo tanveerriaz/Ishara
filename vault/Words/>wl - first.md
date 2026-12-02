@@ -2,12 +2,47 @@
 type: word
 lemma: "أَوَّل"
 slug: ">wl - first"
+root: ">wl"
+root_ar: "أول"
 surah_count: 39
 ayah_count: 82
+occurrence_count: 82
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوَّل", "أول"]
 ---
 
 # >wl - first
+
+## At a glance
+
+- **Counts:** 39 surahs · 82 ayahs · 82 occurrences · 20 written forms
+- **Root:** `أول` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Al - people` · `آل` · 23 ayahs
+- `t>wyl - interpretation` · `تَأْوِيل` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 28 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `AbA' - forefathers` · `آباء` · 10 shared ayahs
+- `Ayp - signs` · `آيَة` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 29 shared ayahs
+- `allah - God` · `الله` · 16 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `>xr - hereafter` · `أخر` · 11 shared ayahs
+- `rbb - Lord` · `ربب` · 11 shared ayahs
 
 ## Graph connections
 

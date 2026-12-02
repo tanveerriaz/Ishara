@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسَلَّمَة"
 slug: "mslmp - paid"
+root: "slm"
+root_ar: "سلم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسَلَّمَة", "مسلمة"]
 ---
 
 # mslmp - paid
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 3 occurrences · 2 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `*bH - you slaughter` · `ذُبِحَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>vAr - plough` · `أَثارُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hr - months` · `شهر` · 1 shared ayah
+- `*bH - slaughtering` · `ذبح` · 1 shared ayah
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

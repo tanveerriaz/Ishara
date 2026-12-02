@@ -2,12 +2,42 @@
 type: word
 lemma: "بُرْهان"
 slug: "brhAn - proof"
+root: "brhn"
+root_ar: "برهن"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُرْهان", "برهان"]
 ---
 
 # brhAn - proof
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `برهن` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `hAt - bring` · `هاتُ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `<lh - god` · `إِلٰه` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `hAt - bring` · `هات` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `>lh - god` · `أله` · 3 shared ayahs
 
 ## Graph connections
 

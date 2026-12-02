@@ -2,12 +2,48 @@
 type: word
 lemma: "طَوْع"
 slug: "TwE - willingly"
+root: "TwE"
+root_ar: "طوع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَوْع", "طوع"]
 ---
 
 # TwE - willingly
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `طوع` — across all its lemmas the root occurs in 118 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>TAE - obey` · `أَطاعَ` · 64 ayahs
+- `AstTAE - they able` · `اسْتَطاعَ` · 41 ayahs
+- `TAEp - obedience` · `طاعَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `krh - unwillingly` · `كَرْه` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>Syl - evening` · `أَصِيل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `krh - dislike it` · `كره` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

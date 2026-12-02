@@ -2,12 +2,48 @@
 type: word
 lemma: "نَبَّأَ"
 slug: "nb> - inform them"
+root: "nb>"
+root_ar: "نبأ"
 surah_count: 25
 ayah_count: 43
+occurrence_count: 46
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَبَّأَ", "نبأ"]
 ---
 
 # nb> - inform them
+
+## At a glance
+
+- **Counts:** 25 surahs · 43 ayahs · 46 occurrences · 34 written forms
+- **Root:** `نبأ` — across all its lemmas the root occurs in 151 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nby - prophet` · `نَبِيّ` · 72 ayahs
+- `nb> - news` · `نَبَأ` · 29 ayahs
+- `nbwp - prophethood` · `نُبُوَّة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 17 shared ayahs
+- `Eml - do` · `عَمِلَ` · 16 shared ayahs
+- `mrjE - return` · `مَرْجِع` · 10 shared ayahs
+- `kl - every` · `كُلّ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `qwl - say` · `قول` · 21 shared ayahs
+- `kwn - is` · `كون` · 18 shared ayahs
+- `Eml - do` · `عمل` · 17 shared ayahs
+- `Elm - knowledge` · `علم` · 16 shared ayahs
 
 ## Graph connections
 

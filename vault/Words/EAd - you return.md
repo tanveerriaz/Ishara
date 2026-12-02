@@ -2,12 +2,47 @@
 type: word
 lemma: "عادَ"
 slug: "EAd - you return"
+root: "Ewd"
+root_ar: "عود"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عادَ", "عاد"]
 ---
 
 # EAd - you return
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 18 occurrences · 12 written forms
+- **Root:** `عود` — across all its lemmas the root occurs in 58 ayahs (39 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EAd - aad` · `عاد` · 23 ayahs
+- `>Eyd - repeats it` · `أُعِيدُ` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 3 shared ayahs
+- `AnthY - you desist` · `انتَهَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `nhy - forbid` · `نهي` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "قِتال"
 slug: "qtAl - fighting"
+root: "qtl"
+root_ar: "قتل"
 surah_count: 6
 ayah_count: 10
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِتال", "قتال"]
 ---
 
 # qtAl - fighting
+
+## At a glance
+
+- **Counts:** 6 surahs · 10 ayahs · 13 occurrences · 10 written forms
+- **Root:** `قتل` — across all its lemmas the root occurs in 122 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qtl - kill` · `قَتَلَ` · 67 ayahs
+- `qAtl - fight` · `قاتَلَ` · 41 ayahs
+- `qtl - killing` · `قَتْل` · 10 ayahs
+- `qtl - they killed` · `قُتِّلُ` · 4 ayahs
+- `Aqttl - fight` · `اقْتَتَلَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `ktb - prescribed` · `كَتَبَ` · 3 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `r>Y - you see` · `رَأَى` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
 
 ## Graph connections
 

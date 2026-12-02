@@ -2,12 +2,42 @@
 type: word
 lemma: "مَصِير"
 slug: "mSyr - destination"
+root: "Syr"
+root_ar: "صير"
 surah_count: 22
 ayah_count: 28
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَصِير", "مصير"]
 ---
 
 # mSyr - destination
+
+## At a glance
+
+- **Counts:** 22 surahs · 28 ayahs · 28 occurrences · 5 written forms
+- **Root:** `صير` — across all its lemmas the root occurs in 29 ayahs (22 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 7 shared ayahs
+- `m>wY - abode` · `مَأْوَى` · 7 shared ayahs
+- `nAr - fire` · `نار` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `b>s - wretched` · `بأس` · 11 shared ayahs
+- `kfr - disbelieve` · `كفر` · 10 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `>wy - abode` · `أوي` · 7 shared ayahs
 
 ## Graph connections
 

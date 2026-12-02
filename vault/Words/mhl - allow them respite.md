@@ -2,12 +2,46 @@
 type: word
 lemma: "مَهِّلِ"
 slug: "mhl - allow them respite"
+root: "mhl"
+root_ar: "مهل"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَهِّلِ", "مهل"]
 ---
 
 # mhl - allow them respite
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `مهل` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mhl - like molten brass` · `مُهْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAfr - disbelievers` · `كافِر` · 1 shared ayah
+- `mk*b - deniers` · `مُكَذِّب` · 1 shared ayah
+- `nEmp - pleasant things` · `نَعْمَة` · 1 shared ayah
+- `qlyl - little` · `قَلِيل` · 1 shared ayah
+- `y*r - leave` · `يَذَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `k*b - denied` · `كذب` · 1 shared ayah
+- `kfr - disbelieve` · `كفر` · 1 shared ayah
+- `nEm - favor` · `نعم` · 1 shared ayah
+- `qll - little` · `قلل` · 1 shared ayah
+- `rwd - he intends` · `رود` · 1 shared ayah
 
 ## Graph connections
 

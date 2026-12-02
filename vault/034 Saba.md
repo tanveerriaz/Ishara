@@ -14,31 +14,31 @@ Sheba · 54 ayahs
 
 ## Words in this surah (graph)
 
-- [[AstDEf - were oppressed]] — `اسْتَضْعَفُ` · were oppressed
-- [[*rp - atom]] — `ذَرَّة` · atom
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[$kwr - grateful]] — `شَكُور` · grateful
-- [[dl - direct you]] — `دَلَّ` · direct you
-- [[mvqAl - weight]] — `مِثْقال` · weight
-- [[jnp - madness]] — `جِنَّة` · madness
-- [[$k - doubt]] — `شَكّ` · doubt
-- [[q*f - cast him]] — `قَذَفَ` · cast him
-- [[zEm - claim]] — `زَعَمَ` · claim
-- [[bArk - we blessed]] — `بارَكَ` · we blessed
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[Enq - necks]] — `عُنُق` · necks
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[krym - noble]] — `كَرِيم` · noble
-- [[bldp - land]] — `بَلْدَة` · land
-- [[zAg - deviated]] — `زاغَ` · deviated
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[allah - God]] — `الله` · God
+- [[byn - between them]] — `بَيْن` · between them
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Eml - do]] — `عَمِلَ` · do
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Hq - truth]] — `حَقّ` · truth
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[Elm - know]] — `عَلِمَ` · know
+- [[kl - every]] — `كُلّ` · every
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>kvr - them]] — `أَكْثَر` · them
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[AtY - give]] — `آتَى` · give
+- [[n*yr - warner]] — `نَذِير` · warner
+- [[qbl - before]] — `قَبْل` · before
+- [[rzq - provision]] — `رِزْق` · provision
+- [[yd - hands]] — `يَد` · hands
 
 ## Roots
 

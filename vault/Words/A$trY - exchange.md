@@ -2,12 +2,46 @@
 type: word
 lemma: "اشْتَرَى"
 slug: "A$trY - exchange"
+root: "$ry"
+root_ar: "شري"
 surah_count: 8
 ayah_count: 20
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اشْتَرَى", "اشترى"]
 ---
 
 # A$trY - exchange
+
+## At a glance
+
+- **Counts:** 8 surahs · 20 ayahs · 21 occurrences · 11 written forms
+- **Root:** `شري` — across all its lemmas the root occurs in 23 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$r - they sold` · `شَرَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `vmn - price` · `ثَمَن` · 10 shared ayahs
+- `qlyl - little` · `قَلِيل` · 9 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `vmn - price` · `ثمن` · 10 shared ayahs
+- `qll - little` · `قلل` · 9 shared ayahs
+- `E*b - punishment` · `عذب` · 7 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
 
 ## Graph connections
 

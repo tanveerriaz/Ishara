@@ -2,12 +2,46 @@
 type: word
 lemma: "نَشْأَة"
 slug: "n$>p - creation"
+root: "n$>"
+root_ar: "نشأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَشْأَة", "نشأة"]
 ---
 
 # n$>p - creation
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `نشأ` — across all its lemmas the root occurs in 25 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>n$> - we produced` · `أَنشَأَ` · 20 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `Axr - hereafter` · `آخِر` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

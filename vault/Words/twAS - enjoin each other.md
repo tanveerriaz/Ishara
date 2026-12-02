@@ -2,12 +2,47 @@
 type: word
 lemma: "تَواصَ"
 slug: "twAS - enjoin each other"
+root: "wSy"
+root_ar: "وصي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَواصَ", "تواص"]
 ---
 
 # twAS - enjoin each other
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 5 occurrences · 2 written forms
+- **Root:** `وصي` — across all its lemmas the root occurs in 21 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wSY - enjoined` · `وَصَّى` · 10 ayahs
+- `wSyp - any will` · `وَصِيَّة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Sbr - patience` · `صَبْر` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `SAlHp - righteous deeds` · `صالِحَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `Eml - do` · `عمل` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
+- `SlH - righteous deeds` · `صلح` · 1 shared ayah
 
 ## Graph connections
 

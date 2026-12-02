@@ -2,12 +2,42 @@
 type: word
 lemma: "أَجْداث"
 slug: ">jdAv - graves"
+root: "jdv"
+root_ar: "جدث"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَجْداث", "أجداث"]
 ---
 
 # >jdAv - graves
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `جدث` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xrj - come forth` · `خَرَجَ` · 2 shared ayahs
+- `Swr - trumpet` · `صُور` · 1 shared ayah
+- `bSr - vision` · `بَصَر` · 1 shared ayah
+- `nSb - stone altars` · `نُصُب` · 1 shared ayah
+- `nfx - will blown` · `نَفَخَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xrj - brings forth` · `خرج` · 2 shared ayahs
+- `Swr - trumpet` · `صور` · 1 shared ayah
+- `bSr - all-seer` · `بصر` · 1 shared ayah
+- `n$r - resurrection` · `نشر` · 1 shared ayah
+- `nSb - share` · `نصب` · 1 shared ayah
 
 ## Graph connections
 

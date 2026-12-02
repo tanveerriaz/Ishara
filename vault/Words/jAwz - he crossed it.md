@@ -2,12 +2,42 @@
 type: word
 lemma: "جاوَزَ"
 slug: "jAwz - he crossed it"
+root: "jwz"
+root_ar: "جوز"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاوَزَ", "جاوز"]
 ---
 
 # jAwz - he crossed it
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `جوز` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `bnY - children` · `بُنَىّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
 
 ## Graph connections
 

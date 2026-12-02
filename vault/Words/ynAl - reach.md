@@ -2,12 +2,42 @@
 type: word
 lemma: "يَنالُ"
 slug: "ynAl - reach"
+root: "nyl"
+root_ar: "نيل"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَنالُ", "ينال"]
 ---
 
 # ynAl - reach
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 11 occurrences · 11 written forms
+- **Root:** `نيل` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يَبْخَسْ"
 slug: "ybxs - deprive"
+root: "bxs"
+root_ar: "بخس"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَبْخَسْ", "يبخس"]
 ---
 
 # ybxs - deprive
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `بخس` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `>wfY - fulfil` · `أَوْفَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `fsd - corrupters` · `فسد` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

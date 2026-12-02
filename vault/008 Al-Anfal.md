@@ -14,31 +14,31 @@ The Spoils of War · 75 ayahs
 
 ## Words in this surah (graph)
 
-- [[nSr - help]] — `نَصْر` · help
-- [[>lf - thousand]] — `أَلْف` · thousand
-- [[AnthY - you desist]] — `انتَهَى` · you desist
-- [[dbr - backs]] — `دُبُر` · backs
-- [[twkl - put trust]] — `تَوَكَّلْ` · put trust
-- [[EqAb - penalty]] — `عِقاب` · penalty
-- [[AwY - gave shelter]] — `آوَى` · gave shelter
-- [[f}p - group]] — `فِئَة` · group
-- [[glb - overcame]] — `غَلَبُ` · overcame
-- [[hAjr - emigrated]] — `هاجَرَ` · emigrated
-- [[jAhd - strive]] — `جاهَدَ` · strive
-- [[SAbr - patient ones]] — `صابِر` · patient ones
-- [[AltqY - met]] — `الْتَقَى` · met
-- [[$r - evil]] — `شَرّ` · evil
-- [[>yd - supports]] — `أَيَّدَ` · supports
-- [[rzq - provision]] — `رِزْق` · provision
-- [[yHq - justify]] — `يُحِقَّ` · justify
-- [[tnAzE - you disagree]] — `تَنازَعُ` · you disagree
-- [[Tyb - good]] — `طَيِّب` · good
-- [[mA}p - hundred]] — `مِائَة` · hundred
-- [[krym - noble]] — `كَرِيم` · noble
-- [[mfEwl - fulfilled]] — `مَفْعُول` · fulfilled
-- [[sbq - preceded]] — `سَبَقَ` · preceded
-- [[frqAn - criterion]] — `فُرْقان` · criterion
-- [[AstjAb - respond]] — `اسْتَجابَ` · respond
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[Elm - know]] — `عَلِمَ` · know
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[>y - o you]] — `أَيّ` · o you
+- [[qAl - say]] — `قالَ` · say
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[End - near]] — `عِند` · near
+- [[Hq - truth]] — `حَقّ` · truth
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[kl - every]] — `كُلّ` · every
+- [[rb - lord]] — `رَبّ` · lord
+- [[sbyl - way]] — `سَبِيل` · way
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
+- [[$dyd - severe]] — `شَدِيد` · severe
+- [[>nfq - spend]] — `أَنفَقَ` · spend
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Ayp - signs]] — `آيَة` · signs
 
 ## Roots
 

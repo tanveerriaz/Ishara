@@ -2,12 +2,47 @@
 type: word
 lemma: "غُيُوب"
 slug: "gywb - unseen"
+root: "gyb"
+root_ar: "غيب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غُيُوب", "غيوب"]
 ---
 
 # gywb - unseen
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `غيب` — across all its lemmas the root occurs in 59 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gyb - unseen` · `غَيْب` · 48 ayahs
+- `gA}b - absent` · `غائِب` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ElAm - all-knower` · `عَلّام` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `>lh - god` · `أله` · 1 shared ayah
 
 ## Graph connections
 

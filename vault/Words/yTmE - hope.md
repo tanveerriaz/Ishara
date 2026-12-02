@@ -2,12 +2,46 @@
 type: word
 lemma: "يَطْمَعُ"
 slug: "yTmE - hope"
+root: "TmE"
+root_ar: "طمع"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَطْمَعُ", "يطمع"]
 ---
 
 # yTmE - hope
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `طمع` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TmE - hope` · `طَمَع` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>dxl - will admit` · `أُدْخِلَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `gfr - forgive` · `غَفَرَ` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `dxl - enter` · `دخل` · 3 shared ayahs
+- `Erf - fair manner` · `عرف` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
 
 ## Graph connections
 

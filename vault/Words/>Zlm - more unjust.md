@@ -2,12 +2,50 @@
 type: word
 lemma: "أَظْلَم"
 slug: ">Zlm - more unjust"
+root: "Zlm"
+root_ar: "ظلم"
 surah_count: 11
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَظْلَم", "أظلم"]
 ---
 
 # >Zlm - more unjust
+
+## At a glance
+
+- **Counts:** 11 surahs · 16 ayahs · 16 occurrences · 2 written forms
+- **Root:** `ظلم` — across all its lemmas the root occurs in 290 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ZAlm - wrongdoers` · `ظالِم` · 129 ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 94 ayahs
+- `Zlmp - darknesses` · `ظُلُمَة` · 21 ayahs
+- `Zlm - wrongdoing` · `ظُلْم` · 20 ayahs
+- `ZlAm - unjust` · `ظَلّام` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AftrY - invent` · `افْتَرَى` · 9 shared ayahs
+- `k*b - lie` · `كَذِب` · 9 shared ayahs
+- `Ayp - signs` · `آيَة` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `k*b - denied` · `كذب` · 11 shared ayahs
+- `fry - invent` · `فري` · 9 shared ayahs
+- `>yy - signs` · `أيي` · 7 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
 
 ## Graph connections
 

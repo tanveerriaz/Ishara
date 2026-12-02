@@ -2,12 +2,46 @@
 type: word
 lemma: "مُنِيب"
 slug: "mnyb - turning"
+root: "nwb"
+root_ar: "نوب"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنِيب", "منيب"]
 ---
 
 # mnyb - turning
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `نوب` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nAb - turns` · `أَنابَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Dr - adversity` · `ضُرّ` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Drr - adversity` · `ضرر` · 2 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
 
 ## Graph connections
 

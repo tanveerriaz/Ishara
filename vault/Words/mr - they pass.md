@@ -2,12 +2,46 @@
 type: word
 lemma: "مَرَّ"
 slug: "mr - they pass"
+root: "mrr"
+root_ar: "مرر"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرَّ", "مر"]
 ---
 
 # mr - they pass
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 10 occurrences · 6 written forms
+- **Root:** `مرر` — across all its lemmas the root occurs in 32 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mrp - time` · `مَرَّة` · 19 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

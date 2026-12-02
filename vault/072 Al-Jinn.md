@@ -14,31 +14,31 @@ The Jinn · 28 ayahs
 
 ## Words in this surah (graph)
 
-- [[r$d - right path 2]] — `رَشَد` · right path
-- [[Tryqp - way]] — `طَرِيقَة` · way
-- [[Edd - number]] — `عَدَد` · number
-- [[rsAlp - messages]] — `رِسالَة` · messages
-- [[$dyd - severe]] — `شَدِيد` · severe
+- [[allah - God]] — `الله` · God
+- [[rb - lord]] — `رَبّ` · lord
+- [[qAl - say]] — `قالَ` · say
+- [[>Hd - anyone]] — `أَحَد` · anyone
+- [[kAn - is]] — `كانَ` · is
 - [[Zn - thought]] — `ظَنَّ` · thought
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
-- [[An - now]] — `آن` · now
-- [[yEjz - escape]] — `يُعْجِزَ` · escape
-- [[$hAb - burning flame]] — `شِهاب` · burning flame
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[SAHbp - wife]] — `صاحِبَة` · wife
 - [[dEA - call]] — `دَعا` · call
-- [[qEd - sit]] — `قَعَدَ` · sit
-- [[AstqAm - stand firm]] — `اسْتَقامُ` · stand firm
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[qAm - stand]] — `قامَ` · stand
+- [[jn - gardens]] — `جِنّ` · gardens
+- [[r$d - right path 2]] — `رَشَد` · right path
+- [[wjd - we found]] — `وَجَدَ` · we found
+- [[<ns - men]] — `إِنس` · men
+- [[>$rk - associate]] — `أَشْرَكَ` · associate
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AstmE - listen]] — `اسْتَمَعَ` · listen
+- [[Edd - number]] — `عَدَد` · number
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Tryqp - way]] — `طَرِيقَة` · way
+- [[dwn - besides]] — `دُون` · besides
+- [[rsAlp - messages]] — `رِسالَة` · messages
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[slk - follow]] — `سَلَكَ` · follow
+- [[smE - we heard]] — `سَمِعَ` · we heard
 - [[tdry - i know]] — `تَدْرِي` · i know
-- [[byn - between them]] — `بَيْن` · between them
-- [[ml}t - surely]] — `مُلِئَتْ` · surely
-- [[>slm - submits]] — `أَسْلَمَ` · submits
-- [[rjAl - men]] — `رِجال` · men
-- [[r$d - right path]] — `رُشْد` · right path
+- [[wEd - promised]] — `وَعَدَ` · promised
 
 ## Roots
 

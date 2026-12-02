@@ -2,12 +2,50 @@
 type: word
 lemma: "عَلَّمَ"
 slug: "Elm - he taught"
+root: "Elm"
+root_ar: "علم"
 surah_count: 18
 ayah_count: 35
+occurrence_count: 41
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلَّمَ", "علم"]
 ---
 
 # Elm - he taught
+
+## At a glance
+
+- **Counts:** 18 surahs · 35 ayahs · 41 occurrences · 31 written forms
+- **Root:** `علم` — across all its lemmas the root occurs in 728 ayahs (85 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Elm - know` · `عَلِمَ` · 340 ayahs
+- `Elym - all-knower` · `عَلِيم` · 163 ayahs
+- `Elm - knowledge` · `عِلْم` · 102 ayahs
+- `EAlm - worlds` · `عالَم` · 73 ayahs
+- `>Elm - knowing` · `أَعْلَم` · 44 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `ktAb - book` · `كِتاب` · 9 shared ayahs
+- `Hkmp - wisdom` · `حِكْمَة` · 8 shared ayahs
+- `nAs - people` · `ناس` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 15 shared ayahs
+- `allah - God` · `الله` · 14 shared ayahs
+- `Hkm - all-wise` · `حكم` · 11 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `ktb - book` · `كتب` · 10 shared ayahs
 
 ## Graph connections
 

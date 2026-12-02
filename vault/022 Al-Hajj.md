@@ -14,31 +14,31 @@ The Pilgrimage · 78 ayahs
 
 ## Words in this surah (graph)
 
-- [[sxr - subjected]] — `سَخَّرَ` · subjected
-- [[msmY - appointed]] — `مُسَمًّى` · appointed
-- [[qwy - all-strong]] — `قَوِيّ` · all-strong
-- [[Hryq - burning fire]] — `حَرِيق` · burning fire
-- [[tqwY - righteousness]] — `تَقْوَى` · righteousness
-- [[mwlY - protector]] — `مَوْلَى` · protector
-- [[kfwr - ungrateful]] — `كَفُور` · ungrateful
-- [[>TEm - feed]] — `أَطْعَمَ` · feed
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[mnAfE - benefits]] — `مَنافِع` · benefits
-- [[>*Aq - surely]] — `أَذاقَ` · surely
-- [[$EA}r - symbols]] — `شَعائِر` · symbols
-- [[ZAlmp - doing wrong]] — `ظالِمَة` · doing wrong
-- [[>mlY - dictated]] — `أَمْلَى` · dictated
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[rswl - messenger]] — `رَسُول` · messenger
+- [[allah - God]] — `الله` · God
+- [[nAs - people]] — `ناس` · people
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[kl - every]] — `كُلّ` · every
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[rb - lord]] — `رَبّ` · lord
+- [[ywm - day]] — `يَوْم` · day
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Hq - truth]] — `حَقّ` · truth
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kAn - is]] — `كانَ` · is
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[>y - o you]] — `أَيّ` · o you
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elm - knowledge]] — `عِلْم` · knowledge
+- [[Eml - do]] — `عَمِلَ` · do
 - [[dEA - call]] — `دَعا` · call
-- [[dAr - home]] — `دار` · home
-- [[EAqb - you retaliate]] — `عاقَبَ` · you retaliate
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[byn - between them]] — `بَيْن` · between them
-- [[>slm - submits]] — `أَسْلَمَ` · submits
+- [[gyr - without]] — `غَيْر` · without
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[xyr - better]] — `خَيْر` · better
+- [[>mr - command]] — `أَمْر` · command
 
 ## Roots
 

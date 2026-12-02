@@ -2,12 +2,46 @@
 type: word
 lemma: "ثَمَن"
 slug: "vmn - price"
+root: "vmn"
+root_ar: "ثمن"
 surah_count: 6
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَمَن", "ثمن"]
 ---
 
 # vmn - price
+
+## At a glance
+
+- **Counts:** 6 surahs · 11 ayahs · 11 occurrences · 2 written forms
+- **Root:** `ثمن` — across all its lemmas the root occurs in 19 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vmAnyp - eight` · `ثَمانِيَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `A$trY - exchange` · `اشْتَرَى` · 10 shared ayahs
+- `qlyl - little` · `قَلِيل` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `ktAb - book` · `كِتاب` · 5 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ry - exchange` · `شري` · 11 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `qll - little` · `قلل` · 9 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
 
 ## Graph connections
 

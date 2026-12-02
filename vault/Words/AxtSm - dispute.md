@@ -2,12 +2,47 @@
 type: word
 lemma: "اخْتَصَمُ"
 slug: "AxtSm - dispute"
+root: "xSm"
+root_ar: "خصم"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْتَصَمُ", "اختصم"]
 ---
 
 # AxtSm - dispute
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `خصم` — across all its lemmas the root occurs in 17 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xSym - opponent` · `خَصِيم` · 5 ayahs
+- `xSm - opponents` · `خَصْم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>ElY - highest` · `أَعْلَى` · 1 shared ayah
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

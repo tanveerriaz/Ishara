@@ -2,12 +2,50 @@
 type: word
 lemma: "جِنَّة"
 slug: "jnp - madness"
+root: "jnn"
+root_ar: "جنن"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جِنَّة", "جنة"]
 ---
 
 # jnp - madness
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 10 occurrences · 6 written forms
+- **Root:** `جنن` — across all its lemmas the root occurs in 196 ayahs (70 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 143 ayahs
+- `jn - gardens` · `جِنّ` · 22 ayahs
+- `mjnwn - madman` · `مَجْنُون` · 11 ayahs
+- `jAn - any jinn` · `جانّ` · 7 ayahs
+- `jnp - as cover` · `جُنَّة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `>jmE - all` · `أَجْمَع` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `SAHb - companion` · `صاحِب` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
 
 ## Graph connections
 

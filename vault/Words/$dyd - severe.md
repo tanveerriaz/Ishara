@@ -2,12 +2,48 @@
 type: word
 lemma: "شَدِيد"
 slug: "$dyd - severe"
+root: "$dd"
+root_ar: "شدد"
 surah_count: 35
 ayah_count: 56
+occurrence_count: 56
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَدِيد", "شديد"]
 ---
 
 # $dyd - severe
+
+## At a glance
+
+- **Counts:** 35 surahs · 56 ayahs · 56 occurrences · 23 written forms
+- **Root:** `شدد` — across all its lemmas the root occurs in 99 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>$d - stronger` · `أَشَدّ` · 29 ayahs
+- `>$d - maturity` · `أَشُدّ` · 8 ayahs
+- `$dd - we strengthened` · `شَدَدْ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 25 shared ayahs
+- `EqAb - penalty` · `عِقاب` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 31 shared ayahs
+- `E*b - punishment` · `عذب` · 25 shared ayahs
+- `Eqb - end` · `عقب` · 14 shared ayahs
+- `kfr - disbelieve` · `كفر` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 11 shared ayahs
 
 ## Graph connections
 

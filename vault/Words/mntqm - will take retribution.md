@@ -2,12 +2,48 @@
 type: word
 lemma: "مُنتَقِم"
 slug: "mntqm - will take retribution"
+root: "nqm"
+root_ar: "نقم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنتَقِم", "منتقم"]
 ---
 
 # mntqm - will take retribution
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `نقم` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Antqm - so we took` · `انتَقَمْ` · 6 ayahs
+- `AntqAm - retribution` · `انتِقام` · 4 ayahs
+- `nqm - you resent` · `نَقَمُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `*kr - they reminded` · `ذُكِّرَ` · 1 shared ayah
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>Zlm - more unjust` · `أَظْلَم` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `ErD - turn away` · `عرض` · 1 shared ayah
+- `Zlm - wrongdoers` · `ظلم` · 1 shared ayah
 
 ## Graph connections
 

@@ -14,31 +14,31 @@ The Beneficent · 78 ayahs
 
 ## Words in this surah (graph)
 
+- [[rb - lord]] — `رَبّ` · lord
+- [[>y - o you]] — `أَيّ` · o you
+- [[k*b - denied]] — `كَذَّبَ` · denied
 - [[AlA' - favors]] — `آلاء` · favors
+- [[<ns - men]] — `إِنس` · men
 - [[jAn - any jinn]] — `جانّ` · any jinn
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>rD - earth]] — `أَرْض` · earth
 - [[fAkhp - fruits]] — `فاكِهَة` · fruits
-- [[nxl - date-palms]] — `نَخْل` · date-palms
-- [[mtk} - reclining]] — `مُتَّكِئ` · reclining
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[bgY - seek it]] — `بَغَى` · seek it
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[frA$ - couches]] — `فِراش` · couches
-- [[Asm - name]] — `اسْم` · name
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
-- [[$ms - sun]] — `شَمْس` · sun
-- [[Trf - glance]] — `طَرْف` · glance
-- [[bqy - remained]] — `بَقِيَ` · remained
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[kl - every]] — `كُلّ` · every
+- [[myzAn - scales]] — `مِيزان` · scales
+- [[xlq - created]] — `خَلَقَ` · created
+- [[<nsAn - man]] — `إِنسان` · man
+- [[Elm - he taught]] — `عَلَّمَ` · he taught
+- [[Eyn - eyes]] — `عَيْن` · eyes
+- [[Hsn - good]] — `حَسَن` · good
+- [[bHr - sea]] — `بَحْر` · sea
 - [[byn - between them]] — `بَيْن` · between them
-- [[AltqY - met]] — `الْتَقَى` · met
-- [[symA - by marks]] — `سِيما` · by marks
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[>x* - we took]] — `أَخَذَ` · we took
-- [[rfE - we raised]] — `رَفَعَ` · we raised
-- [[>qAm - establish]] — `أَقامَ` · establish
-- [[xAf - fear]] — `خافَ` · fear
-- [[TAf - will circulated]] — `طافَ` · will circulated
-- [[jn - gardens]] — `جِنّ` · gardens
-- [[jry - flow]] — `جَرَيْ` · flow
+- [[mjrm - criminals]] — `مُجْرِم` · criminals
+- [[mtk} - reclining]] — `مُتَّكِئ` · reclining
+- [[nAr - fire]] — `نار` · fire
+- [[nxl - date-palms]] — `نَخْل` · date-palms
+- [[qbl - before]] — `قَبْل` · before
+- [[s>l - ask]] — `سَأَلَ` · ask
 
 ## Roots
 

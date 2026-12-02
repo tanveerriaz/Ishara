@@ -2,12 +2,50 @@
 type: word
 lemma: "رَحْمَة"
 slug: "rHmp - mercy"
+root: "rHm"
+root_ar: "رحم"
 surah_count: 37
 ayah_count: 112
+occurrence_count: 114
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَحْمَة", "رحمة"]
 ---
 
 # rHmp - mercy
+
+## At a glance
+
+- **Counts:** 37 surahs · 112 ayahs · 114 occurrences · 51 written forms
+- **Root:** `رحم` — across all its lemmas the root occurs in 313 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 116 ayahs
+- `rHmn - gracious` · `رَحْمٰن` · 56 ayahs
+- `rHm - receive mercy` · `رَحِمَ` · 28 ayahs
+- `>rHAm - wombs` · `أَرْحام` · 12 ayahs
+- `rAHm - merciful` · `راحِم` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 42 shared ayahs
+- `qAl - say` · `قالَ` · 27 shared ayahs
+- `Amn - believe` · `آمَنَ` · 24 shared ayahs
+- `kAn - is` · `كانَ` · 18 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 14 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 42 shared ayahs
+- `allah - God` · `الله` · 37 shared ayahs
+- `>mn - believe` · `أمن` · 30 shared ayahs
+- `qwl - say` · `قول` · 27 shared ayahs
+- `hdy - guide` · `هدي` · 18 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أَدْرَكَ"
 slug: ">drk - overtakes him"
+root: "drk"
+root_ar: "درك"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَدْرَكَ", "أدرك"]
 ---
 
 # >drk - overtakes him
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 6 written forms
+- **Root:** `درك` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AdArk - arrested` · `ادّارَكَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `mwt - death` · `مَوْت` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `bgy - seeking` · `بغي` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `mwt - death` · `موت` · 2 shared ayahs
 
 ## Graph connections
 

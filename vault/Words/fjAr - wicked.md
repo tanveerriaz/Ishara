@@ -2,12 +2,47 @@
 type: word
 lemma: "فُجّار"
 slug: "fjAr - wicked"
+root: "fjr"
+root_ar: "فجر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُجّار", "فجار"]
 ---
 
 # fjAr - wicked
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `فجر` — across all its lemmas the root occurs in 21 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fjrt - we caused gush` · `فُجِّرَتْ` · 6 ayahs
+- `fjr - dawn` · `فَجْر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+- `SAlHp - righteous deeds` · `صالِحَة` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `SlH - righteous deeds` · `صلح` · 1 shared ayah
+- `fsd - corrupters` · `فسد` · 1 shared ayah
 
 ## Graph connections
 

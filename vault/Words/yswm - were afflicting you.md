@@ -2,12 +2,47 @@
 type: word
 lemma: "يَسُومُ"
 slug: "yswm - were afflicting you"
+root: "swm"
+root_ar: "سوم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسُومُ", "يسوم"]
 ---
 
 # yswm - were afflicting you
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `سوم` — across all its lemmas the root occurs in 15 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `symA - by marks` · `سِيما` · 6 ayahs
+- `mswmp - marked` · `مُسَوَّمَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `sw' - evil` · `سُوء` · 4 shared ayahs
+- `Abn - son` · `ابْن` · 3 shared ayahs
+- `Al - people` · `آل` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `sw> - evil` · `سوأ` · 4 shared ayahs
+- `>wl - first` · `أول` · 3 shared ayahs
+- `EZm - great` · `عظم` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "جَمِيع"
 slug: "jmyE - all"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 25
 ayah_count: 50
+occurrence_count: 53
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَمِيع", "جميع"]
 ---
 
 # jmyE - all
+
+## At a glance
+
+- **Counts:** 25 surahs · 50 ayahs · 53 occurrences · 10 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>jmE - all` · `أَجْمَع` · 26 ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 22 ayahs
+- `jmE - two hosts` · `جَمْع` · 13 ayahs
+- `>jmE - agreed` · `أَجْمَعُ` · 4 ayahs
+- `jAmE - will gather` · `جامِع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `kl - every` · `كُلّ` · 9 shared ayahs
+- `ywm - day` · `يَوْم` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 29 shared ayahs
+- `qwl - say` · `قول` · 17 shared ayahs
+- `>rD - earth` · `أرض` · 16 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `$y> - thing` · `شيأ` · 10 shared ayahs
 
 ## Graph connections
 

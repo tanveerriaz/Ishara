@@ -2,12 +2,50 @@
 type: word
 lemma: "مُخَلَّف"
 slug: "mxlf - remained behind"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 2
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخَلَّف", "مخلف"]
 ---
 
 # mxlf - remained behind
+
+## At a glance
+
+- **Counts:** 2 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>ErAb - bedouins` · `أَعْراب` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `mAl - wealth` · `مال` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `Erb - bedouins` · `عرب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "يَسْتَأْخِرُ"
 slug: "yst>xr - seek delay"
+root: ">xr"
+root_ar: "أخر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَأْخِرُ", "يستأخر"]
 ---
 
 # yst>xr - seek delay
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `أخر` — across all its lemmas the root occurs in 242 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axr - hereafter` · `آخِر` · 153 ayahs
+- `Axr - other` · `آخَر` · 68 ayahs
+- `>xr - we delay` · `أَخَّرَ` · 14 ayahs
+- `t>xr - delays` · `تَأَخَّرَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jl - term` · `أَجَل` · 5 shared ayahs
+- `>mp - nation` · `أُمَّة` · 4 shared ayahs
+- `sAEp - hour` · `ساعَة` · 4 shared ayahs
+- `ystqdm - seek advance it` · `يَسْتَقْدِمُ` · 4 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jl - term` · `أجل` · 5 shared ayahs
+- `>mm - nation` · `أمم` · 4 shared ayahs
+- `qdm - feet` · `قدم` · 4 shared ayahs
+- `swE - hour` · `سوع` · 4 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
 
 ## Graph connections
 

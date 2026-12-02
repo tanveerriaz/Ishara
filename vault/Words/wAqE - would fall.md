@@ -2,12 +2,46 @@
 type: word
 lemma: "واقِع"
 slug: "wAqE - would fall"
+root: "wqE"
+root_ar: "وقع"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واقِع", "واقع"]
 ---
 
 # wAqE - would fall
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وقع` — across all its lemmas the root occurs in 22 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wqE - became incumbent` · `وَقَعَ` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$fq - fearful` · `شفق` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

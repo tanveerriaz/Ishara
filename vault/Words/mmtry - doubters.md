@@ -2,12 +2,48 @@
 type: word
 lemma: "مُمْتَري"
 slug: "mmtry - doubters"
+root: "mry"
+root_ar: "مري"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُمْتَري", "ممتري"]
 ---
 
 # mmtry - doubters
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `مري` — across all its lemmas the root occurs in 19 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mryp - doubt` · `مِرْيَة` · 5 ayahs
+- `ymtr - doubt` · `يَمْتَرُ` · 5 ayahs
+- `tmAr - dispute` · `تَمارَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hqq - truth` · `حقق` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
+- `nzl - was revealed` · `نزل` · 2 shared ayahs
 
 ## Graph connections
 

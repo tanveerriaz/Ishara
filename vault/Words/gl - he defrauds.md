@@ -2,12 +2,46 @@
 type: word
 lemma: "غَلَّ"
 slug: "gl - he defrauds"
+root: "gll"
+root_ar: "غلل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَلَّ", "غل"]
 ---
 
 # gl - he defrauds
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 5 occurrences · 5 written forms
+- **Root:** `غلل` — across all its lemmas the root occurs in 13 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gl - shackles` · `غِلّ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qyAmp - resurrection` · `قِيامَة` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>Tf> - extinguish` · `أَطْفَأَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

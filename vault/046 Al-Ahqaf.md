@@ -14,31 +14,31 @@ The Wind-Curved Sandhills · 35 ayahs
 
 ## Words in this surah (graph)
 
-- [[>jybt - respond]] — `أُجِيبَت` · respond
-- [[<fk - lie]] — `إِفْك` · lie
-- [[ErD - will presented]] — `عَرَضَ` · will presented
-- [[wAldy - parents]] — `والِدَي` · parents
-- [[dAEy - caller]] — `داعِي` · caller
-- [[>jl - term]] — `أَجَل` · term
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[EbAdt - worship]] — `عِبادَت` · worship
-- [[dEA - call]] — `دَعا` · call
-- [[AstqAm - stand firm]] — `اسْتَقامُ` · stand firm
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
+- [[qAl - say]] — `قالَ` · say
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qwm - people]] — `قَوْم` · people
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[Hq - truth]] — `حَقّ` · truth
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[>rD - earth]] — `أَرْض` · earth
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
+- [[ywm - day]] — `يَوْم` · day
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Eml - do]] — `عَمِلَ` · do
+- [[byn - between them]] — `بَيْن` · between them
+- [[dwn - besides]] — `دُون` · besides
+- [[ktAb - book]] — `كِتاب` · book
+- [[qbl - before]] — `قَبْل` · before
+- [[rb - lord]] — `رَبّ` · lord
+- [[wEd - promised]] — `وَعَدَ` · promised
+- [[>n*r - warn]] — `أَنذَرَ` · warn
+- [[Ayp - signs]] — `آيَة` · signs
+- [[kl - every]] — `كُلّ` · every
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[xlA - passed away]] — `خَلا` · passed away
 
 ## Roots
 

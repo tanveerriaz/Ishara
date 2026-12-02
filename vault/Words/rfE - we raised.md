@@ -2,12 +2,46 @@
 type: word
 lemma: "رَفَعَ"
 slug: "rfE - we raised"
+root: "rfE"
+root_ar: "رفع"
 surah_count: 16
 ayah_count: 22
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَفَعَ", "رفع"]
 ---
 
 # rfE - we raised
+
+## At a glance
+
+- **Counts:** 16 surahs · 22 ayahs · 22 occurrences · 14 written forms
+- **Root:** `رفع` — across all its lemmas the root occurs in 29 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mrfwEp - raised` · `مَرْفُوعَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `fwq - above them` · `فَوْق` · 7 shared ayahs
+- `AtY - give` · `آتَى` · 6 shared ayahs
+- `drjp - degrees` · `دَرَجَة` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `$A' - he wills` · `شاءَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `fwq - above them` · `فوق` · 7 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `drj - degrees` · `درج` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
 
 ## Graph connections
 

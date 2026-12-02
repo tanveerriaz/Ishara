@@ -2,12 +2,42 @@
 type: word
 lemma: "أَرادَ"
 slug: ">rAd - he intends"
+root: "rwd"
+root_ar: "رود"
 surah_count: 45
 ayah_count: 112
+occurrence_count: 139
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرادَ", "أراد"]
 ---
 
 # >rAd - he intends
+
+## At a glance
+
+- **Counts:** 45 surahs · 112 ayahs · 139 occurrences · 40 written forms
+- **Root:** `رود` — across all its lemmas the root occurs in 120 ayahs (47 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 33 shared ayahs
+- `qAl - say` · `قالَ` · 28 shared ayahs
+- `AtY - give` · `آتَى` · 15 shared ayahs
+- `dnyA - world` · `دُنْيا` · 14 shared ayahs
+- `>rD - earth` · `أَرْض` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 61 shared ayahs
+- `kwn - is` · `كون` · 34 shared ayahs
+- `qwl - say` · `قول` · 29 shared ayahs
+- `kfr - disbelieve` · `كفر` · 20 shared ayahs
+- `$y> - thing` · `شيأ` · 19 shared ayahs
 
 ## Graph connections
 

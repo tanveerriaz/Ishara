@@ -2,12 +2,42 @@
 type: word
 lemma: "خالَة"
 slug: "xAlp - maternal aunts"
+root: "xwl"
+root_ar: "خول"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خالَة", "خالة"]
 ---
 
 # xAlp - maternal aunts
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `خول` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Emp - paternal aunts` · `عَمَّة` · 3 shared ayahs
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `>x - brother` · `أَخ` · 2 shared ayahs
+- `>xt - sisters` · `أُخْت` · 2 shared ayahs
+- `Hrj - any blame` · `حَرَج` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Emm - paternal aunts` · `عمم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

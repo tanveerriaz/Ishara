@@ -2,12 +2,42 @@
 type: word
 lemma: "دَلَّ"
 slug: "dl - direct you"
+root: "dll"
+root_ar: "دلل"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَلَّ", "دل"]
 ---
 
 # dl - direct you
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `دلل` — across all its lemmas the root occurs in 8 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `$jrp - tree` · `شَجَرَة` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `$jr - tree` · `شجر` · 2 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَشَر"
 slug: "b$r - man"
+root: "b$r"
+root_ar: "بشر"
 surah_count: 23
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَشَر", "بشر"]
 ---
 
 # b$r - man
+
+## At a glance
+
+- **Counts:** 23 surahs · 37 ayahs · 37 occurrences · 14 written forms
+- **Root:** `بشر` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b$r - give tidings` · `بُشِّرَ` · 37 ayahs
+- `b$rY - glad tidings` · `بُشْرَى` · 15 ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 9 ayahs
+- `b$yr - bearer glad tidings` · `بَشِير` · 8 ayahs
+- `ystb$r - rejoice` · `يَسْتَبْشِرُ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 25 shared ayahs
+- `mvl - like` · `مِثْل` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `$A' - he wills` · `شاءَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 26 shared ayahs
+- `mvl - example` · `مثل` · 15 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
 
 ## Graph connections
 

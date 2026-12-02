@@ -2,12 +2,48 @@
 type: word
 lemma: "سَوِيّ"
 slug: "swy - even"
+root: "swy"
+root_ar: "سوي"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَوِيّ", "سوي"]
 ---
 
 # swy - even
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سوي` — across all its lemmas the root occurs in 80 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstwY - equal` · `اسْتَوَى` · 33 ayahs
+- `swA' - it same` · `سَواء` · 27 ayahs
+- `swY - proportioned it` · `سَوَّى` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SrAT - path` · `صِراط` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>b - father` · `أَب` · 1 shared ayah
+- `>hdY - better guided` · `أَهْدَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SrT - path` · `صرط` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 1 shared ayah
 
 ## Graph connections
 

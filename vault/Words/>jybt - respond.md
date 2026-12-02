@@ -2,12 +2,47 @@
 type: word
 lemma: "أُجِيبَت"
 slug: ">jybt - respond"
+root: "jwb"
+root_ar: "جوب"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُجِيبَت", "أجيبت"]
 ---
 
 # >jybt - respond
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `جوب` — across all its lemmas the root occurs in 41 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AstjAb - respond` · `اسْتَجابَ` · 27 ayahs
+- `jwAb - answer` · `جَواب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `dEwp - call` · `دَعْوَة` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `dEw - call` · `دعو` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
 
 ## Graph connections
 

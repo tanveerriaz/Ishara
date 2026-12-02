@@ -2,12 +2,50 @@
 type: word
 lemma: "عالَم"
 slug: "EAlm - worlds"
+root: "Elm"
+root_ar: "علم"
 surah_count: 30
 ayah_count: 73
+occurrence_count: 73
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عالَم", "عالم"]
 ---
 
 # EAlm - worlds
+
+## At a glance
+
+- **Counts:** 30 surahs · 73 ayahs · 73 occurrences · 3 written forms
+- **Root:** `علم` — across all its lemmas the root occurs in 728 ayahs (85 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Elm - know` · `عَلِمَ` · 340 ayahs
+- `Elym - all-knower` · `عَلِيم` · 163 ayahs
+- `Elm - knowledge` · `عِلْم` · 102 ayahs
+- `>Elm - knowing` · `أَعْلَم` · 44 ayahs
+- `Elm - he taught` · `عَلَّمَ` · 35 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 43 shared ayahs
+- `qAl - say` · `قالَ` · 25 shared ayahs
+- `>jr - reward` · `أَجْر` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `Hmd - all praise` · `حَمْد` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 43 shared ayahs
+- `allah - God` · `الله` · 30 shared ayahs
+- `qwl - say` · `قول` · 25 shared ayahs
+- `*kr - reminder` · `ذكر` · 9 shared ayahs
+- `>ty - give` · `أتي` · 9 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "شَرَ"
 slug: "$r - they sold"
+root: "$ry"
+root_ar: "شري"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَرَ", "شر"]
 ---
 
 # $r - they sold
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `شري` — across all its lemmas the root occurs in 23 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `A$trY - exchange` · `اشْتَرَى` · 20 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
 
 ## Graph connections
 

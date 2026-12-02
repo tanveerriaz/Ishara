@@ -2,12 +2,47 @@
 type: word
 lemma: "عَجُوز"
 slug: "Ejwz - old woman"
+root: "Ejz"
+root_ar: "عجز"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَجُوز", "عجوز"]
 ---
 
 # Ejwz - old woman
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `عجز` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mEjz - can escape` · `مُعْجِز` · 12 ayahs
+- `yEjz - escape` · `يُعْجِزَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gAbr - remain behind` · `غابِر` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$yx - old` · `شَيْخ` · 1 shared ayah
+- `>qbl - will approach` · `أَقْبَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gbr - remain behind` · `غبر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `$yx - old` · `شيخ` · 1 shared ayah
+- `Ejb - pleases you` · `عجب` · 1 shared ayah
 
 ## Graph connections
 

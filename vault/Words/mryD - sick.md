@@ -2,12 +2,46 @@
 type: word
 lemma: "مَرِيض"
 slug: "mryD - sick"
+root: "mrD"
+root_ar: "مرض"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرِيض", "مريض"]
 ---
 
 # mryD - sick
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 6 written forms
+- **Root:** `مرض` — across all its lemmas the root occurs in 23 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mrD - disease` · `مَرَض` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 5 shared ayahs
+- `Axr - other` · `آخَر` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `Hrj - any blame` · `حَرَج` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `wjd - we found` · `وجد` · 5 shared ayahs
+- `>xr - hereafter` · `أخر` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
 
 ## Graph connections
 

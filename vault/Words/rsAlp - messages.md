@@ -2,12 +2,49 @@
 type: word
 lemma: "رِسالَة"
 slug: "rsAlp - messages"
+root: "rsl"
+root_ar: "رسل"
 surah_count: 5
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِسالَة", "رسالة"]
 ---
 
 # rsAlp - messages
+
+## At a glance
+
+- **Counts:** 5 surahs · 10 ayahs · 10 occurrences · 6 written forms
+- **Root:** `رسل` — across all its lemmas the root occurs in 429 ayahs (69 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rswl - messenger` · `رَسُول` · 292 ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 127 ayahs
+- `mrsl - messengers` · `مُرْسَل` · 35 ayahs
+- `mrsl - senders` · `مُرْسِل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `blg - convey` · `بَلَّغْ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 3 shared ayahs
+- `nSH - i advise` · `نَصَحُ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `blg - conveyance` · `بلغ` · 8 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `nSH - i advise` · `نصح` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "نَفْس"
 slug: "nfs - themselves"
+root: "nfs"
+root_ar: "نفس"
 surah_count: 62
 ayah_count: 268
+occurrence_count: 295
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفْس", "نفس"]
 ---
 
 # nfs - themselves
+
+## At a glance
+
+- **Counts:** 62 surahs · 268 ayahs · 295 occurrences · 112 written forms
+- **Root:** `نفس` — across all its lemmas the root occurs in 270 ayahs (63 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 86 shared ayahs
+- `qAl - say` · `قالَ` · 65 shared ayahs
+- `rb - lord` · `رَبّ` · 42 shared ayahs
+- `kl - every` · `كُلّ` · 39 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 35 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 137 shared ayahs
+- `kwn - is` · `كون` · 87 shared ayahs
+- `qwl - say` · `قول` · 67 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 55 shared ayahs
+- `Elm - knowledge` · `علم` · 45 shared ayahs
 
 ## Graph connections
 

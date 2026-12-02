@@ -14,31 +14,31 @@ The Cow · 286 ayahs
 
 ## Words in this surah (graph)
 
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[byn - between them]] — `بَيْن` · between them
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[byn - makes clear]] — `بَيَّنُ` · makes clear
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[nAs - people]] — `ناس` · people
-- [[mErwf - fair manner]] — `مَعْرُوف` · fair manner
-- [[$A' - he wills]] — `شاءَ` · he wills
-- [[ktAb - book]] — `كِتاب` · book
-- [[Ayp - signs]] — `آيَة` · signs
-- [[Axr - hereafter]] — `آخِر` · hereafter
-- [[*kr - remember]] — `ذَكَرَ` · remember
-- [[>rD - earth]] — `أَرْض` · earth
-- [[dnyA - world]] — `دُنْيا` · world
-- [[ksb - earn]] — `كَسَبَ` · earn
-- [[mAl - wealth]] — `مال` · wealth
-- [[>x* - we took]] — `أَخَذَ` · we took
-- [[Elm - know]] — `عَلِمَ` · know
+- [[allah - God]] — `الله` · God
 - [[qAl - say]] — `قالَ` · say
-- [[jnAH - blame]] — `جُناح` · blame
+- [[kAn - is]] — `كانَ` · is
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Elm - know]] — `عَلِمَ` · know
+- [[rb - lord]] — `رَبّ` · lord
+- [[nAs - people]] — `ناس` · people
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[AtY - give]] — `آتَى` · give
+- [[ktAb - book]] — `كِتاب` · book
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[bEd - after]] — `بَعْد` · after
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[ywm - day]] — `يَوْم` · day
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[End - near]] — `عِند` · near
+- [[kl - every]] — `كُلّ` · every
+- [[xyr - better]] — `خَيْر` · better
+- [[$A' - he wills]] — `شاءَ` · he wills
 - [[$Y' - thing]] — `شَىْء` · thing
-- [[fEl - you do]] — `فَعَلَ` · you do
-- [[qlb - hearts]] — `قَلْب` · hearts
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Hq - truth]] — `حَقّ` · truth
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
 
 ## Roots
 

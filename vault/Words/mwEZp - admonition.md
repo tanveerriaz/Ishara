@@ -2,12 +2,46 @@
 type: word
 lemma: "مَوْعِظَة"
 slug: "mwEZp - admonition"
+root: "wEZ"
+root_ar: "وعظ"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوْعِظَة", "موعظة"]
 ---
 
 # mwEZp - admonition
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `وعظ` — across all its lemmas the root occurs in 24 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEZ - admonished` · `وَعَظْ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mtqy - righteous` · `مُتَّقي` · 4 shared ayahs
+- `hdY - guidance` · `هُدًى` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>Hsn - best` · `أَحْسَن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 4 shared ayahs
+- `wqy - fear` · `وقي` · 4 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

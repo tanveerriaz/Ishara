@@ -2,12 +2,48 @@
 type: word
 lemma: "مُسَمًّى"
 slug: "msmY - appointed"
+root: "smw"
+root_ar: "سمو"
 surah_count: 17
 ayah_count: 21
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسَمًّى", "مسمى"]
 ---
 
 # msmY - appointed
+
+## At a glance
+
+- **Counts:** 17 surahs · 21 ayahs · 21 occurrences · 7 written forms
+- **Root:** `سمو` — across all its lemmas the root occurs in 352 ayahs (81 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smA' - heavens` · `سَماء` · 297 ayahs
+- `Asm - name` · `اسْم` · 36 ayahs
+- `smY - name them` · `سَمَّى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jl - term` · `أَجَل` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `kl - every` · `كُلّ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `xlq - created` · `خَلَقَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jl - term` · `أجل` · 21 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `kll - every` · `كلل` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
 
 ## Graph connections
 

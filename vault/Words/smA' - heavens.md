@@ -2,12 +2,48 @@
 type: word
 lemma: "سَماء"
 slug: "smA' - heavens"
+root: "smw"
+root_ar: "سمو"
 surah_count: 76
 ayah_count: 297
+occurrence_count: 310
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَماء", "سماء"]
 ---
 
 # smA' - heavens
+
+## At a glance
+
+- **Counts:** 76 surahs · 297 ayahs · 310 occurrences · 20 written forms
+- **Root:** `سمو` — across all its lemmas the root occurs in 352 ayahs (81 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Asm - name` · `اسْم` · 36 ayahs
+- `msmY - appointed` · `مُسَمًّى` · 21 ayahs
+- `smY - name them` · `سَمَّى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 222 shared ayahs
+- `kAn - is` · `كانَ` · 56 shared ayahs
+- `qAl - say` · `قالَ` · 55 shared ayahs
+- `xlq - created` · `خَلَقَ` · 49 shared ayahs
+- `kl - every` · `كُلّ` · 42 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 222 shared ayahs
+- `allah - God` · `الله` · 150 shared ayahs
+- `xlq - create` · `خلق` · 62 shared ayahs
+- `Elm - knowledge` · `علم` · 60 shared ayahs
+- `kwn - is` · `كون` · 57 shared ayahs
 
 ## Graph connections
 

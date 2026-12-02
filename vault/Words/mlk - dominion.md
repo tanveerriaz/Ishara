@@ -2,12 +2,50 @@
 type: word
 lemma: "مُلْك"
 slug: "mlk - dominion"
+root: "mlk"
+root_ar: "ملك"
 surah_count: 26
 ayah_count: 43
+occurrence_count: 48
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُلْك", "ملك"]
 ---
 
 # mlk - dominion
+
+## At a glance
+
+- **Counts:** 26 surahs · 43 ayahs · 48 occurrences · 15 written forms
+- **Root:** `ملك` — across all its lemmas the root occurs in 191 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mlk - angels` · `مَلَك` · 86 ayahs
+- `mlkt - possess` · `مَلَكَتْ` · 42 ayahs
+- `mlk - king` · `مَلِك` · 15 ayahs
+- `mAlk - master` · `مالِك` · 4 ayahs
+- `mlkwt - dominion` · `مَلَكُوت` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 24 shared ayahs
+- `smA' - heavens` · `سَماء` · 22 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `$Y' - thing` · `شَىْء` · 11 shared ayahs
+- `kl - every` · `كُلّ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 28 shared ayahs
+- `>rD - earth` · `أرض` · 24 shared ayahs
+- `smw - name` · `سمو` · 23 shared ayahs
+- `$y> - thing` · `شيأ` · 16 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
 
 ## Graph connections
 

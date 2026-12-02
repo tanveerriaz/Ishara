@@ -2,12 +2,47 @@
 type: word
 lemma: "وَكِيل"
 slug: "wkyl - guardian"
+root: "wkl"
+root_ar: "وكل"
 surah_count: 13
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَكِيل", "وكيل"]
 ---
 
 # wkyl - guardian
+
+## At a glance
+
+- **Counts:** 13 surahs · 24 ayahs · 24 occurrences · 7 written forms
+- **Root:** `وكل` — across all its lemmas the root occurs in 61 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `twkl - put trust` · `تَوَكَّلْ` · 38 ayahs
+- `mtwkl - trust` · `مُتَوَكِّل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kfY - sufficient` · `كَفَى` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `<lh - god` · `إِلٰه` · 4 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `$y> - thing` · `شيأ` · 6 shared ayahs
+- `kfy - sufficient` · `كفي` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْم"
 slug: "Asm - name"
+root: "smw"
+root_ar: "سمو"
 surah_count: 25
 ayah_count: 36
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْم", "اسم"]
 ---
 
 # Asm - name
+
+## At a glance
+
+- **Counts:** 25 surahs · 36 ayahs · 39 occurrences · 17 written forms
+- **Root:** `سمو` — across all its lemmas the root occurs in 352 ayahs (81 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smA' - heavens` · `سَماء` · 297 ayahs
+- `msmY - appointed` · `مُسَمًّى` · 21 ayahs
+- `smY - name them` · `سَمَّى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `*kr - reminder` · `ذكر` · 14 shared ayahs
+- `rbb - Lord` · `ربب` · 14 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
 
 ## Graph connections
 

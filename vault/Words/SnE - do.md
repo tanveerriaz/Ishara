@@ -2,12 +2,46 @@
 type: word
 lemma: "صَنَعُ"
 slug: "SnE - do"
+root: "SnE"
+root_ar: "صنع"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَنَعُ", "صنع"]
 ---
 
 # SnE - do
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 15 occurrences · 9 written forms
+- **Root:** `صنع` — across all its lemmas the root occurs in 19 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SnE - work` · `صُنْع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `Eyn - eyes` · `عَيْن` · 3 shared ayahs
+- `flk - ships` · `فُلْك` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

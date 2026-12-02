@@ -2,12 +2,47 @@
 type: word
 lemma: "ارْتابَ"
 slug: "ArtAb - you doubt"
+root: "ryb"
+root_ar: "ريب"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ارْتابَ", "ارتاب"]
 ---
 
 # ArtAb - you doubt
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 8 written forms
+- **Root:** `ريب` — across all its lemmas the root occurs in 35 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ryb - doubt` · `رَيْب` · 18 ayahs
+- `mryb - suspicious` · `مُرِيب` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qlb - hearts` · `قَلْب` · 3 shared ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 2 shared ayahs
+- `>jl - term` · `أَجَل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>xr - hereafter` · `أخر` · 3 shared ayahs
+- `ktb - book` · `كتب` · 3 shared ayahs
 
 ## Graph connections
 

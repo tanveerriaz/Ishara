@@ -14,31 +14,31 @@ Family of Imran · 200 ayahs
 
 ## Words in this surah (graph)
 
-- [[<ymAn - faith]] — `إِيمان` · faith
-- [[mAt - died]] — `ماتَ` · died
-- [[qyAmp - resurrection]] — `قِيامَة` · resurrection
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[kfr - disbelief]] — `كُفْر` · disbelief
-- [[gfr - forgive]] — `غَفَرَ` · forgive
-- [[*nb - sins]] — `ذَنب` · sins
-- [[>mr - command]] — `أَمْر` · command
-- [[Hsb - think]] — `حَسِبَ` · think
-- [[$hd - bear witness]] — `شَهِدَ` · bear witness
-- [[mslm - muslims]] — `مُسْلِم` · muslims
-- [[>SAb - befalls you]] — `أَصابَ` · befalls you
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[rHmp - mercy]] — `رَحْمَة` · mercy
-- [[twlY - turns away]] — `تَوَلَّى` · turns away
-- [[yDr - harms them]] — `يَضُرَّ` · harms them
-- [[>jr - reward]] — `أَجْر` · reward
-- [[dyn - religion]] — `دِين` · religion
-- [[Elm - knowledge]] — `عِلْم` · knowledge
-- [[kyf - how]] — `كَيْف` · how
-- [[>lym - painful]] — `أَلِيم` · painful
-- [[EAlm - worlds]] — `عالَم` · worlds
-- [[HAj - argued]] — `حاجَّ` · argued
-- [[ms - touches]] — `مَسَّ` · touches
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[ktAb - book]] — `كِتاب` · book
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[Ayp - signs]] — `آيَة` · signs
+- [[nAs - people]] — `ناس` · people
+- [[bEd - after]] — `بَعْد` · after
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[ywm - day]] — `يَوْم` · day
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[AtY - give]] — `آتَى` · give
+- [[End - near]] — `عِند` · near
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[>Hbb - love]] — `أَحْبَبْ` · love
 - [[>hl - people]] — `أَهْل` · people
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kl - every]] — `كُلّ` · every
+- [[xyr - better]] — `خَيْر` · better
+- [[$A' - he wills]] — `شاءَ` · he wills
 
 ## Roots
 

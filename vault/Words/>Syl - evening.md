@@ -2,12 +2,46 @@
 type: word
 lemma: "أَصِيل"
 slug: ">Syl - evening"
+root: ">Sl"
+root_ar: "أصل"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصِيل", "أصيل"]
 ---
 
 # >Syl - evening
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `أصل` — across all its lemmas the root occurs in 10 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Sl - its root` · `أَصْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bkrp - morning` · `بُكْرَة` · 4 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 3 shared ayahs
+- `gdw - mornings` · `غُدُوّ` · 3 shared ayahs
+- `sbH - glorify` · `سَبَّحَ` · 3 shared ayahs
+- `Asm - name` · `اسْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bkr - morning` · `بكر` · 4 shared ayahs
+- `*kr - reminder` · `ذكر` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `gdw - tomorrow` · `غدو` · 3 shared ayahs
+- `sbH - glory` · `سبح` · 3 shared ayahs
 
 ## Graph connections
 

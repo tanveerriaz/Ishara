@@ -14,31 +14,31 @@ Jonah · 109 ayahs
 
 ## Words in this surah (graph)
 
-- [[sAHr - magician]] — `ساحِر` · magician
-- [[njY - we saved]] — `نَجَّى` · we saved
-- [[lqA' - meeting]] — `لِقاء` · meeting
-- [[mrjE - return]] — `مَرْجِع` · return
-- [[wEd - promise]] — `وَعْد` · promise
-- [[>njY - we saved]] — `أَنجَى` · we saved
-- [[nfE - benefits]] — `نَفَعَ` · benefits
-- [[Zn - assumption]] — `ظَنّ` · assumption
-- [[yrjwA - expect]] — `يَرْجُوا۟` · expect
-- [[qr'An - quran]] — `قُرْءان` · quran
-- [[sHr - magic]] — `سِحْر` · magic
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
-- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
-- [[bHr - sea]] — `بَحْر` · sea
-- [[sAEp - hour]] — `ساعَة` · hour
-- [[xlyfp - successors]] — `خَلِيفَة` · successors
-- [[lbv - you remained]] — `لَبِثَ` · you remained
-- [[msrf - transgressors]] — `مُسْرِف` · transgressors
-- [[$fyE - any intercessor]] — `شَفِيع` · any intercessor
-- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
-- [[*lp - humiliation]] — `ذِلَّة` · humiliation
-- [[frH - rejoice]] — `فَرِحَ` · rejoice
-- [[AstEjl - seek hasten]] — `اسْتَعْجَلَ` · seek hasten
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[An - now]] — `آن` · now
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ayp - signs]] — `آيَة` · signs
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Hq - truth]] — `حَقّ` · truth
+- [[jA' - came them]] — `جاءَ` · came them
+- [[qwm - people]] — `قَوْم` · people
+- [[nAs - people]] — `ناس` · people
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[byn - between them]] — `بَيْن` · between them
+- [[kl - every]] — `كُلّ` · every
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[ywm - day]] — `يَوْم` · day
+- [[AftrY - invent]] — `افْتَرَى` · invent
+- [[Eml - do]] — `عَمِلَ` · do
+- [[dnyA - world]] — `دُنْيا` · world
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[qbl - before]] — `قَبْل` · before
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
 
 ## Roots
 

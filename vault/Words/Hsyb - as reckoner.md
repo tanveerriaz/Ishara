@@ -2,12 +2,50 @@
 type: word
 lemma: "حَسِيب"
 slug: "Hsyb - as reckoner"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَسِيب", "حسيب"]
 ---
 
 # Hsyb - as reckoner
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+- `HsbAn - reckoning` · `حُسْبان` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kfY - sufficient` · `كَفَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>$hd - take witness` · `أَشْهَدَ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kfy - sufficient` · `كفي` · 3 shared ayahs
+- `blg - conveyance` · `بلغ` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
 
 ## Graph connections
 

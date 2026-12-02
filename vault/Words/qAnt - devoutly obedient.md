@@ -2,12 +2,46 @@
 type: word
 lemma: "قانِت"
 slug: "qAnt - devoutly obedient"
+root: "qnt"
+root_ar: "قنت"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قانِت", "قانت"]
 ---
 
 # qAnt - devoutly obedient
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `قنت` — across all its lemmas the root occurs in 12 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qAntp - obedient` · `قانِتَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `SAbr - patient ones` · `صابِر` · 2 shared ayahs
+- `SAdq - truthful` · `صادِق` · 2 shared ayahs
+- `frj - chastity` · `فَرْج` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `Sdq - truthful` · `صدق` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `HfZ - guardian` · `حفظ` · 2 shared ayahs
 
 ## Graph connections
 

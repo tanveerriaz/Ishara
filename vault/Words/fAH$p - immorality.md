@@ -2,12 +2,46 @@
 type: word
 lemma: "فاحِشَة"
 slug: "fAH$p - immorality"
+root: "fH$"
+root_ar: "فحش"
 surah_count: 12
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فاحِشَة", "فاحشة"]
 ---
 
 # fAH$p - immorality
+
+## At a glance
+
+- **Counts:** 12 surahs · 17 ayahs · 17 occurrences · 7 written forms
+- **Root:** `فحش` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fH$A' - immorality` · `فَحْشاء` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `nsA' - women` · `نِساء` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `>ty - give` · `أتي` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `nsw - women` · `نسو` · 5 shared ayahs
 
 ## Graph connections
 

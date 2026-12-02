@@ -2,12 +2,42 @@
 type: word
 lemma: "مِائَة"
 slug: "mA}p - hundred"
+root: "m>y"
+root_ar: "مأي"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِائَة", "مائة"]
 ---
 
 # mA}p - hundred
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 10 occurrences · 6 written forms
+- **Root:** `مأي` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lf - thousand` · `أَلْف` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `SAbr - patient ones` · `صابِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>lf - thousand` · `ألف` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

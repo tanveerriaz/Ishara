@@ -2,12 +2,42 @@
 type: word
 lemma: "مُشْفِق"
 slug: "m$fq - fearful"
+root: "$fq"
+root_ar: "شفق"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُشْفِق", "مشفق"]
 ---
 
 # m$fq - fearful
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 3 written forms
+- **Root:** `شفق` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `x$y - fear` · `خشي` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

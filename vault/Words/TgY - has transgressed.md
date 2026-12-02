@@ -2,12 +2,48 @@
 type: word
 lemma: "طَغَى"
 slug: "TgY - has transgressed"
+root: "Tgy"
+root_ar: "طغي"
 surah_count: 8
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَغَى", "طغى"]
 ---
 
 # TgY - has transgressed
+
+## At a glance
+
+- **Counts:** 8 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `طغي` — across all its lemmas the root occurs in 39 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TgyAn - transgression` · `طُغْيان` · 9 ayahs
+- `TAgwt - false deities` · `طاغُوت` · 8 ayahs
+- `TAgy - transgressing` · `طاغي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*hb - go` · `ذَهَبَ` · 3 shared ayahs
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `AstqAm - stand firm` · `اسْتَقامُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*hb - go` · `ذهب` · 3 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

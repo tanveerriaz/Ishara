@@ -2,12 +2,50 @@
 type: word
 lemma: "مَوْعِد"
 slug: "mwEd - appointment"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 5
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوْعِد", "موعد"]
 ---
 
 # mwEd - appointment
+
+## At a glance
+
+- **Counts:** 5 surahs · 12 ayahs · 12 occurrences · 10 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promised` · `وَعَدَ` · 65 ayahs
+- `wEd - promise` · `وَعْد` · 46 ayahs
+- `myEAd - promise` · `مِيعاد` · 6 ayahs
+- `wEyd - my threat` · `وَعِيد` · 6 ayahs
+- `wAEd - we appointed` · `واعَدْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `>xlf - break` · `أَخْلَفُ` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `xlf - differ` · `خلف` · 4 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

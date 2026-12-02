@@ -2,12 +2,46 @@
 type: word
 lemma: "أَدْرَى"
 slug: ">drY - can make you"
+root: "dry"
+root_ar: "دري"
 surah_count: 14
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَدْرَى", "أدرى"]
 ---
 
 # >drY - can make you
+
+## At a glance
+
+- **Counts:** 14 surahs · 17 ayahs · 17 occurrences · 3 written forms
+- **Root:** `دري` — across all its lemmas the root occurs in 28 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tdry - i know` · `تَدْرِي` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qryb - near` · `قَرِيب` · 2 shared ayahs
+- `sAEp - hour` · `ساعَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `dyn - judgment` · `دين` · 2 shared ayahs
+- `qrb - near` · `قرب` · 2 shared ayahs
 
 ## Graph connections
 

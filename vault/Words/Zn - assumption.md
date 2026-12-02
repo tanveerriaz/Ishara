@@ -2,12 +2,46 @@
 type: word
 lemma: "ظَنّ"
 slug: "Zn - assumption"
+root: "Znn"
+root_ar: "ظنن"
 surah_count: 13
 ayah_count: 18
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظَنّ", "ظن"]
 ---
 
 # Zn - assumption
+
+## At a glance
+
+- **Counts:** 13 surahs · 18 ayahs · 21 occurrences · 12 written forms
+- **Root:** `ظنن` — across all its lemmas the root occurs in 57 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zn - thought` · `ظَنَّ` · 44 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 7 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `Hq - truth` · `حَقّ` · 4 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `tbE - follow` · `تبع` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

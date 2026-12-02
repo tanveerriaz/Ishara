@@ -2,12 +2,42 @@
 type: word
 lemma: "فَخُور"
 slug: "fxwr - boastful"
+root: "fxr"
+root_ar: "فخر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَخُور", "فخور"]
 ---
 
 # fxwr - boastful
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `فخر` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 3 shared ayahs
+- `mxtAl - proud` · `مُخْتال` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hbb - love` · `حبب` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `xyl - horses` · `خيل` · 3 shared ayahs
+- `frH - rejoice` · `فرح` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
 
 ## Graph connections
 

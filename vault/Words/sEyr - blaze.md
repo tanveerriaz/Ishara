@@ -2,12 +2,42 @@
 type: word
 lemma: "سَعِير"
 slug: "sEyr - blaze"
+root: "sEr"
+root_ar: "سعر"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَعِير", "سعير"]
 ---
 
 # sEyr - blaze
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 16 occurrences · 4 written forms
+- **Root:** `سعر` — across all its lemmas the root occurs in 19 ayahs (15 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Etdt - she prepared` · `أَعْتَدَتْ` · 4 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 3 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 3 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `Etd - she prepared` · `عتد` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 3 shared ayahs
+- `SHb - companion` · `صحب` · 3 shared ayahs
 
 ## Graph connections
 

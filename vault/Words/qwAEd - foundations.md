@@ -2,12 +2,49 @@
 type: word
 lemma: "قَواعِد"
 slug: "qwAEd - foundations"
+root: "qEd"
+root_ar: "قعد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَواعِد", "قواعد"]
 ---
 
 # qwAEd - foundations
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قعد` — across all its lemmas the root occurs in 26 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qEd - sit` · `قَعَدَ` · 12 ayahs
+- `qAEd - ones sit` · `قاعِد` · 5 ayahs
+- `mqEd - take positions` · `مَقْعَد` · 4 ayahs
+- `qEwd - sitting` · `قُعُود` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `Hyv - wherever` · `حَيْث` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `smE - all-hearer` · `سمع` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
 
 ## Graph connections
 

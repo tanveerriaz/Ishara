@@ -2,12 +2,42 @@
 type: word
 lemma: "زَرْع"
 slug: "zrE - crops"
+root: "zrE"
+root_ar: "زرع"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَرْع", "زرع"]
 ---
 
 # zrE - crops
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `زرع` — across all its lemmas the root occurs in 12 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 3 shared ayahs
+- `Enb - grapes` · `عِنَب` · 3 shared ayahs
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nxl - date-palms` · `نخل` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `>kl - eat` · `أكل` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `Enb - grapes` · `عنب` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "مُعَذَّب"
 slug: "mE*b - will punished"
+root: "E*b"
+root_ar: "عذب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُعَذَّب", "معذب"]
 ---
 
 # mE*b - will punished
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `عذب` — across all its lemmas the root occurs in 336 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 306 ayahs
+- `E*b - punishes` · `عَذَّبَ` · 38 ayahs
+- `mE*b - punish them` · `مُعَذِّب` · 4 ayahs
+- `E*b - palatable` · `عَذْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+- `dEA - call` · `دَعا` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lh - god` · `أله` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `dEw - call` · `دعو` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "جَدِيد"
 slug: "jdyd - new"
+root: "jdd"
+root_ar: "جدد"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَدِيد", "جديد"]
 ---
 
 # jdyd - new
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `جدد` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - creation` · `خَلْق` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 8 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

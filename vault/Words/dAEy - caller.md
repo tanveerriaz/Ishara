@@ -2,12 +2,50 @@
 type: word
 lemma: "داعِي"
 slug: "dAEy - caller"
+root: "dEw"
+root_ar: "دعو"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["داعِي", "داعي"]
 ---
 
 # dAEy - caller
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `دعو` — across all its lemmas the root occurs in 182 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dEA - call` · `دَعا` · 155 ayahs
+- `dEA' - call` · `دُعاء` · 21 ayahs
+- `dEwp - call` · `دَعْوَة` · 6 ayahs
+- `dEwY - plea` · `دَعْوَى` · 3 ayahs
+- `ydE - they call` · `يَدَّعُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jybt - respond` · `أُجِيبَت` · 2 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>lym - painful` · `أَلِيم` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `jwb - respond` · `جوب` · 2 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>lm - painful` · `ألم` · 1 shared ayah
 
 ## Graph connections
 

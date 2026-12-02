@@ -2,12 +2,50 @@
 type: word
 lemma: "كاذِب"
 slug: "kA*b - liars"
+root: "k*b"
+root_ar: "كذب"
 surah_count: 21
 ayah_count: 32
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كاذِب", "كاذب"]
 ---
 
 # kA*b - liars
+
+## At a glance
+
+- **Counts:** 21 surahs · 32 ayahs · 32 occurrences · 11 written forms
+- **Root:** `كذب` — across all its lemmas the root occurs in 257 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `k*b - denied` · `كَذَّبَ` · 163 ayahs
+- `k*b - lie` · `كَذِب` · 31 ayahs
+- `mk*b - deniers` · `مُكَذِّب` · 21 ayahs
+- `k*b - lied` · `كَذَبَ` · 11 ayahs
+- `k*Ab - liar` · `كَذّاب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 5 shared ayahs
+- `Zn - thought` · `ظَنَّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 7 shared ayahs
 
 ## Graph connections
 

@@ -14,31 +14,31 @@ The Tidings · 40 ayahs
 
 ## Words in this surah (graph)
 
+- [[kAn - is]] — `كانَ` · is
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[ywm - day]] — `يَوْم` · day
+- [[rb - lord]] — `رَبّ` · lord
+- [[*Aq - taste]] — `ذاقُ` · taste
+- [[>rD - earth]] — `أَرْض` · earth
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Elm - know]] — `عَلِمَ` · know
+- [[HsAb - account]] — `حِساب` · account
+- [[jbl - mountains]] — `جَبَل` · mountains
+- [[jzA' - recompense]] — `جَزاء` · recompense
 - [[k*Ab - denial]] — `كِذّاب` · denial
 - [[mAb - place return]] — `مَآب` · place return
-- [[mhAd - resting place]] — `مِهاد` · resting place
-- [[lbAs - garments]] — `لِباس` · garments
+- [[qAl - say]] — `قالَ` · say
+- [[rHmn - gracious]] — `رَحْمٰن` · gracious
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Y' - thing]] — `شَىْء` · thing
 - [[$dyd - severe]] — `شَدِيد` · severe
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[srAj - lamp]] — `سِراج` · lamp
-- [[mlk - angels]] — `مَلَك` · angels
+- [[$rAb - drink]] — `شَراب` · drink
+- [[>*n - permits]] — `أَذِنَ` · permits
+- [[>HSY - best calculated]] — `أَحْصَى` · best calculated
+- [[>n*r - warn]] — `أَنذَرَ` · warn
 - [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[qAm - stand]] — `قامَ` · stand
-- [[nZr - see]] — `نَظَرَ` · see
-- [[fwq - above them]] — `فَوْق` · above them
-- [[lyl - night]] — `لَيْل` · night
-- [[ftH - we opened]] — `فَتَحَ` · we opened
-- [[byn - between them]] — `بَيْن` · between them
-- [[ETA' - gift]] — `عَطاء` · gift
-- [[myqAt - appointment]] — `مِيقات` · appointment
-- [[syrt - could moved]] — `سُيِّرَتْ` · could moved
-- [[>wtAd - stakes]] — `أَوْتاد` · stakes
 - [[>tY - comes them]] — `أَتَى` · comes them
-- [[Sf - rows]] — `صَفّ` · rows
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[Enb - grapes]] — `عِنَب` · grapes
 
 ## Roots
 

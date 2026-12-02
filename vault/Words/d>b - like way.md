@@ -2,12 +2,42 @@
 type: word
 lemma: "دَأْب"
 slug: "d>b - like way"
+root: "d>b"
+root_ar: "دأب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَأْب", "دأب"]
 ---
 
 # d>b - like way
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `دأب` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*nb - sins` · `ذَنب` · 3 shared ayahs
+- `Al - people` · `آل` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `qbl - before` · `قَبْل` · 3 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*nb - sin` · `ذنب` · 3 shared ayahs
+- `>wl - first` · `أول` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
 
 ## Graph connections
 

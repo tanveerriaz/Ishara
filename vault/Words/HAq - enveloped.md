@@ -2,12 +2,42 @@
 type: word
 lemma: "حاقَ"
 slug: "HAq - enveloped"
+root: "Hyq"
+root_ar: "حيق"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاقَ", "حاق"]
 ---
 
 # HAq - enveloped
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 3 written forms
+- **Root:** `حيق` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Asthz} - mock` · `اسْتُهْزِئَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `sy}p - evil deeds` · `سَيِّئَة` · 4 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `hz> - mock` · `هزأ` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `sw> - evil` · `سوأ` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
 
 ## Graph connections
 

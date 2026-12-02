@@ -2,12 +2,50 @@
 type: word
 lemma: "ضَلَّ"
 slug: "Dl - lost"
+root: "Dll"
+root_ar: "ضلل"
 surah_count: 27
 ayah_count: 48
+occurrence_count: 53
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَلَّ", "ضل"]
 ---
 
 # Dl - lost
+
+## At a glance
+
+- **Counts:** 27 surahs · 48 ayahs · 53 occurrences · 15 written forms
+- **Root:** `ضلل` — across all its lemmas the root occurs in 170 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 60 ayahs
+- `DlAl - error` · `ضَلال` · 38 ayahs
+- `DAl - astray` · `ضالّ` · 14 ayahs
+- `>Dl - more astray` · `أَضَلّ` · 9 ayahs
+- `DlAlp - error` · `ضَلالَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `qAl - say` · `قالَ` · 17 shared ayahs
+- `sbyl - way` · `سَبِيل` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 12 shared ayahs
+- `nfs - themselves` · `نَفْس` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `kwn - is` · `كون` · 20 shared ayahs
+- `qwl - say` · `قول` · 17 shared ayahs
+- `hdy - guide` · `هدي` · 14 shared ayahs
+- `sbl - way` · `سبل` · 14 shared ayahs
 
 ## Graph connections
 

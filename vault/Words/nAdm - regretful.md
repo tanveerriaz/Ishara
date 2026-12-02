@@ -2,12 +2,42 @@
 type: word
 lemma: "نادِم"
 slug: "nAdm - regretful"
+root: "ndm"
+root_ar: "ندم"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نادِم", "نادم"]
 ---
 
 # nAdm - regretful
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `ندم` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SbH - they became` · `أَصْبَحَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SbH - morning` · `صبح` · 5 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Swb - befalls you` · `صوب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
 
 ## Graph connections
 

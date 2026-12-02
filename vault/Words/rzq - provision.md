@@ -2,12 +2,47 @@
 type: word
 lemma: "رِزْق"
 slug: "rzq - provision"
+root: "rzq"
+root_ar: "رزق"
 surah_count: 32
 ayah_count: 53
+occurrence_count: 55
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِزْق", "رزق"]
 ---
 
 # rzq - provision
+
+## At a glance
+
+- **Counts:** 32 surahs · 53 ayahs · 55 occurrences · 27 written forms
+- **Root:** `رزق` — across all its lemmas the root occurs in 109 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rzq - provides you` · `رَزَقَ` · 60 ayahs
+- `rAzq - providers` · `رازِق` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `qdr - restricts` · `قَدَرَ` · 12 shared ayahs
+- `$A' - he wills` · `شاءَ` · 11 shared ayahs
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+- `bsT - extends` · `بَسَطَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 27 shared ayahs
+- `$y> - thing` · `شيأ` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 14 shared ayahs
+- `qdr - all-powerful` · `قدر` · 13 shared ayahs
+- `qwl - say` · `قول` · 13 shared ayahs
 
 ## Graph connections
 

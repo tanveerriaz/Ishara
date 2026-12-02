@@ -2,12 +2,50 @@
 type: word
 lemma: "حَكِيم"
 slug: "Hkym - all-wise"
+root: "Hkm"
+root_ar: "حكم"
 surah_count: 42
 ayah_count: 97
+occurrence_count: 97
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَكِيم", "حكيم"]
 ---
 
 # Hkym - all-wise
+
+## At a glance
+
+- **Counts:** 42 surahs · 97 ayahs · 97 occurrences · 7 written forms
+- **Root:** `حكم` — across all its lemmas the root occurs in 189 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hkm - judge` · `حَكَمَ` · 40 ayahs
+- `Hkm - judgment` · `حُكْم` · 29 ayahs
+- `Hkmp - wisdom` · `حِكْمَة` · 19 ayahs
+- `HAkm - judges` · `حاكِم` · 5 ayahs
+- `Hkm - arbitrator` · `حَكَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ezyz - all-mighty` · `عَزِيز` · 47 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 36 shared ayahs
+- `kAn - is` · `كانَ` · 21 shared ayahs
+- `>rD - earth` · `أَرْض` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 68 shared ayahs
+- `Ezz - all-mighty` · `عزز` · 47 shared ayahs
+- `Elm - knowledge` · `علم` · 44 shared ayahs
+- `kwn - is` · `كون` · 21 shared ayahs
+- `>rD - earth` · `أرض` · 16 shared ayahs
 
 ## Graph connections
 

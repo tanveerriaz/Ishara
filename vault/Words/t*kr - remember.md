@@ -2,12 +2,50 @@
 type: word
 lemma: "تَذَكَّرَ"
 slug: "t*kr - remember"
+root: "*kr"
+root_ar: "ذكر"
 surah_count: 33
 ayah_count: 50
+occurrence_count: 51
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَذَكَّرَ", "تذكر"]
 ---
 
 # t*kr - remember
+
+## At a glance
+
+- **Counts:** 33 surahs · 50 ayahs · 51 occurrences · 13 written forms
+- **Root:** `ذكر` — across all its lemmas the root occurs in 264 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 79 ayahs
+- `*kr - reminder` · `ذِكْر` · 71 ayahs
+- `*krY - reminder` · `ذِكْرَى` · 23 ayahs
+- `*kr - male` · `ذَكَر` · 18 ayahs
+- `*kr - they reminded` · `ذُكِّرَ` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `Ayp - signs` · `آيَة` · 8 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 7 shared ayahs
+- `kl - every` · `كُلّ` · 7 shared ayahs
+- `>lbAb - understanding` · `أَلْباب` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `>ns - people` · `أنس` · 9 shared ayahs
+- `>yy - signs` · `أيي` · 9 shared ayahs
+- `nzl - was revealed` · `نزل` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "طَبَق"
 slug: "Tbq - stage"
+root: "Tbq"
+root_ar: "طبق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَبَق", "طبق"]
 ---
 
 # Tbq - stage
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `طبق` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `sbE - seven` · `سَبْع` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `xlq - created` · `خَلَقَ` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `sbE - seven` · `سبع` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `xlq - create` · `خلق` · 2 shared ayahs
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

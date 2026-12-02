@@ -2,12 +2,47 @@
 type: word
 lemma: "عَيْن"
 slug: "Eyn - eyes"
+root: "Eyn"
+root_ar: "عين"
 surah_count: 34
 ayah_count: 55
+occurrence_count: 57
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَيْن", "عين"]
 ---
 
 # Eyn - eyes
+
+## At a glance
+
+- **Counts:** 34 surahs · 55 ayahs · 57 occurrences · 35 written forms
+- **Root:** `عين` — across all its lemmas the root occurs in 63 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Eyn - large eyes` · `عِين` · 4 ayahs
+- `mEyn - water springs` · `مَعِين` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 8 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+- `nfs - themselves` · `نَفْس` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 14 shared ayahs
+- `jnn - gardens` · `جنن` · 10 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "حَىَّ"
 slug: "HY - we live"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَىَّ", "حى"]
 ---
 
 # HY - we live
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `>HyA - gives life` · `أَحْيا` · 47 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 8 ayahs
+- `tHyp - greeting` · `تَحِيَّة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mAt - died` · `ماتَ` · 5 shared ayahs
+- `dnyA - world` · `دُنْيا` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 5 shared ayahs
+- `dnw - world` · `دنو` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `hlk - we destroyed` · `هلك` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

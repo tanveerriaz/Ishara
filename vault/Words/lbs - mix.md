@@ -2,12 +2,46 @@
 type: word
 lemma: "لَبَسْ"
 slug: "lbs - mix"
+root: "lbs"
+root_ar: "لبس"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَبَسْ", "لبس"]
 ---
 
 # lbs - mix
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 11 occurrences · 11 written forms
+- **Root:** `لبس` — across all its lemmas the root occurs in 20 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lbAs - garments` · `لِباس` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 2 shared ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hly - ornaments` · `حلي` · 3 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

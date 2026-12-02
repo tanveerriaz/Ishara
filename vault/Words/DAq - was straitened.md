@@ -2,12 +2,47 @@
 type: word
 lemma: "ضاقَ"
 slug: "DAq - was straitened"
+root: "Dyq"
+root_ar: "ضيق"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضاقَ", "ضاق"]
 ---
 
 # DAq - was straitened
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `ضيق` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Dyq - distress` · `ضَيْق` · 2 ayahs
+- `Dyq - tight` · `ضَيِّق` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `*rE - uneasy` · `ذَرْع` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Sdr - breasts` · `صَدْر` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `*rE - uneasy` · `ذرع` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Sdr - breasts` · `صدر` · 2 shared ayahs
 
 ## Graph connections
 

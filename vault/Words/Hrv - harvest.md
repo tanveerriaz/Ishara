@@ -2,12 +2,42 @@
 type: word
 lemma: "حَرْث"
 slug: "Hrv - harvest"
+root: "Hrv"
+root_ar: "حرث"
 surah_count: 6
 ayah_count: 10
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرْث", "حرث"]
 ---
 
 # Hrv - harvest
+
+## At a glance
+
+- **Counts:** 6 surahs · 10 ayahs · 13 occurrences · 9 written forms
+- **Root:** `حرث` — across all its lemmas the root occurs in 11 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `dnyA - world` · `دُنْيا` · 3 shared ayahs
+- `nEm - cattle` · `نَعَم` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `dnw - world` · `دنو` · 3 shared ayahs
+- `nEm - favor` · `نعم` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

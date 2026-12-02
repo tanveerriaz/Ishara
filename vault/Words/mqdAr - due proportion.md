@@ -2,12 +2,50 @@
 type: word
 lemma: "مِقْدار"
 slug: "mqdAr - due proportion"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِقْدار", "مقدار"]
 ---
 
 # mqdAr - due proportion
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lf - thousand` · `أَلْف` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `snp - years` · `سَنَة` · 2 shared ayahs
+- `yErj - ascend` · `يَعْرُجُ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lf - thousand` · `ألف` · 2 shared ayahs
+- `Erj - ascend` · `عرج` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `snw - years` · `سنو` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
 
 ## Graph connections
 

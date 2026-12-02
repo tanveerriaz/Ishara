@@ -2,12 +2,48 @@
 type: word
 lemma: "خَيْر"
 slug: "xyr - better"
+root: "xyr"
+root_ar: "خير"
 surah_count: 52
 ayah_count: 162
+occurrence_count: 178
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَيْر", "خير"]
 ---
 
 # xyr - better
+
+## At a glance
+
+- **Counts:** 52 surahs · 162 ayahs · 178 occurrences · 29 written forms
+- **Root:** `خير` — across all its lemmas the root occurs in 178 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xyrp - good deeds` · `خَيْرَة` · 10 ayahs
+- `AxtAr - chose` · `اخْتارَ` · 4 ayahs
+- `xyrp - choice` · `خِيَرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 47 shared ayahs
+- `kAn - is` · `كانَ` · 41 shared ayahs
+- `rb - lord` · `رَبّ` · 37 shared ayahs
+- `Amn - believe` · `آمَنَ` · 27 shared ayahs
+- `AtY - give` · `آتَى` · 20 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 92 shared ayahs
+- `qwl - say` · `قول` · 50 shared ayahs
+- `kwn - is` · `كون` · 41 shared ayahs
+- `>mn - believe` · `أمن` · 38 shared ayahs
+- `rbb - Lord` · `ربب` · 37 shared ayahs
 
 ## Graph connections
 

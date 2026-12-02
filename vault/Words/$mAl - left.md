@@ -2,12 +2,42 @@
 type: word
 lemma: "شِمال"
 slug: "$mAl - left"
+root: "$ml"
+root_ar: "شمل"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شِمال", "شمال"]
 ---
 
 # $mAl - left
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 4 written forms
+- **Root:** `شمل` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ymyn - oaths` · `يَمِين` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ymn - oaths` · `يمن` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `TlE - discover` · `طلع` · 2 shared ayahs
+- `wly - protector` · `ولي` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 1 shared ayah
 
 ## Graph connections
 

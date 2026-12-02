@@ -14,21 +14,21 @@ The Divine Support · 3 ayahs
 
 ## Words in this surah (graph)
 
-- [[fwj - troop]] — `فَوْج` · troop
-- [[Hmd - all praise]] — `حَمْد` · all praise
-- [[sbH - glorify]] — `سَبَّحَ` · glorify
-- [[rb - lord]] — `رَبّ` · lord
-- [[nAs - people]] — `ناس` · people
-- [[jA' - came them]] — `جاءَ` · came them
-- [[nSr - help]] — `نَصْر` · help
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[twAb - oft-returning]] — `تَوّاب` · oft-returning
-- [[dxl - enter]] — `دَخَلَ` · enter
-- [[dyn - religion]] — `دِين` · religion
-- [[kAn - is]] — `كانَ` · is
 - [[allah - God]] — `الله` · God
 - [[Astgfr - ask forgiveness]] — `اسْتَغْفَرَ` · ask forgiveness
+- [[Hmd - all praise]] — `حَمْد` · all praise
+- [[dxl - enter]] — `دَخَلَ` · enter
+- [[dyn - religion]] — `دِين` · religion
 - [[ftH - victory]] — `فَتْح` · victory
+- [[fwj - troop]] — `فَوْج` · troop
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kAn - is]] — `كانَ` · is
+- [[nAs - people]] — `ناس` · people
+- [[nSr - help]] — `نَصْر` · help
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[rb - lord]] — `رَبّ` · lord
+- [[sbH - glorify]] — `سَبَّحَ` · glorify
+- [[twAb - oft-returning]] — `تَوّاب` · oft-returning
 
 ## Roots
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "يَتَكَلَّمُ"
 slug: "ytklm - will speak"
+root: "klm"
+root_ar: "كلم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَكَلَّمُ", "يتكلم"]
 ---
 
 # ytklm - will speak
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `كلم` — across all its lemmas the root occurs in 71 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `klmp - words` · `كَلِمَة` · 39 ayahs
+- `klm - spoke` · `كَلَّمَ` · 20 ayahs
+- `klAm - words` · `كَلام` · 4 ayahs
+- `klm - words` · `كَلِم` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$qw - wretched one` · `شقو` · 1 shared ayah
 
 ## Graph connections
 

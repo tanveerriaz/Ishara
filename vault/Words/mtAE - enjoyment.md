@@ -2,12 +2,48 @@
 type: word
 lemma: "مَتاع"
 slug: "mtAE - enjoyment"
+root: "mtE"
+root_ar: "متع"
 surah_count: 23
 ayah_count: 35
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَتاع", "متاع"]
 ---
 
 # mtAE - enjoyment
+
+## At a glance
+
+- **Counts:** 23 surahs · 35 ayahs · 35 occurrences · 18 written forms
+- **Root:** `متع` — across all its lemmas the root occurs in 65 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtE - then i will` · `مَتَّعْ` · 18 ayahs
+- `tmtE - enjoy yourselves` · `تَمَتَّعَ` · 11 ayahs
+- `AstmtE - you benefited` · `اسْتَمْتَعَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 13 shared ayahs
+- `HyAp - life` · `حَياة` · 11 shared ayahs
+- `End - near` · `عِند` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `dnw - world` · `دنو` · 13 shared ayahs
+- `Hyy - life` · `حيي` · 12 shared ayahs
+- `>xr - hereafter` · `أخر` · 7 shared ayahs
+- `End - near` · `عند` · 7 shared ayahs
 
 ## Graph connections
 

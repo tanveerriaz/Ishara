@@ -2,12 +2,42 @@
 type: word
 lemma: "سَلَكَ"
 slug: "slk - follow"
+root: "slk"
+root_ar: "سلك"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَلَكَ", "سلك"]
 ---
 
 # slk - follow
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 12 written forms
+- **Root:** `سلك` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `sbyl - way` · `سَبِيل` · 3 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `sbl - way` · `سبل` · 3 shared ayahs
+- `xlf - differ` · `خلف` · 3 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
 
 ## Graph connections
 

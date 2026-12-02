@@ -2,12 +2,49 @@
 type: word
 lemma: "مَشْرَب"
 slug: "m$rb - drinking place"
+root: "$rb"
+root_ar: "شرب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَشْرَب", "مشرب"]
 ---
 
 # m$rb - drinking place
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `شرب` — across all its lemmas the root occurs in 34 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$rb - drink` · `شَرِبَ` · 13 ayahs
+- `$rAb - drink` · `شَراب` · 11 ayahs
+- `$Arb - drinkers` · `شارِب` · 5 ayahs
+- `$rb - share drink` · `شِرْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Avntyn - two` · `اثْنَتَيْن` · 2 shared ayahs
+- `Drb - strike` · `ضَرَبَ` · 2 shared ayahs
+- `E$rp - twelve` · `عَشْرَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Drb - strike` · `ضرب` · 2 shared ayahs
+- `E$r - ten` · `عشر` · 2 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
 
 ## Graph connections
 

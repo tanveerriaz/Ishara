@@ -2,12 +2,47 @@
 type: word
 lemma: "ضَيِّق"
 slug: "Dyq - tight"
+root: "Dyq"
+root_ar: "ضيق"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَيِّق", "ضيق"]
 ---
 
 # Dyq - tight
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `ضيق` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `DAq - was straitened` · `ضاقَ` · 6 ayahs
+- `Dyq - distress` · `ضَيْق` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$rH - he expands` · `شَرَحَ` · 1 shared ayah
+- `<slAm - pretense islam` · `إِسْلام` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rH - he expands` · `شرح` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `Hrj - any blame` · `حرج` · 1 shared ayah
+- `SEd - earth` · `صعد` · 1 shared ayah
 
 ## Graph connections
 

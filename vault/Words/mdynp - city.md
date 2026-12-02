@@ -2,12 +2,46 @@
 type: word
 lemma: "مَدِينَة"
 slug: "mdynp - city"
+root: "mdn"
+root_ar: "مدن"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَدِينَة", "مدينة"]
 ---
 
 # mdynp - city
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 3 written forms
+- **Root:** `مدن` — across all its lemmas the root occurs in 27 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mdyn - madyan` · `مَدْيَن` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `>hl - people` · `أَهْل` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 8 shared ayahs
+- `>hl - people` · `أهل` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "ابْتَلَى"
 slug: "AbtlY - tried"
+root: "blw"
+root_ar: "بلو"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ابْتَلَى", "ابتلى"]
 ---
 
 # AbtlY - tried
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `بلو` — across all its lemmas the root occurs in 35 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blw - test you` · `بَلَوْ` · 18 ayahs
+- `blA' - was trial` · `بَلاء` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أُتْرِفُ"
 slug: ">trf - luxury they were"
+root: "trf"
+root_ar: "ترف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُتْرِفُ", "أترف"]
 ---
 
 # >trf - luxury they were
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ترف` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtrf - affluent ones` · `مُتْرَف` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$rb - drink` · `شَرِبَ` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>njY - we saved` · `أَنجَى` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
 
 ## Graph connections
 

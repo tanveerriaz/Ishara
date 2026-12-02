@@ -2,12 +2,46 @@
 type: word
 lemma: "مُحْصَنَة"
 slug: "mHSnp - chaste women"
+root: "HSn"
+root_ar: "حصن"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُحْصَنَة", "محصنة"]
 ---
 
 # mHSnp - chaste women
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 8 occurrences · 4 written forms
+- **Root:** `حصن` — across all its lemmas the root occurs in 12 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>HSnt - guarded` · `أَحْصَنَتْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 3 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `>jr - reward` · `أجر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `gyr - without` · `غير` · 3 shared ayahs
+- `sfH - pour out shed` · `سفح` · 3 shared ayahs
 
 ## Graph connections
 

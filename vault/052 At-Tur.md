@@ -14,31 +14,31 @@ The Mount · 49 ayahs
 
 ## Words in this surah (graph)
 
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[ywm - day]] — `يَوْم` · day
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Eml - do]] — `عَمِلَ` · do
+- [[End - near]] — `عِند` · near
+- [[Sbr - patient]] — `صَبَرَ` · patient
+- [[allah - God]] — `الله` · God
+- [[gyr - without]] — `غَيْر` · without
+- [[kyd - plot]] — `كَيْد` · plot
+- [[nAr - fire]] — `نار` · fire
+- [[qbl - before]] — `قَبْل` · before
+- [[sbH - glorify]] — `سَبَّحَ` · glorify
 - [[trbS - so wait]] — `تَرَبَّصْ` · so wait
 - [[wqY - save us]] — `وَقَى` · save us
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[sqf - roof]] — `سَقْف` · roof
-- [[hny} - satisfaction]] — `هَنِيئ` · satisfaction
-- [[xAlq - creator]] — `خالِق` · creator
-- [[dEA - call]] — `دَعا` · call
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[qAm - stand]] — `قامَ` · stand
-- [[lHm - flesh]] — `لَحْم` · flesh
-- [[lyl - night]] — `لَيْل` · night
-- [[mtk} - reclining]] — `مُتَّكِئ` · reclining
-- [[sHr - magic]] — `سِحْر` · magic
-- [[>md - reinforces you]] — `أَمَدَّ` · reinforces you
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[k>s - cup]] — `كَأْس` · cup
-- [[mtrbS - waiting]] — `مُتَرَبِّص` · waiting
-- [[mtqy - righteous]] — `مُتَّقي` · righteous
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[Sbr - patient]] — `صَبَرَ` · patient
-- [[Elm - know]] — `عَلِمَ` · know
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$AEr - poet]] — `شاعِر` · poet
+- [[$rb - drink]] — `شَرِبَ` · drink
+- [[*kr - they reminded]] — `ذُكِّرَ` · they reminded
+- [[*ryp - offspring]] — `ذُرِّيَّة` · offspring
 
 ## Roots
 

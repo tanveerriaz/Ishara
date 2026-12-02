@@ -2,12 +2,46 @@
 type: word
 lemma: "جُناح"
 slug: "jnAH - blame"
+root: "jnH"
+root_ar: "جنح"
 surah_count: 6
 ayah_count: 24
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُناح", "جناح"]
 ---
 
 # jnAH - blame
+
+## At a glance
+
+- **Counts:** 6 surahs · 24 ayahs · 25 occurrences · 4 written forms
+- **Root:** `جنح` — across all its lemmas the root occurs in 32 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jnAH - wing` · `جَناح` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `lys - not` · `لَيْسَ` · 9 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 7 shared ayahs
+- `mErwf - fair manner` · `مَعْرُوف` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 22 shared ayahs
+- `Elm - knowledge` · `علم` · 12 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `lys - not` · `ليس` · 9 shared ayahs
+- `byn - clear` · `بين` · 8 shared ayahs
 
 ## Graph connections
 

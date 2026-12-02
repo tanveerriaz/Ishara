@@ -2,12 +2,46 @@
 type: word
 lemma: "يُرْهِقَ"
 slug: "yrhq - hard me"
+root: "rhq"
+root_ar: "رهق"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُرْهِقَ", "يرهق"]
 ---
 
 # yrhq - hard me
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `رهق` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yrhq - will cover` · `يَرْهَقُ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>bwAn - parents` · `أَبَوان` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `Esr - hardship` · `عُسْر` · 1 shared ayah
+- `TgyAn - transgression` · `طُغْيان` · 1 shared ayah
+- `glAm - boy` · `غُلام` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Esr - hardship` · `عسر` · 1 shared ayah
 
 ## Graph connections
 

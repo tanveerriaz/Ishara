@@ -2,12 +2,42 @@
 type: word
 lemma: "جُوع"
 slug: "jwE - hunger"
+root: "jwE"
+root_ar: "جوع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُوع", "جوع"]
 ---
 
 # jwE - hunger
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `جوع` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xwf - fear` · `خَوْف` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>*Aq - surely` · `أَذاقَ` · 1 shared ayah
+- `>TEm - feed` · `أَطْعَمَ` · 1 shared ayah
+- `>gnt - will avail` · `أَغْنَتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xwf - fear` · `خوف` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

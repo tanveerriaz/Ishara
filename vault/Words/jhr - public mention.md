@@ -2,12 +2,47 @@
 type: word
 lemma: "جَهْر"
 slug: "jhr - public mention"
+root: "jhr"
+root_ar: "جهر"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَهْر", "جهر"]
 ---
 
 # jhr - public mention
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `جهر` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jhr - loud` · `جَهَرَ` · 5 ayahs
+- `jhrp - manifestly` · `جَهْرَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `qwl - speech` · `قَوْل` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `sr - secretly` · `سِرّ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

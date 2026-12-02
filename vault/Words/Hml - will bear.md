@@ -2,12 +2,49 @@
 type: word
 lemma: "حَمَلَ"
 slug: "Hml - will bear"
+root: "Hml"
+root_ar: "حمل"
 surah_count: 23
 ayah_count: 37
+occurrence_count: 41
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَمَلَ", "حمل"]
 ---
 
 # Hml - will bear
+
+## At a glance
+
+- **Counts:** 23 surahs · 37 ayahs · 41 occurrences · 30 written forms
+- **Root:** `حمل` — across all its lemmas the root occurs in 50 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hml - burden` · `حَمْل` · 5 ayahs
+- `Hml - lay us` · `حُمِّلَ` · 4 ayahs
+- `AHtml - carries` · `احْتَمَلَ` · 3 ayahs
+- `Hml - load` · `حِمْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `$Y' - thing` · `شَىْء` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `qwm - upright` · `قوم` · 9 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
 
 ## Graph connections
 

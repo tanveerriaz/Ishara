@@ -2,12 +2,49 @@
 type: word
 lemma: "عَرْض"
 slug: "ErD - its width"
+root: "ErD"
+root_ar: "عرض"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرْض", "عرض"]
 ---
 
 # ErD - its width
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 3 written forms
+- **Root:** `عرض` — across all its lemmas the root occurs in 72 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 30 ayahs
+- `mErD - turn away` · `مُعْرِض` · 19 ayahs
+- `ErD - will presented` · `عَرَضَ` · 11 ayahs
+- `ErD - goods` · `عَرَض` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Ed - prepared` · `أَعَدَّ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Edd - number` · `عدد` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

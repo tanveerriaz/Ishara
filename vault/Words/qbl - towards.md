@@ -2,12 +2,50 @@
 type: word
 lemma: "قِبَل"
 slug: "qbl - towards"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِبَل", "قبل"]
 ---
 
 # qbl - towards
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qbl - before` · `قَبْل` · 235 ayahs
+- `>qbl - will approach` · `أَقْبَلَ` · 9 ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 9 ayahs
+- `tqbl - accept` · `تَقَبَّلَ` · 8 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `rjE - return` · `رَجَعَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>*lp - weak` · `أَذِلَّة` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `rjE - return` · `رجع` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$rq - east` · `شرق` · 1 shared ayah
 
 ## Graph connections
 

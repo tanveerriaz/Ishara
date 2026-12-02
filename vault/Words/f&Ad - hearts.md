@@ -2,12 +2,42 @@
 type: word
 lemma: "فُؤاد"
 slug: "f&Ad - hearts"
+root: "f>d"
+root_ar: "فأد"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُؤاد", "فؤاد"]
 ---
 
 # f&Ad - hearts
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 16 occurrences · 15 written forms
+- **Root:** `فأد` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 7 shared ayahs
+- `smE - hearing` · `سَمْع` · 6 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 5 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bSr - all-seer` · `بصر` · 7 shared ayahs
+- `smE - all-hearer` · `سمع` · 6 shared ayahs
+- `$kr - gratitude` · `شكر` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

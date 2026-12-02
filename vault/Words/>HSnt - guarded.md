@@ -2,12 +2,46 @@
 type: word
 lemma: "أَحْصَنَتْ"
 slug: ">HSnt - guarded"
+root: "HSn"
+root_ar: "حصن"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحْصَنَتْ", "أحصنت"]
 ---
 
 # >HSnt - guarded
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `حصن` — across all its lemmas the root occurs in 12 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mHSnp - chaste women` · `مُحْصَنَة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `frj - chastity` · `فَرْج` · 2 shared ayahs
+- `nfx - will blown` · `نَفَخَ` · 2 shared ayahs
+- `rwH - spirit` · `رُوح` · 2 shared ayahs
+- `$Akr - grateful` · `شاكِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
+- `frj - chastity` · `فرج` · 2 shared ayahs
+- `nfx - will blown` · `نفخ` · 2 shared ayahs
 
 ## Graph connections
 

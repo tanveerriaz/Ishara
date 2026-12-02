@@ -14,31 +14,31 @@ The Cave · 110 ayahs
 
 ## Words in this surah (graph)
 
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
-- [[sbb - course]] — `سَبَب` · course
-- [[vwAb - reward]] — `ثَواب` · reward
-- [[Sbr - patience]] — `صَبْر` · patience
-- [[qrn - generations]] — `قَرْن` · generations
-- [[lbv - you remained]] — `لَبِثَ` · you remained
-- [[zynp - adornment]] — `زِينَة` · adornment
-- [[AnTlq - proceed]] — `انطَلَقَ` · proceed
-- [[mwEd - appointment]] — `مَوْعِد` · appointment
-- [[glAm - boy]] — `غُلام` · boy
-- [[ldn - yourself]] — `لَدُن` · yourself
-- [[>tbE - he followed]] — `أَتْبَعَ` · he followed
-- [[vmr - its fruit]] — `ثَمَر` · its fruit
-- [[y&Ax* - blame me]] — `يُؤاخِذُ` · blame me
-- [[hzw - ridicule]] — `هُزُو` · ridicule
-- [[>vr - footsteps]] — `أَثَر` · footsteps
-- [[SAHb - companion]] — `صاحِب` · companion
-- [[SEyd - earth]] — `صَعِيد` · earth
-- [[xbr - any knowledge]] — `خُبْر` · any knowledge
-- [[>*n - ears]] — `أُذُن` · ears
-- [[r$d - right path 2]] — `رَشَد` · right path
-- [[>HSY - best calculated]] — `أَحْصَى` · best calculated
-- [[mk - we established]] — `مَكَّ` · we established
-- [[ftY - boy]] — `فَتَى` · boy
-- [[mdynp - city]] — `مَدِينَة` · city
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[kAn - is]] — `كانَ` · is
+- [[allah - God]] — `الله` · God
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[wjd - we found]] — `وَجَدَ` · we found
+- [[Atx* - take]] — `اتَّخَذَ` · take
+- [[byn - between them]] — `بَيْن` · between them
+- [[dwn - besides]] — `دُون` · besides
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>Hd - anyone]] — `أَحَد` · anyone
+- [[>mr - command]] — `أَمْر` · command
+- [[>rD - earth]] — `أَرْض` · earth
+- [[AstTAE - they able]] — `اسْتَطاعَ` · they able
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtY - give]] — `آتَى` · give
+- [[Eml - do]] — `عَمِلَ` · do
+- [[blg - he reached]] — `بَلَغَ` · he reached
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Hq - truth]] — `حَقّ` · truth
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[rHmp - mercy]] — `رَحْمَة` · mercy
 
 ## Roots
 

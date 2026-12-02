@@ -2,12 +2,48 @@
 type: word
 lemma: "أَكْل"
 slug: ">kl - eating"
+root: ">kl"
+root_ar: "أكل"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْل", "أكل"]
 ---
 
 # >kl - eating
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `أكل` — across all its lemmas the root occurs in 101 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 87 ayahs
+- `>kl - its harvest` · `أُكُل` · 7 ayahs
+- `Akl - eat` · `آكِل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 2 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nhY - forbid` · `نَهَى` · 2 shared ayahs
+- `>Etdt - she prepared` · `أَعْتَدَتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>vm - sin` · `أثم` · 2 shared ayahs
+- `b>s - wretched` · `بأس` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nhy - forbid` · `نهي` · 2 shared ayahs
+- `>lm - painful` · `ألم` · 1 shared ayah
 
 ## Graph connections
 

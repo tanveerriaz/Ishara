@@ -2,12 +2,42 @@
 type: word
 lemma: "اسْتَغاثَ"
 slug: "AstgAv - seek help"
+root: "gwv"
+root_ar: "غوث"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَغاثَ", "استغاث"]
 ---
 
 # AstgAv - seek help
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `غوث` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
 
 ## Graph connections
 

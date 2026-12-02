@@ -2,12 +2,49 @@
 type: word
 lemma: "تَفَرَّقَ"
 slug: "tfrq - divided"
+root: "frq"
+root_ar: "فرق"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَفَرَّقَ", "تفرق"]
 ---
 
 # tfrq - divided
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `فرق` — across all its lemmas the root occurs in 66 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fryq - party` · `فَرِيق` · 28 ayahs
+- `frq - they differentiate` · `فَرَّقُ` · 9 ayahs
+- `frqAn - criterion` · `فُرْقان` · 7 ayahs
+- `frq - we parted` · `فَرَقْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

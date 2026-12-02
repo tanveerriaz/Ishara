@@ -2,12 +2,46 @@
 type: word
 lemma: "خائِن"
 slug: "xA}n - deceitful"
+root: "xwn"
+root_ar: "خون"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خائِن", "خائن"]
 ---
 
 # xA}n - deceitful
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خون` — across all its lemmas the root occurs in 11 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAn - betray` · `خانُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+- `Hkm - judge` · `حَكَمَ` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ns - people` · `أنس` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Hbb - love` · `حبب` · 1 shared ayah
+- `Hkm - all-wise` · `حكم` · 1 shared ayah
 
 ## Graph connections
 

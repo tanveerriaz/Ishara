@@ -2,12 +2,47 @@
 type: word
 lemma: "شَهَوَة"
 slug: "$hwp - passions"
+root: "$hw"
+root_ar: "شهو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَهَوَة", "شهوة"]
 ---
 
 # $hwp - passions
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `شهو` — across all its lemmas the root occurs in 13 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `A$tht - they desire` · `اشْتَهَتْ` · 8 ayahs
+- `$hwp - lustfully` · `شَهْوَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `*hb - gold` · `ذَهَب` · 1 shared ayah
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `tbE - follow` · `تبع` · 2 shared ayahs
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>wb - place return` · `أوب` · 1 shared ayah
 
 ## Graph connections
 

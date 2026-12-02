@@ -2,12 +2,46 @@
 type: word
 lemma: "يَلِجَ"
 slug: "ylj - penetrates"
+root: "wlj"
+root_ar: "ولج"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَلِجَ", "يلج"]
 ---
 
 # ylj - penetrates
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ولج` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ywlj - causes enter` · `يُولِجُ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `nzl - descends` · `نَزَلَ` · 2 shared ayahs
+- `xrj - come forth` · `خَرَجَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Erj - ascend` · `عرج` · 2 shared ayahs
+- `nzl - was revealed` · `نزل` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "أُجاج"
 slug: ">jAj - bitter"
+root: ">jj"
+root_ar: "أجج"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُجاج", "أجاج"]
 ---
 
 # >jAj - bitter
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أجج` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+- `E*b - palatable` · `عَذْب` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `frAt - sweet` · `فُرات` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `frt - sweet` · `فرت` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
 
 ## Graph connections
 

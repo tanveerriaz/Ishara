@@ -2,12 +2,46 @@
 type: word
 lemma: "رَجَمْ"
 slug: "rjm - surely"
+root: "rjm"
+root_ar: "رجم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَجَمْ", "رجم"]
 ---
 
 # rjm - surely
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `رجم` — across all its lemmas the root occurs in 14 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rjym - accursed` · `رَجِيم` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `AnthY - you desist` · `انتَهَى` · 2 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>Eyd - repeats it` · `أُعِيدُ` · 1 shared ayah
+- `>bdA - ever` · `أَبَدًا` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `nhy - forbid` · `نهي` · 2 shared ayahs
+- `>bd - ever` · `أبد` · 1 shared ayah
+- `>lh - god` · `أله` · 1 shared ayah
+- `>lm - painful` · `ألم` · 1 shared ayah
 
 ## Graph connections
 

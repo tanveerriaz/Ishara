@@ -2,12 +2,50 @@
 type: word
 lemma: "مالِك"
 slug: "mAlk - master"
+root: "mlk"
+root_ar: "ملك"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مالِك", "مالك"]
 ---
 
 # mAlk - master
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `ملك` — across all its lemmas the root occurs in 191 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mlk - angels` · `مَلَك` · 86 ayahs
+- `mlk - dominion` · `مُلْك` · 43 ayahs
+- `mlkt - possess` · `مَلَكَتْ` · 42 ayahs
+- `mlk - king` · `مَلِك` · 15 ayahs
+- `mlkwt - dominion` · `مَلَكُوت` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `yd - hands` · `يَد` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `ydy - hands` · `يدي` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "نَبات"
 slug: "nbAt - vegetation"
+root: "nbt"
+root_ar: "نبت"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَبات", "نبات"]
 ---
 
 # nbAt - vegetation
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 7 written forms
+- **Root:** `نبت` — across all its lemmas the root occurs in 23 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nbt - grows` · `أَنۢبَتَ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `mA' - water` · `ماء` · 4 shared ayahs
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `dnw - world` · `دنو` · 4 shared ayahs
+- `mwh - water` · `موه` · 4 shared ayahs
+- `nzl - was revealed` · `نزل` · 4 shared ayahs
 
 ## Graph connections
 

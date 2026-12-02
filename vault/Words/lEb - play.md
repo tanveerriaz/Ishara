@@ -2,12 +2,46 @@
 type: word
 lemma: "لَعِب"
 slug: "lEb - play"
+root: "lEb"
+root_ar: "لعب"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَعِب", "لعب"]
 ---
 
 # lEb - play
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `لعب` — across all its lemmas the root occurs in 20 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ylEb - playing` · `يَلْعَبْ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HyAp - life` · `حَياة` · 6 shared ayahs
+- `dnyA - world` · `دُنْيا` · 6 shared ayahs
+- `lhw - amusement` · `لَهْو` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 6 shared ayahs
+- `dnw - world` · `دنو` · 6 shared ayahs
+- `lhw - diversion` · `لهو` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>x* - take` · `أخذ` · 4 shared ayahs
 
 ## Graph connections
 

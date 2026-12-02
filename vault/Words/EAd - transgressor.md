@@ -2,12 +2,50 @@
 type: word
 lemma: "عاد"
 slug: "EAd - transgressor"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاد"]
 ---
 
 # EAd - transgressor
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+- `mEtdy - transgressors` · `مُعْتَدي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - dedicated` · `أُهِلَّ` · 3 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 3 shared ayahs
+- `bAg - being disobedient` · `باغ` · 3 shared ayahs
+- `dm - blood` · `دَم` · 3 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bgy - seeking` · `بغي` · 5 shared ayahs
+- `Drr - adversity` · `ضرر` · 3 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `dmw - blood` · `دمو` · 3 shared ayahs
 
 ## Graph connections
 

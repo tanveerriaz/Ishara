@@ -2,12 +2,49 @@
 type: word
 lemma: "ضَرّ"
 slug: "Dr - any harm"
+root: "Drr"
+root_ar: "ضرر"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَرّ", "ضر"]
 ---
 
 # Dr - any harm
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 4 written forms
+- **Root:** `ضرر` — across all its lemmas the root occurs in 70 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yDr - harms them` · `يَضُرَّ` · 19 ayahs
+- `Dr - adversity` · `ضُرّ` · 16 ayahs
+- `DrA' - hardship` · `ضَرّاء` · 9 ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mlkt - possess` · `مَلَكَتْ` · 9 shared ayahs
+- `nfE - benefit` · `نَفْع` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mlk - sovereignty` · `ملك` · 9 shared ayahs
+- `nfE - benefits` · `نفع` · 9 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
 
 ## Graph connections
 

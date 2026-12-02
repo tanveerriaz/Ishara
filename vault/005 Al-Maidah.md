@@ -14,31 +14,31 @@ The Table Spread · 120 ayahs
 
 ## Words in this surah (graph)
 
-- [[fAsq - defiantly disobedient]] — `فاسِق` · defiantly disobedient
-- [[>SbH - they became]] — `أَصْبَحَ` · they became
-- [[jzA' - recompense]] — `جَزاء` · recompense
-- [[>Hl - made lawful]] — `أَحَلَّ` · made lawful
-- [[EdAwp - enmity]] — `عَداوَة` · enmity
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[yhwd - jews]] — `يَهُود` · jews
-- [[TEAm - food]] — `طَعام` · food
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[mlkt - possess]] — `مَلَكَتْ` · possess
-- [[nb> - inform them]] — `نَبَّأَ` · inform them
-- [[Hrm - made unlawful]] — `حَرَّمَ` · made unlawful
-- [[nwr - light]] — `نُور` · light
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[bgDA' - hatred]] — `بَغْضاء` · hatred
-- [[>flH - successful]] — `أَفْلَحَ` · successful
-- [[fsAd - corruption]] — `فَساد` · corruption
-- [[>m - mother]] — `أُمّ` · mother
-- [[Tyb - good]] — `طَيِّب` · good
-- [[Tybp - good things]] — `طَيِّبَة` · good things
-- [[rjl - feet]] — `رِجْل` · feet
-- [[msyH - messiah]] — `مَسِيح` · messiah
-- [[Eml - deeds]] — `عَمَل` · deeds
-- [[xrj - come forth]] — `خَرَجَ` · come forth
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kAn - is]] — `كانَ` · is
+- [[qwm - people]] — `قَوْم` · people
+- [[>y - o you]] — `أَيّ` · o you
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[rb - lord]] — `رَبّ` · lord
+- [[>rD - earth]] — `أَرْض` · earth
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Abn - son]] — `ابْن` · son
+- [[Elm - know]] — `عَلِمَ` · know
+- [[byn - between them]] — `بَيْن` · between them
+- [[ktAb - book]] — `كِتاب` · book
+- [[kvyr - many]] — `كَثِير` · many
+- [[jA' - came them]] — `جاءَ` · came them
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[AtY - give]] — `آتَى` · give
+- [[bEd - after]] — `بَعْد` · after
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[yd - hands]] — `يَد` · hands
+- [[ywm - day]] — `يَوْم` · day
 
 ## Roots
 

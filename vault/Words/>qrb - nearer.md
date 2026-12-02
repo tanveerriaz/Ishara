@@ -2,12 +2,50 @@
 type: word
 lemma: "أَقْرَب"
 slug: ">qrb - nearer"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 11
 ayah_count: 18
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْرَب", "أقرب"]
 ---
 
 # >qrb - nearer
+
+## At a glance
+
+- **Counts:** 11 surahs · 18 ayahs · 19 occurrences · 10 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `qrbY - relatives` · `قُرْبَى` · 15 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `mqrb - brought near` · `مُقَرَّب` · 8 ayahs
+- `Aqtrb - has approached` · `اقْتَرَبَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `wAld - parents` · `والِد` · 5 shared ayahs
+- `>y - o you` · `أَيّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `trk - we left` · `تَرَكَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `wld - children` · `ولد` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
 
 ## Graph connections
 

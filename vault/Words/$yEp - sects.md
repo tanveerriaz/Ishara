@@ -2,12 +2,42 @@
 type: word
 lemma: "شِيعَة"
 slug: "$yEp - sects"
+root: "$yE"
+root_ar: "شيع"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شِيعَة", "شيعة"]
 ---
 
 # $yEp - sects
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 11 occurrences · 7 written forms
+- **Root:** `شيع` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+- `fEl - you do` · `فَعَلَ` · 2 shared ayahs
+- `frq - they differentiate` · `فَرَّقُ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `dyn - judgment` · `دين` · 2 shared ayahs
 
 ## Graph connections
 

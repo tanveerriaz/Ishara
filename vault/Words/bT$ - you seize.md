@@ -2,12 +2,46 @@
 type: word
 lemma: "بَطَشْ"
 slug: "bT$ - you seize"
+root: "bT$"
+root_ar: "بطش"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَطَشْ", "بطش"]
 ---
 
 # bT$ - you seize
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 5 written forms
+- **Root:** `بطش` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bT$ - power` · `بَطْش` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jbAr - tyrant` · `جَبّار` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+- `>*n - ears` · `أُذُن` · 1 shared ayah
+- `>bSr - see` · `أَبْصَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jbr - tyrant` · `جبر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

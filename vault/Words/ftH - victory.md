@@ -2,12 +2,48 @@
 type: word
 lemma: "فَتْح"
 slug: "ftH - victory"
+root: "ftH"
+root_ar: "فتح"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَتْح", "فتح"]
 ---
 
 # ftH - victory
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 8 written forms
+- **Root:** `فتح` — across all its lemmas the root occurs in 33 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ftH - we opened` · `فَتَحَ` · 16 ayahs
+- `AstftH - that` · `اسْتَفْتَحُ` · 3 ayahs
+- `mfAtH - keys` · `مَفاتِح` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m&mn - believers` · `مُؤْمِن` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `qryb - near` · `قَرِيب` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `qrb - near` · `قرب` · 3 shared ayahs
 
 ## Graph connections
 

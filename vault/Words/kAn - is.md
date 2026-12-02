@@ -2,12 +2,47 @@
 type: word
 lemma: "كانَ"
 slug: "kAn - is"
+root: "kwn"
+root_ar: "كون"
 surah_count: 86
 ayah_count: 1149
+occurrence_count: 1358
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كانَ", "كان"]
 ---
 
 # kAn - is
+
+## At a glance
+
+- **Counts:** 86 surahs · 1,149 ayahs · 1,358 occurrences · 113 written forms
+- **Root:** `كون` — across all its lemmas the root occurs in 1,176 ayahs (86 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mkAn - place` · `مَكان` · 27 ayahs
+- `mkAnt - position` · `مَكانَت` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 348 shared ayahs
+- `rb - lord` · `رَبّ` · 154 shared ayahs
+- `Amn - believe` · `آمَنَ` · 109 shared ayahs
+- `Ayp - signs` · `آيَة` · 96 shared ayahs
+- `Eml - do` · `عَمِلَ` · 96 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 428 shared ayahs
+- `qwl - say` · `قول` · 358 shared ayahs
+- `>mn - believe` · `أمن` · 193 shared ayahs
+- `rbb - Lord` · `ربب` · 158 shared ayahs
+- `Elm - knowledge` · `علم` · 153 shared ayahs
 
 ## Graph connections
 

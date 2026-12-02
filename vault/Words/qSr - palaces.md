@@ -2,12 +2,46 @@
 type: word
 lemma: "قَصْر"
 slug: "qSr - palaces"
+root: "qSr"
+root_ar: "قصر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَصْر", "قصر"]
 ---
 
 # qSr - palaces
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `قصر` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qASrp - will companions modest` · `قاصِرَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>lw - favors` · `ألو` · 1 shared ayah
 
 ## Graph connections
 

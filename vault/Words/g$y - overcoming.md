@@ -2,12 +2,47 @@
 type: word
 lemma: "غَشِيَ"
 slug: "g$y - overcoming"
+root: "g$w"
+root_ar: "غشو"
 surah_count: 11
 ayah_count: 11
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَشِيَ", "غشي"]
 ---
 
 # g$y - overcoming
+
+## At a glance
+
+- **Counts:** 11 surahs · 11 ayahs · 13 occurrences · 10 written forms
+- **Root:** `غشو` — across all its lemmas the root occurs in 26 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>g$yt - he covers` · `أُغْشِيَتْ` · 4 ayahs
+- `gA$yp - overwhelming` · `غاشِيَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `fwq - above them` · `فَوْق` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `lyl - night` · `لَيْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

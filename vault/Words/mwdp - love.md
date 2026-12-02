@@ -2,12 +2,46 @@
 type: word
 lemma: "مَوَدَّة"
 slug: "mwdp - love"
+root: "wdd"
+root_ar: "ودد"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوَدَّة", "مودة"]
 ---
 
 # mwdp - love
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ودد` — across all its lemmas the root occurs in 28 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wd - wished` · `وَدَّ` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Edw - enemy` · `عدو` · 3 shared ayahs
 
 ## Graph connections
 

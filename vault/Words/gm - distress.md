@@ -2,12 +2,46 @@
 type: word
 lemma: "غَمّ"
 slug: "gm - distress"
+root: "gmm"
+root_ar: "غمم"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَمّ", "غم"]
 ---
 
 # gm - distress
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 5 written forms
+- **Root:** `غمم` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gmAm - clouds` · `غَمام` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `njY - we saved` · `نَجَّى` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qtl - kill` · `قَتَلَ` · 2 shared ayahs
+- `yHzn - will grieve` · `يَحْزُن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Hzn - will grieve` · `حزن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
 
 ## Graph connections
 

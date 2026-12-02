@@ -2,12 +2,42 @@
 type: word
 lemma: "أُفُق"
 slug: ">fq - horizons"
+root: ">fq"
+root_ar: "أفق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُفُق", "أفق"]
 ---
 
 # >fq - horizons
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `أفق` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$hyd - witness` · `شَهِيد` · 1 shared ayah
+- `>ElY - highest` · `أَعْلَى` · 1 shared ayah
+- `>ry - show me` · `أَرَيْ` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

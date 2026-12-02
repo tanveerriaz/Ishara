@@ -2,12 +2,46 @@
 type: word
 lemma: "راغِب"
 slug: "rAgb - turn hopes"
+root: "rgb"
+root_ar: "رغب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["راغِب", "راغب"]
 ---
 
 # rAgb - turn hopes
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `رغب` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yrgb - you desire` · `يَرْغَبُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `Ahjr - forsake them` · `اهْجُرْ` · 1 shared ayah
+- `AnthY - you desist` · `انتَهَى` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>lh - god` · `أله` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Esy - perhaps` · `عسي` · 1 shared ayah
+- `Hsb - account` · `حسب` · 1 shared ayah
 
 ## Graph connections
 

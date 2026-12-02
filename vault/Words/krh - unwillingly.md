@@ -2,12 +2,49 @@
 type: word
 lemma: "كَرْه"
 slug: "krh - unwillingly"
+root: "krh"
+root_ar: "كره"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَرْه", "كره"]
 ---
 
 # krh - unwillingly
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `كره` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krh - dislike it` · `كَرِهَ` · 16 ayahs
+- `kArh - averse` · `كارِه` · 7 ayahs
+- `>krh - compel` · `أُكْرِهَ` · 4 ayahs
+- `krh - hardship` · `كُرْه` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `TwE - willingly` · `طَوْع` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `TwE - obey` · `طوع` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

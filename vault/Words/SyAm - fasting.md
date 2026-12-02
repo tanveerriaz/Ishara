@@ -2,12 +2,42 @@
 type: word
 lemma: "صِيام"
 slug: "SyAm - fasting"
+root: "Swm"
+root_ar: "صوم"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صِيام", "صيام"]
 ---
 
 # SyAm - fasting
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 9 occurrences · 6 written forms
+- **Root:** `صوم` — across all its lemmas the root occurs in 11 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wjd - we found` · `وَجَدَ` · 4 shared ayahs
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `wjd - we found` · `وجد` · 4 shared ayahs
+- `>hl - people` · `أهل` · 3 shared ayahs
 
 ## Graph connections
 

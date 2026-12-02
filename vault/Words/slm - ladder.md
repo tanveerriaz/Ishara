@@ -2,12 +2,50 @@
 type: word
 lemma: "سُلَّم"
 slug: "slm - ladder"
+root: "slm"
+root_ar: "سلم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُلَّم", "سلم"]
 ---
 
 # slm - ladder
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `AbtgY - seek` · `ابْتَغَى` · 1 shared ayah
+- `AstTAE - they able` · `اسْتَطاعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `ErD - turn away` · `عرض` · 1 shared ayah
 
 ## Graph connections
 

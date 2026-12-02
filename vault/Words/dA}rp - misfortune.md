@@ -2,12 +2,46 @@
 type: word
 lemma: "دائِرَة"
 slug: "dA}rp - misfortune"
+root: "dwr"
+root_ar: "دور"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دائِرَة", "دائرة"]
 ---
 
 # dA}rp - misfortune
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `دور` — across all its lemmas the root occurs in 53 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dAr - home` · `دار` · 47 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sw' - evil 2` · `سَوْء` · 2 shared ayahs
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+- `>ErAb - bedouins` · `أَعْراب` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `nfq - hypocrites` · `نفق` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

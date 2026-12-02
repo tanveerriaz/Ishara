@@ -2,12 +2,47 @@
 type: word
 lemma: "أَقْسَمُ"
 slug: ">qsm - i swear"
+root: "qsm"
+root_ar: "قسم"
 surah_count: 16
 ayah_count: 19
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْسَمُ", "أقسم"]
 ---
 
 # >qsm - i swear
+
+## At a glance
+
+- **Counts:** 16 surahs · 19 ayahs · 20 occurrences · 9 written forms
+- **Root:** `قسم` — across all its lemmas the root occurs in 31 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qsmp - division` · `قِسْمَة` · 3 ayahs
+- `qsm - surely oath` · `قَسَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jhd - strongest` · `جَهْد` · 5 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `jhd - strive` · `جهد` · 5 shared ayahs
+- `ymn - oaths` · `يمن` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

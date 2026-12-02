@@ -2,12 +2,50 @@
 type: word
 lemma: "نَزَلَ"
 slug: "nzl - descends"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَزَلَ", "نزل"]
 ---
 
 # nzl - descends
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `tnzlt - descend` · `تَنَزَّلَتْ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Erj - ascend` · `عرج` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
 
 ## Graph connections
 

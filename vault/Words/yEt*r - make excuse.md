@@ -2,12 +2,46 @@
 type: word
 lemma: "يَعْتَذِرُ"
 slug: "yEt*r - make excuse"
+root: "E*r"
+root_ar: "عذر"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَعْتَذِرُ", "يعتذر"]
 ---
 
 # yEt*r - make excuse
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 5 occurrences · 3 written forms
+- **Root:** `عذر` — across all its lemmas the root occurs in 11 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mE*rp - absolved` · `مَعْذِرَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 1 shared ayah
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
 
 ## Graph connections
 

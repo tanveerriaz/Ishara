@@ -2,12 +2,48 @@
 type: word
 lemma: "ناس"
 slug: "nAs - people"
+root: ">ns"
+root_ar: "أنس"
 surah_count: 53
 ayah_count: 225
+occurrence_count: 241
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ناس"]
 ---
 
 # nAs - people
+
+## At a glance
+
+- **Counts:** 53 surahs · 225 ayahs · 241 occurrences · 16 written forms
+- **Root:** `أنس` — across all its lemmas the root occurs in 317 ayahs (76 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<nsAn - man` · `إِنسان` · 69 ayahs
+- `<ns - men` · `إِنس` · 17 ayahs
+- `Ans - you perceive` · `آنَسَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 53 shared ayahs
+- `kAn - is` · `كانَ` · 52 shared ayahs
+- `rb - lord` · `رَبّ` · 43 shared ayahs
+- `>rD - earth` · `أَرْض` · 31 shared ayahs
+- `>y - o you` · `أَيّ` · 27 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 127 shared ayahs
+- `qwl - say` · `قول` · 57 shared ayahs
+- `kwn - is` · `كون` · 52 shared ayahs
+- `>yy - signs` · `أيي` · 50 shared ayahs
+- `Elm - knowledge` · `علم` · 48 shared ayahs
 
 ## Graph connections
 

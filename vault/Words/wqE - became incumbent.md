@@ -2,12 +2,46 @@
 type: word
 lemma: "وَقَعَ"
 slug: "wqE - became incumbent"
+root: "wqE"
+root_ar: "وقع"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَقَعَ", "وقع"]
 ---
 
 # wqE - became incumbent
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 6 written forms
+- **Root:** `وقع` — across all its lemmas the root occurs in 22 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAqE - would fall` · `واقِع` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `nfx - will blown` · `نَفَخَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "حاسِب"
 slug: "HAsb - reckoners"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاسِب", "حاسب"]
 ---
 
 # HAsb - reckoners
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Hbp - grain` · `حَبَّة` · 1 shared ayah
+- `Hkm - judgment` · `حُكْم` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `Hbb - love` · `حبب` · 1 shared ayah
+- `Hkm - all-wise` · `حكم` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
 
 ## Graph connections
 

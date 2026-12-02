@@ -2,12 +2,50 @@
 type: word
 lemma: "مُعْتَدي"
 slug: "mEtdy - transgressors"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُعْتَدي", "معتدي"]
 ---
 
 # mEtdy - transgressors
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Hrm - made unlawful` · `حَرَّمَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Hbb - love` · `حبب` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

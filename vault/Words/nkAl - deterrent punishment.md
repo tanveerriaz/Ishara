@@ -2,12 +2,42 @@
 type: word
 lemma: "نَكال"
 slug: "nkAl - deterrent punishment"
+root: "nkl"
+root_ar: "نكل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَكال", "نكال"]
 ---
 
 # nkAl - deterrent punishment
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `نكل` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yd - hands` · `يَد` · 2 shared ayahs
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+- `Axr - hereafter` · `آخِر` · 1 shared ayah
+- `Ezyz - all-mighty` · `عَزِيز` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `ydy - hands` · `يدي` · 2 shared ayahs
+- `>wl - first` · `أول` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
 
 ## Graph connections
 

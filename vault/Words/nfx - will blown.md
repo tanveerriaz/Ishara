@@ -2,12 +2,42 @@
 type: word
 lemma: "نَفَخَ"
 slug: "nfx - will blown"
+root: "nfx"
+root_ar: "نفخ"
 surah_count: 17
 ayah_count: 18
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفَخَ", "نفخ"]
 ---
 
 # nfx - will blown
+
+## At a glance
+
+- **Counts:** 17 surahs · 18 ayahs · 19 occurrences · 9 written forms
+- **Root:** `نفخ` — across all its lemmas the root occurs in 18 ayahs (17 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Swr - trumpet` · `صُور` · 10 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `rwH - spirit` · `رُوح` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Swr - trumpet` · `صور` · 10 shared ayahs
+- `ywm - day` · `يوم` · 7 shared ayahs
+- `rwH - wind` · `روح` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `bny - son` · `بني` · 4 shared ayahs
 
 ## Graph connections
 

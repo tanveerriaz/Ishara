@@ -2,12 +2,48 @@
 type: word
 lemma: "تَزَكَّى"
 slug: "tzkY - purifies himself"
+root: "zkw"
+root_ar: "زكو"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَزَكَّى", "تزكى"]
 ---
 
 # tzkY - purifies himself
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 4 written forms
+- **Root:** `زكو` — across all its lemmas the root occurs in 56 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zkAp - zakah` · `زَكاة` · 32 ayahs
+- `zkY - purify them` · `زَكَّى` · 11 ayahs
+- `>zkY - purer` · `أَزْكَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>drY - can make you` · `أَدْرَى` · 1 shared ayah
+- `>flH - successful` · `أَفْلَحَ` · 1 shared ayah
+- `>n*r - warn` · `أَنذَرَ` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Hml - will bear` · `حمل` · 1 shared ayah
+- `Slw - prayer` · `صلو` · 1 shared ayah
 
 ## Graph connections
 

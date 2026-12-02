@@ -2,12 +2,42 @@
 type: word
 lemma: "تَعْثَ"
 slug: "tEv - act wickedly"
+root: "Evw"
+root_ar: "عثو"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَعْثَ", "تعث"]
 ---
 
 # tEv - act wickedly
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `عثو` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `mfsd - corrupters` · `مُفْسِد` · 5 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `fsd - corrupters` · `فسد` · 5 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
 
 ## Graph connections
 

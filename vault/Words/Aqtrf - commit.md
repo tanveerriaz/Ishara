@@ -2,12 +2,42 @@
 type: word
 lemma: "اقْتَرَفْ"
 slug: "Aqtrf - commit"
+root: "qrf"
+root_ar: "قرف"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اقْتَرَفْ", "اقترف"]
 ---
 
 # Aqtrf - commit
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `قرف` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rDy - they pleased` · `رَضِيَ` · 2 shared ayahs
+- `$kwr - grateful` · `شَكُور` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rDw - pleasure` · `رضو` · 2 shared ayahs
 
 ## Graph connections
 

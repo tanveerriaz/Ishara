@@ -2,12 +2,49 @@
 type: word
 lemma: "كُرْه"
 slug: "krh - hardship"
+root: "krh"
+root_ar: "كره"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كُرْه", "كره"]
 ---
 
 # krh - hardship
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 3 occurrences · 3 written forms
+- **Root:** `كره` — across all its lemmas the root occurs in 35 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krh - dislike it` · `كَرِهَ` · 16 ayahs
+- `kArh - averse` · `كارِه` · 7 ayahs
+- `krh - unwillingly` · `كَرْه` · 5 ayahs
+- `>krh - compel` · `أُكْرِهَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$hr - months` · `شهر` · 1 shared ayah
+- `$kr - gratitude` · `شكر` · 1 shared ayah
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

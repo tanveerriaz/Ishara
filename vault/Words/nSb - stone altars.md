@@ -2,12 +2,47 @@
 type: word
 lemma: "نُصُب"
 slug: "nSb - stone altars"
+root: "nSb"
+root_ar: "نصب"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُصُب", "نصب"]
 ---
 
 # nSb - stone altars
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `نصب` — across all its lemmas the root occurs in 29 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSyb - share` · `نَصِيب` · 18 ayahs
+- `nSb - fatigue` · `نَصَب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `*bH - you slaughter` · `ذُبِحَ` · 1 shared ayah
+- `<slAm - pretense islam` · `إِسْلام` · 1 shared ayah
+- `<vm - sin` · `إِثْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `*bH - slaughtering` · `ذبح` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

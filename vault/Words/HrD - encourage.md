@@ -2,12 +2,42 @@
 type: word
 lemma: "حَرِّضِ"
 slug: "HrD - encourage"
+root: "HrD"
+root_ar: "حرض"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرِّضِ", "حرض"]
 ---
 
 # HrD - encourage
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `حرض` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+- `>lf - thousand` · `أَلْف` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `qtl - kill` · `قتل` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>lf - thousand` · `ألف` · 1 shared ayah
 
 ## Graph connections
 

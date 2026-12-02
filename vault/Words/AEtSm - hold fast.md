@@ -2,12 +2,47 @@
 type: word
 lemma: "اعْتَصَمُ"
 slug: "AEtSm - hold fast"
+root: "ESm"
+root_ar: "عصم"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اعْتَصَمُ", "اعتصم"]
 ---
 
 # AEtSm - hold fast
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `عصم` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EASm - protector` · `عاصِم` · 3 ayahs
+- `yESm - will protect you` · `يَعْصِمُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `SrAT - path` · `صِراط` · 2 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

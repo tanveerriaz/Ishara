@@ -2,12 +2,42 @@
 type: word
 lemma: "زَفِير"
 slug: "zfyr - sighing"
+root: "zfr"
+root_ar: "زفر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَفِير", "زفير"]
 ---
 
 # zfyr - sighing
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `زفر` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 2 shared ayahs
+- `bEyd - far` · `بَعِيد` · 1 shared ayah
+- `mkAn - place` · `مَكان` · 1 shared ayah
+- `nAr - fire` · `نار` · 1 shared ayah
+- `r>Y - you see` · `رَأَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smE - all-hearer` · `سمع` · 2 shared ayahs
+- `$qw - wretched one` · `شقو` · 1 shared ayah
+- `bEd - after` · `بعد` · 1 shared ayah
+- `gyZ - rage` · `غيظ` · 1 shared ayah
+- `kwn - is` · `كون` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "مَدْيَن"
 slug: "mdyn - madyan"
+root: "mdn"
+root_ar: "مدن"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَدْيَن", "مدين"]
 ---
 
 # mdyn - madyan
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 3 written forms
+- **Root:** `مدن` — across all its lemmas the root occurs in 27 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mdynp - city` · `مَدِينَة` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `>x - brother` · `أَخ` · 3 shared ayahs
+- `Ebd - worship` · `عَبَدَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>xw - brother` · `أخو` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
 
 ## Graph connections
 

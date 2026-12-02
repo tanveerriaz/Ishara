@@ -2,12 +2,42 @@
 type: word
 lemma: "مِصْر"
 slug: "mSr - egypt"
+root: "mSr"
+root_ar: "مصر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِصْر", "مصر"]
 ---
 
 # mSr - egypt
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `مصر` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*lp - humiliation` · `ذِلَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `bw> - settle` · `بوأ` · 2 shared ayahs
 
 ## Graph connections
 

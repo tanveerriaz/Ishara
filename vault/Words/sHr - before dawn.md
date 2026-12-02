@@ -2,12 +2,49 @@
 type: word
 lemma: "سَحَر"
 slug: "sHr - before dawn"
+root: "sHr"
+root_ar: "سحر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَحَر", "سحر"]
 ---
 
 # sHr - before dawn
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `سحر` — across all its lemmas the root occurs in 59 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sHr - magic` · `سِحْر` · 28 ayahs
+- `sAHr - magician` · `ساحِر` · 21 ayahs
+- `msHwr - bewitched` · `مَسْحُور` · 4 ayahs
+- `sHr - they bewitched` · `سَحَرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+- `Al - people` · `آل` · 1 shared ayah
+- `Astgfr - ask forgiveness` · `اسْتَغْفَرَ` · 1 shared ayah
+- `HASb - storm stones` · `حاصِب` · 1 shared ayah
+- `SAbr - patient ones` · `صابِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `>wl - first` · `أول` · 1 shared ayah
+- `HSb - storm stones` · `حصب` · 1 shared ayah
+- `Sbr - patient` · `صبر` · 1 shared ayah
+- `Sdq - truthful` · `صدق` · 1 shared ayah
 
 ## Graph connections
 

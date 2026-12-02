@@ -2,12 +2,50 @@
 type: word
 lemma: "خَلْف"
 slug: "xlf - behind them"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 16
 ayah_count: 22
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَلْف", "خلف"]
 ---
 
 # xlf - behind them
+
+## At a glance
+
+- **Counts:** 16 surahs · 22 ayahs · 22 occurrences · 14 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+- `AxtlAf - alternation` · `اخْتِلاف` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 16 shared ayahs
+- `yd - hands` · `يَد` · 16 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 16 shared ayahs
+- `ydy - hands` · `يدي` · 16 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
 
 ## Graph connections
 

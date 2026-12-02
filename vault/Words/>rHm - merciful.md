@@ -2,12 +2,50 @@
 type: word
 lemma: "أَرْحَم"
 slug: ">rHm - merciful"
+root: "rHm"
+root_ar: "رحم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْحَم", "أرحم"]
 ---
 
 # >rHm - merciful
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `رحم` — across all its lemmas the root occurs in 313 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 116 ayahs
+- `rHmp - mercy` · `رَحْمَة` · 112 ayahs
+- `rHmn - gracious` · `رَحْمٰن` · 56 ayahs
+- `rHm - receive mercy` · `رَحِمَ` · 28 ayahs
+- `>rHAm - wombs` · `أَرْحام` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>x - brother` · `أَخ` · 2 shared ayahs
+- `gfr - forgive` · `غَفَرَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>xw - brother` · `أخو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

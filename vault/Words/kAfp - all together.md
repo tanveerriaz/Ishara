@@ -2,12 +2,46 @@
 type: word
 lemma: "كافَّة"
 slug: "kAfp - all together"
+root: "kff"
+root_ar: "كفف"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كافَّة", "كافة"]
 ---
 
 # kAfp - all together
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 5 occurrences · 2 written forms
+- **Root:** `كفف` — across all its lemmas the root occurs in 14 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kf - restrain` · `كَفَّ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `dyn - judgment` · `دين` · 2 shared ayahs
+- `n*r - warner` · `نذر` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

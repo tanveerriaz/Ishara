@@ -2,12 +2,46 @@
 type: word
 lemma: "تُسْقِطَ"
 slug: "tsqT - cause fall"
+root: "sqT"
+root_ar: "سقط"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تُسْقِطَ", "تسقط"]
 ---
 
 # tsqT - cause fall
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `سقط` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sqT - falls` · `سُقِطَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ksf - fragments` · `كِسَف` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ksf - fragments` · `كسف` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

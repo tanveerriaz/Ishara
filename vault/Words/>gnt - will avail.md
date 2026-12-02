@@ -2,12 +2,48 @@
 type: word
 lemma: "أَغْنَتْ"
 slug: ">gnt - will avail"
+root: "gny"
+root_ar: "غني"
 surah_count: 21
 ayah_count: 28
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَغْنَتْ", "أغنت"]
 ---
 
 # >gnt - will avail
+
+## At a glance
+
+- **Counts:** 21 surahs · 28 ayahs · 28 occurrences · 13 written forms
+- **Root:** `غني` — across all its lemmas the root occurs in 72 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gny - free need` · `غَنِيّ` · 24 ayahs
+- `>gnY - availed` · `أَغْنَى` · 15 ayahs
+- `AstgnY - self-sufficient` · `اسْتَغْنَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 18 shared ayahs
+- `mAl - wealth` · `مال` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 19 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `mwl - wealth` · `مول` · 5 shared ayahs
+- `Hkm - all-wise` · `حكم` · 4 shared ayahs
 
 ## Graph connections
 

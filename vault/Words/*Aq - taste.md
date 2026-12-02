@@ -2,12 +2,47 @@
 type: word
 lemma: "ذاقُ"
 slug: "*Aq - taste"
+root: "*wq"
+root_ar: "ذوق"
 surah_count: 24
 ayah_count: 35
+occurrence_count: 36
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذاقُ", "ذاق"]
 ---
 
 # *Aq - taste
+
+## At a glance
+
+- **Counts:** 24 surahs · 35 ayahs · 36 occurrences · 15 written forms
+- **Root:** `ذوق` — across all its lemmas the root occurs in 61 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>*Aq - surely` · `أَذاقَ` · 21 ayahs
+- `*A}qp - will taste` · `ذائِقَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 24 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `ywm - day` · `يَوْم` · 8 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 24 shared ayahs
+- `kwn - is` · `كون` · 16 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `kfr - disbelieve` · `كفر` · 9 shared ayahs
+- `ywm - day` · `يوم` · 8 shared ayahs
 
 ## Graph connections
 

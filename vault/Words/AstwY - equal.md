@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْتَوَى"
 slug: "AstwY - equal"
+root: "swy"
+root_ar: "سوي"
 surah_count: 24
 ayah_count: 33
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَوَى", "استوى"]
 ---
 
 # AstwY - equal
+
+## At a glance
+
+- **Counts:** 24 surahs · 33 ayahs · 35 occurrences · 14 written forms
+- **Root:** `سوي` — across all its lemmas the root occurs in 80 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `swA' - it same` · `سَواء` · 27 ayahs
+- `swY - proportioned it` · `سَوَّى` · 13 ayahs
+- `swy - even` · `سَوِيّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 11 shared ayahs
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `Er$ - throne` · `عَرْش` · 7 shared ayahs
+- `xlq - created` · `خَلَقَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `smw - name` · `سمو` · 11 shared ayahs
+- `>rD - earth` · `أرض` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

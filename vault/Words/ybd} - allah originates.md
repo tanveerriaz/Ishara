@@ -2,12 +2,46 @@
 type: word
 lemma: "يُبْدِئُ"
 slug: "ybd} - allah originates"
+root: "bd>"
+root_ar: "بدأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُبْدِئُ", "يبدئ"]
 ---
 
 # ybd} - allah originates
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `بدأ` — across all its lemmas the root occurs in 14 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bd> - originates` · `بَدَأَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Eyd - repeats it` · `أُعِيدُ` · 3 shared ayahs
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `bATl - falsehood` · `باطِل` · 1 shared ayah
+- `jA' - came them` · `جاءَ` · 1 shared ayah
+- `kyf - how` · `كَيْف` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ewd - aad` · `عود` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `bTl - falsehood` · `بطل` · 1 shared ayah
+- `jy> - came them` · `جيأ` · 1 shared ayah
 
 ## Graph connections
 

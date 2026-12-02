@@ -2,12 +2,49 @@
 type: word
 lemma: "حَبّ"
 slug: "Hb - grain"
+root: "Hbb"
+root_ar: "حبب"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَبّ", "حب"]
 ---
 
 # Hb - grain
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `حبب` — across all its lemmas the root occurs in 85 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 59 ayahs
+- `Hb - love` · `حُبّ` · 8 ayahs
+- `AstHb - they prefer` · `اسْتَحَبُّ` · 4 ayahs
+- `Hbp - grain` · `حَبَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 4 shared ayahs
+- `>nbt - grows` · `أَنۢبَتَ` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `mA' - water` · `ماء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nbt - grows` · `نبت` · 4 shared ayahs
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
 
 ## Graph connections
 

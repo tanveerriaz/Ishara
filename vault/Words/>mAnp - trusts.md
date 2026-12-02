@@ -2,12 +2,50 @@
 type: word
 lemma: "أَمانَة"
 slug: ">mAnp - trusts"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمانَة", "أمانة"]
 ---
 
 # >mAnp - trusts
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ehd - covenant` · `عَهْد` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Edl - justice` · `عَدْل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ehd - covenant` · `عهد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `rEy - guard` · `رعي` · 2 shared ayahs
+- `>dy - render` · `أدي` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

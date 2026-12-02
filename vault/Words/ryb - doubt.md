@@ -2,12 +2,47 @@
 type: word
 lemma: "رَيْب"
 slug: "ryb - doubt"
+root: "ryb"
+root_ar: "ريب"
 surah_count: 14
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَيْب", "ريب"]
 ---
 
 # ryb - doubt
+
+## At a glance
+
+- **Counts:** 14 surahs · 18 ayahs · 18 occurrences · 4 written forms
+- **Root:** `ريب` — across all its lemmas the root occurs in 35 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ArtAb - you doubt` · `ارْتابَ` · 9 ayahs
+- `mryb - suspicious` · `مُرِيب` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `jmE - they accumulate` · `جَمَعَ` · 4 shared ayahs
+- `nAs - people` · `ناس` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `ywm - day` · `يوم` · 7 shared ayahs
+- `jmE - all` · `جمع` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
 
 ## Graph connections
 

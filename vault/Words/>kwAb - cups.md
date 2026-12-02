@@ -2,12 +2,42 @@
 type: word
 lemma: "أَكْواب"
 slug: ">kwAb - cups"
+root: "kwb"
+root_ar: "كوب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْواب", "أكواب"]
 ---
 
 # >kwAb - cups
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `كوب` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `TAf - will circulated` · `طافَ` · 2 shared ayahs
+- `*hb - gold` · `ذَهَب` · 1 shared ayah
+- `A$tht - they desire` · `اشْتَهَتْ` · 1 shared ayah
+- `Eyn - eyes` · `عَيْن` · 1 shared ayah
+- `fDp - silver` · `فِضَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `Twf - group` · `طوف` · 2 shared ayahs
+- `$hw - they desire` · `شهو` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>ny - hours` · `أني` · 1 shared ayah
 
 ## Graph connections
 

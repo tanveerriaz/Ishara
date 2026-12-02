@@ -14,31 +14,31 @@ The Nightcommer · 17 ayahs
 
 ## Words in this surah (graph)
 
-- [[rjE - return 2]] — `رَجْع` · return
-- [[kyd - surely]] — `كِيدُ` · surely
-- [[mA' - water]] — `ماء` · water
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[fSl - judgment]] — `فَصْل` · judgment
-- [[nZr - see]] — `نَظَرَ` · see
-- [[HAfZ - guardians]] — `حافِظ` · guardians
 - [[kyd - plot]] — `كَيْد` · plot
-- [[kAfr - disbelievers]] — `كافِر` · disbelievers
-- [[>rD - earth]] — `أَرْض` · earth
-- [[qwp - strength]] — `قُوَّة` · strength
-- [[byn - between them]] — `بَيْن` · between them
-- [[qAdr - able]] — `قادِر` · able
+- [[kyd - surely]] — `كِيدُ` · surely
+- [[rjE - return 2]] — `رَجْع` · return
+- [[smA' - heavens]] — `سَماء` · heavens
 - [[xlq - created]] — `خَلَقَ` · created
-- [[Slb - loins]] — `صُلْب` · loins
-- [[ywm - day]] — `يَوْم` · day
-- [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[blw - test you]] — `بَلَوْ` · test you
-- [[qwl - speech]] — `قَوْل` · speech
-- [[njm - stars]] — `نَجْم` · stars
 - [[<nsAn - man]] — `إِنسان` · man
+- [[>drY - can make you]] — `أَدْرَى` · can make you
+- [[>rD - earth]] — `أَرْض` · earth
+- [[HAfZ - guardians]] — `حافِظ` · guardians
+- [[Slb - loins]] — `صُلْب` · loins
+- [[blw - test you]] — `بَلَوْ` · test you
+- [[byn - between them]] — `بَيْن` · between them
+- [[fSl - judgment]] — `فَصْل` · judgment
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
 - [[kl - every]] — `كُلّ` · every
+- [[mA' - water]] — `ماء` · water
+- [[mhl - allow them respite]] — `مَهِّلِ` · allow them respite
 - [[nASr - helpers]] — `ناصِر` · helpers
+- [[nZr - see]] — `نَظَرَ` · see
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[njm - stars]] — `نَجْم` · stars
+- [[qAdr - able]] — `قادِر` · able
+- [[qwl - speech]] — `قَوْل` · speech
+- [[qwp - strength]] — `قُوَّة` · strength
+- [[xrj - come forth]] — `خَرَجَ` · come forth
 
 ## Roots
 

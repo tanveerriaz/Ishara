@@ -15,25 +15,25 @@ The Earthquake · 8 ayahs
 ## Words in this surah (graph)
 
 - [[*rp - atom]] — `ذَرَّة` · atom
-- [[mvqAl - weight]] — `مِثْقال` · weight
-- [[>ry - show me]] — `أَرَيْ` · show me
-- [[rb - lord]] — `رَبّ` · lord
-- [[tHdv - narrate]] — `تُحَدِّثُ` · narrate
 - [[>rD - earth]] — `أَرْض` · earth
-- [[zlzl - shaken]] — `زُلْزِلُ` · shaken
-- [[$r - evil]] — `شَرّ` · evil
-- [[Eml - deeds]] — `عَمَل` · deeds
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[ywm - day]] — `يَوْم` · day
-- [[r>Y - you see]] — `رَأَى` · you see
 - [[Eml - do]] — `عَمِلَ` · do
-- [[vql - burdens]] — `ثَقَل` · burdens
+- [[mvqAl - weight]] — `مِثْقال` · weight
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[ywm - day]] — `يَوْم` · day
+- [[$r - evil]] — `شَرّ` · evil
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>ry - show me]] — `أَرَيْ` · show me
+- [[>wHY - we revealed]] — `أَوْحَى` · we revealed
+- [[>xbAr - news]] — `أَخْبار` · news
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[Eml - deeds]] — `عَمَل` · deeds
 - [[nAs - people]] — `ناس` · people
 - [[qAl - say]] — `قالَ` · say
-- [[<nsAn - man]] — `إِنسان` · man
-- [[>xbAr - news]] — `أَخْبار` · news
+- [[rb - lord]] — `رَبّ` · lord
+- [[tHdv - narrate]] — `تُحَدِّثُ` · narrate
+- [[vql - burdens]] — `ثَقَل` · burdens
 - [[xyr - better]] — `خَيْر` · better
-- [[>wHY - we revealed]] — `أَوْحَى` · we revealed
+- [[zlzl - shaken]] — `زُلْزِلُ` · shaken
 
 ## Roots
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "طَلَعَ"
 slug: "TlE - discover"
+root: "TlE"
+root_ar: "طلع"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَلَعَ", "طلع"]
 ---
 
 # TlE - discover
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `طلع` — across all its lemmas the root occurs in 18 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TlE - its spathe` · `طَلْع` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `Zn - thought` · `ظَنَّ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kA*b - liars` · `كاذِب` · 2 shared ayahs
+- `$mAl - left` · `شِمال` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>lh - god` · `أله` · 2 shared ayahs
+- `Znn - assumption` · `ظنن` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `k*b - denied` · `كذب` · 2 shared ayahs
+- `ml> - chiefs` · `ملأ` · 2 shared ayahs
 
 ## Graph connections
 

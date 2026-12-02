@@ -2,12 +2,46 @@
 type: word
 lemma: "يَئِسَ"
 slug: "y}s - have despaired"
+root: "y>s"
+root_ar: "يأس"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَئِسَ", "يئس"]
 ---
 
 # y}s - have despaired
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 8 occurrences · 6 written forms
+- **Root:** `يأس` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `y}ws - despairing` · `يَئُوس` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

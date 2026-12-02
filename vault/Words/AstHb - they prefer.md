@@ -2,12 +2,49 @@
 type: word
 lemma: "اسْتَحَبُّ"
 slug: "AstHb - they prefer"
+root: "Hbb"
+root_ar: "حبب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَحَبُّ", "استحب"]
 ---
 
 # AstHb - they prefer
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `حبب` — across all its lemmas the root occurs in 85 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 59 ayahs
+- `Hb - love` · `حُبّ` · 8 ayahs
+- `Hb - grain` · `حَبّ` · 7 ayahs
+- `Hbp - grain` · `حَبَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+- `HyAp - life` · `حَياة` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
 
 ## Graph connections
 

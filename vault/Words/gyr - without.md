@@ -2,12 +2,46 @@
 type: word
 lemma: "غَيْر"
 slug: "gyr - without"
+root: "gyr"
+root_ar: "غير"
 surah_count: 45
 ayah_count: 142
+occurrence_count: 147
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَيْر", "غير"]
 ---
 
 # gyr - without
+
+## At a glance
+
+- **Counts:** 45 surahs · 142 ayahs · 147 occurrences · 22 written forms
+- **Root:** `غير` — across all its lemmas the root occurs in 146 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ygyr - they change` · `يُغَيِّرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 42 shared ayahs
+- `kAn - is` · `كانَ` · 40 shared ayahs
+- `rb - lord` · `رَبّ` · 26 shared ayahs
+- `>rD - earth` · `أَرْض` · 25 shared ayahs
+- `Hq - truth` · `حَقّ` · 22 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 81 shared ayahs
+- `qwl - say` · `قول` · 43 shared ayahs
+- `kwn - is` · `كون` · 41 shared ayahs
+- `>yy - signs` · `أيي` · 30 shared ayahs
+- `Elm - knowledge` · `علم` · 29 shared ayahs
 
 ## Graph connections
 

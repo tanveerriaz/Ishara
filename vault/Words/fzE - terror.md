@@ -2,12 +2,46 @@
 type: word
 lemma: "فَزَع"
 slug: "fzE - terror"
+root: "fzE"
+root_ar: "فزع"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَزَع", "فزع"]
 ---
 
 # fzE - terror
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `فزع` — across all its lemmas the root occurs in 6 ayahs (4 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fzE - will terrified` · `فَزِعَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>kbr - greater` · `أَكْبَر` · 1 shared ayah
+- `Amn - secure` · `آمِن` · 1 shared ayah
+- `Hsnp - good` · `حَسَنَة` · 1 shared ayah
+- `jA' - came them` · `جاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Hsn - good` · `حسن` · 1 shared ayah
+- `Hzn - will grieve` · `حزن` · 1 shared ayah
+- `jy> - came them` · `جيأ` · 1 shared ayah
 
 ## Graph connections
 

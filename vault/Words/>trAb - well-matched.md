@@ -2,12 +2,43 @@
 type: word
 lemma: "أَتْراب"
 slug: ">trAb - well-matched"
+root: "trb"
+root_ar: "ترب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَتْراب", "أتراب"]
 ---
 
 # >trAb - well-matched
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ترب` — across all its lemmas the root occurs in 22 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `trAb - dust` · `تُراب` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 1 shared ayah
+- `Trf - glance` · `طَرْف` · 1 shared ayah
+- `qASrp - will companions modest` · `قاصِرَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 1 shared ayah
+- `Erb - bedouins` · `عرب` · 1 shared ayah
+- `Trf - glance` · `طرف` · 1 shared ayah
+- `qSr - will companions modest` · `قصر` · 1 shared ayah
 
 ## Graph connections
 

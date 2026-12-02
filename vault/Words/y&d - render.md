@@ -2,12 +2,42 @@
 type: word
 lemma: "يُؤَدِّ"
 slug: "y&d - render"
+root: ">dy"
+root_ar: "أدي"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُؤَدِّ", "يؤد"]
 ---
 
 # y&d - render
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 4 written forms
+- **Root:** `أدي` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>mn - you secure` · `أَمِنَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 1 shared ayah
+- `>mAnp - trusts` · `أَمانَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
 
 ## Graph connections
 

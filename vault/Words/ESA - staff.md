@@ -2,12 +2,42 @@
 type: word
 lemma: "عَصا"
 slug: "ESA - staff"
+root: "ESw"
+root_ar: "عصو"
 surah_count: 6
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَصا", "عصا"]
 ---
 
 # ESA - staff
+
+## At a glance
+
+- **Counts:** 6 surahs · 10 ayahs · 10 occurrences · 5 written forms
+- **Root:** `عصو` — across all its lemmas the root occurs in 12 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 6 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 3 shared ayahs
+- `Drb - strike` · `ضَرَبَ` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lqy - meeting` · `لقي` · 6 shared ayahs
+- `Drb - strike` · `ضرب` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `wHy - we revealed` · `وحي` · 3 shared ayahs
+- `$rb - drink` · `شرب` · 2 shared ayahs
 
 ## Graph connections
 

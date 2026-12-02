@@ -2,12 +2,48 @@
 type: word
 lemma: "مَسْجِد"
 slug: "msjd - al-masjid"
+root: "sjd"
+root_ar: "سجد"
 surah_count: 10
 ayah_count: 27
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسْجِد", "مسجد"]
 ---
 
 # msjd - al-masjid
+
+## At a glance
+
+- **Counts:** 10 surahs · 27 ayahs · 28 occurrences · 11 written forms
+- **Root:** `سجد` — across all its lemmas the root occurs in 81 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sjd - prostrate` · `سَجَدَ` · 27 ayahs
+- `sAjd - prostrating` · `ساجِد` · 23 ayahs
+- `sjwd - prostrate` · `سُجُود` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HrAm - al-haraam` · `حَرام` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `Elm - know` · `عَلِمَ` · 7 shared ayahs
+- `End - near` · `عِند` · 6 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 15 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
 
 ## Graph connections
 

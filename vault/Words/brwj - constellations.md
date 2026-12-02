@@ -2,12 +2,42 @@
 type: word
 lemma: "بُرُوج"
 slug: "brwj - constellations"
+root: "brj"
+root_ar: "برج"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُرُوج", "بروج"]
 ---
 
 # brwj - constellations
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `برج` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>drk - overtakes him` · `أَدْرَكَ` · 1 shared ayah
+- `End - near` · `عِند` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 3 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `End - near` · `عند` · 1 shared ayah
+- `Hdv - statement` · `حدث` · 1 shared ayah
+- `Hsn - good` · `حسن` · 1 shared ayah
 
 ## Graph connections
 

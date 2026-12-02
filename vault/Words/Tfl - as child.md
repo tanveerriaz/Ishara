@@ -2,12 +2,42 @@
 type: word
 lemma: "طِفْل"
 slug: "Tfl - as child"
+root: "Tfl"
+root_ar: "طفل"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طِفْل", "طفل"]
 ---
 
 # Tfl - as child
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `طفل` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `blg - he reached` · `بَلَغَ` · 3 shared ayahs
+- `>$d - maturity` · `أَشُدّ` · 2 shared ayahs
+- `>jl - term` · `أَجَل` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `blg - conveyance` · `بلغ` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `>jl - term` · `أجل` · 2 shared ayahs
 
 ## Graph connections
 

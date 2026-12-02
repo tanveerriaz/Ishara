@@ -2,12 +2,47 @@
 type: word
 lemma: "ظَلَّ"
 slug: "Zl - turns"
+root: "Zll"
+root_ar: "ظلل"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظَلَّ", "ظل"]
 ---
 
 # Zl - turns
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 8 written forms
+- **Root:** `ظلل` — across all its lemmas the root occurs in 31 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zl - shade` · `ظِلّ` · 14 ayahs
+- `Zlp - coverings` · `ظُلَّة` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `EAkf - devoted` · `عاكِف` · 2 shared ayahs
+- `b$r - give tidings` · `بُشِّرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Ekf - devoted` · `عكف` · 2 shared ayahs
+- `b$r - man` · `بشر` · 2 shared ayahs
 
 ## Graph connections
 

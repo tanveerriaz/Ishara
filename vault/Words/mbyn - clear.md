@@ -2,12 +2,50 @@
 type: word
 lemma: "مُبِين"
 slug: "mbyn - clear"
+root: "byn"
+root_ar: "بين"
 surah_count: 43
 ayah_count: 119
+occurrence_count: 119
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبِين", "مبين"]
 ---
 
 # mbyn - clear
+
+## At a glance
+
+- **Counts:** 43 surahs · 119 ayahs · 119 occurrences · 10 written forms
+- **Root:** `بين` — across all its lemmas the root occurs in 454 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byn - between them` · `بَيْن` · 217 ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 69 ayahs
+- `byn - makes clear` · `بَيَّنُ` · 35 ayahs
+- `tbyn - became clear` · `تَبَيَّنَ` · 17 ayahs
+- `mbynp - clear` · `مُبَيِّنَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 40 shared ayahs
+- `DlAl - error` · `ضَلال` · 19 shared ayahs
+- `ktAb - book` · `كِتاب` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `Ayp - signs` · `آيَة` · 15 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 40 shared ayahs
+- `allah - God` · `الله` · 30 shared ayahs
+- `>yy - signs` · `أيي` · 22 shared ayahs
+- `Dll - astray` · `ضلل` · 21 shared ayahs
+- `ktb - book` · `كتب` · 19 shared ayahs
 
 ## Graph connections
 

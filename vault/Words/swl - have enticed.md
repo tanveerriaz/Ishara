@@ -2,12 +2,42 @@
 type: word
 lemma: "سَوَّلَ"
 slug: "swl - have enticed"
+root: "swl"
+root_ar: "سول"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَوَّلَ", "سول"]
 ---
 
 # swl - have enticed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `سول` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `Sbr - patience` · `صَبْر` · 2 shared ayahs
+- `jmyl - good` · `جَمِيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

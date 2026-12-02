@@ -2,12 +2,42 @@
 type: word
 lemma: "تَحْت"
 slug: "tHt - underneath it"
+root: "tHt"
+root_ar: "تحت"
 surah_count: 30
 ayah_count: 50
+occurrence_count: 51
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَحْت", "تحت"]
 ---
 
 # tHt - underneath it
+
+## At a glance
+
+- **Counts:** 30 surahs · 50 ayahs · 51 occurrences · 10 written forms
+- **Root:** `تحت` — across all its lemmas the root occurs in 50 ayahs (30 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jry - flow` · `جَرَيْ` · 40 shared ayahs
+- `nhr - rivers` · `نَهَر` · 40 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 37 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 21 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jry - flow` · `جري` · 40 shared ayahs
+- `nhr - day` · `نهر` · 40 shared ayahs
+- `jnn - gardens` · `جنن` · 38 shared ayahs
+- `allah - God` · `الله` · 28 shared ayahs
+- `xld - abiding forever` · `خلد` · 21 shared ayahs
 
 ## Graph connections
 

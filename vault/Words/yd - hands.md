@@ -2,12 +2,42 @@
 type: word
 lemma: "يَد"
 slug: "yd - hands"
+root: "ydy"
+root_ar: "يدي"
 surah_count: 47
 ayah_count: 110
+occurrence_count: 120
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَد", "يد"]
 ---
 
 # yd - hands
+
+## At a glance
+
+- **Counts:** 47 surahs · 110 ayahs · 120 occurrences · 49 written forms
+- **Root:** `يدي` — across all its lemmas the root occurs in 110 ayahs (47 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 41 shared ayahs
+- `qAl - say` · `قالَ` · 32 shared ayahs
+- `kAn - is` · `كانَ` · 22 shared ayahs
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `xlf - behind them` · `خَلْف` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 53 shared ayahs
+- `byn - clear` · `بين` · 44 shared ayahs
+- `qwl - say` · `قول` · 33 shared ayahs
+- `>mn - believe` · `أمن` · 23 shared ayahs
+- `kwn - is` · `كون` · 22 shared ayahs
 
 ## Graph connections
 

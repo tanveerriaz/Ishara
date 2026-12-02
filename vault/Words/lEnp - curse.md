@@ -2,12 +2,46 @@
 type: word
 lemma: "لَعْنَة"
 slug: "lEnp - curse"
+root: "lEn"
+root_ar: "لعن"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَعْنَة", "لعنة"]
 ---
 
 # lEnp - curse
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 11 written forms
+- **Root:** `لعن` — across all its lemmas the root occurs in 36 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lEn - curse them` · `لَعَنَ` · 20 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+- `>tbE - he followed` · `أَتْبَعَ` · 3 shared ayahs
+- `ZAlm - wrongdoers` · `ظالِم` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `ywm - day` · `يوم` · 6 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `k*b - denied` · `كذب` · 3 shared ayahs
 
 ## Graph connections
 

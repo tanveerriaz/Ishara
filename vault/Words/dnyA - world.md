@@ -2,12 +2,47 @@
 type: word
 lemma: "دُنْيا"
 slug: "dnyA - world"
+root: "dnw"
+root_ar: "دنو"
 surah_count: 40
 ayah_count: 111
+occurrence_count: 115
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دُنْيا", "دنيا"]
 ---
 
 # dnyA - world
+
+## At a glance
+
+- **Counts:** 40 surahs · 111 ayahs · 115 occurrences · 4 written forms
+- **Root:** `دنو` — across all its lemmas the root occurs in 128 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>dnY - nearer` · `أَدْنَى` · 12 ayahs
+- `dAnyp - hanging low` · `دانِيَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HyAp - life` · `حَياة` · 65 shared ayahs
+- `Axr - hereafter` · `آخِر` · 54 shared ayahs
+- `kAn - is` · `كانَ` · 27 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 25 shared ayahs
+- `qAl - say` · `قالَ` · 23 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 66 shared ayahs
+- `allah - God` · `الله` · 55 shared ayahs
+- `>xr - hereafter` · `أخر` · 54 shared ayahs
+- `E*b - punishment` · `عذب` · 27 shared ayahs
+- `kwn - is` · `كون` · 27 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خَرَّ"
 slug: "xr - fell down"
+root: "xrr"
+root_ar: "خرر"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَرَّ", "خر"]
 ---
 
 # xr - fell down
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 9 written forms
+- **Root:** `خرر` — across all its lemmas the root occurs in 12 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `sAjd - prostrating` · `ساجِد` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `sjd - prostrate` · `سجد` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
 
 ## Graph connections
 

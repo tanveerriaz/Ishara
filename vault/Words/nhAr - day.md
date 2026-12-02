@@ -2,12 +2,46 @@
 type: word
 lemma: "نَهار"
 slug: "nhAr - day"
+root: "nhr"
+root_ar: "نهر"
 surah_count: 34
 ayah_count: 50
+occurrence_count: 57
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَهار", "نهار"]
 ---
 
 # nhAr - day
+
+## At a glance
+
+- **Counts:** 34 surahs · 50 ayahs · 57 occurrences · 13 written forms
+- **Root:** `نهر` — across all its lemmas the root occurs in 102 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nhr - rivers` · `نَهَر` · 51 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lyl - night` · `لَيْل` · 42 shared ayahs
+- `Ayp - signs` · `آيَة` · 13 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 12 shared ayahs
+- `qwm - people` · `قَوْم` · 11 shared ayahs
+- `$ms - sun` · `شَمْس` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lyl - night` · `ليل` · 42 shared ayahs
+- `allah - God` · `الله` · 14 shared ayahs
+- `qwm - upright` · `قوم` · 14 shared ayahs
+- `>yy - signs` · `أيي` · 13 shared ayahs
+- `jEl - we made` · `جعل` · 12 shared ayahs
 
 ## Graph connections
 

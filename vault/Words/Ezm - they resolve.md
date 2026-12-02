@@ -2,12 +2,46 @@
 type: word
 lemma: "عَزَمَ"
 slug: "Ezm - they resolve"
+root: "Ezm"
+root_ar: "عزم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَزَمَ", "عزم"]
 ---
 
 # Ezm - they resolve
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عزم` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ezm - determination` · `عَزْم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mErwf - fair manner` · `مَعْرُوف` · 2 shared ayahs
+- `qwl - speech` · `قَوْل` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Erf - fair manner` · `عرف` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
 
 ## Graph connections
 

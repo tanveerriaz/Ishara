@@ -2,12 +2,49 @@
 type: word
 lemma: "يُنكِرُ"
 slug: "ynkr - deny"
+root: "nkr"
+root_ar: "نكر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُنكِرُ", "ينكر"]
 ---
 
 # ynkr - deny
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `نكر` — across all its lemmas the root occurs in 37 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mnkr - wrong` · `مُنكَر` · 18 ayahs
+- `nkyr - my rejection` · `نَكِير` · 5 ayahs
+- `mnkr - knew him` · `مُنكِر` · 3 ayahs
+- `nkr - terrible` · `نُكْر` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>ry - show me` · `أَرَيْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wb - place return` · `أوب` · 1 shared ayah
 
 ## Graph connections
 

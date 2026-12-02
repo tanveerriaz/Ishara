@@ -2,12 +2,47 @@
 type: word
 lemma: "نار"
 slug: "nAr - fire"
+root: "nwr"
+root_ar: "نور"
 surah_count: 57
 ayah_count: 138
+occurrence_count: 145
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نار"]
 ---
 
 # nAr - fire
+
+## At a glance
+
+- **Counts:** 57 surahs · 138 ayahs · 145 occurrences · 24 written forms
+- **Root:** `نور` — across all its lemmas the root occurs in 174 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nwr - light` · `نُور` · 33 ayahs
+- `mnyr - enlightening` · `مُنِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 41 shared ayahs
+- `kAn - is` · `كانَ` · 28 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 27 shared ayahs
+- `rb - lord` · `رَبّ` · 25 shared ayahs
+- `ywm - day` · `يَوْم` · 24 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 54 shared ayahs
+- `qwl - say` · `قول` · 42 shared ayahs
+- `kfr - disbelieve` · `كفر` · 37 shared ayahs
+- `kwn - is` · `كون` · 28 shared ayahs
+- `rbb - Lord` · `ربب` · 25 shared ayahs
 
 ## Graph connections
 

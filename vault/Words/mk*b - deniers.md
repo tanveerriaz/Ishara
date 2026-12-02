@@ -2,12 +2,50 @@
 type: word
 lemma: "مُكَذِّب"
 slug: "mk*b - deniers"
+root: "k*b"
+root_ar: "كذب"
 surah_count: 11
 ayah_count: 21
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُكَذِّب", "مكذب"]
 ---
 
 # mk*b - deniers
+
+## At a glance
+
+- **Counts:** 11 surahs · 21 ayahs · 21 occurrences · 5 written forms
+- **Root:** `كذب` — across all its lemmas the root occurs in 257 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `k*b - denied` · `كَذَّبَ` · 163 ayahs
+- `kA*b - liars` · `كاذِب` · 32 ayahs
+- `k*b - lie` · `كَذِب` · 31 ayahs
+- `k*b - lied` · `كَذَبَ` · 11 ayahs
+- `k*Ab - liar` · `كَذّاب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 4 shared ayahs
+- `kyf - how` · `كَيْف` · 4 shared ayahs
+- `nZr - see` · `نَظَرَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 12 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `Eqb - end` · `عقب` · 4 shared ayahs
+- `kyf - how` · `كيف` · 4 shared ayahs
+- `nZr - see` · `نظر` · 4 shared ayahs
 
 ## Graph connections
 

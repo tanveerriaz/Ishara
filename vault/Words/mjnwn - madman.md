@@ -2,12 +2,50 @@
 type: word
 lemma: "مَجْنُون"
 slug: "mjnwn - madman"
+root: "jnn"
+root_ar: "جنن"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَجْنُون", "مجنون"]
 ---
 
 # mjnwn - madman
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 7 written forms
+- **Root:** `جنن` — across all its lemmas the root occurs in 196 ayahs (70 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 143 ayahs
+- `jn - gardens` · `جِنّ` · 22 ayahs
+- `jnp - madness` · `جِنَّة` · 9 ayahs
+- `jAn - any jinn` · `جانّ` · 7 ayahs
+- `jnp - as cover` · `جُنَّة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `nEmp - favor` · `نِعْمَة` · 2 shared ayahs
+- `qbl - before` · `قَبْل` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 8 shared ayahs
+- `*kr - reminder` · `ذكر` · 3 shared ayahs
+- `nEm - favor` · `نعم` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "قَوْم"
 slug: "qwm - people"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 55
 ayah_count: 347
+occurrence_count: 383
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَوْم", "قوم"]
 ---
 
 # qwm - people
+
+## At a glance
+
+- **Counts:** 55 surahs · 347 ayahs · 383 occurrences · 66 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+- `qA}m - standing` · `قائِم` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 137 shared ayahs
+- `kAn - is` · `كانَ` · 77 shared ayahs
+- `rb - lord` · `رَبّ` · 67 shared ayahs
+- `Ayp - signs` · `آيَة` · 57 shared ayahs
+- `Amn - believe` · `آمَنَ` · 50 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 139 shared ayahs
+- `allah - God` · `الله` · 123 shared ayahs
+- `kwn - is` · `كون` · 79 shared ayahs
+- `>yy - signs` · `أيي` · 69 shared ayahs
+- `rbb - Lord` · `ربب` · 67 shared ayahs
 
 ## Graph connections
 

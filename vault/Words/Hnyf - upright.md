@@ -2,12 +2,42 @@
 type: word
 lemma: "حَنِيف"
 slug: "Hnyf - upright"
+root: "Hnf"
+root_ar: "حنف"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَنِيف", "حنيف"]
 ---
 
 # Hnyf - upright
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 5 written forms
+- **Root:** `حنف` — across all its lemmas the root occurs in 12 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m$rk - polytheists` · `مُشْرِك` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `dyn - religion` · `دِين` · 5 shared ayahs
+- `mlp - religion` · `مِلَّة` · 5 shared ayahs
+- `wjh - faces` · `وَجْه` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rk - polytheists` · `شرك` · 9 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `dyn - judgment` · `دين` · 5 shared ayahs
+- `mll - religion` · `ملل` · 5 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "دَعْوَة"
 slug: "dEwp - call"
+root: "dEw"
+root_ar: "دعو"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَعْوَة", "دعوة"]
 ---
 
 # dEwp - call
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `دعو` — across all its lemmas the root occurs in 182 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dEA - call` · `دَعا` · 155 ayahs
+- `dEA' - call` · `دُعاء` · 21 ayahs
+- `dAEy - caller` · `داعِي` · 4 ayahs
+- `dEwY - plea` · `دَعْوَى` · 3 ayahs
+- `ydE - they call` · `يَدَّعُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jybt - respond` · `أُجِيبَت` · 3 shared ayahs
+- `AstjAb - respond` · `اسْتَجابَ` · 2 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qryb - near` · `قَرِيب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jwb - respond` · `جوب` · 4 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `qrb - near` · `قرب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

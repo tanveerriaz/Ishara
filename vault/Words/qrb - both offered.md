@@ -2,12 +2,50 @@
 type: word
 lemma: "قَرَّبَ"
 slug: "qrb - both offered"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَرَّبَ", "قرب"]
 ---
 
 # qrb - both offered
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `>qrb - nearer` · `أَقْرَب` · 18 ayahs
+- `qrbY - relatives` · `قُرْبَى` · 15 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `mqrb - brought near` · `مُقَرَّب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `zlfY - position` · `زُلْفَى` · 2 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>ymn - right` · `أَيْمَن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `zlf - position` · `زلف` · 2 shared ayahs
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>dm - o adam` · `أدم` · 1 shared ayah
 
 ## Graph connections
 

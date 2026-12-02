@@ -2,12 +2,42 @@
 type: word
 lemma: "غابِر"
 slug: "gAbr - remain behind"
+root: "gbr"
+root_ar: "غبر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غابِر", "غابر"]
 ---
 
 # gAbr - remain behind
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 1 written form
+- **Root:** `غبر` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amr>t - wife` · `امْرَأَت` · 5 shared ayahs
+- `>hl - people` · `أَهْل` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>njY - we saved` · `أَنجَى` · 2 shared ayahs
+- `Ejwz - old woman` · `عَجُوز` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mr> - wife` · `مرأ` · 5 shared ayahs
+- `>hl - people` · `أهل` · 4 shared ayahs
+- `njw - we saved` · `نجو` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `Ejz - old woman` · `عجز` · 2 shared ayahs
 
 ## Graph connections
 

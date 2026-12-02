@@ -2,12 +2,46 @@
 type: word
 lemma: "طَيِّبَة"
 slug: "Tybp - good things"
+root: "Tyb"
+root_ar: "طيب"
 surah_count: 19
 ayah_count: 28
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَيِّبَة", "طيبة"]
 ---
 
 # Tybp - good things
+
+## At a glance
+
+- **Counts:** 19 surahs · 28 ayahs · 30 occurrences · 17 written forms
+- **Root:** `طيب` — across all its lemmas the root occurs in 46 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Tyb - good` · `طَيِّب` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rzq - provides you` · `رَزَقَ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `>Hl - made lawful` · `أَحَلَّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rzq - provision` · `رزق` · 13 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `>kl - eat` · `أكل` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "مَمات"
 slug: "mmAt - my dying"
+root: "mwt"
+root_ar: "موت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَمات", "ممات"]
 ---
 
 # mmAt - my dying
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `موت` — across all its lemmas the root occurs in 143 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mwt - death` · `مَوْت` · 47 ayahs
+- `mAt - died` · `ماتَ` · 38 ayahs
+- `myt - dead` · `مَيِّت` · 32 ayahs
+- `>mAt - causes death` · `أَماتَ` · 20 ayahs
+- `mytp - dead animals` · `مَيْتَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>*Aq - surely` · `أَذاقَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `DEf - double` · `ضِعْف` · 1 shared ayah
+- `EAlm - worlds` · `عالَم` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `DEf - weak` · `ضعف` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

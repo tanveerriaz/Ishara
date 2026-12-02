@@ -2,12 +2,46 @@
 type: word
 lemma: "أُوذِيَ"
 slug: ">w*y - hurt"
+root: ">*y"
+root_ar: "أذي"
 surah_count: 9
 ayah_count: 13
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُوذِيَ", "أوذي"]
 ---
 
 # >w*y - hurt
+
+## At a glance
+
+- **Counts:** 9 surahs · 13 ayahs · 15 occurrences · 11 written forms
+- **Root:** `أذي` — across all its lemmas the root occurs in 22 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>*Y - hurt` · `أَذًى` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `rswl - messenger` · `رَسُول` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `rsl - messenger` · `رسل` · 5 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "خاشِع"
 slug: "xA$E - humbled"
+root: "x$E"
+root_ar: "خشع"
 surah_count: 13
 ayah_count: 13
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خاشِع", "خاشع"]
 ---
 
 # xA$E - humbled
+
+## At a glance
+
+- **Counts:** 13 surahs · 13 ayahs · 14 occurrences · 11 written forms
+- **Root:** `خشع` — across all its lemmas the root occurs in 16 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 4 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `r>Y - you see` · `رَأَى` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bSr - all-seer` · `بصر` · 4 shared ayahs
+- `*ll - humiliation` · `ذلل` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

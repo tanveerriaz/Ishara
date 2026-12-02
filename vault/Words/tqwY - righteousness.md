@@ -2,12 +2,48 @@
 type: word
 lemma: "تَقْوَى"
 slug: "tqwY - righteousness"
+root: "wqy"
+root_ar: "وقي"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَقْوَى", "تقوى"]
 ---
 
 # tqwY - righteousness
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 17 occurrences · 11 written forms
+- **Root:** `وقي` — across all its lemmas the root occurs in 237 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtqY - fear` · `اتَّقَى` · 158 ayahs
+- `mtqy - righteous` · `مُتَّقي` · 49 ayahs
+- `wqY - save us` · `وَقَى` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `qlb - hearts` · `قَلْب` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
 
 ## Graph connections
 

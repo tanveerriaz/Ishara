@@ -14,31 +14,31 @@ The Ranks · 14 ayahs
 
 ## Words in this surah (graph)
 
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[zAg - deviated]] — `زاغَ` · deviated
-- [[Asm - name]] — `اسْم` · name
-- [[<slAm - pretense islam]] — `إِسْلام` · pretense islam
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[>Tf> - extinguish]] — `أَطْفَأَ` · extinguish
-- [[ZAhr - apparent]] — `ظاهِر` · apparent
-- [[byn - between them]] — `بَيْن` · between them
-- [[>njY - we saved]] — `أَنجَى` · we saved
-- [[sHr - magic]] — `سِحْر` · magic
-- [[bEd - after]] — `بَعْد` · after
-- [[AftrY - invent]] — `افْتَرَى` · invent
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[Sf - rows]] — `صَفّ` · rows
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[mAl - wealth]] — `مال` · wealth
+- [[>y - o you]] — `أَيّ` · o you
 - [[>Hbb - love]] — `أَحْبَبْ` · love
-- [[nSr - help]] — `نَصْر` · help
-- [[mb$r - as bearer glad]] — `مُبَشِّر` · as bearer glad
-- [[Tybp - good things]] — `طَيِّبَة` · good things
-- [[Edw - enemy]] — `عَدُوّ` · enemy
+- [[Abn - son]] — `ابْن` · son
 - [[Elm - know]] — `عَلِمَ` · know
+- [[bnY - children]] — `بُنَىّ` · children
+- [[fEl - you do]] — `فَعَلَ` · you do
+- [[hdY - guide]] — `هَدَى` · guide
+- [[kAn - is]] — `كانَ` · is
+- [[krh - dislike it]] — `كَرِهَ` · dislike it
+- [[qwm - people]] — `قَوْم` · people
+- [[sbyl - way]] — `سَبِيل` · way
+- [[*nb - sins]] — `ذَنب` · sins
+- [[<slAm - pretense islam]] — `إِسْلام` · pretense islam
+- [[>SbH - they became]] — `أَصْبَحَ` · they became
+- [[>Tf> - extinguish]] — `أَطْفَأَ` · extinguish
+- [[>Zhr - manifest it]] — `أَظْهَرَ` · manifest it
+- [[>Zlm - more unjust]] — `أَظْلَم` · more unjust
+- [[>dxl - will admit]] — `أُدْخِلَ` · will admit
+- [[>fwAh - mouths]] — `أَفْواه` · mouths
+- [[>lym - painful]] — `أَلِيم` · painful
+- [[>njY - we saved]] — `أَنجَى` · we saved
 
 ## Roots
 

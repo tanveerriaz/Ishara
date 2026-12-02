@@ -2,12 +2,48 @@
 type: word
 lemma: "أَحَقّ"
 slug: ">Hq - more worthy"
+root: "Hqq"
+root_ar: "حقق"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحَقّ", "أحق"]
 ---
 
 # >Hq - more worthy
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 2 written forms
+- **Root:** `حقق` — across all its lemmas the root occurs in 263 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hq - truth` · `حَقّ` · 231 ayahs
+- `Hq - was obligated` · `حَقَّ` · 20 ayahs
+- `yHq - justify` · `يُحِقَّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `>wl - first` · `أَوَّل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَكْبَرَ"
 slug: "Astkbr - were arrogant"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 24
 ayah_count: 40
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَكْبَرَ", "استكبر"]
 ---
 
 # Astkbr - were arrogant
+
+## At a glance
+
+- **Counts:** 24 surahs · 40 ayahs · 40 occurrences · 15 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+- `kbyrp - great` · `كَبِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 22 shared ayahs
+- `qAl - say` · `قالَ` · 19 shared ayahs
+- `Ayp - signs` · `آيَة` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `qwm - people` · `قَوْم` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 22 shared ayahs
+- `qwl - say` · `قول` · 19 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `>yy - signs` · `أيي` · 9 shared ayahs
+- `kfr - disbelieve` · `كفر` · 9 shared ayahs
 
 ## Graph connections
 

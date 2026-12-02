@@ -2,12 +2,42 @@
 type: word
 lemma: "يَهْبِطُ"
 slug: "yhbT - go down"
+root: "hbT"
+root_ar: "هبط"
 surah_count: 4
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَهْبِطُ", "يهبط"]
 ---
 
 # yhbT - go down
+
+## At a glance
+
+- **Counts:** 4 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `هبط` — across all its lemmas the root occurs in 8 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Edw - enemy` · `عَدُوّ` · 3 shared ayahs
+- `bED - others` · `بَعْض` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `Edw - enemy` · `عدو` · 4 shared ayahs
+- `xrj - brings forth` · `خرج` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `bED - others` · `بعض` · 3 shared ayahs
 
 ## Graph connections
 

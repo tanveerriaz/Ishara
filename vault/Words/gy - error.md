@@ -2,12 +2,48 @@
 type: word
 lemma: "غَيّ"
 slug: "gy - error"
+root: "gwy"
+root_ar: "غوي"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَيّ", "غي"]
 ---
 
 # gy - error
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `غوي` — across all its lemmas the root occurs in 18 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>gwy - you have sent` · `أَغْوَيْ` · 6 ayahs
+- `gAwy - deviators` · `غاوي` · 6 ayahs
+- `gwY - erred` · `غَوَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `r$d - right path` · `رُشْد` · 2 shared ayahs
+- `$hwp - passions` · `شَهَوَة` · 1 shared ayah
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `r$d - right path` · `رشد` · 2 shared ayahs
+- `$hw - they desire` · `شهو` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
 
 ## Graph connections
 

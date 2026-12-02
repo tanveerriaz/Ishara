@@ -2,12 +2,42 @@
 type: word
 lemma: "تَرَكَ"
 slug: "trk - we left"
+root: "trk"
+root_ar: "ترك"
 surah_count: 20
 ayah_count: 34
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَرَكَ", "ترك"]
 ---
 
 # trk - we left
+
+## At a glance
+
+- **Counts:** 20 surahs · 34 ayahs · 40 occurrences · 25 written forms
+- **Root:** `ترك` — across all its lemmas the root occurs in 37 ayahs (20 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `Axr - hereafter` · `آخِر` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `>qrb - nearer` · `أَقْرَب` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `>xr - hereafter` · `أخر` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 7 shared ayahs
 
 ## Graph connections
 

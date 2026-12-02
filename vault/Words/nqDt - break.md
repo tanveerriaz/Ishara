@@ -2,12 +2,42 @@
 type: word
 lemma: "نَقَضَتْ"
 slug: "nqDt - break"
+root: "nqD"
+root_ar: "نقض"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَقَضَتْ", "نقضت"]
 ---
 
 # nqDt - break
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `نقض` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ehd - covenant` · `عَهْد` · 5 shared ayahs
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+- `myvAq - covenant` · `مِيثاق` · 3 shared ayahs
+- `>fsd - spread corruption` · `أَفْسَدُ` · 2 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ehd - covenant` · `عهد` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `bEd - after` · `بعد` · 4 shared ayahs
+- `wvq - covenant` · `وثق` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
 
 ## Graph connections
 

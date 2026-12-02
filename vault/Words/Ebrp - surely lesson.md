@@ -2,12 +2,42 @@
 type: word
 lemma: "عِبْرَة"
 slug: "Ebrp - surely lesson"
+root: "Ebr"
+root_ar: "عبر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِبْرَة", "عبرة"]
 ---
 
 # Ebrp - surely lesson
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `عبر` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>sqy - we give you` · `أَسْقَيْ` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `bTn - bellies` · `بَطْن` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `bTn - bellies` · `بطن` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

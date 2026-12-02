@@ -2,12 +2,47 @@
 type: word
 lemma: "نَفَعَ"
 slug: "nfE - benefits"
+root: "nfE"
+root_ar: "نفع"
 surah_count: 24
 ayah_count: 31
+occurrence_count: 31
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَفَعَ", "نفع"]
 ---
 
 # nfE - benefits
+
+## At a glance
+
+- **Counts:** 24 surahs · 31 ayahs · 31 occurrences · 17 written forms
+- **Root:** `نفع` — across all its lemmas the root occurs in 49 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nfE - benefit` · `نَفْع` · 11 ayahs
+- `mnAfE - benefits` · `مَنافِع` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `ywm - day` · `يَوْم` · 10 shared ayahs
+- `yDr - harms them` · `يَضُرَّ` · 8 shared ayahs
+- `dwn - besides` · `دُون` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `ywm - day` · `يوم` · 10 shared ayahs
+- `Drr - adversity` · `ضرر` · 8 shared ayahs
+- `dwn - besides` · `دون` · 6 shared ayahs
 
 ## Graph connections
 

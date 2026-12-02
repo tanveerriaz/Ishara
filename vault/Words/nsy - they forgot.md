@@ -2,12 +2,46 @@
 type: word
 lemma: "نَسِيَ"
 slug: "nsy - they forgot"
+root: "nsy"
+root_ar: "نسي"
 surah_count: 17
 ayah_count: 30
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَسِيَ", "نسي"]
 ---
 
 # nsy - they forgot
+
+## At a glance
+
+- **Counts:** 17 surahs · 30 ayahs · 35 occurrences · 24 written forms
+- **Root:** `نسي` — across all its lemmas the root occurs in 37 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nsY - so he made` · `أَنسَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `ywm - day` · `يَوْم` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `*kr - they reminded` · `ذُكِّرَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 12 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `>x* - take` · `أخذ` · 9 shared ayahs
+- `*kr - reminder` · `ذكر` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
 
 ## Graph connections
 

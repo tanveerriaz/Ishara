@@ -2,12 +2,42 @@
 type: word
 lemma: "ضِياء"
 slug: "DyA' - light"
+root: "Dw>"
+root_ar: "ضوأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضِياء", "ضياء"]
 ---
 
 # DyA' - light
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ضوأ` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
 
 ## Graph connections
 

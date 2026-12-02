@@ -2,12 +2,42 @@
 type: word
 lemma: "قَبْر"
 slug: "qbr - graves"
+root: "qbr"
+root_ar: "قبر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَبْر", "قبر"]
 ---
 
 # qbr - graves
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `قبر` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>bdA - ever` · `أَبَدًا` · 1 shared ayah
+- `>smE - cause hear` · `أَسْمَعَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `mwt - death` · `موت` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "إِيمان"
 slug: "<ymAn - faith"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 21
 ayah_count: 41
+occurrence_count: 45
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِيمان", "إيمان"]
 ---
 
 # <ymAn - faith
+
+## At a glance
+
+- **Counts:** 21 surahs · 41 ayahs · 45 occurrences · 28 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+- `Amn - secure` · `آمِن` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 15 shared ayahs
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `qlb - hearts` · `قَلْب` · 10 shared ayahs
+- `bEd - after` · `بَعْد` · 9 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `kfr - disbelieve` · `كفر` · 20 shared ayahs
+- `kwn - is` · `كون` · 15 shared ayahs
+- `qwl - say` · `قول` · 13 shared ayahs
+- `qlb - hearts` · `قلب` · 11 shared ayahs
 
 ## Graph connections
 

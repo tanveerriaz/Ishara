@@ -2,12 +2,46 @@
 type: word
 lemma: "مُتَرَبِّص"
 slug: "mtrbS - waiting"
+root: "rbS"
+root_ar: "ربص"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُتَرَبِّص", "متربص"]
 ---
 
 # mtrbS - waiting
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ربص` — across all its lemmas the root occurs in 12 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `trbS - so wait` · `تَرَبَّصْ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `<HdY - one them` · `إِحْدَى` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `AhtdY - guided` · `اهْتَدَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
 
 ## Graph connections
 

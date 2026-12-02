@@ -2,12 +2,46 @@
 type: word
 lemma: "عَنِيد"
 slug: "Enyd - obstinate"
+root: "End"
+root_ar: "عند"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَنِيد", "عنيد"]
 ---
 
 # Enyd - obstinate
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `عند` — across all its lemmas the root occurs in 189 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `End - near` · `عِند` · 185 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `jbAr - tyrant` · `جَبّار` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `jbr - tyrant` · `جبر` · 2 shared ayahs
+- `>mr - command` · `أمر` · 1 shared ayah
+- `ESy - they disobeyed` · `عصي` · 1 shared ayah
 
 ## Graph connections
 

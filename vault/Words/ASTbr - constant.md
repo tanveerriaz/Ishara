@@ -2,12 +2,49 @@
 type: word
 lemma: "اصْطَبِرْ"
 slug: "ASTbr - constant"
+root: "Sbr"
+root_ar: "صبر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اصْطَبِرْ", "اصطبر"]
 ---
 
 # ASTbr - constant
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `صبر` — across all its lemmas the root occurs in 93 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Sbr - patient` · `صَبَرَ` · 56 ayahs
+- `SAbr - patient ones` · `صابِر` · 20 ayahs
+- `Sbr - patience` · `صَبْر` · 15 ayahs
+- `SbAr - patient` · `صَبّار` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>mr - enjoin` · `أَمَرَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Artqb - watch` · `ارْتَقِبْ` · 1 shared ayah
+- `EAqbp - end` · `عاقِبَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Ebd - worship` · `عبد` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

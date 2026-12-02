@@ -2,12 +2,42 @@
 type: word
 lemma: "مَعِيشَة"
 slug: "mEy$p - life"
+root: "Ey$"
+root_ar: "عيش"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعِيشَة", "معيشة"]
 ---
 
 # mEy$p - life
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عيش` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>EmY - blind` · `أَعْمَى` · 1 shared ayah
+- `>ErD - turn away` · `أَعْرَضَ` · 1 shared ayah
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Emy - blind` · `عمي` · 1 shared ayah
+- `ErD - turn away` · `عرض` · 1 shared ayah
+- `H$r - will gathered` · `حشر` · 1 shared ayah
 
 ## Graph connections
 

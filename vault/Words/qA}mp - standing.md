@@ -2,12 +2,50 @@
 type: word
 lemma: "قائِمَة"
 slug: "qA}mp - standing"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قائِمَة", "قائمة"]
 ---
 
 # qA}mp - standing
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Zn - thought` · `ظَنَّ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sAEp - hour` · `ساعَة` · 2 shared ayahs
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>*Aq - surely` · `أَذاقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Znn - assumption` · `ظنن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `swE - hour` · `سوع` · 2 shared ayahs
+- `*wq - taste` · `ذوق` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "دَمَّرَ"
 slug: "dmr - we destroyed"
+root: "dmr"
+root_ar: "دمر"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَمَّرَ", "دمر"]
 ---
 
 # dmr - we destroyed
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `دمر` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Axr - other` · `آخَر` · 2 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
 
 ## Graph connections
 

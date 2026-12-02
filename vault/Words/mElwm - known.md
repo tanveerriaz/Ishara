@@ -2,12 +2,50 @@
 type: word
 lemma: "مَعْلُوم"
 slug: "mElwm - known"
+root: "Elm"
+root_ar: "علم"
 surah_count: 7
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعْلُوم", "معلوم"]
 ---
 
 # mElwm - known
+
+## At a glance
+
+- **Counts:** 7 surahs · 11 ayahs · 11 occurrences · 3 written forms
+- **Root:** `علم` — across all its lemmas the root occurs in 728 ayahs (85 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Elm - know` · `عَلِمَ` · 340 ayahs
+- `Elym - all-knower` · `عَلِيم` · 163 ayahs
+- `Elm - knowledge` · `عِلْم` · 102 ayahs
+- `EAlm - worlds` · `عالَم` · 73 ayahs
+- `>Elm - knowing` · `أَعْلَم` · 44 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+- `myqAt - appointment` · `مِيقات` · 2 shared ayahs
+- `qdr - due measure` · `قَدَر` · 2 shared ayahs
+- `wqt - time` · `وَقْت` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 5 shared ayahs
+- `wqt - appointment` · `وقت` · 4 shared ayahs
+- `jmE - all` · `جمع` · 2 shared ayahs
+- `qdr - all-powerful` · `قدر` · 2 shared ayahs
+- `$rb - drink` · `شرب` · 1 shared ayah
 
 ## Graph connections
 

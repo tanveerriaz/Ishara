@@ -2,12 +2,46 @@
 type: word
 lemma: "مَنام"
 slug: "mnAm - dream"
+root: "nwm"
+root_ar: "نوم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَنام", "منام"]
 ---
 
 # mnAm - dream
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `نوم` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nwm - sleep` · `نَوْم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*bH - you slaughter` · `ذُبِحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
 
 ## Graph connections
 

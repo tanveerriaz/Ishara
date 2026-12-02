@@ -2,12 +2,50 @@
 type: word
 lemma: "صِدِّيق"
 slug: "Sdyq - truthful"
+root: "Sdq"
+root_ar: "صدق"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صِدِّيق", "صديق"]
 ---
 
 # Sdyq - truthful
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `صدق` — across all its lemmas the root occurs in 144 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAdq - truthful` · `صادِق` · 59 ayahs
+- `mSdq - confirming` · `مُصَدِّق` · 18 ayahs
+- `Sdq - true` · `صَدَقَ` · 15 ayahs
+- `Sdq - truth` · `صِدْق` · 13 ayahs
+- `Sdqp - charities` · `صَدَقَة` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nby - prophet` · `نَبِيّ` · 3 shared ayahs
+- `$hyd - witness` · `شَهِيد` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nb> - prophet` · `نبأ` · 3 shared ayahs
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

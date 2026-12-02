@@ -2,12 +2,49 @@
 type: word
 lemma: "يَسْتَبْدِلْ"
 slug: "ystbdl - would you exchange"
+root: "bdl"
+root_ar: "بدل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَبْدِلْ", "يستبدل"]
 ---
 
 # ystbdl - would you exchange
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بدل` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bdl - but changed` · `بَدَّلَ` · 21 ayahs
+- `tbdyl - change` · `تَبْدِيل` · 7 ayahs
+- `ybdl - would change them` · `يُبْدِلَ` · 3 ayahs
+- `ytbdl - exchange` · `يَتَبَدَّلِ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gyr - without` · `غَيْر` · 3 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `gyr - without` · `غير` · 3 shared ayahs
+- `dEw - call` · `دعو` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

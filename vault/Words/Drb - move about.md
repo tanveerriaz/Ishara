@@ -2,12 +2,46 @@
 type: word
 lemma: "ضَرْب"
 slug: "Drb - move about"
+root: "Drb"
+root_ar: "ضرب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَرْب", "ضرب"]
 ---
 
 # Drb - move about
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ضرب` — across all its lemmas the root occurs in 54 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Drb - strike` · `ضَرَبَ` · 51 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$dd - we strengthened` · `شَدَدْ` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
 
 ## Graph connections
 

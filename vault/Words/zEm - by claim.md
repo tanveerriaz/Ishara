@@ -2,12 +2,46 @@
 type: word
 lemma: "زَعْم"
 slug: "zEm - by claim"
+root: "zEm"
+root_ar: "زعم"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَعْم", "زعم"]
 ---
 
 # zEm - by claim
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `زعم` — across all its lemmas the root occurs in 16 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zEm - claim` · `زَعَمَ` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hrv - harvest` · `حَرْث` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nEm - cattle` · `نَعَم` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hrv - harvest` · `حرث` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nEm - favor` · `نعم` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

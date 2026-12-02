@@ -2,12 +2,42 @@
 type: word
 lemma: "أَبْرَحَ"
 slug: ">brH - will i leave"
+root: "brH"
+root_ar: "برح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبْرَحَ", "أبرح"]
 ---
 
 # >brH - will i leave
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `برح` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+- `>b - father` · `أَب` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>x* - we took` · `أَخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
 
 ## Graph connections
 

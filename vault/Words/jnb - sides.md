@@ -2,12 +2,48 @@
 type: word
 lemma: "جَنب"
 slug: "jnb - sides"
+root: "jnb"
+root_ar: "جنب"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَنب", "جنب"]
 ---
 
 # jnb - sides
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 8 written forms
+- **Root:** `جنب` — across all its lemmas the root occurs in 31 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAnb - side` · `جانِب` · 9 ayahs
+- `Ajtnb - avoid` · `اجْتَنَبُ` · 8 ayahs
+- `jnb - farther away` · `جُنُب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 3 shared ayahs
+- `qA}m - standing` · `قائِم` · 3 shared ayahs
+- `dEA - call` · `دَعا` · 2 shared ayahs
+- `nAr - fire` · `نار` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `*kr - reminder` · `ذكر` · 3 shared ayahs
+- `qEd - sit` · `قعد` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
 
 ## Graph connections
 

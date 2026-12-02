@@ -2,12 +2,47 @@
 type: word
 lemma: "ظُلَّة"
 slug: "Zlp - coverings"
+root: "Zll"
+root_ar: "ظلل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظُلَّة", "ظلة"]
 ---
 
 # Zlp - coverings
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 6 occurrences · 6 written forms
+- **Root:** `ظلل` — across all its lemmas the root occurs in 31 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zl - shade` · `ظِلّ` · 14 ayahs
+- `Zl - turns` · `ظَلَّ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `fwq - above them` · `فَوْق` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `fwq - above them` · `فوق` · 2 shared ayahs
+- `wqy - fear` · `وقي` · 2 shared ayahs
 
 ## Graph connections
 

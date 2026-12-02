@@ -2,12 +2,50 @@
 type: word
 lemma: "كَذَّبَ"
 slug: "k*b - denied"
+root: "k*b"
+root_ar: "كذب"
 surah_count: 52
 ayah_count: 163
+occurrence_count: 176
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَذَّبَ", "كذب"]
 ---
 
 # k*b - denied
+
+## At a glance
+
+- **Counts:** 52 surahs · 163 ayahs · 176 occurrences · 35 written forms
+- **Root:** `كذب` — across all its lemmas the root occurs in 257 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kA*b - liars` · `كاذِب` · 32 ayahs
+- `k*b - lie` · `كَذِب` · 31 ayahs
+- `mk*b - deniers` · `مُكَذِّب` · 21 ayahs
+- `k*b - lied` · `كَذَبَ` · 11 ayahs
+- `k*Ab - liar` · `كَذّاب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 44 shared ayahs
+- `rb - lord` · `رَبّ` · 44 shared ayahs
+- `kAn - is` · `كانَ` · 42 shared ayahs
+- `>y - o you` · `أَيّ` · 31 shared ayahs
+- `AlA' - favors` · `آلاء` · 31 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 75 shared ayahs
+- `rbb - Lord` · `ربب` · 44 shared ayahs
+- `kwn - is` · `كون` · 42 shared ayahs
+- `>lw - favors` · `ألو` · 31 shared ayahs
+- `rsl - messenger` · `رسل` · 28 shared ayahs
 
 ## Graph connections
 

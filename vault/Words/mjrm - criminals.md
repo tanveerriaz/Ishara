@@ -2,12 +2,47 @@
 type: word
 lemma: "مُجْرِم"
 slug: "mjrm - criminals"
+root: "jrm"
+root_ar: "جرم"
 surah_count: 32
 ayah_count: 52
+occurrence_count: 52
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُجْرِم", "مجرم"]
 ---
 
 # mjrm - criminals
+
+## At a glance
+
+- **Counts:** 32 surahs · 52 ayahs · 52 occurrences · 12 written forms
+- **Root:** `جرم` — across all its lemmas the root occurs in 65 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>jrm - committed crimes` · `أَجْرَمُ` · 5 ayahs
+- `jrm - doubt` · `جَرَم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `qwm - people` · `قَوْم` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 10 shared ayahs
+- `Ayp - signs` · `آيَة` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 14 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 10 shared ayahs
+- `>yy - signs` · `أيي` · 8 shared ayahs
 
 ## Graph connections
 

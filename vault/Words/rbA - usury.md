@@ -2,12 +2,46 @@
 type: word
 lemma: "رِبا"
 slug: "rbA - usury"
+root: "rbw"
+root_ar: "ربو"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِبا", "ربا"]
 ---
 
 # rbA - usury
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 7 occurrences · 4 written forms
+- **Root:** `ربو` — across all its lemmas the root occurs in 15 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rbt - it swells` · `رَبَتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>kl - eat` · `أكل` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

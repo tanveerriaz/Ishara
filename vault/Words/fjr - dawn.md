@@ -2,12 +2,47 @@
 type: word
 lemma: "فَجْر"
 slug: "fjr - dawn"
+root: "fjr"
+root_ar: "فجر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَجْر", "فجر"]
 ---
 
 # fjr - dawn
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 6 occurrences · 3 written forms
+- **Root:** `فجر` — across all its lemmas the root occurs in 21 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fjrt - we caused gush` · `فُجِّرَتْ` · 6 ayahs
+- `fjAr - wicked` · `فُجّار` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 2 shared ayahs
+- `byn - makes clear` · `بَيَّنُ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `lyl - night` · `لَيْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Slw - prayer` · `صلو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

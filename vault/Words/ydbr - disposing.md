@@ -2,12 +2,50 @@
 type: word
 lemma: "يُدَبِّرُ"
 slug: "ydbr - disposing"
+root: "dbr"
+root_ar: "دبر"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُدَبِّرُ", "يدبر"]
 ---
 
 # ydbr - disposing
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `دبر` — across all its lemmas the root occurs in 44 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dbr - backs` · `دُبُر` · 18 ayahs
+- `mdbr - fleeing` · `مُدْبِر` · 8 ayahs
+- `>dbr - turned back` · `أَدْبَرَ` · 4 ayahs
+- `dAbr - roots` · `دابِر` · 4 ayahs
+- `ytdbr - they ponder` · `يَتَدَبَّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 4 shared ayahs
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `AstwY - equal` · `اسْتَوَى` · 2 shared ayahs
+- `Er$ - throne` · `عَرْش` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 4 shared ayahs
+- `smw - name` · `سمو` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `Er$ - throne` · `عرش` · 2 shared ayahs
 
 ## Graph connections
 

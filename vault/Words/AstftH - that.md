@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْتَفْتَحُ"
 slug: "AstftH - that"
+root: "ftH"
+root_ar: "فتح"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَفْتَحُ", "استفتح"]
 ---
 
 # AstftH - that
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فتح` — across all its lemmas the root occurs in 33 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ftH - we opened` · `فَتَحَ` · 16 ayahs
+- `ftH - victory` · `فَتْح` · 12 ayahs
+- `mfAtH - keys` · `مَفاتِح` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>gnt - will avail` · `أَغْنَتْ` · 1 shared ayah
+- `AnthY - you desist` · `انتَهَى` · 1 shared ayah
+- `EAd - you return` · `عادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

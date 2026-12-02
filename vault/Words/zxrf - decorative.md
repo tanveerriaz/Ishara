@@ -2,12 +2,42 @@
 type: word
 lemma: "زُخْرُف"
 slug: "zxrf - decorative"
+root: "zxrf"
+root_ar: "زخرف"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُخْرُف", "زخرف"]
 ---
 
 # zxrf - decorative
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `زخرف` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `HyAp - life` · `حَياة` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
 
 ## Graph connections
 

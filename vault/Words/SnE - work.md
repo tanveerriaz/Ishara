@@ -2,12 +2,46 @@
 type: word
 lemma: "صُنْع"
 slug: "SnE - work"
+root: "SnE"
+root_ar: "صنع"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صُنْع", "صنع"]
 ---
 
 # SnE - work
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صنع` — across all its lemmas the root occurs in 19 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SnE - do` · `صَنَعُ` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>Hsn - do good` · `أَحْسَنَ` · 1 shared ayah
+- `Dl - lost` · `ضَلَّ` · 1 shared ayah
+- `HyAp - life` · `حَياة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsb - account` · `حسب` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `Hsn - good` · `حسن` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
 
 ## Graph connections
 

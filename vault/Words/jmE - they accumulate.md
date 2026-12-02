@@ -2,12 +2,50 @@
 type: word
 lemma: "جَمَعَ"
 slug: "jmE - they accumulate"
+root: "jmE"
+root_ar: "جمع"
 surah_count: 17
 ayah_count: 22
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَمَعَ", "جمع"]
 ---
 
 # jmE - they accumulate
+
+## At a glance
+
+- **Counts:** 17 surahs · 22 ayahs · 22 occurrences · 16 written forms
+- **Root:** `جمع` — across all its lemmas the root occurs in 123 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jmyE - all` · `جَمِيع` · 50 ayahs
+- `>jmE - all` · `أَجْمَع` · 26 ayahs
+- `jmE - two hosts` · `جَمْع` · 13 ayahs
+- `>jmE - agreed` · `أَجْمَعُ` · 4 ayahs
+- `jAmE - will gather` · `جامِع` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+- `rHmp - mercy` · `رَحْمَة` · 4 shared ayahs
+- `ryb - doubt` · `رَيْب` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `ywm - day` · `يوم` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `rHm - mercy` · `رحم` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
 
 ## Graph connections
 

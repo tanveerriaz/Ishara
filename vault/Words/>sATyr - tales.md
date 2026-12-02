@@ -2,12 +2,46 @@
 type: word
 lemma: "أَساطِير"
 slug: ">sATyr - tales"
+root: "sTr"
+root_ar: "سطر"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَساطِير", "أساطير"]
 ---
 
 # >sATyr - tales
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 1 written form
+- **Root:** `سطر` — across all its lemmas the root occurs in 16 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `msTwr - written` · `مَسْطُور` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wl - first` · `أَوَّل` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `qbl - before` · `قَبْل` · 3 shared ayahs
+- `tlY - recited` · `تَلَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>wl - first` · `أول` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
+- `tlw - recited` · `تلو` · 3 shared ayahs
 
 ## Graph connections
 

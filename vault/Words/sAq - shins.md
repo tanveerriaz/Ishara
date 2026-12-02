@@ -2,12 +2,47 @@
 type: word
 lemma: "ساق"
 slug: "sAq - shins"
+root: "swq"
+root_ar: "سوق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ساق"]
 ---
 
 # sAq - shins
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `سوق` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `syq - will driven` · `سِيقَ` · 7 ayahs
+- `swq - markets` · `سُوق` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `k$f - we removed` · `كَشَفَ` · 2 shared ayahs
+- `>slm - submits` · `أَسْلَمَ` · 1 shared ayah
+- `AstTAE - they able` · `اسْتَطاعَ` · 1 shared ayah
+- `EAlm - worlds` · `عالَم` · 1 shared ayah
+- `Hsb - think` · `حَسِبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `k$f - we removed` · `كشف` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Hsb - account` · `حسب` · 1 shared ayah
+- `SrH - palace` · `صرح` · 1 shared ayah
+- `TwE - obey` · `طوع` · 1 shared ayah
 
 ## Graph connections
 

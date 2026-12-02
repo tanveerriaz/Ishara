@@ -2,12 +2,49 @@
 type: word
 lemma: "شَراب"
 slug: "$rAb - drink"
+root: "$rb"
+root_ar: "شرب"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَراب", "شراب"]
 ---
 
 # $rAb - drink
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `شرب` — across all its lemmas the root occurs in 34 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$rb - drink` · `شَرِبَ` · 13 ayahs
+- `$Arb - drinkers` · `شارِب` · 5 ayahs
+- `m$rb - drinking place` · `مَشْرَب` · 3 ayahs
+- `$rb - share drink` · `شِرْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kll - every` · `كلل` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

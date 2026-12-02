@@ -2,12 +2,42 @@
 type: word
 lemma: "اسْتَعِينُ"
 slug: "AstEyn - seek help"
+root: "Ewn"
+root_ar: "عون"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَعِينُ", "استعين"]
 ---
 
 # AstEyn - seek help
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `عون` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sbr - patience` · `صَبْر` · 2 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>wrv - we caused inherit` · `أَوْرَثَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sbr - patient` · `صبر` · 3 shared ayahs
+- `Ebd - worship` · `عبد` · 2 shared ayahs
+- `Slw - prayer` · `صلو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

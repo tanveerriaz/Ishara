@@ -2,12 +2,42 @@
 type: word
 lemma: "خَمْر"
 slug: "xmr - intoxicants"
+root: "xmr"
+root_ar: "خمر"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَمْر", "خمر"]
 ---
 
 # xmr - intoxicants
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `خمر` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Axr - other` · `آخَر` · 2 shared ayahs
+- `Tyr - birds` · `طَيْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ysr - easy` · `يسر` · 3 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
 
 ## Graph connections
 

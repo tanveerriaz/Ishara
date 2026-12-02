@@ -2,12 +2,46 @@
 type: word
 lemma: "خاطَبَ"
 slug: "xATb - address me"
+root: "xTb"
+root_ar: "خطب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خاطَبَ", "خاطب"]
 ---
 
 # xATb - address me
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خطب` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xTb - was affair` · `خَطْب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 2 shared ayahs
+- `SnE - do` · `صَنَعُ` · 2 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 2 shared ayahs
+- `flk - ships` · `فُلْك` · 2 shared ayahs
+- `mgrq - ones drowned` · `مُغْرَق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `SnE - do` · `صنع` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
+- `flk - ships` · `فلك` · 2 shared ayahs
+- `grq - we drowned` · `غرق` · 2 shared ayahs
 
 ## Graph connections
 

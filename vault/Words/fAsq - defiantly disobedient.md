@@ -2,12 +2,47 @@
 type: word
 lemma: "فاسِق"
 slug: "fAsq - defiantly disobedient"
+root: "fsq"
+root_ar: "فسق"
 surah_count: 18
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فاسِق", "فاسق"]
 ---
 
 # fAsq - defiantly disobedient
+
+## At a glance
+
+- **Counts:** 18 surahs · 37 ayahs · 37 occurrences · 8 written forms
+- **Root:** `فسق` — across all its lemmas the root occurs in 54 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fsq - defiantly disobeying` · `فَسَقَ` · 10 ayahs
+- `fsq - grave disobedience` · `فِسْق` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qwm - people` · `قَوْم` · 17 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `hdY - guide` · `هَدَى` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 19 shared ayahs
+- `qwm - upright` · `قوم` · 19 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `kvr - them` · `كثر` · 10 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
 
 ## Graph connections
 

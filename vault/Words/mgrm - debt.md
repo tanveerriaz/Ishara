@@ -2,12 +2,42 @@
 type: word
 lemma: "مَغْرَم"
 slug: "mgrm - debt"
+root: "grm"
+root_ar: "غرم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَغْرَم", "مغرم"]
 ---
 
 # mgrm - debt
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `غرم` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `s>l - ask` · `سَأَلَ` · 2 shared ayahs
+- `>ErAb - bedouins` · `أَعْراب` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jr - reward` · `أجر` · 2 shared ayahs
+- `s>l - ask` · `سأل` · 2 shared ayahs
+- `vql - heavy` · `ثقل` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

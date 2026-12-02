@@ -14,24 +14,24 @@ The Opener · 7 ayahs
 
 ## Words in this surah (graph)
 
-- [[rHmn - gracious]] — `رَحْمٰن` · gracious
-- [[allah - God]] — `الله` · God
 - [[SrAT - path]] — `صِراط` · path
+- [[allah - God]] — `الله` · God
+- [[rHmn - gracious]] — `رَحْمٰن` · gracious
 - [[rHym - merciful]] — `رَحِيم` · merciful
-- [[gyr - without]] — `غَيْر` · without
-- [[rb - lord]] — `رَبّ` · lord
-- [[DAl - astray]] — `ضالّ` · astray
-- [[Asm - name]] — `اسْم` · name
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[AstEyn - seek help]] — `اسْتَعِينُ` · seek help
-- [[mstqym - straight]] — `مُسْتَقِيم` · straight
 - [[>nEm - i bestowed]] — `أَنْعَمَ` · i bestowed
-- [[ywm - day]] — `يَوْم` · day
+- [[Asm - name]] — `اسْم` · name
+- [[AstEyn - seek help]] — `اسْتَعِينُ` · seek help
+- [[DAl - astray]] — `ضالّ` · astray
 - [[EAlm - worlds]] — `عالَم` · worlds
+- [[Ebd - worship]] — `عَبَدَ` · worship
 - [[Hmd - all praise]] — `حَمْد` · all praise
+- [[dyn - religion]] — `دِين` · religion
+- [[gyr - without]] — `غَيْر` · without
 - [[hdY - guide]] — `هَدَى` · guide
 - [[mAlk - master]] — `مالِك` · master
-- [[dyn - religion]] — `دِين` · religion
+- [[mstqym - straight]] — `مُسْتَقِيم` · straight
+- [[rb - lord]] — `رَبّ` · lord
+- [[ywm - day]] — `يَوْم` · day
 
 ## Roots
 

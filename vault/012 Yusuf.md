@@ -14,31 +14,31 @@ Joseph · 111 ayahs
 
 ## Words in this surah (graph)
 
+- [[qAl - say]] — `قالَ` · say
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
 - [[>b - father]] — `أَب` · father
-- [[kyd - plot]] — `كَيْد` · plot
+- [[rb - lord]] — `رَبّ` · lord
+- [[>x - brother]] — `أَخ` · brother
+- [[Elm - know]] — `عَلِمَ` · know
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[jA' - came them]] — `جاءَ` · came them
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[>rD - earth]] — `أَرْض` · earth
+- [[qbl - before]] — `قَبْل` · before
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
 - [[t>wyl - interpretation]] — `تَأْوِيل` · interpretation
-- [[kyl - measure]] — `كَيْل` · measure
-- [[mlk - king]] — `مَلِك` · king
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[sbE - seven]] — `سَبْع` · seven
-- [[<xwp - brothers]] — `إِخْوَة` · brothers
-- [[HAfZ - guardians]] — `حافِظ` · guardians
-- [[xAT} - sinners]] — `خاطِئ` · sinners
-- [[bAb - gate]] — `باب` · gate
-- [[>bwAn - parents]] — `أَبَوان` · parents
-- [[dbr - backs]] — `دُبُر` · backs
-- [[Hkm - judgment]] — `حُكْم` · judgment
-- [[Srf - averted]] — `صَرَفَ` · averted
-- [[*hb - go]] — `ذَهَبَ` · go
-- [[r'yA - vision]] — `رُءْيا` · vision
-- [[xmr - intoxicants]] — `خَمْر` · intoxicants
-- [[mSr - egypt]] — `مِصْر` · egypt
-- [[SAHb - companion]] — `صاحِب` · companion
-- [[Sbr - patience]] — `صَبْر` · patience
-- [[Amr>t - wife]] — `امْرَأَت` · wife
-- [[qSS - story]] — `قَصَص` · story
-- [[Astbq - so race]] — `اسْتَبَقَ` · so race
-- [[Erf - they recognize]] — `عَرَفَ` · they recognize
+- [[>hl - people]] — `أَهْل` · people
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[dxl - enter]] — `دَخَلَ` · enter
+- [[nAs - people]] — `ناس` · people
+- [[>kvr - them]] — `أَكْثَر` · them
+- [[>mr - command]] — `أَمْر` · command
+- [[bEd - after]] — `بَعْد` · after
+- [[kyd - plot]] — `كَيْد` · plot
+- [[xyr - better]] — `خَيْر` · better
 
 ## Roots
 

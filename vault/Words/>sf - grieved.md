@@ -2,12 +2,46 @@
 type: word
 lemma: "أَسِف"
 slug: ">sf - grieved"
+root: ">sf"
+root_ar: "أسف"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَسِف", "أسف"]
 ---
 
 # >sf - grieved
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `أسف` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sf - alas` · `أَسَف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `rjE - return` · `رَجَعَ` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `gDb - wrath` · `غضب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `rjE - return` · `رجع` · 2 shared ayahs
 
 ## Graph connections
 

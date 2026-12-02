@@ -2,12 +2,42 @@
 type: word
 lemma: "باب"
 slug: "bAb - gate"
+root: "bwb"
+root_ar: "بوب"
 surah_count: 17
 ayah_count: 24
+occurrence_count: 27
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["باب"]
 ---
 
 # bAb - gate
+
+## At a glance
+
+- **Counts:** 17 surahs · 24 ayahs · 27 occurrences · 13 written forms
+- **Root:** `بوب` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `dxl - enter` · `دَخَلَ` · 11 shared ayahs
+- `ftH - we opened` · `فَتَحَ` · 7 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 12 shared ayahs
+- `dxl - enter` · `دخل` · 11 shared ayahs
+- `ftH - victory` · `فتح` · 9 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
 
 ## Graph connections
 

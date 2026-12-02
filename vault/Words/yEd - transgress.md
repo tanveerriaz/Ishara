@@ -2,12 +2,50 @@
 type: word
 lemma: "يَعْدُ"
 slug: "yEd - transgress"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَعْدُ", "يعد"]
 ---
 
 # yEd - transgress
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `sbt - sabbath` · `سَبْت` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `sbt - sabbath` · `سبت` · 2 shared ayahs
+- `$rE - enter water drink` · `شرع` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

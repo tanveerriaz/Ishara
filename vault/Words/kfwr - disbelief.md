@@ -2,12 +2,50 @@
 type: word
 lemma: "كُفُور"
 slug: "kfwr - disbelief"
+root: "kfr"
+root_ar: "كفر"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كُفُور", "كفور"]
 ---
 
 # kfwr - disbelief
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `كفر` — across all its lemmas the root occurs in 465 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 269 ayahs
+- `kAfr - disbelievers` · `كافِر` · 152 ayahs
+- `kfr - disbelief` · `كُفْر` · 34 ayahs
+- `kfr - remove` · `كَفَّرَ` · 14 ayahs
+- `kfwr - ungrateful` · `كَفُور` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>bY - he refused` · `أَبَى` · 3 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 2 shared ayahs
+- `Srf - we explain` · `صَرَّفْ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `>jl - term` · `أَجَل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>by - he refused` · `أبي` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Srf - we explain` · `صرف` · 2 shared ayahs
+- `kvr - them` · `كثر` · 2 shared ayahs
+- `mvl - example` · `مثل` · 2 shared ayahs
 
 ## Graph connections
 

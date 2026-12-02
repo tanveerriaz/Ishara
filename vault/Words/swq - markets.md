@@ -2,12 +2,47 @@
 type: word
 lemma: "سُوق"
 slug: "swq - markets"
+root: "swq"
+root_ar: "سوق"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سُوق", "سوق"]
 ---
 
 # swq - markets
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `سوق` — across all its lemmas the root occurs in 16 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `syq - will driven` · `سِيقَ` · 7 ayahs
+- `sAq - shins` · `ساق` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `TEAm - food` · `طَعام` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `m$ - walk` · `مَشَ` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `TEm - food` · `طعم` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `m$y - walk` · `مشي` · 2 shared ayahs
 
 ## Graph connections
 

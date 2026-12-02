@@ -2,12 +2,49 @@
 type: word
 lemma: "يَتَبَدَّلِ"
 slug: "ytbdl - exchange"
+root: "bdl"
+root_ar: "بدل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَبَدَّلِ", "يتبدل"]
 ---
 
 # ytbdl - exchange
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بدل` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bdl - but changed` · `بَدَّلَ` · 21 ayahs
+- `tbdyl - change` · `تَبْدِيل` · 7 ayahs
+- `ybdl - would change them` · `يُبْدِلَ` · 3 ayahs
+- `ystbdl - would you exchange` · `يَسْتَبْدِلْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+- `>Ejb - pleases you` · `أَعْجَبَ` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

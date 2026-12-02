@@ -2,12 +2,46 @@
 type: word
 lemma: "بُخْل"
 slug: "bxl - stinginess"
+root: "bxl"
+root_ar: "بخل"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُخْل", "بخل"]
 ---
 
 # bxl - stinginess
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `بخل` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bxl - withhold` · `بَخِلَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - enjoin` · `أَمَرَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `>Etdt - she prepared` · `أَعْتَدَتْ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

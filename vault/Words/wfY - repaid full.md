@@ -2,12 +2,47 @@
 type: word
 lemma: "وَفَّى"
 slug: "wfY - repaid full"
+root: "wfy"
+root_ar: "وفي"
 surah_count: 11
 ayah_count: 18
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَفَّى", "وفى"]
 ---
 
 # wfY - repaid full
+
+## At a glance
+
+- **Counts:** 11 surahs · 18 ayahs · 18 occurrences · 14 written forms
+- **Root:** `وفي` — across all its lemmas the root occurs in 64 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `twfY - dies` · `تَوَفَّى` · 24 ayahs
+- `>wfY - fulfil` · `أَوْفَى` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 8 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 7 shared ayahs
+- `nfs - themselves` · `نَفْس` · 7 shared ayahs
+- `Eml - do` · `عَمِلَ` · 6 shared ayahs
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 8 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 8 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `kll - every` · `كلل` · 8 shared ayahs
+- `nfs - themselves` · `نفس` · 7 shared ayahs
 
 ## Graph connections
 

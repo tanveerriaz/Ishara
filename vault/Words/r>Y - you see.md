@@ -2,12 +2,49 @@
 type: word
 lemma: "رَأَى"
 slug: "r>Y - you see"
+root: "r>y"
+root_ar: "رأي"
 surah_count: 70
 ayah_count: 253
+occurrence_count: 271
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَأَى", "رأى"]
 ---
 
 # r>Y - you see
+
+## At a glance
+
+- **Counts:** 70 surahs · 253 ayahs · 271 occurrences · 101 written forms
+- **Root:** `رأي` — across all its lemmas the root occurs in 297 ayahs (72 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ry - show me` · `أَرَيْ` · 40 ayahs
+- `r'yA - vision` · `رُءْيا` · 6 ayahs
+- `r}A' - seen` · `رِئاء` · 3 ayahs
+- `r>Y - sight` · `رَأْى` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 98 shared ayahs
+- `kAn - is` · `كانَ` · 46 shared ayahs
+- `rb - lord` · `رَبّ` · 33 shared ayahs
+- `>rD - earth` · `أَرْض` · 28 shared ayahs
+- `qwm - people` · `قَوْم` · 28 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 99 shared ayahs
+- `qwl - say` · `قول` · 99 shared ayahs
+- `kwn - is` · `كون` · 50 shared ayahs
+- `qwm - upright` · `قوم` · 37 shared ayahs
+- `>mn - believe` · `أمن` · 35 shared ayahs
 
 ## Graph connections
 

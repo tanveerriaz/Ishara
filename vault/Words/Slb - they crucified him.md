@@ -2,12 +2,47 @@
 type: word
 lemma: "صَلَبُ"
 slug: "Slb - they crucified him"
+root: "Slb"
+root_ar: "صلب"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَلَبُ", "صلب"]
 ---
 
 # Slb - they crucified him
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صلب` — across all its lemmas the root occurs in 8 ayahs (7 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ySlb - they crucified` · `يُصَلَّبُ` · 4 ayahs
+- `Slb - loins` · `صُلْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$k - doubt` · `شَكّ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `Abn - son` · `ابْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$bh - similar` · `شبه` · 1 shared ayah
+- `$kk - doubt` · `شكك` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

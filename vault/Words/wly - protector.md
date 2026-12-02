@@ -2,12 +2,50 @@
 type: word
 lemma: "وَلِيّ"
 slug: "wly - protector"
+root: "wly"
+root_ar: "ولي"
 surah_count: 30
 ayah_count: 80
+occurrence_count: 86
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَلِيّ", "ولي"]
 ---
 
 # wly - protector
+
+## At a glance
+
+- **Counts:** 30 surahs · 80 ayahs · 86 occurrences · 30 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `twlY - turns away` · `تَوَلَّى` · 76 ayahs
+- `wlY - so turn` · `وَلَّى` · 27 ayahs
+- `mwlY - protector` · `مَوْلَى` · 14 ayahs
+- `>wlY - woe` · `أَوْلَى` · 8 ayahs
+- `mwAly - heirs` · `مَوالِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dwn - besides` · `دُون` · 33 shared ayahs
+- `kAn - is` · `كانَ` · 25 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 23 shared ayahs
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `nSyr - any helper` · `نَصِير` · 15 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 60 shared ayahs
+- `dwn - besides` · `دون` · 33 shared ayahs
+- `kwn - is` · `كون` · 25 shared ayahs
+- `>x* - take` · `أخذ` · 24 shared ayahs
+- `>mn - believe` · `أمن` · 21 shared ayahs
 
 ## Graph connections
 

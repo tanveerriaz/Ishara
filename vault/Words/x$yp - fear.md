@@ -2,12 +2,46 @@
 type: word
 lemma: "خَشْيَة"
 slug: "x$yp - fear"
+root: "x$y"
+root_ar: "خشي"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَشْيَة", "خشية"]
 ---
 
 # x$yp - fear
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 5 written forms
+- **Root:** `خشي` — across all its lemmas the root occurs in 40 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `x$y - fear` · `خَشِيَ` · 34 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>$d - stronger` · `أَشَدّ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `m$fq - fearful` · `مُشْفِق` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `$fq - fearful` · `شفق` · 2 shared ayahs
 
 ## Graph connections
 

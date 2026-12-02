@@ -14,31 +14,31 @@ The Cattle · 165 ayahs
 
 ## Words in this surah (graph)
 
-- [[>wHY - we revealed]] — `أَوْحَى` · we revealed
-- [[$ryk - partners]] — `شَرِيك` · partners
-- [[Zlmp - darknesses]] — `ظُلُمَة` · darknesses
-- [[y*r - leave]] — `يَذَرَ` · leave
-- [[jzY - we recompense]] — `جَزَى` · we recompense
-- [[>wl - first]] — `أَوَّل` · first
-- [[m$rk - polytheists]] — `مُشْرِك` · polytheists
-- [[H$r - will gathered]] — `حَشَرَ` · will gathered
-- [[AftrY - invent]] — `افْتَرَى` · invent
-- [[fSl - we explain]] — `فَصَّلَ` · we explain
-- [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[jn - gardens]] — `جِنّ` · gardens
-- [[Edl - deal justly]] — `عَدَلَ` · deal justly
-- [[lbs - mix]] — `لَبَسْ` · mix
-- [[>Elm - knowing]] — `أَعْلَم` · knowing
-- [[Asm - name]] — `اسْم` · name
-- [[zyn - made fair-seeming]] — `زَيَّنَ` · made fair-seeming
-- [[>n*r - warn]] — `أَنذَرَ` · warn
-- [[xsr - lost]] — `خَسِرَ` · lost
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[nEm - cattle]] — `نَعَم` · cattle
-- [[>Zlm - more unjust]] — `أَظْلَم` · more unjust
-- [[mhtdy - guided ones]] — `مُهْتَدي` · guided ones
-- [[b>s - punishment]] — `بَأْس` · punishment
-- [[qDY - surely]] — `قَضَى` · surely
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[Ayp - signs]] — `آيَة` · signs
+- [[kl - every]] — `كُلّ` · every
+- [[qwm - people]] — `قَوْم` · people
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[>rD - earth]] — `أَرْض` · earth
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[gyr - without]] — `غَيْر` · without
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[jA' - came them]] — `جاءَ` · came them
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[Elm - know]] — `عَلِمَ` · know
+- [[ktAb - book]] — `كِتاب` · book
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>$rk - associate]] — `أَشْرَكَ` · associate
+- [[Hq - truth]] — `حَقّ` · truth
+- [[hdY - guide]] — `هَدَى` · guide
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[E*Ab - punishment]] — `عَذاب` · punishment
 
 ## Roots
 

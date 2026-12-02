@@ -2,12 +2,42 @@
 type: word
 lemma: "حَمِيم"
 slug: "Hmym - scalding water"
+root: "Hmm"
+root_ar: "حمم"
 surah_count: 15
 ayah_count: 19
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَمِيم", "حميم"]
 ---
 
 # Hmym - scalding water
+
+## At a glance
+
+- **Counts:** 15 surahs · 19 ayahs · 20 occurrences · 8 written forms
+- **Root:** `حمم` — across all its lemmas the root occurs in 20 ayahs (15 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `nAr - fire` · `نار` · 3 shared ayahs
+- `$Arb - drinkers` · `شارِب` · 2 shared ayahs
+- `$fyE - any intercessor` · `شَفِيع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `$fE - intercession` · `شفع` · 2 shared ayahs
 
 ## Graph connections
 

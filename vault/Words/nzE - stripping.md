@@ -2,12 +2,46 @@
 type: word
 lemma: "نَزَعَ"
 slug: "nzE - stripping"
+root: "nzE"
+root_ar: "نزع"
 surah_count: 8
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَزَعَ", "نزع"]
 ---
 
 # nzE - stripping
+
+## At a glance
+
+- **Counts:** 8 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `نزع` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tnAzE - you disagree` · `تَنازَعُ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `yd - hands` · `يَد` · 3 shared ayahs
+- `>byD - white` · `أَبْيَض` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `ydy - hands` · `يدي` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

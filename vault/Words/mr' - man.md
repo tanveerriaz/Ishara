@@ -2,12 +2,47 @@
 type: word
 lemma: "مَرْء"
 slug: "mr' - man"
+root: "mr>"
+root_ar: "مرأ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرْء", "مرء"]
 ---
 
 # mr' - man
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `مرأ` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amr>t - wife` · `امْرَأَت` · 25 ayahs
+- `Amr} - person` · `امْرِئ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "مِدْرار"
 slug: "mdrAr - abundance"
+root: "drr"
+root_ar: "درر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِدْرار", "مدرار"]
 ---
 
 # mdrAr - abundance
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `درر` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+- `>n$> - we produced` · `أَنشَأَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `*nb - sin` · `ذنب` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
 
 ## Graph connections
 

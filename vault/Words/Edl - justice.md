@@ -2,12 +2,46 @@
 type: word
 lemma: "عَدْل"
 slug: "Edl - justice"
+root: "Edl"
+root_ar: "عدل"
 surah_count: 7
 ayah_count: 12
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَدْل", "عدل"]
 ---
 
 # Edl - justice
+
+## At a glance
+
+- **Counts:** 7 surahs · 12 ayahs · 14 occurrences · 7 written forms
+- **Root:** `عدل` — across all its lemmas the root occurs in 24 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edl - deal justly` · `عَدَلَ` · 13 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 4 shared ayahs
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `>mr - command` · `أمر` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
 
 ## Graph connections
 

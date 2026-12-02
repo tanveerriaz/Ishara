@@ -2,12 +2,49 @@
 type: word
 lemma: "يَسْتَقْدِمُ"
 slug: "ystqdm - seek advance it"
+root: "qdm"
+root_ar: "قدم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَقْدِمُ", "يستقدم"]
 ---
 
 # ystqdm - seek advance it
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `قدم` — across all its lemmas the root occurs in 48 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdm - sent forth` · `قَدَّمَ` · 27 ayahs
+- `qdm - feet` · `قَدَم` · 8 ayahs
+- `qdym - old` · `قَدِيم` · 3 ayahs
+- `qdm - he will precede` · `قَدِمْ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sAEp - hour` · `ساعَة` · 4 shared ayahs
+- `yst>xr - seek delay` · `يَسْتَأْخِرُ` · 4 shared ayahs
+- `>jl - term` · `أَجَل` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `>mp - nation` · `أُمَّة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 4 shared ayahs
+- `swE - hour` · `سوع` · 4 shared ayahs
+- `>jl - term` · `أجل` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
 
 ## Graph connections
 

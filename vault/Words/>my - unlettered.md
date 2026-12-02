@@ -2,12 +2,48 @@
 type: word
 lemma: "أُمِّيّ"
 slug: ">my - unlettered"
+root: ">mm"
+root_ar: "أمم"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُمِّيّ", "أمي"]
 ---
 
 # >my - unlettered
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `أمم` — across all its lemmas the root occurs in 107 ayahs (42 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mp - nation` · `أُمَّة` · 57 ayahs
+- `>m - mother` · `أُمّ` · 30 ayahs
+- `<mAm - leaders` · `إِمام` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ktAb - book` · `كِتاب` · 4 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ktb - book` · `كتب` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

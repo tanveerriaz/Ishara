@@ -2,12 +2,42 @@
 type: word
 lemma: "مَسِيح"
 slug: "msyH - messiah"
+root: "msH"
+root_ar: "مسح"
 surah_count: 4
 ayah_count: 9
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسِيح", "مسيح"]
 ---
 
 # msyH - messiah
+
+## At a glance
+
+- **Counts:** 4 surahs · 9 ayahs · 11 occurrences · 3 written forms
+- **Root:** `مسح` — across all its lemmas the root occurs in 12 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 8 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `bny - son` · `بني` · 8 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `Ebd - worship` · `عبد` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
 
 ## Graph connections
 

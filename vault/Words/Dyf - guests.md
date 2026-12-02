@@ -2,12 +2,42 @@
 type: word
 lemma: "ضَيْف"
 slug: "Dyf - guests"
+root: "Dyf"
+root_ar: "ضيف"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَيْف", "ضيف"]
 ---
 
 # Dyf - guests
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `ضيف` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `>Thr - purer` · `أَطْهَر` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>xzy - disgrace me` · `أَخْزَيْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
 
 ## Graph connections
 

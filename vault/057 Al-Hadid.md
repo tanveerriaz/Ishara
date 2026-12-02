@@ -14,31 +14,31 @@ The Iron · 29 ayahs
 
 ## Words in this surah (graph)
 
-- [[ZAhr - apparent]] — `ظاهِر` · apparent
-- [[yDAEf - will doubled]] — `يُضاعِفُ` · will doubled
-- [[nzl - descends]] — `نَزَلَ` · descends
-- [[>qrD - you loan]] — `أَقْرَضُ` · you loan
-- [[qrD - loan]] — `قَرْض` · loan
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[grwr - delusion]] — `غُرُور` · delusion
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[ErD - its width]] — `عَرْض` · its width
-- [[krym - noble]] — `كَرِيم` · noble
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[Sdyq - truthful]] — `صِدِّيق` · truthful
-- [[$hyd - witness]] — `شَهِيد` · witness
+- [[allah - God]] — `الله` · God
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[nZr - see]] — `نَظَرَ` · see
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[qAm - stand]] — `قامَ` · stand
-- [[m$ - walk]] — `مَشَ` · walk
+- [[AtY - give]] — `آتَى` · give
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>jr - reward]] — `أَجْر` · reward
+- [[Elm - know]] — `عَلِمَ` · know
+- [[kAn - is]] — `كانَ` · is
+- [[ktAb - book]] — `كِتاب` · book
+- [[nwr - light]] — `نُور` · light
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kl - every]] — `كُلّ` · every
+- [[ywm - day]] — `يَوْم` · day
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Ayp - signs]] — `آيَة` · signs
+- [[EZym - great]] — `عَظِيم` · great
+- [[byn - between them]] — `بَيْن` · between them
+- [[fAsq - defiantly disobedient]] — `فاسِق` · defiantly disobedient
+- [[kvyr - many]] — `كَثِير` · many
+- [[qbl - before]] — `قَبْل` · before
+- [[rHmp - mercy]] — `رَحْمَة` · mercy
+- [[rb - lord]] — `رَبّ` · lord
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$dyd - severe]] — `شَدِيد` · severe
 
 ## Roots
 

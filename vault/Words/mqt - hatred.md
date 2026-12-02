@@ -2,12 +2,42 @@
 type: word
 lemma: "مَقْت"
 slug: "mqt - hatred"
+root: "mqt"
+root_ar: "مقت"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَقْت", "مقت"]
 ---
 
 # mqt - hatred
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 5 written forms
+- **Root:** `مقت` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 3 shared ayahs
+- `kbr - difficult` · `كَبُرَ` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+- `>kbr - greater` · `أَكْبَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kbr - great` · `كبر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

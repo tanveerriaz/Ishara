@@ -2,12 +2,42 @@
 type: word
 lemma: "عَقَلُ"
 slug: "Eql - use reason"
+root: "Eql"
+root_ar: "عقل"
 surah_count: 30
 ayah_count: 49
+occurrence_count: 49
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَقَلُ", "عقل"]
 ---
 
 # Eql - use reason
+
+## At a glance
+
+- **Counts:** 30 surahs · 49 ayahs · 49 occurrences · 6 written forms
+- **Root:** `عقل` — across all its lemmas the root occurs in 49 ayahs (30 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `qwm - people` · `قَوْم` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `>rD - earth` · `أَرْض` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 19 shared ayahs
+- `>yy - signs` · `أيي` · 13 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `qwm - upright` · `قوم` · 11 shared ayahs
+- `Hyy - life` · `حيي` · 10 shared ayahs
 
 ## Graph connections
 

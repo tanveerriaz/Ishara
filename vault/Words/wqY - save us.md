@@ -2,12 +2,48 @@
 type: word
 lemma: "وَقَى"
 slug: "wqY - save us"
+root: "wqy"
+root_ar: "وقي"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَقَى", "وقى"]
 ---
 
 # wqY - save us
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 16 occurrences · 13 written forms
+- **Root:** `وقي` — across all its lemmas the root occurs in 237 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtqY - fear` · `اتَّقَى` · 158 ayahs
+- `mtqy - righteous` · `مُتَّقي` · 49 ayahs
+- `tqwY - righteousness` · `تَقْوَى` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `nwr - fire` · `نور` · 4 shared ayahs
 
 ## Graph connections
 

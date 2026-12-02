@@ -2,12 +2,47 @@
 type: word
 lemma: "ارْتَقِبْ"
 slug: "Artqb - watch"
+root: "rqb"
+root_ar: "رقب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ارْتَقِبْ", "ارتقب"]
 ---
 
 # Artqb - watch
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `رقب` — across all its lemmas the root occurs in 20 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rqbp - slave` · `رَقَبَة` · 7 ayahs
+- `rqyb - watcher` · `رَقِيب` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `>xzy - disgrace me` · `أَخْزَيْ` · 1 shared ayah
+- `ASTbr - constant` · `اصْطَبِرْ` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `EAml - working` · `عامِل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `Sbr - patient` · `صبر` · 1 shared ayah
 
 ## Graph connections
 

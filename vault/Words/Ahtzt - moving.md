@@ -2,12 +2,42 @@
 type: word
 lemma: "اهْتَزَّتْ"
 slug: "Ahtzt - moving"
+root: "hzz"
+root_ar: "هزز"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اهْتَزَّتْ", "اهتزت"]
 ---
 
 # Ahtzt - moving
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `هزز` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `r>Y - you see` · `رَأَى` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `r>y - you see` · `رأي` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "صَلاة"
 slug: "SlAp - prayer"
+root: "Slw"
+root_ar: "صلو"
 surah_count: 31
 ayah_count: 78
+occurrence_count: 83
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَلاة", "صلاة"]
 ---
 
 # SlAp - prayer
+
+## At a glance
+
+- **Counts:** 31 surahs · 78 ayahs · 83 occurrences · 24 written forms
+- **Root:** `صلو` — across all its lemmas the root occurs in 90 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SlY - send blessings` · `صَلَّى` · 10 ayahs
+- `mSly - pray` · `مُصَلّي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>qAm - establish` · `أَقامَ` · 40 shared ayahs
+- `zkAp - zakah` · `زَكاة` · 26 shared ayahs
+- `AtY - give` · `آتَى` · 22 shared ayahs
+- `kAn - is` · `كانَ` · 17 shared ayahs
+- `Amn - believe` · `آمَنَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 49 shared ayahs
+- `allah - God` · `الله` · 41 shared ayahs
+- `zkw - purify` · `زكو` · 28 shared ayahs
+- `>ty - give` · `أتي` · 27 shared ayahs
+- `>mn - believe` · `أمن` · 19 shared ayahs
 
 ## Graph connections
 

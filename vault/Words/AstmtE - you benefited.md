@@ -2,12 +2,48 @@
 type: word
 lemma: "اسْتَمْتَعَ"
 slug: "AstmtE - you benefited"
+root: "mtE"
+root_ar: "متع"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَمْتَعَ", "استمتع"]
 ---
 
 # AstmtE - you benefited
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 6 occurrences · 5 written forms
+- **Root:** `متع` — across all its lemmas the root occurs in 65 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtAE - enjoyment` · `مَتاع` · 35 ayahs
+- `mtE - then i will` · `مَتَّعْ` · 18 ayahs
+- `tmtE - enjoy yourselves` · `تَمَتَّعَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Hkm - all-wise` · `حكم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `dnw - world` · `دنو` · 2 shared ayahs
 
 ## Graph connections
 

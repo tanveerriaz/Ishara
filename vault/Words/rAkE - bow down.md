@@ -2,12 +2,46 @@
 type: word
 lemma: "راكِع"
 slug: "rAkE - bow down"
+root: "rkE"
+root_ar: "ركع"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["راكِع", "راكع"]
 ---
 
 # rAkE - bow down
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ركع` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yrkE - bow down` · `يَرْكَعُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `sjwd - prostrate` · `سُجُود` · 3 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `sjd - prostrate` · `سجد` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 4 shared ayahs
+- `Slw - prayer` · `صلو` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "إِصْر"
 slug: "<Sr - burden"
+root: ">Sr"
+root_ar: "أصر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِصْر", "إصر"]
 ---
 
 # <Sr - burden
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أصر` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `$Ahd - witnesses` · `شاهِد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nSr - christians` · `نصر` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
 
 ## Graph connections
 

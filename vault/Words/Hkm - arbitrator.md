@@ -2,12 +2,50 @@
 type: word
 lemma: "حَكَم"
 slug: "Hkm - arbitrator"
+root: "Hkm"
+root_ar: "حكم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَكَم", "حكم"]
 ---
 
 # Hkm - arbitrator
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حكم` — across all its lemmas the root occurs in 189 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hkym - all-wise` · `حَكِيم` · 97 ayahs
+- `Hkm - judge` · `حَكَمَ` · 40 ayahs
+- `Hkm - judgment` · `حُكْم` · 29 ayahs
+- `Hkmp - wisdom` · `حِكْمَة` · 19 ayahs
+- `HAkm - judges` · `حاكِم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$qAq - dissension` · `شِقاق` · 1 shared ayah
+- `<SlAH - reconciliation` · `إِصْلاح` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$qq - opposes` · `شقق` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

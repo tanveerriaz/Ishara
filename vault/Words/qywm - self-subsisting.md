@@ -2,12 +2,50 @@
 type: word
 lemma: "قَيُّوم"
 slug: "qywm - self-subsisting"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَيُّوم", "قيوم"]
 ---
 
 # qywm - self-subsisting
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hy - living` · `حَيّ` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$fE - intercession` · `شفع` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

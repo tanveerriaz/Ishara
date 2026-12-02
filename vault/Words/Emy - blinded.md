@@ -2,12 +2,47 @@
 type: word
 lemma: "عَمِيَ"
 slug: "Emy - blinded"
+root: "Emy"
+root_ar: "عمي"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَمِيَ", "عمي"]
 ---
 
 # Emy - blinded
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 7 occurrences · 6 written forms
+- **Root:** `عمي` — across all its lemmas the root occurs in 30 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>EmY - blind` · `أَعْمَى` · 20 ayahs
+- `Emy - blind` · `عَمي` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>*n - ears` · `أُذُن` · 1 shared ayah
+- `>bSr - see` · `أَبْصَرَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bSr - all-seer` · `بصر` · 4 shared ayahs
+- `Smm - deaf` · `صمم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

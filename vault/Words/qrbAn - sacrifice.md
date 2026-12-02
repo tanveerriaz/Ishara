@@ -2,12 +2,50 @@
 type: word
 lemma: "قُرْبان"
 slug: "qrbAn - sacrifice"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُرْبان", "قربان"]
 ---
 
 # qrbAn - sacrifice
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `>qrb - nearer` · `أَقْرَب` · 18 ayahs
+- `qrbY - relatives` · `قُرْبَى` · 15 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `mqrb - brought near` · `مُقَرَّب` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qtl - kill` · `قَتَلَ` · 2 shared ayahs
+- `<fk - lie` · `إِفْك` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qbl - before` · `قبل` · 2 shared ayahs
+- `qtl - kill` · `قتل` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

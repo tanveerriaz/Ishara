@@ -2,12 +2,50 @@
 type: word
 lemma: "خَرْج"
 slug: "xrj - expenditure"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَرْج", "خرج"]
 ---
 
 # xrj - expenditure
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `<xrAj - eviction` · `إِخْراج` · 6 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `byn - between them` · `بَيْن` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+- `mfsd - corrupters` · `مُفْسِد` · 1 shared ayah
+- `qAl - say` · `قالَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `byn - clear` · `بين` · 1 shared ayah
+- `fsd - corrupters` · `فسد` · 1 shared ayah
+- `jEl - we made` · `جعل` · 1 shared ayah
+- `qrn - generations` · `قرن` · 1 shared ayah
 
 ## Graph connections
 

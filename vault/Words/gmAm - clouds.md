@@ -2,12 +2,46 @@
 type: word
 lemma: "غَمام"
 slug: "gmAm - clouds"
+root: "gmm"
+root_ar: "غمم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَمام", "غمام"]
 ---
 
 # gmAm - clouds
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `غمم` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gm - distress` · `غَمّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `Tybp - good things` · `طَيِّبَة` · 2 shared ayahs
+- `Zlm - wronged` · `ظَلَمَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Zll - shade` · `ظلل` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `Tyb - good things` · `طيب` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
 
 ## Graph connections
 

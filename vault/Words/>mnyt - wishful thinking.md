@@ -2,12 +2,48 @@
 type: word
 lemma: "أُمْنِيَّت"
 slug: ">mnyt - wishful thinking"
+root: "mny"
+root_ar: "مني"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُمْنِيَّت", "أمنيت"]
 ---
 
 # >mnyt - wishful thinking
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 6 written forms
+- **Root:** `مني` — across all its lemmas the root occurs in 19 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ytmn - then wish` · `يَتَمَنَّ` · 6 ayahs
+- `tmnY - he recited` · `تَمَنَّى` · 3 ayahs
+- `ymnY - it emitted` · `يُمْنَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nSr - christians` · `نصر` · 2 shared ayahs
 
 ## Graph connections
 

@@ -14,31 +14,31 @@ The Overthrowing · 29 ayahs
 
 ## Words in this surah (graph)
 
-- [[n$rt - will spread]] — `نُشِرَتْ` · will spread
-- [[rb - lord]] — `رَبّ` · lord
-- [[s>l - ask]] — `سَأَلَ` · ask
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
 - [[$A' - he wills]] — `شاءَ` · he wills
+- [[EAlm - worlds]] — `عالَم` · worlds
 - [[nfs - themselves]] — `نَفْس` · themselves
-- [[krym - noble]] — `كَرِيم` · noble
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[allah - God]] — `الله` · God
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[AstqAm - stand firm]] — `اسْتَقامُ` · stand firm
-- [[qtl - kill]] — `قَتَلَ` · kill
-- [[jwAr - ships]] — `جَوار` · ships
-- [[*hb - go]] — `ذَهَبَ` · go
+- [[qwl - speech]] — `قَوْل` · speech
 - [[$ms - sun]] — `شَمْس` · sun
-- [[lyl - night]] — `لَيْل` · night
-- [[SAHb - companion]] — `صاحِب` · companion
-- [[qwp - strength]] — `قُوَّة` · strength
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[jnp - gardens]] — `جَنَّة` · gardens
-- [[mjnwn - madman]] — `مَجْنُون` · madman
-- [[syrt - could moved]] — `سُيِّرَتْ` · could moved
+- [[$yTAn - shaitaan]] — `شَيْطان` · shaitaan
+- [[*hb - go]] — `ذَهَبَ` · go
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[*nb - sins]] — `ذَنب` · sins
+- [[>HDrt - swayed]] — `أَحْضَرَتْ` · swayed
 - [[>fq - horizons]] — `أُفُق` · horizons
+- [[>myn - trustworthy]] — `أَمِين` · trustworthy
+- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
 - [[>y - o you]] — `أَيّ` · o you
+- [[>zlft - brought near]] — `أُزْلِفَتْ` · brought near
+- [[AstqAm - stand firm]] — `اسْتَقامُ` · stand firm
+- [[Elm - know]] — `عَلِمَ` · know
+- [[End - near]] — `عِند` · near
+- [[Er$ - throne]] — `عَرْش` · throne
+- [[H$r - will gathered]] — `حَشَرَ` · will gathered
+- [[SAHb - companion]] — `صاحِب` · companion
+- [[SHf - scriptures]] — `صُحُف` · scriptures
+- [[SbH - morning]] — `صُبْح` · morning
+- [[allah - God]] — `الله` · God
+- [[bHr - sea]] — `بَحْر` · sea
 
 ## Roots
 

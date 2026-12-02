@@ -2,12 +2,50 @@
 type: word
 lemma: "قَيِّم"
 slug: "qym - right"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَيِّم", "قيم"]
 ---
 
 # qym - right
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dyn - religion` · `دِين` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `wjh - faces` · `وَجْه` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `dyn - judgment` · `دين` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `kvr - them` · `كثر` · 2 shared ayahs
 
 ## Graph connections
 

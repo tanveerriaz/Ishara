@@ -2,12 +2,42 @@
 type: word
 lemma: "قَلِيل"
 slug: "qlyl - little"
+root: "qll"
+root_ar: "قلل"
 surah_count: 32
 ayah_count: 70
+occurrence_count: 70
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَلِيل", "قليل"]
 ---
 
 # qlyl - little
+
+## At a glance
+
+- **Counts:** 32 surahs · 70 ayahs · 70 occurrences · 15 written forms
+- **Root:** `قلل` — across all its lemmas the root occurs in 74 ayahs (33 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `Amn - believe` · `آمَنَ` · 13 shared ayahs
+- `A$trY - exchange` · `اشْتَرَى` · 9 shared ayahs
+- `vmn - price` · `ثَمَن` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 27 shared ayahs
+- `qwl - say` · `قول` · 25 shared ayahs
+- `kwn - is` · `كون` · 16 shared ayahs
+- `>mn - believe` · `أمن` · 14 shared ayahs
+- `vmn - price` · `ثمن` · 10 shared ayahs
 
 ## Graph connections
 

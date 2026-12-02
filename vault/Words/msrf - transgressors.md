@@ -2,12 +2,46 @@
 type: word
 lemma: "مُسْرِف"
 slug: "msrf - transgressors"
+root: "srf"
+root_ar: "سرف"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْرِف", "مسرف"]
 ---
 
 # msrf - transgressors
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 15 occurrences · 6 written forms
+- **Root:** `سرف` — across all its lemmas the root occurs in 21 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>srf - extravagant` · `أَسْرَفَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qwm - people` · `قَوْم` · 4 shared ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "خَصِيم"
 slug: "xSym - opponent"
+root: "xSm"
+root_ar: "خصم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَصِيم", "خصيم"]
 ---
 
 # xSym - opponent
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `خصم` — across all its lemmas the root occurs in 17 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AxtSm - dispute` · `اخْتَصَمُ` · 8 ayahs
+- `xSm - opponents` · `خَصْم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mbyn - clear` · `مُبِين` · 3 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `nTfp - semen-drop` · `نُطْفَة` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `nTf - semen-drop` · `نطف` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
 
 ## Graph connections
 

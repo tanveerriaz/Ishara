@@ -2,12 +2,47 @@
 type: word
 lemma: "عَهِدَ"
 slug: "Ehd - i enjoin"
+root: "Ehd"
+root_ar: "عهد"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَهِدَ", "عهد"]
 ---
 
 # Ehd - i enjoin
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `عهد` — across all its lemmas the root occurs in 36 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Ehd - covenant` · `عَهْد` · 26 ayahs
+- `EAhd - they took` · `عاهَدَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Adm - o adam` · `آدَم` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+- `bnY - children` · `بُنَىّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>dm - o adam` · `أدم` · 2 shared ayahs
+- `End - near` · `عند` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
 
 ## Graph connections
 

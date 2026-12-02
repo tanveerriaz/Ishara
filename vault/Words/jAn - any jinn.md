@@ -2,12 +2,50 @@
 type: word
 lemma: "جانّ"
 slug: "jAn - any jinn"
+root: "jnn"
+root_ar: "جنن"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جانّ", "جان"]
 ---
 
 # jAn - any jinn
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `جنن` — across all its lemmas the root occurs in 196 ayahs (70 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 143 ayahs
+- `jn - gardens` · `جِنّ` · 22 ayahs
+- `mjnwn - madman` · `مَجْنُون` · 11 ayahs
+- `jnp - madness` · `جِنَّة` · 9 ayahs
+- `jnp - as cover` · `جُنَّة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<ns - men` · `إِنس` · 3 shared ayahs
+- `qbl - before` · `قَبْل` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `Ahtzt - moving` · `اهْتَزَّتْ` · 2 shared ayahs
+- `ESA - staff` · `عَصا` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qbl - before` · `قبل` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
+- `Eqb - end` · `عقب` · 2 shared ayahs
+- `dbr - turn back` · `دبر` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "أَوّاب"
 slug: ">wAb - repeatedly turning"
+root: ">wb"
+root_ar: "أوب"
 surah_count: 3
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَوّاب", "أواب"]
 ---
 
 # >wAb - repeatedly turning
+
+## At a glance
+
+- **Counts:** 3 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `أوب` — across all its lemmas the root occurs in 17 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mAb - place return` · `مَآب` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ebd - slaves` · `عَبْد` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `nEm - excellent` · `نِعْمَ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>Elm - knowing` · `أَعْلَم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ebd - worship` · `عبد` · 3 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `nEm - favor` · `نعم` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

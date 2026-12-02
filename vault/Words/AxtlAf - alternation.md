@@ -2,12 +2,50 @@
 type: word
 lemma: "اخْتِلاف"
 slug: "AxtlAf - alternation"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْتِلاف", "اختلاف"]
 ---
 
 # AxtlAf - alternation
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `lyl - night` · `لَيْل` · 5 shared ayahs
+- `nhAr - day` · `نَهار` · 5 shared ayahs
+- `smA' - heavens` · `سَماء` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `lyl - night` · `ليل` · 5 shared ayahs
+- `nhr - day` · `نهر` · 5 shared ayahs
+- `smw - name` · `سمو` · 5 shared ayahs
 
 ## Graph connections
 

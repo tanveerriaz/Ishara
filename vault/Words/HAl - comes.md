@@ -2,12 +2,46 @@
 type: word
 lemma: "حالَ"
 slug: "HAl - comes"
+root: "Hwl"
+root_ar: "حول"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حالَ", "حال"]
 ---
 
 # HAl - comes
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حول` — across all its lemmas the root occurs in 25 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hwl - around it` · `حَوْل` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$k - doubt` · `شَكّ` · 1 shared ayah
+- `$yEp - sects` · `شِيعَة` · 1 shared ayah
+- `>HyA - gives life` · `أَحْيا` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$hw - they desire` · `شهو` · 1 shared ayah
+- `$kk - doubt` · `شكك` · 1 shared ayah
 
 ## Graph connections
 

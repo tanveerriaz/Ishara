@@ -2,12 +2,46 @@
 type: word
 lemma: "ثَمَر"
 slug: "vmr - its fruit"
+root: "vmr"
+root_ar: "ثمر"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَمَر", "ثمر"]
 ---
 
 # vmr - its fruit
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `ثمر` — across all its lemmas the root occurs in 22 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vmrp - fruits` · `ثَمَرَة` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `mt$Abh - similar` · `مُتَشابِه` · 2 shared ayahs
+- `nxl - date-palms` · `نَخْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$bh - similar` · `شبه` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `Er$ - throne` · `عرش` · 2 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `gyr - without` · `غير` · 2 shared ayahs
 
 ## Graph connections
 

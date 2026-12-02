@@ -2,12 +2,50 @@
 type: word
 lemma: "مُهْتَدي"
 slug: "mhtdy - guided ones"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 10
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُهْتَدي", "مهتدي"]
 ---
 
 # mhtdy - guided ones
+
+## At a glance
+
+- **Counts:** 10 surahs · 17 ayahs · 17 occurrences · 6 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `hdY - guidance` · `هُدًى` · 77 ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 36 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+- `hAd - guide` · `هاد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `Dl - lost` · `ضَلَّ` · 5 shared ayahs
+- `>Elm - knowing` · `أَعْلَم` · 4 shared ayahs
+- `dEA - call` · `دَعا` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dll - astray` · `ضلل` · 7 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `dEw - call` · `دعو` · 4 shared ayahs
 
 ## Graph connections
 

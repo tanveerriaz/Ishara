@@ -2,12 +2,47 @@
 type: word
 lemma: "حَمْد"
 slug: "Hmd - all praise"
+root: "Hmd"
+root_ar: "حمد"
 surah_count: 31
 ayah_count: 41
+occurrence_count: 43
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَمْد", "حمد"]
 ---
 
 # Hmd - all praise
+
+## At a glance
+
+- **Counts:** 31 surahs · 41 ayahs · 43 occurrences · 7 written forms
+- **Root:** `حمد` — across all its lemmas the root occurs in 66 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hmyd - praiseworthy` · `حَمِيد` · 17 ayahs
+- `mHmd - muhammad` · `مُحَمَّد` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 22 shared ayahs
+- `sbH - glorify` · `سَبَّحَ` · 15 shared ayahs
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `>rD - earth` · `أَرْض` · 12 shared ayahs
+- `smA' - heavens` · `سَماء` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 29 shared ayahs
+- `rbb - Lord` · `ربب` · 22 shared ayahs
+- `sbH - glory` · `سبح` · 16 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 13 shared ayahs
 
 ## Graph connections
 

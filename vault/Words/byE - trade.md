@@ -2,12 +2,46 @@
 type: word
 lemma: "بَيْع"
 slug: "byE - trade"
+root: "byE"
+root_ar: "بيع"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيْع", "بيع"]
 ---
 
 # byE - trade
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 7 occurrences · 6 written forms
+- **Root:** `بيع` — across all its lemmas the root occurs in 11 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bAyE - pledging you` · `بايَعْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `SlAp - prayer` · `صَلاة` · 3 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `>nfq - spend` · `أَنفَقَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `ywm - day` · `يوم` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `Slw - prayer` · `صلو` · 3 shared ayahs
 
 ## Graph connections
 

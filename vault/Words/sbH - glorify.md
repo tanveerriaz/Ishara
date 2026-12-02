@@ -2,12 +2,47 @@
 type: word
 lemma: "سَبَّحَ"
 slug: "sbH - glorify"
+root: "sbH"
+root_ar: "سبح"
 surah_count: 32
 ayah_count: 40
+occurrence_count: 42
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبَّحَ", "سبح"]
 ---
 
 # sbH - glorify
+
+## At a glance
+
+- **Counts:** 32 surahs · 40 ayahs · 42 occurrences · 19 written forms
+- **Root:** `سبح` — across all its lemmas the root occurs in 87 ayahs (49 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbHAn - glory` · `سُبْحان` · 41 ayahs
+- `sbH - occupation` · `سَبْح` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 18 shared ayahs
+- `Hmd - all praise` · `حَمْد` · 15 shared ayahs
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+- `smA' - heavens` · `سَماء` · 9 shared ayahs
+- `Asm - name` · `اسْم` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 18 shared ayahs
+- `Hmd - praise` · `حمد` · 15 shared ayahs
+- `smw - name` · `سمو` · 14 shared ayahs
+- `allah - God` · `الله` · 13 shared ayahs
+- `>rD - earth` · `أرض` · 10 shared ayahs
 
 ## Graph connections
 

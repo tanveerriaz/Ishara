@@ -14,31 +14,31 @@ Abraham · 52 ayahs
 
 ## Words in this surah (graph)
 
-- [[>xr - we delay]] — `أَخَّرَ` · we delay
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[wrA' - behind]] — `وَراء` · behind
-- [[>skn - lodge them]] — `أَسْكَن` · lodge them
-- [[bEyd - far]] — `بَعِيد` · far
-- [[brz - they leave]] — `بَرَزَ` · they leave
-- [[f&Ad - hearts]] — `فُؤاد` · hearts
-- [[vmrp - fruits]] — `ثَمَرَة` · fruits
-- [[dEA' - call]] — `دُعاء` · call
-- [[b$r - man]] — `بَشَر` · man
-- [[qrAr - settlement]] — `قَرار` · settlement
-- [[$k - doubt]] — `شَكّ` · doubt
-- [[sxr - subjected]] — `سَخَّرَ` · subjected
-- [[$jrp - tree]] — `شَجَرَة` · tree
-- [[bdl - but changed]] — `بَدَّلَ` · but changed
-- [[>jl - term]] — `أَجَل` · term
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[bgY - seek it]] — `بَغَى` · seek it
-- [[b}s - wretched]] — `بِئْسَ` · wretched
+- [[allah - God]] — `الله` · God
+- [[rb - lord]] — `رَبّ` · lord
+- [[qAl - say]] — `قالَ` · say
+- [[>rD - earth]] — `أَرْض` · earth
+- [[ywm - day]] — `يَوْم` · day
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[kAn - is]] — `كانَ` · is
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[kl - every]] — `كُلّ` · every
+- [[nAs - people]] — `ناس` · people
+- [[mvl - example]] — `مَثَل` · example
+- [[qwm - people]] — `قَوْم` · people
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[<*n - by permission]] — `إِذْن` · by permission
+- [[>Dl - mislead]] — `أَضَلَّ` · mislead
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[whb - grant]] — `وَهَبَ` · grant
+- [[qbl - before]] — `قَبْل` · before
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[$Y' - thing]] — `شَىْء` · thing
 
 ## Roots
 

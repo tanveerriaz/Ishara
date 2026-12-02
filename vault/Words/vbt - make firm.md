@@ -2,12 +2,42 @@
 type: word
 lemma: "ثَبَّتْ"
 slug: "vbt - make firm"
+root: "vbt"
+root_ar: "ثبت"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَبَّتْ", "ثبت"]
 ---
 
 # vbt - make firm
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 9 written forms
+- **Root:** `ثبت` — across all its lemmas the root occurs in 17 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `qdm - feet` · `قَدَم` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `nSr - will helped` · `نَصَرَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `qdm - feet` · `قدم` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

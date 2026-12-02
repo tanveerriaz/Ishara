@@ -2,12 +2,50 @@
 type: word
 lemma: "نَظَرَ"
 slug: "nZr - see"
+root: "nZr"
+root_ar: "نظر"
 surah_count: 41
 ayah_count: 83
+occurrence_count: 87
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَظَرَ", "نظر"]
 ---
 
 # nZr - see
+
+## At a glance
+
+- **Counts:** 41 surahs · 83 ayahs · 87 occurrences · 28 written forms
+- **Root:** `نظر` — across all its lemmas the root occurs in 115 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ynZr - will reprieved` · `يُنظَرُ` · 12 ayahs
+- `yntZr - wait` · `يَنتَظِرُ` · 7 ayahs
+- `mnZr - given respite` · `مُنظَر` · 6 ayahs
+- `mntZr - ones wait` · `مُنتَظِر` · 6 ayahs
+- `nAZr - observers` · `ناظِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kyf - how` · `كَيْف` · 36 shared ayahs
+- `kAn - is` · `كانَ` · 35 shared ayahs
+- `qAl - say` · `قالَ` · 25 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 21 shared ayahs
+- `>rD - earth` · `أَرْض` · 19 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 36 shared ayahs
+- `kyf - how` · `كيف` · 36 shared ayahs
+- `qwl - say` · `قول` · 25 shared ayahs
+- `allah - God` · `الله` · 24 shared ayahs
+- `Eqb - end` · `عقب` · 21 shared ayahs
 
 ## Graph connections
 

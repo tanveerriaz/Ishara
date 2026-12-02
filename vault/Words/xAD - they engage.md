@@ -2,12 +2,42 @@
 type: word
 lemma: "خاضُ"
 slug: "xAD - they engage"
+root: "xwD"
+root_ar: "خوض"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خاضُ", "خاض"]
 ---
 
 # xAD - they engage
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 9 occurrences · 5 written forms
+- **Root:** `خوض` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ylEb - playing` · `يَلْعَبْ` · 3 shared ayahs
+- `Asthz} - mock` · `اسْتُهْزِئَ` · 2 shared ayahs
+- `Hdyv - statement` · `حَدِيث` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `lEb - play` · `لعب` · 3 shared ayahs
+- `Hdv - statement` · `حدث` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

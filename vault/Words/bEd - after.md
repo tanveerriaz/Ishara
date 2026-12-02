@@ -2,12 +2,47 @@
 type: word
 lemma: "بَعْد"
 slug: "bEd - after"
+root: "bEd"
+root_ar: "بعد"
 surah_count: 54
 ayah_count: 188
+occurrence_count: 199
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَعْد", "بعد"]
 ---
 
 # bEd - after
+
+## At a glance
+
+- **Counts:** 54 surahs · 188 ayahs · 199 occurrences · 23 written forms
+- **Root:** `بعد` — across all its lemmas the root occurs in 223 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bEyd - far` · `بَعِيد` · 25 ayahs
+- `bEd - away` · `بُعْد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 42 shared ayahs
+- `qAl - say` · `قالَ` · 37 shared ayahs
+- `>rD - earth` · `أَرْض` · 36 shared ayahs
+- `jA' - came them` · `جاءَ` · 31 shared ayahs
+- `qwm - people` · `قَوْم` · 27 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 101 shared ayahs
+- `kwn - is` · `كون` · 42 shared ayahs
+- `byn - clear` · `بين` · 41 shared ayahs
+- `>mn - believe` · `أمن` · 39 shared ayahs
+- `Elm - knowledge` · `علم` · 37 shared ayahs
 
 ## Graph connections
 

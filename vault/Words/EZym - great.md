@@ -2,12 +2,47 @@
 type: word
 lemma: "عَظِيم"
 slug: "EZym - great"
+root: "EZm"
+root_ar: "عظم"
 surah_count: 45
 ayah_count: 107
+occurrence_count: 107
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَظِيم", "عظيم"]
 ---
 
 # EZym - great
+
+## At a glance
+
+- **Counts:** 45 surahs · 107 ayahs · 107 occurrences · 11 written forms
+- **Root:** `عظم` — across all its lemmas the root occurs in 127 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EZAm - bones` · `عِظام` · 12 ayahs
+- `>EZm - greater` · `أَعْظَم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 26 shared ayahs
+- `qAl - say` · `قالَ` · 19 shared ayahs
+- `>jr - reward` · `أَجْر` · 18 shared ayahs
+- `rb - lord` · `رَبّ` · 17 shared ayahs
+- `fwz - success` · `فَوْز` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 61 shared ayahs
+- `E*b - punishment` · `عذب` · 26 shared ayahs
+- `>mn - believe` · `أمن` · 20 shared ayahs
+- `qwl - say` · `قول` · 20 shared ayahs
+- `>jr - reward` · `أجر` · 18 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "انتِقام"
 slug: "AntqAm - retribution"
+root: "nqm"
+root_ar: "نقم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انتِقام", "انتقام"]
 ---
 
 # AntqAm - retribution
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `نقم` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Antqm - so we took` · `انتَقَمْ` · 6 ayahs
+- `nqm - you resent` · `نَقَمُ` · 4 ayahs
+- `mntqm - will take retribution` · `مُنتَقِم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ezyz - all-mighty` · `عَزِيز` · 4 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ezz - all-mighty` · `عزز` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

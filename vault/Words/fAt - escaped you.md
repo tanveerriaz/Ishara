@@ -2,12 +2,42 @@
 type: word
 lemma: "فاتَ"
 slug: "fAt - escaped you"
+root: "fwt"
+root_ar: "فوت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فاتَ", "فات"]
 ---
 
 # fAt - escaped you
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `فوت` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>Hbb - love` · `أَحْبَبْ` · 1 shared ayah
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>Hd - anyone` · `أحد` · 1 shared ayah
 
 ## Graph connections
 

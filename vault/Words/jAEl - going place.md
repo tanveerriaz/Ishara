@@ -2,12 +2,46 @@
 type: word
 lemma: "جاعِل"
 slug: "jAEl - going place"
+root: "jEl"
+root_ar: "جعل"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاعِل", "جاعل"]
 ---
 
 # jAEl - going place
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `جعل` — across all its lemmas the root occurs in 311 ayahs (66 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 306 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Hmd - all praise` · `حَمْد` · 2 shared ayahs
+- `mlk - angels` · `مَلَك` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hmd - praise` · `حمد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

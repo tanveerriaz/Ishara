@@ -2,12 +2,47 @@
 type: word
 lemma: "ذَهَب"
 slug: "*hb - gold"
+root: "*hb"
+root_ar: "ذهب"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَهَب", "ذهب"]
 ---
 
 # *hb - gold
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `ذهب` — across all its lemmas the root occurs in 56 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*hb - go` · `ذَهَبَ` · 35 ayahs
+- `>*hb - remove` · `أَذْهَبَ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>sAwr - bracelets` · `أَساوِر` · 4 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `swr - surah` · `سور` · 4 shared ayahs
+- `Hly - ornaments` · `حلي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `lbs - garments` · `لبس` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "فَضَّلَ"
 slug: "fDl - has bestowed"
+root: "fDl"
+root_ar: "فضل"
 surah_count: 9
 ayah_count: 15
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَضَّلَ", "فضل"]
 ---
 
 # fDl - has bestowed
+
+## At a glance
+
+- **Counts:** 9 surahs · 15 ayahs · 17 occurrences · 9 written forms
+- **Root:** `فضل` — across all its lemmas the root occurs in 92 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fDl - bounty` · `فَضْل` · 77 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bED - others` · `بَعْض` · 7 shared ayahs
+- `EAlm - worlds` · `عالَم` · 5 shared ayahs
+- `AtY - give` · `آتَى` · 4 shared ayahs
+- `bnY - children` · `بُنَىّ` · 4 shared ayahs
+- `drjp - degrees` · `دَرَجَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `bED - others` · `بعض` · 7 shared ayahs
+- `bny - son` · `بني` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
 
 ## Graph connections
 

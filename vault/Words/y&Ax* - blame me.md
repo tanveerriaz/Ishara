@@ -2,12 +2,50 @@
 type: word
 lemma: "يُؤاخِذُ"
 slug: "y&Ax* - blame me"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُؤاخِذُ", "يؤاخذ"]
 ---
 
 # y&Ax* - blame me
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 9 occurrences · 6 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 118 ayahs
+- `>x* - we took` · `أَخَذَ` · 114 ayahs
+- `>x* - seizure` · `أَخْذ` · 5 ayahs
+- `Ax* - take it` · `آخِذ` · 3 ayahs
+- `mtx* - take` · `مُتَّخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ksb - earn` · `كَسَبَ` · 4 shared ayahs
+- `>jl - term` · `أَجَل` · 2 shared ayahs
+- `>xr - we delay` · `أَخَّرَ` · 2 shared ayahs
+- `dAbp - moving creature` · `دابَّة` · 2 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `ksb - earn` · `كسب` · 4 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 3 shared ayahs
+- `>jl - term` · `أجل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

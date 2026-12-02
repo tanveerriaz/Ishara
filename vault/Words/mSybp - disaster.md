@@ -2,12 +2,46 @@
 type: word
 lemma: "مُصِيبَة"
 slug: "mSybp - disaster"
+root: "Swb"
+root_ar: "صوب"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُصِيبَة", "مصيبة"]
 ---
 
 # mSybp - disaster
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 10 occurrences · 6 written forms
+- **Root:** `صوب` — across all its lemmas the root occurs in 56 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>SAb - befalls you` · `أَصابَ` · 54 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `yd - hands` · `يَد` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `ydy - hands` · `يدي` · 3 shared ayahs
 
 ## Graph connections
 

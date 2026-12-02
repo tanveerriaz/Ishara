@@ -2,12 +2,47 @@
 type: word
 lemma: "آثِم"
 slug: "Avm - sinful"
+root: ">vm"
+root_ar: "أثم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آثِم", "آثم"]
 ---
 
 # Avm - sinful
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أثم` — across all its lemmas the root occurs in 42 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<vm - sin` · `إِثْم` · 29 ayahs
+- `>vym - sinful` · `أَثِيم` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hAdp - witnessed` · `شَهادَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ktm - conceal` · `كَتَمَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hd - witness` · `شهد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ktm - conceal` · `كتم` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

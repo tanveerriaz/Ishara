@@ -14,31 +14,31 @@ The Cloaked One · 56 ayahs
 
 ## Words in this surah (graph)
 
-- [[t*krp - reminder]] — `تَذْكِرَة` · reminder
-- [[>dbr - turned back]] — `أَدْبَرَ` · turned back
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mlk - angels]] — `مَلَك` · angels
-- [[qAm - stand]] — `قامَ` · stand
-- [[nZr - see]] — `نَظَرَ` · see
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[lyl - night]] — `لَيْل` · night
-- [[sHr - magic]] — `سِحْر` · magic
-- [[<HdY - one them]] — `إِحْدَى` · one them
-- [[tqwY - righteousness]] — `تَقْوَى` · righteousness
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>Dl - mislead]] — `أَضَلَّ` · mislead
-- [[mrD - disease]] — `مَرَض` · disease
+- [[kAn - is]] — `كانَ` · is
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[b$r - man]] — `بَشَر` · man
+- [[qAl - say]] — `قالَ` · say
 - [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[mAl - wealth]] — `مال` · wealth
-- [[jnd - hosts]] — `جُند` · hosts
-- [[frt - you flee]] — `فَرَّتْ` · you flee
-- [[Sbr - patient]] — `صَبَرَ` · patient
-- [[Elm - know]] — `عَلِمَ` · know
-- [[xAf - fear]] — `خافَ` · fear
-- [[xAD - they engage]] — `خاضُ` · they engage
-- [[qwl - speech]] — `قَوْل` · speech
-- [[SbH - morning]] — `صُبْح` · morning
+- [[rb - lord]] — `رَبّ` · lord
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[>SHAb - companions]] — `أَصْحاب` · companions
+- [[>dbr - turned back]] — `أَدْبَرَ` · turned back
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[AtY - give]] — `آتَى` · give
+- [[allah - God]] — `الله` · God
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[kl - every]] — `كُلّ` · every
+- [[kyf - how]] — `كَيْف` · how
+- [[qtl - kill]] — `قَتَلَ` · kill
+- [[t*krp - reminder]] — `تَذْكِرَة` · reminder
+- [[y*r - leave]] — `يَذَرَ` · leave
+- [[ywm - day]] — `يَوْم` · day
+- [[$Ahd - witnesses]] — `شاهِد` · witnesses
+- [[$fAEp - intercession]] — `شَفاعَة` · intercession
+- [[*krY - reminder]] — `ذِكْرَى` · reminder
+- [[<HdY - one them]] — `إِحْدَى` · one them
+- [[<ymAn - faith]] — `إِيمان` · faith
 
 ## Roots
 

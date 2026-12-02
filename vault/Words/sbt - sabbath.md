@@ -2,12 +2,42 @@
 type: word
 lemma: "سَبْت"
 slug: "sbt - sabbath"
+root: "sbt"
+root_ar: "سبت"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبْت", "سبت"]
 ---
 
 # sbt - sabbath
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 4 written forms
+- **Root:** `سبت` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `yEd - transgress` · `يَعْدُ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Edw - enemy` · `عدو` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
 
 ## Graph connections
 

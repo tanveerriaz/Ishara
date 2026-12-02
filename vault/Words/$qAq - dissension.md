@@ -2,12 +2,48 @@
 type: word
 lemma: "شِقاق"
 slug: "$qAq - dissension"
+root: "$qq"
+root_ar: "شقق"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شِقاق", "شقاق"]
 ---
 
 # $qAq - dissension
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `شقق` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$Aq - opposes` · `شاقُّ` · 5 ayahs
+- `An$q - splits asunder` · `انشَقَّ` · 5 ayahs
+- `y$qq - split` · `يَشَّقَّقُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEyd - far` · `بَعِيد` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `mvl - like` · `مِثْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `bEd - after` · `بعد` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
 
 ## Graph connections
 

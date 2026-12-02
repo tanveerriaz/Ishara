@@ -2,12 +2,47 @@
 type: word
 lemma: "شَهْوَة"
 slug: "$hwp - lustfully"
+root: "$hw"
+root_ar: "شهو"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَهْوَة", "شهوة"]
 ---
 
 # $hwp - lustfully
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `شهو` — across all its lemmas the root occurs in 13 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `A$tht - they desire` · `اشْتَهَتْ` · 8 ayahs
+- `$hwp - passions` · `شَهَوَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `dwn - besides` · `دُون` · 2 shared ayahs
+- `nsA' - women` · `نِساء` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `rjAl - men` · `رِجال` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `dwn - besides` · `دون` · 2 shared ayahs
+- `nsw - women` · `نسو` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `rjl - men` · `رجل` · 2 shared ayahs
 
 ## Graph connections
 

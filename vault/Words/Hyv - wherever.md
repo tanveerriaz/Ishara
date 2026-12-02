@@ -2,12 +2,42 @@
 type: word
 lemma: "حَيْث"
 slug: "Hyv - wherever"
+root: "Hyv"
+root_ar: "حيث"
 surah_count: 14
 ayah_count: 29
+occurrence_count: 31
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَيْث", "حيث"]
 ---
 
 # Hyv - wherever
+
+## At a glance
+
+- **Counts:** 14 surahs · 29 ayahs · 31 occurrences · 2 written forms
+- **Root:** `حيث` — across all its lemmas the root occurs in 29 ayahs (14 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `$A' - he wills` · `شاءَ` · 6 shared ayahs
+- `>tY - comes them` · `أَتَى` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `HrAm - al-haraam` · `حَرام` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 13 shared ayahs
+- `>ty - give` · `أتي` · 10 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `>mr - command` · `أمر` · 6 shared ayahs
 
 ## Graph connections
 

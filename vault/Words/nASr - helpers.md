@@ -2,12 +2,50 @@
 type: word
 lemma: "ناصِر"
 slug: "nASr - helpers"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ناصِر", "ناصر"]
 ---
 
 # nASr - helpers
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 5 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSyr - any helper` · `نَصِير` · 32 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `AntSr - defend themselves` · `انتَصَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `>Dl - mislead` · `أَضَلَّ` · 2 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `dnw - world` · `دنو` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `>wy - abode` · `أوي` · 2 shared ayahs
 
 ## Graph connections
 

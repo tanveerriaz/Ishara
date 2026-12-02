@@ -2,12 +2,47 @@
 type: word
 lemma: "بَوَّأَ"
 slug: "bw> - post"
+root: "bw>"
+root_ar: "بوأ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَوَّأَ", "بوأ"]
 ---
 
 # bw> - post
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `بوأ` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bA' - they incurred` · `باءَ` · 6 ayahs
+- `ytbw> - settle` · `يَتَبَوَّأُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `bEd - after` · `بَعْد` · 2 shared ayahs
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>jr - reward` · `أجر` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "بَأْساء"
 slug: "b>sA' - adversity"
+root: "b>s"
+root_ar: "بأس"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَأْساء", "بأساء"]
 ---
 
 # b>sA' - adversity
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `بأس` — across all its lemmas the root occurs in 70 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b}s - wretched` · `بِئْسَ` · 39 ayahs
+- `b>s - punishment` · `بَأْس` · 24 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `DrA' - hardship` · `ضَرّاء` · 4 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `nby - prophet` · `نَبِيّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Drr - adversity` · `ضرر` · 4 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

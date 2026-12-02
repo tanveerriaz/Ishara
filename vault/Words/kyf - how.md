@@ -2,12 +2,42 @@
 type: word
 lemma: "كَيْف"
 slug: "kyf - how"
+root: "kyf"
+root_ar: "كيف"
 surah_count: 37
 ayah_count: 83
+occurrence_count: 83
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَيْف", "كيف"]
 ---
 
 # kyf - how
+
+## At a glance
+
+- **Counts:** 37 surahs · 83 ayahs · 83 occurrences · 3 written forms
+- **Root:** `كيف` — across all its lemmas the root occurs in 83 ayahs (37 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 38 shared ayahs
+- `nZr - see` · `نَظَرَ` · 36 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 21 shared ayahs
+- `>rD - earth` · `أَرْض` · 18 shared ayahs
+- `qbl - before` · `قَبْل` · 15 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 38 shared ayahs
+- `nZr - see` · `نظر` · 36 shared ayahs
+- `allah - God` · `الله` · 26 shared ayahs
+- `Eqb - end` · `عقب` · 23 shared ayahs
+- `>rD - earth` · `أرض` · 18 shared ayahs
 
 ## Graph connections
 

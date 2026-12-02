@@ -2,12 +2,48 @@
 type: word
 lemma: "تَمَتَّعَ"
 slug: "tmtE - enjoy yourselves"
+root: "mtE"
+root_ar: "متع"
 surah_count: 11
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَمَتَّعَ", "تمتع"]
 ---
 
 # tmtE - enjoy yourselves
+
+## At a glance
+
+- **Counts:** 11 surahs · 11 ayahs · 11 occurrences · 9 written forms
+- **Root:** `متع` — across all its lemmas the root occurs in 65 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mtAE - enjoyment` · `مَتاع` · 35 ayahs
+- `mtE - then i will` · `مَتَّعْ` · 18 ayahs
+- `AstmtE - you benefited` · `اسْتَمْتَعَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>kl - eat` · `أكل` · 3 shared ayahs
 
 ## Graph connections
 

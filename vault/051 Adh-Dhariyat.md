@@ -14,31 +14,31 @@ The Winnowing Winds · 60 ayahs
 
 ## Words in this surah (graph)
 
-- [[mjnwn - madman]] — `مَجْنُون` · madman
-- [[Eqym - barren]] — `عَقِيم` · barren
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[mntSr - he supported]] — `مُنتَصِر` · he supported
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[nZr - see]] — `نَظَرَ` · see
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[lyl - night]] — `لَيْل` · night
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[jAryp - sailing]] — `جارِيَة` · sailing
-- [[sHr - before dawn]] — `سَحَر` · before dawn
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
 - [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[mAl - wealth]] — `مال` · wealth
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[jnd - hosts]] — `جُند` · hosts
-- [[frt - you flee]] — `فَرَّتْ` · you flee
-- [[ynTq - speak]] — `يَنطِقُ` · speak
-- [[mwqn - certain]] — `مُوقِن` · certain
+- [[qwm - people]] — `قَوْم` · people
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[allah - God]] — `الله` · God
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[qbl - before]] — `قَبْل` · before
+- [[wEd - promised]] — `وَعَدَ` · promised
+- [[ywm - day]] — `يَوْم` · day
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>mr - command]] — `أَمْر` · command
 - [[>x* - we took]] — `أَخَذَ` · we took
-- [[mtqy - righteous]] — `مُتَّقي` · righteous
-- [[Hdyv - statement]] — `حَدِيث` · statement
+- [[AstEjl - seek hasten]] — `اسْتَعْجَلَ` · seek hasten
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[Eqym - barren]] — `عَقِيم` · barren
+- [[Hq - truth]] — `حَقّ` · truth
+- [[dyn - religion]] — `دِين` · religion
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[mjnwn - madman]] — `مَجْنُون` · madman
 
 ## Roots
 

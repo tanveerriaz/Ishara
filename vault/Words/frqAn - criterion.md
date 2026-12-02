@@ -2,12 +2,49 @@
 type: word
 lemma: "فُرْقان"
 slug: "frqAn - criterion"
+root: "frq"
+root_ar: "فرق"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُرْقان", "فرقان"]
 ---
 
 # frqAn - criterion
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `فرق` — across all its lemmas the root occurs in 66 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fryq - party` · `فَرِيق` · 28 ayahs
+- `frq - they differentiate` · `فَرَّقُ` · 9 ayahs
+- `tfrq - divided` · `تَفَرَّقَ` · 8 ayahs
+- `frq - we parted` · `فَرَقْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `nzl - was revealed` · `نزل` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

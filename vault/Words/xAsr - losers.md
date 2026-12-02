@@ -2,12 +2,50 @@
 type: word
 lemma: "خاسِر"
 slug: "xAsr - losers"
+root: "xsr"
+root_ar: "خسر"
 surah_count: 18
 ayah_count: 32
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خاسِر", "خاسر"]
 ---
 
 # xAsr - losers
+
+## At a glance
+
+- **Counts:** 18 surahs · 32 ayahs · 32 occurrences · 4 written forms
+- **Root:** `خسر` — across all its lemmas the root occurs in 60 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xsr - lost` · `خَسِرَ` · 16 ayahs
+- `>xsr - greatest losers` · `أَخْسَر` · 4 ayahs
+- `xsAr - loss` · `خَسار` · 3 ayahs
+- `xsrAn - loss` · `خُسْران` · 3 ayahs
+- `xsr - loss` · `خُسْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+- `qbl - before` · `قَبْل` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 6 shared ayahs
 
 ## Graph connections
 

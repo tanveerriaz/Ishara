@@ -2,12 +2,48 @@
 type: word
 lemma: "زَكاة"
 slug: "zkAp - zakah"
+root: "zkw"
+root_ar: "زكو"
 surah_count: 19
 ayah_count: 32
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَكاة", "زكاة"]
 ---
 
 # zkAp - zakah
+
+## At a glance
+
+- **Counts:** 19 surahs · 32 ayahs · 32 occurrences · 9 written forms
+- **Root:** `زكو` — across all its lemmas the root occurs in 56 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zkY - purify them` · `زَكَّى` · 11 ayahs
+- `tzkY - purifies himself` · `تَزَكَّى` · 7 ayahs
+- `>zkY - purer` · `أَزْكَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 26 shared ayahs
+- `AtY - give` · `آتَى` · 25 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 21 shared ayahs
+- `Axr - hereafter` · `آخِر` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 27 shared ayahs
+- `Slw - prayer` · `صلو` · 26 shared ayahs
+- `qwm - upright` · `قوم` · 24 shared ayahs
+- `allah - God` · `الله` · 18 shared ayahs
+- `>xr - hereafter` · `أخر` · 9 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "قَدَم"
 slug: "qdm - feet"
+root: "qdm"
+root_ar: "قدم"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدَم", "قدم"]
 ---
 
 # qdm - feet
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 7 written forms
+- **Root:** `قدم` — across all its lemmas the root occurs in 48 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdm - sent forth` · `قَدَّمَ` · 27 ayahs
+- `ystqdm - seek advance it` · `يَسْتَقْدِمُ` · 4 ayahs
+- `qdym - old` · `قَدِيم` · 3 ayahs
+- `qdm - he will precede` · `قَدِمْ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `vbt - make firm` · `ثَبَّتْ` · 4 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `vbt - make firm` · `ثبت` · 5 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "آخِذ"
 slug: "Ax* - take it"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آخِذ", "آخذ"]
 ---
 
 # Ax* - take it
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 118 ayahs
+- `>x* - we took` · `أَخَذَ` · 114 ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 7 ayahs
+- `>x* - seizure` · `أَخْذ` · 5 ayahs
+- `mtx* - take` · `مُتَّخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

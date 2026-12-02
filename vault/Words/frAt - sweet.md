@@ -2,12 +2,42 @@
 type: word
 lemma: "فُرات"
 slug: "frAt - sweet"
+root: "frt"
+root_ar: "فرت"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فُرات", "فرات"]
 ---
 
 # frAt - sweet
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فرت` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jAj - bitter` · `أُجاج` · 2 shared ayahs
+- `E*b - palatable` · `عَذْب` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jj - bitter` · `أجج` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 1 shared ayah
 
 ## Graph connections
 

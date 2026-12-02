@@ -2,12 +2,47 @@
 type: word
 lemma: "عَمَل"
 slug: "Eml - deeds"
+root: "Eml"
+root_ar: "عمل"
 surah_count: 32
 ayah_count: 67
+occurrence_count: 71
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَمَل", "عمل"]
 ---
 
 # Eml - deeds
+
+## At a glance
+
+- **Counts:** 32 surahs · 67 ayahs · 71 occurrences · 33 written forms
+- **Root:** `عمل` — across all its lemmas the root occurs in 313 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Eml - do` · `عَمِلَ` · 255 ayahs
+- `EAml - working` · `عامِل` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `qAl - say` · `قالَ` · 19 shared ayahs
+- `Amn - believe` · `آمَنَ` · 13 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `HbT - became worthless` · `حَبِطَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 33 shared ayahs
+- `qwl - say` · `قول` · 21 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
+- `>mn - believe` · `أمن` · 15 shared ayahs
+- `HbT - became worthless` · `حبط` · 14 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "بَغْي"
 slug: "bgy - rebellion"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَغْي", "بغي"]
 ---
 
 # bgy - rebellion
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtgY - seek` · `ابْتَغَى` · 33 ayahs
+- `bgY - seek it` · `بَغَى` · 24 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `ynbgy - appropriate` · `يَنۢبَغِي` · 6 ayahs
+- `bAg - being disobedient` · `باغ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bEd - after` · `بَعْد` · 4 shared ayahs
+- `byn - between them` · `بَيْن` · 4 shared ayahs
+- `jA' - came them` · `جاءَ` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `Axtlf - differ` · `اخْتَلَفَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `bEd - after` · `بعد` · 4 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
 
 ## Graph connections
 

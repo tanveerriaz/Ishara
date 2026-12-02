@@ -2,12 +2,50 @@
 type: word
 lemma: "مَوْلَى"
 slug: "mwlY - protector"
+root: "wly"
+root_ar: "ولي"
 surah_count: 12
 ayah_count: 14
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوْلَى", "مولى"]
 ---
 
 # mwlY - protector
+
+## At a glance
+
+- **Counts:** 12 surahs · 14 ayahs · 18 occurrences · 11 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wly - protector` · `وَلِيّ` · 80 ayahs
+- `twlY - turns away` · `تَوَلَّى` · 76 ayahs
+- `wlY - so turn` · `وَلَّى` · 27 ayahs
+- `>wlY - woe` · `أَوْلَى` · 8 ayahs
+- `mwAly - heirs` · `مَوالِي` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 2 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `nSr - christians` · `نصر` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
 
 ## Graph connections
 

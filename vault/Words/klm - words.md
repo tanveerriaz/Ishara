@@ -2,12 +2,49 @@
 type: word
 lemma: "كَلِم"
 slug: "klm - words"
+root: "klm"
+root_ar: "كلم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَلِم", "كلم"]
 ---
 
 # klm - words
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `كلم` — across all its lemmas the root occurs in 71 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `klmp - words` · `كَلِمَة` · 39 ayahs
+- `klm - spoke` · `كَلَّمَ` · 20 ayahs
+- `klAm - words` · `كَلام` · 4 ayahs
+- `ytklm - will speak` · `يَتَكَلَّمُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yHrf - they distort` · `يُحَرِّفُ` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `hAd - jews` · `هادُ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `Hrf - they distort` · `حرف` · 3 shared ayahs
+- `wDE - she delivered` · `وضع` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
 
 ## Graph connections
 

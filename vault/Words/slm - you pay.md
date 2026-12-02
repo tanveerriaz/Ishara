@@ -2,12 +2,50 @@
 type: word
 lemma: "سَلَّمَ"
 slug: "slm - you pay"
+root: "slm"
+root_ar: "سلم"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَلَّمَ", "سلم"]
 ---
 
 # slm - you pay
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - peace` · `سَلَم` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Hrj - any blame` · `حَرَج` · 2 shared ayahs
+- `byt - houses` · `بَيْت` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "شاعِر"
 slug: "$AEr - poet"
+root: "$Er"
+root_ar: "شعر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شاعِر", "شاعر"]
 ---
 
 # $AEr - poet
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `شعر` — across all its lemmas the root occurs in 40 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `y$Er - perceive` · `يَشْعُرُ` · 25 ayahs
+- `$EA}r - symbols` · `شَعائِر` · 4 ayahs
+- `y$Er - let aware` · `يُشْعِرُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>wl - first` · `أَوَّل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>lh - god` · `أله` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

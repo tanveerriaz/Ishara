@@ -2,12 +2,50 @@
 type: word
 lemma: "عِدَّة"
 slug: "Edp - number"
+root: "Edd"
+root_ar: "عدد"
 surah_count: 6
 ayah_count: 9
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عِدَّة", "عدة"]
 ---
 
 # Edp - number
+
+## At a glance
+
+- **Counts:** 6 surahs · 9 ayahs · 11 occurrences · 9 written forms
+- **Root:** `عدد` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Ed - prepared` · `أَعَدَّ` · 20 ayahs
+- `Ed - you count` · `عَدَّ` · 7 ayahs
+- `Edd - number` · `عَدَد` · 6 ayahs
+- `mEdwdp - numbered` · `مَعْدُودَة` · 6 ayahs
+- `Ed - number` · `عَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `$hr - months` · `شَهْر` · 3 shared ayahs
+- `hdY - guide` · `هَدَى` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `$hr - months` · `شهر` · 3 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `mrD - disease` · `مرض` · 3 shared ayahs
 
 ## Graph connections
 

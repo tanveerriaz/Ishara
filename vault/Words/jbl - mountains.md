@@ -2,12 +2,42 @@
 type: word
 lemma: "جَبَل"
 slug: "jbl - mountains"
+root: "jbl"
+root_ar: "جبل"
 surah_count: 32
 ayah_count: 37
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَبَل", "جبل"]
 ---
 
 # jbl - mountains
+
+## At a glance
+
+- **Counts:** 32 surahs · 37 ayahs · 39 occurrences · 13 written forms
+- **Root:** `جبل` — across all its lemmas the root occurs in 39 ayahs (33 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `>rD - earth` · `أَرْض` · 9 shared ayahs
+- `r>Y - you see` · `رَأَى` · 7 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `smA' - heavens` · `سَماء` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `>rD - earth` · `أرض` · 9 shared ayahs
+- `r>y - you see` · `رأي` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
 
 ## Graph connections
 

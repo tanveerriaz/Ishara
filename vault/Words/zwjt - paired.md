@@ -2,12 +2,46 @@
 type: word
 lemma: "زُوِّجَتْ"
 slug: "zwjt - paired"
+root: "zwj"
+root_ar: "زوج"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُوِّجَتْ", "زوجت"]
 ---
 
 # zwjt - paired
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `زوج` — across all its lemmas the root occurs in 72 ayahs (43 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zwj - wives` · `زَوْج` · 68 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - large eyes` · `عِين` · 2 shared ayahs
+- `Hwr - fair ones` · `حُور` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - male` · `ذَكَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `Hwr - disciples` · `حور` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

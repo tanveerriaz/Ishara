@@ -2,12 +2,46 @@
 type: word
 lemma: "أَلْهَى"
 slug: ">lhY - diverted them"
+root: "lhw"
+root_ar: "لهو"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْهَى", "ألهى"]
 ---
 
 # >lhY - diverted them
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `لهو` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lhw - amusement` · `لَهْو` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - reminder` · `ذِكْر` · 2 shared ayahs
+- `<ytA' - giving` · `إِيتاء` · 1 shared ayah
+- `>kl - eat` · `أَكَلَ` · 1 shared ayah
+- `>y - o you` · `أَيّ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يَدْرَؤُا۟"
 slug: "ydr&A - they repel"
+root: "dr>"
+root_ar: "درأ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَدْرَؤُا۟", "يدرؤا"]
 ---
 
 # ydr&A - they repel
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `درأ` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nfq - spend` · `أَنفَقَ` · 2 shared ayahs
+- `Hsnp - good` · `حَسَنَة` · 2 shared ayahs
+- `Sbr - patient` · `صَبَرَ` · 2 shared ayahs
+- `rzq - provides you` · `رَزَقَ` · 2 shared ayahs
+- `sy}p - evil deeds` · `سَيِّئَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `nfq - hypocrites` · `نفق` · 2 shared ayahs
+- `rzq - provision` · `رزق` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
 
 ## Graph connections
 

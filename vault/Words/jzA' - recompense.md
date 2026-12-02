@@ -2,12 +2,46 @@
 type: word
 lemma: "جَزاء"
 slug: "jzA' - recompense"
+root: "jzy"
+root_ar: "جزي"
 surah_count: 25
 ayah_count: 39
+occurrence_count: 42
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَزاء", "جزاء"]
 ---
 
 # jzA' - recompense
+
+## At a glance
+
+- **Counts:** 25 surahs · 39 ayahs · 42 occurrences · 15 written forms
+- **Root:** `جزي` — across all its lemmas the root occurs in 109 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jzY - we recompense` · `جَزَى` · 71 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 8 shared ayahs
+- `Eml - do` · `عَمِلَ` · 6 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `xld - abiding forever` · `خلد` · 10 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `Eml - do` · `عمل` · 7 shared ayahs
 
 ## Graph connections
 

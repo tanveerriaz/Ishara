@@ -2,12 +2,47 @@
 type: word
 lemma: "اسْتَبَقَ"
 slug: "Astbq - so race"
+root: "sbq"
+root_ar: "سبق"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَبَقَ", "استبق"]
 ---
 
 # Astbq - so race
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `سبق` — across all its lemmas the root occurs in 35 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbq - preceded` · `سَبَقَ` · 20 ayahs
+- `sAbq - foremost` · `سابِق` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `jmyE - all` · `جَمِيع` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Sdq - truthful` · `صدق` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "نُكْر"
 slug: "nkr - terrible"
+root: "nkr"
+root_ar: "نكر"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُكْر", "نكر"]
 ---
 
 # nkr - terrible
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `نكر` — across all its lemmas the root occurs in 37 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mnkr - wrong` · `مُنكَر` · 18 ayahs
+- `nkyr - my rejection` · `نَكِير` · 5 ayahs
+- `mnkr - knew him` · `مُنكِر` · 3 ayahs
+- `ynkr - deny` · `يُنكِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `E*b - punishes` · `عَذَّبَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

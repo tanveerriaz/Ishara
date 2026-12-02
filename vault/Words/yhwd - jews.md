@@ -2,12 +2,47 @@
 type: word
 lemma: "يَهُود"
 slug: "yhwd - jews"
+root: "hwd"
+root_ar: "هود"
 surah_count: 4
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَهُود", "يهود"]
 ---
 
 # yhwd - jews
+
+## At a glance
+
+- **Counts:** 4 surahs · 8 ayahs · 9 occurrences · 3 written forms
+- **Root:** `هود` — across all its lemmas the root occurs in 29 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hAd - jews` · `هادُ` · 11 ayahs
+- `hwd - hud` · `هُود` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nSrAny - christians` · `نَصْرانِيّ` · 7 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `byn - between them` · `بَيْن` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nSr - christians` · `نصر` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
 
 ## Graph connections
 

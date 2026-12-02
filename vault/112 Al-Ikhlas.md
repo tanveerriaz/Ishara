@@ -15,9 +15,9 @@ The Sincerity · 4 ayahs
 ## Words in this surah (graph)
 
 - [[>Hd - anyone]] — `أَحَد` · anyone
-- [[qAl - say]] — `قالَ` · say
-- [[kAn - is]] — `كانَ` · is
 - [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
 - [[wld - he begot]] — `وَلَدَ` · he begot
 
 ## Roots

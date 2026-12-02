@@ -2,12 +2,47 @@
 type: word
 lemma: "مُقَرَّن"
 slug: "mqrn - bound together"
+root: "qrn"
+root_ar: "قرن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُقَرَّن", "مقرن"]
 ---
 
 # mqrn - bound together
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قرن` — across all its lemmas the root occurs in 34 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qrn - generations` · `قَرْن` · 22 ayahs
+- `qryn - companion` · `قَرِين` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+- `Dyq - tight` · `ضَيِّق` · 1 shared ayah
+- `dEA - call` · `دَعا` · 1 shared ayah
+- `mjrm - criminals` · `مُجْرِم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Dyq - was straitened` · `ضيق` · 1 shared ayah
+- `dEw - call` · `دعو` · 1 shared ayah
+- `jrm - crime` · `جرم` · 1 shared ayah
+- `kwn - is` · `كون` · 1 shared ayah
 
 ## Graph connections
 

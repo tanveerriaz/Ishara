@@ -2,12 +2,49 @@
 type: word
 lemma: "مَحِلّ"
 slug: "mHl - its destination"
+root: "Hll"
+root_ar: "حلل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَحِلّ", "محل"]
 ---
 
 # mHl - its destination
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حلل` — across all its lemmas the root occurs in 43 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hl - made lawful` · `أَحَلَّ` · 18 ayahs
+- `Hll - lawful` · `حَلَلْ` · 13 ayahs
+- `HlAl - lawful` · `حَلال` · 6 ayahs
+- `Hl - lawful` · `حِلّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `HrAm - al-haraam` · `حَرام` · 2 shared ayahs
+- `blg - he reached` · `بَلَغَ` · 2 shared ayahs
+- `hdy - sacrificial animal` · `هَدْي` · 2 shared ayahs
+- `msjd - al-masjid` · `مَسْجِد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `blg - conveyance` · `بلغ` · 2 shared ayahs
 
 ## Graph connections
 

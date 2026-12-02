@@ -2,12 +2,46 @@
 type: word
 lemma: "أَصابَ"
 slug: ">SAb - befalls you"
+root: "Swb"
+root_ar: "صوب"
 surah_count: 26
 ayah_count: 54
+occurrence_count: 64
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصابَ", "أصاب"]
 ---
 
 # >SAb - befalls you
+
+## At a glance
+
+- **Counts:** 26 surahs · 54 ayahs · 64 occurrences · 46 written forms
+- **Root:** `صوب` — across all its lemmas the root occurs in 56 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mSybp - disaster` · `مُصِيبَة` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `$A' - he wills` · `شاءَ` · 9 shared ayahs
+- `rswl - messenger` · `رَسُول` · 9 shared ayahs
+- `sy}p - evil deeds` · `سَيِّئَة` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 38 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `$y> - thing` · `شيأ` · 13 shared ayahs
+- `>mn - believe` · `أمن` · 12 shared ayahs
+- `rsl - messenger` · `رسل` · 12 shared ayahs
 
 ## Graph connections
 

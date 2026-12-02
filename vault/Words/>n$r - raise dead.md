@@ -2,12 +2,48 @@
 type: word
 lemma: "أَنشَرَ"
 slug: ">n$r - raise dead"
+root: "n$r"
+root_ar: "نشر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنشَرَ", "أنشر"]
 ---
 
 # >n$r - raise dead
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `نشر` — across all its lemmas the root occurs in 20 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n$wr - resurrection` · `نُشُور` · 5 ayahs
+- `n$rt - will spread` · `نُشِرَتْ` · 3 ayahs
+- `tnt$r - then disperse` · `تَنتَشِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>lh - god` · `أله` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `bld - city` · `بلد` · 1 shared ayah
 
 ## Graph connections
 

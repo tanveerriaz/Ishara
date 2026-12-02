@@ -2,12 +2,47 @@
 type: word
 lemma: "طائِفَة"
 slug: "TA}fp - group"
+root: "Twf"
+root_ar: "طوف"
 surah_count: 12
 ayah_count: 19
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طائِفَة", "طائفة"]
 ---
 
 # TA}fp - group
+
+## At a glance
+
+- **Counts:** 12 surahs · 19 ayahs · 24 occurrences · 12 written forms
+- **Root:** `طوف` — across all its lemmas the root occurs in 35 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `TAf - will circulated` · `طافَ` · 8 ayahs
+- `TA}f - circumambulate` · `طائِف` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `>hl - people` · `أَهْل` · 4 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `ktb - book` · `كتب` · 6 shared ayahs
 
 ## Graph connections
 

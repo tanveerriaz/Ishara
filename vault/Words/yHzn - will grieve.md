@@ -2,12 +2,47 @@
 type: word
 lemma: "يَحْزُن"
 slug: "yHzn - will grieve"
+root: "Hzn"
+root_ar: "حزن"
 surah_count: 24
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَحْزُن", "يحزن"]
 ---
 
 # yHzn - will grieve
+
+## At a glance
+
+- **Counts:** 24 surahs · 37 ayahs · 37 occurrences · 15 written forms
+- **Root:** `حزن` — across all its lemmas the root occurs in 42 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hzn - sorrow` · `حَزَن` · 3 ayahs
+- `Hzn - grief` · `حُزْن` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xwf - fear` · `خَوْف` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `xwf - fear` · `خوف` · 18 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "رَواسِي"
 slug: "rwAsy - firm mountains"
+root: "rsw"
+root_ar: "رسو"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَواسِي", "رواسي"]
 ---
 
 # rwAsy - firm mountains
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 2 written forms
+- **Root:** `رسو` — across all its lemmas the root occurs in 14 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mrsY - its anchorage` · `مُرْسَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `>nbt - grows` · `أَنۢبَتَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 7 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `kll - every` · `كلل` · 4 shared ayahs
+- `lqy - meeting` · `لقي` · 4 shared ayahs
+- `mdd - spread` · `مدد` · 3 shared ayahs
 
 ## Graph connections
 

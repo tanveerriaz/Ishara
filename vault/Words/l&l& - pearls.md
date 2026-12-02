@@ -2,12 +2,42 @@
 type: word
 lemma: "لُؤْلُؤ"
 slug: "l&l& - pearls"
+root: "l&l&"
+root_ar: "لؤلؤ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لُؤْلُؤ", "لؤلؤ"]
 ---
 
 # l&l& - pearls
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `لؤلؤ` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*hb - gold` · `ذَهَب` · 2 shared ayahs
+- `>sAwr - bracelets` · `أَساوِر` · 2 shared ayahs
+- `Hl - they will adorned` · `حُلُّ` · 2 shared ayahs
+- `Hryr - will silk` · `حَرِير` · 2 shared ayahs
+- `TAf - will circulated` · `طافَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*hb - go` · `ذهب` · 2 shared ayahs
+- `Hly - ornaments` · `حلي` · 2 shared ayahs
+- `Hrr - heat` · `حرر` · 2 shared ayahs
+- `Twf - group` · `طوف` · 2 shared ayahs
+- `dxl - enter` · `دخل` · 2 shared ayahs
 
 ## Graph connections
 

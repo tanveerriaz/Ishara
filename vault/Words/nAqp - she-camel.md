@@ -2,12 +2,42 @@
 type: word
 lemma: "ناقَة"
 slug: "nAqp - she-camel"
+root: "nwq"
+root_ar: "نوق"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ناقَة", "ناقة"]
 ---
 
 # nAqp - she-camel
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `نوق` — across all its lemmas the root occurs in 7 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
 
 ## Graph connections
 

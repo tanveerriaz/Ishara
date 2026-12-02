@@ -2,12 +2,46 @@
 type: word
 lemma: "أَرْبَعَة"
 slug: ">rbEp - four"
+root: "rbE"
+root_ar: "ربع"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْبَعَة", "أربعة"]
 ---
 
 # >rbEp - four
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 9 occurrences · 5 written forms
+- **Root:** `ربع` — across all its lemmas the root occurs in 21 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>rbE - forty` · `أَرْبَع` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hr - months` · `شَهْر` · 4 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `$hyd - witness` · `شَهِيد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `$hr - months` · `شهر` · 4 shared ayahs
+- `>ty - give` · `أتي` · 4 shared ayahs
+- `$hd - witness` · `شهد` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
 
 ## Graph connections
 

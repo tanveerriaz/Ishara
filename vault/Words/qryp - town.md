@@ -2,12 +2,42 @@
 type: word
 lemma: "قَرْيَة"
 slug: "qryp - town"
+root: "qry"
+root_ar: "قري"
 surah_count: 26
 ayah_count: 54
+occurrence_count: 57
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَرْيَة", "قرية"]
 ---
 
 # qryp - town
+
+## At a glance
+
+- **Counts:** 26 surahs · 54 ayahs · 57 occurrences · 18 written forms
+- **Root:** `قري` — across all its lemmas the root occurs in 54 ayahs (26 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 21 shared ayahs
+- `>hl - people` · `أَهْل` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 13 shared ayahs
+- `>hlk - we destroyed` · `أَهْلَكَ` · 12 shared ayahs
+- `qwm - people` · `قَوْم` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 21 shared ayahs
+- `hlk - we destroyed` · `هلك` · 16 shared ayahs
+- `>hl - people` · `أهل` · 14 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
 
 ## Graph connections
 

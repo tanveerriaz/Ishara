@@ -2,12 +2,49 @@
 type: word
 lemma: "كَلِمَة"
 slug: "klmp - words"
+root: "klm"
+root_ar: "كلم"
 surah_count: 22
 ayah_count: 39
+occurrence_count: 42
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَلِمَة", "كلمة"]
 ---
 
 # klmp - words
+
+## At a glance
+
+- **Counts:** 22 surahs · 39 ayahs · 42 occurrences · 24 written forms
+- **Root:** `كلم` — across all its lemmas the root occurs in 71 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `klm - spoke` · `كَلَّمَ` · 20 ayahs
+- `klAm - words` · `كَلام` · 4 ayahs
+- `klm - words` · `كَلِم` · 4 ayahs
+- `ytklm - will speak` · `يَتَكَلَّمُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 18 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `ktAb - book` · `كِتاب` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 18 shared ayahs
+- `allah - God` · `الله` · 16 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `Hqq - truth` · `حقق` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
 
 ## Graph connections
 

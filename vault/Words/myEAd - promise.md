@@ -2,12 +2,50 @@
 type: word
 lemma: "مِيعاد"
 slug: "myEAd - promise"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مِيعاد", "ميعاد"]
 ---
 
 # myEAd - promise
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promised` · `وَعَدَ` · 65 ayahs
+- `wEd - promise` · `وَعْد` · 46 ayahs
+- `mwEd - appointment` · `مَوْعِد` · 12 ayahs
+- `wEyd - my threat` · `وَعِيد` · 6 ayahs
+- `wAEd - we appointed` · `واعَدْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>xlf - break` · `أَخْلَفُ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlf - differ` · `خلف` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
 
 ## Graph connections
 

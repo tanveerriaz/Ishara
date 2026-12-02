@@ -2,12 +2,47 @@
 type: word
 lemma: "أُعِيدُ"
 slug: ">Eyd - repeats it"
+root: "Ewd"
+root_ar: "عود"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 18
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُعِيدُ", "أعيد"]
 ---
 
 # >Eyd - repeats it
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 18 occurrences · 14 written forms
+- **Root:** `عود` — across all its lemmas the root occurs in 58 ayahs (39 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EAd - aad` · `عاد` · 23 ayahs
+- `EAd - you return` · `عادَ` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - creation` · `خَلْق` · 8 shared ayahs
+- `bd> - originates` · `بَدَأَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `>wl - first` · `أَوَّل` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bd> - originates` · `بدأ` · 9 shared ayahs
+- `xlq - create` · `خلق` · 9 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
 
 ## Graph connections
 

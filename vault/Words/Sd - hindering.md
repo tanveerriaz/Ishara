@@ -2,12 +2,46 @@
 type: word
 lemma: "صَدّ"
 slug: "Sd - hindering"
+root: "Sdd"
+root_ar: "صدد"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَدّ", "صد"]
 ---
 
 # Sd - hindering
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `صدد` — across all its lemmas the root occurs in 41 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Sd - hinder` · `صَدَّ` · 37 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+- `$hr - months` · `شَهْر` · 1 shared ayah
+- `<xrAj - eviction` · `إِخْراج` · 1 shared ayah
+- `>Hl - made lawful` · `أَحَلَّ` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
+- `$hr - months` · `شهر` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

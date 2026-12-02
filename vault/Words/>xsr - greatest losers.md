@@ -2,12 +2,50 @@
 type: word
 lemma: "أَخْسَر"
 slug: ">xsr - greatest losers"
+root: "xsr"
+root_ar: "خسر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخْسَر", "أخسر"]
 ---
 
 # >xsr - greatest losers
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `خسر` — across all its lemmas the root occurs in 60 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAsr - losers` · `خاسِر` · 32 ayahs
+- `xsr - lost` · `خَسِرَ` · 16 ayahs
+- `xsAr - loss` · `خَسار` · 3 ayahs
+- `xsrAn - loss` · `خُسْران` · 3 ayahs
+- `xsr - loss` · `خُسْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `Eml - deeds` · `عَمَل` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `jEl - we made` · `جعل` · 1 shared ayah
+- `jrm - crime` · `جرم` · 1 shared ayah
 
 ## Graph connections
 

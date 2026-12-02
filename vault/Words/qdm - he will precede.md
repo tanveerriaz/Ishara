@@ -2,12 +2,49 @@
 type: word
 lemma: "قَدِمْ"
 slug: "qdm - he will precede"
+root: "qdm"
+root_ar: "قدم"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدِمْ", "قدم"]
 ---
 
 # qdm - he will precede
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `قدم` — across all its lemmas the root occurs in 48 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdm - sent forth` · `قَدَّمَ` · 27 ayahs
+- `qdm - feet` · `قَدَم` · 8 ayahs
+- `ystqdm - seek advance it` · `يَسْتَقْدِمُ` · 4 ayahs
+- `qdym - old` · `قَدِيم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - deeds` · `عَمَل` · 1 shared ayah
+- `Eml - do` · `عَمِلَ` · 1 shared ayah
+- `b}s - wretched` · `بِئْسَ` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+- `nAr - fire` · `نار` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 1 shared ayah
+- `b>s - wretched` · `بأس` · 1 shared ayah
+- `jEl - we made` · `جعل` · 1 shared ayah
+- `nvr - scatter` · `نثر` · 1 shared ayah
+- `nwr - fire` · `نور` · 1 shared ayah
 
 ## Graph connections
 

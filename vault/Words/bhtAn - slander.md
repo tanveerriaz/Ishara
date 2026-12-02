@@ -2,12 +2,42 @@
 type: word
 lemma: "بُهْتان"
 slug: "bhtAn - slander"
+root: "bht"
+root_ar: "بهت"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بُهْتان", "بهتان"]
 ---
 
 # bhtAn - slander
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `بهت` — across all its lemmas the root occurs in 8 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 3 shared ayahs
+- `mbyn - clear` · `مُبِين` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `AHtml - carries` · `احْتَمَلَ` · 2 shared ayahs
+- `EZym - great` · `عَظِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 4 shared ayahs
+- `>vm - sin` · `أثم` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

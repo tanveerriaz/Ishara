@@ -2,12 +2,49 @@
 type: word
 lemma: "وُسْع"
 slug: "wsE - its capacity"
+root: "wsE"
+root_ar: "وسع"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وُسْع", "وسع"]
 ---
 
 # wsE - its capacity
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `وسع` — across all its lemmas the root occurs in 29 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAsE - all-encompassing` · `واسِع` · 9 ayahs
+- `wsE - encompasses` · `وَسِعَ` · 6 ayahs
+- `sEp - abundance` · `سَعَة` · 5 ayahs
+- `wAsEp - spacious` · `واسِعَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 5 shared ayahs
+- `yklf - we burden` · `يُكَلِّفُ` · 5 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `<Sr - burden` · `إِصْر` · 1 shared ayah
+- `>$d - maturity` · `أَشُدّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `klf - we burden` · `كلف` · 5 shared ayahs
+- `nfs - themselves` · `نفس` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "ضالّ"
 slug: "DAl - astray"
+root: "Dll"
+root_ar: "ضلل"
 surah_count: 12
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضالّ", "ضال"]
 ---
 
 # DAl - astray
+
+## At a glance
+
+- **Counts:** 12 surahs · 14 ayahs · 14 occurrences · 5 written forms
+- **Root:** `ضلل` — across all its lemmas the root occurs in 170 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 60 ayahs
+- `Dl - lost` · `ضَلَّ` · 48 ayahs
+- `DlAl - error` · `ضَلال` · 38 ayahs
+- `>Dl - more astray` · `أَضَلّ` · 9 ayahs
+- `DlAlp - error` · `ضَلالَة` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `hdY - guide` · `هَدَى` · 3 shared ayahs
+- `r>Y - you see` · `رَأَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
 
 ## Graph connections
 

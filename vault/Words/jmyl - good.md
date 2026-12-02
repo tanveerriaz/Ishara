@@ -2,12 +2,42 @@
 type: word
 lemma: "جَمِيل"
 slug: "jmyl - good"
+root: "jml"
+root_ar: "جمل"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَمِيل", "جميل"]
 ---
 
 # jmyl - good
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `جمل` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Sbr - patience` · `صَبْر` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Sbr - patient` · `صَبَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sbr - patient` · `صبر` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

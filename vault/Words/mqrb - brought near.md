@@ -2,12 +2,50 @@
 type: word
 lemma: "مُقَرَّب"
 slug: "mqrb - brought near"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُقَرَّب", "مقرب"]
 ---
 
 # mqrb - brought near
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 3 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `>qrb - nearer` · `أَقْرَب` · 18 ayahs
+- `qrbY - relatives` · `قُرْبَى` · 15 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `Aqtrb - has approached` · `اقْتَرَبَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mlk - angels` · `مَلَك` · 2 shared ayahs
+- `msyH - messiah` · `مَسِيح` · 2 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `msH - messiah` · `مسح` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "مُنظَر"
 slug: "mnZr - given respite"
+root: "nZr"
+root_ar: "نظر"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُنظَر", "منظر"]
 ---
 
 # mnZr - given respite
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `نظر` — across all its lemmas the root occurs in 115 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nZr - see` · `نَظَرَ` · 83 ayahs
+- `ynZr - will reprieved` · `يُنظَرُ` · 12 ayahs
+- `yntZr - wait` · `يَنتَظِرُ` · 7 ayahs
+- `mntZr - ones wait` · `مُنتَظِر` · 6 ayahs
+- `nAZr - observers` · `ناظِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `bkt - weeping` · `بَكَتْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
+- `bky - weeping` · `بكي` · 1 shared ayah
 
 ## Graph connections
 

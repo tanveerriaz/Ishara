@@ -2,12 +2,50 @@
 type: word
 lemma: "اهْتَدَى"
 slug: "AhtdY - guided"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 24
 ayah_count: 36
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اهْتَدَى", "اهتدى"]
 ---
 
 # AhtdY - guided
+
+## At a glance
+
+- **Counts:** 24 surahs · 36 ayahs · 40 occurrences · 16 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `hdY - guidance` · `هُدًى` · 77 ayahs
+- `mhtdy - guided ones` · `مُهْتَدي` · 17 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+- `hAd - guide` · `هاد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `Dl - lost` · `ضَلَّ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `nfs - themselves` · `نَفْس` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 16 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `Dll - astray` · `ضلل` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 7 shared ayahs
 
 ## Graph connections
 

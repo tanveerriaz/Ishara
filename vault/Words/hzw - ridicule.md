@@ -2,12 +2,46 @@
 type: word
 lemma: "هُزُو"
 slug: "hzw - ridicule"
+root: "hz>"
+root_ar: "هزأ"
 surah_count: 7
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هُزُو", "هزو"]
 ---
 
 # hzw - ridicule
+
+## At a glance
+
+- **Counts:** 7 surahs · 11 ayahs · 11 occurrences · 5 written forms
+- **Root:** `هزأ` — across all its lemmas the root occurs in 32 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Asthz} - mock` · `اسْتُهْزِئَ` · 19 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 11 shared ayahs
+- `Ayp - signs` · `آيَة` · 5 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 11 shared ayahs
+- `>yy - signs` · `أيي` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
 
 ## Graph connections
 

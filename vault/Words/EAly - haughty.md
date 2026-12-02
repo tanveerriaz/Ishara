@@ -2,12 +2,50 @@
 type: word
 lemma: "عالي"
 slug: "EAly - haughty"
+root: "Elw"
+root_ar: "علو"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عالي"]
 ---
 
 # EAly - haughty
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `Ely - high` · `عَلِيّ` · 11 ayahs
+- `>ElY - highest` · `أَعْلَى` · 9 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `ElA - exalt yourselves` · `عَلا` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `ml> - chiefs` · `مَلَأ` · 1 shared ayah
+- `mnE - prevented you` · `مَنَعَ` · 1 shared ayah
+- `qAl - say` · `قالَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `ml> - chiefs` · `ملأ` · 1 shared ayah
+- `mnE - prevented you` · `منع` · 1 shared ayah
+- `qwl - say` · `قول` · 1 shared ayah
 
 ## Graph connections
 

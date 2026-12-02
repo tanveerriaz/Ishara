@@ -2,12 +2,42 @@
 type: word
 lemma: "أَثارُ"
 slug: ">vAr - plough"
+root: "vwr"
+root_ar: "ثور"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَثارُ", "أثار"]
 ---
 
 # >vAr - plough
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `ثور` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `kyf - how` · `كَيْف` · 2 shared ayahs
+- `ryH - wind` · `رِيح` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `kyf - how` · `كيف` · 2 shared ayahs
 
 ## Graph connections
 

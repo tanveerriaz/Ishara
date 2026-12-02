@@ -2,12 +2,50 @@
 type: word
 lemma: "واعَدْ"
 slug: "wAEd - we appointed"
+root: "wEd"
+root_ar: "وعد"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["واعَدْ", "واعد"]
 ---
 
 # wAEd - we appointed
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `وعد` — across all its lemmas the root occurs in 130 ayahs (51 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wEd - promised` · `وَعَدَ` · 65 ayahs
+- `wEd - promise` · `وَعْد` · 46 ayahs
+- `mwEd - appointment` · `مَوْعِد` · 12 ayahs
+- `myEAd - promise` · `مِيعاد` · 6 ayahs
+- `wEyd - my threat` · `وَعِيد` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rbE - forty` · `أَرْبَع` · 2 shared ayahs
+- `lylp - nights` · `لَيْلَة` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lyl - night` · `ليل` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbE - four` · `ربع` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>jl - term` · `أجل` · 1 shared ayah
 
 ## Graph connections
 

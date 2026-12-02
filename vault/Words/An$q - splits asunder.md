@@ -2,12 +2,48 @@
 type: word
 lemma: "انشَقَّ"
 slug: "An$q - splits asunder"
+root: "$qq"
+root_ar: "شقق"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انشَقَّ", "انشق"]
 ---
 
 # An$q - splits asunder
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `شقق` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$qAq - dissension` · `شِقاق` · 7 ayahs
+- `$Aq - opposes` · `شاقُّ` · 5 ayahs
+- `y$qq - split` · `يَشَّقَّقُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `Aqtrb - has approached` · `اقْتَرَبَ` · 1 shared ayah
+- `fTr - created me` · `فَطَرَ` · 1 shared ayah
+- `jbl - mountains` · `جَبَل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `dhn - anoint oil something` · `دهن` · 1 shared ayah
+- `fTr - creator` · `فطر` · 1 shared ayah
+- `jbl - mountains` · `جبل` · 1 shared ayah
 
 ## Graph connections
 

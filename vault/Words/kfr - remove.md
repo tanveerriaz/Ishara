@@ -2,12 +2,50 @@
 type: word
 lemma: "كَفَّرَ"
 slug: "kfr - remove"
+root: "kfr"
+root_ar: "كفر"
 surah_count: 12
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَفَّرَ", "كفر"]
 ---
 
 # kfr - remove
+
+## At a glance
+
+- **Counts:** 12 surahs · 14 ayahs · 14 occurrences · 13 written forms
+- **Root:** `كفر` — across all its lemmas the root occurs in 465 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 269 ayahs
+- `kAfr - disbelievers` · `كافِر` · 152 ayahs
+- `kfr - disbelief` · `كُفْر` · 34 ayahs
+- `kfwr - ungrateful` · `كَفُور` · 12 ayahs
+- `kfAr - disbeliever` · `كَفّار` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 13 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 7 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 6 shared ayahs
+- `Eml - do` · `عَمِلَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `sw> - evil` · `سوأ` · 14 shared ayahs
+- `>mn - believe` · `أمن` · 9 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `dxl - enter` · `دخل` · 7 shared ayahs
+- `Eml - do` · `عمل` · 6 shared ayahs
 
 ## Graph connections
 

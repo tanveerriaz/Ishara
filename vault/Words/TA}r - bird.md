@@ -2,12 +2,47 @@
 type: word
 lemma: "طائِر"
 slug: "TA}r - bird"
+root: "Tyr"
+root_ar: "طير"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طائِر", "طائر"]
 ---
 
 # TA}r - bird
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `طير` — across all its lemmas the root occurs in 24 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Tyr - birds` · `طَيْر` · 17 ayahs
+- `ATyr - they ascribe evil` · `اطَّيَّرْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `End - near` · `عِند` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `End - near` · `عند` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "عَشْر"
 slug: "E$r - ten"
+root: "E$r"
+root_ar: "عشر"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَشْر", "عشر"]
 ---
 
 # E$r - ten
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `عشر` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E$r - ten 2` · `عَشَر` · 4 ayahs
+- `E$yrt - kindred` · `عَشِيرَت` · 3 ayahs
+- `E$rp - ten days` · `عَشَرَة` · 2 ayahs
+- `E$rp - twelve` · `عَشْرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>tm - complete` · `أَتَمَّ` · 2 shared ayahs
+- `mvl - like` · `مِثْل` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$hr - months` · `شَهْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 2 shared ayahs
+- `lyl - night` · `ليل` · 2 shared ayahs
+- `mvl - example` · `مثل` · 2 shared ayahs
 
 ## Graph connections
 

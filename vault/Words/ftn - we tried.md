@@ -2,12 +2,46 @@
 type: word
 lemma: "فَتَنُ"
 slug: "ftn - we tried"
+root: "ftn"
+root_ar: "فتن"
 surah_count: 17
 ayah_count: 23
+occurrence_count: 23
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَتَنُ", "فتن"]
 ---
 
 # ftn - we tried
+
+## At a glance
+
+- **Counts:** 17 surahs · 23 ayahs · 23 occurrences · 17 written forms
+- **Root:** `فتن` — across all its lemmas the root occurs in 58 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ftnp - trial` · `فِتْنَة` · 34 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `qwm - people` · `قَوْم` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `bED - others` · `بَعْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `rbb - Lord` · `ربب` · 5 shared ayahs
 
 ## Graph connections
 

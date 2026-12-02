@@ -2,12 +2,50 @@
 type: word
 lemma: "اسْتَضْعَفُ"
 slug: "AstDEf - were oppressed"
+root: "DEf"
+root_ar: "ضعف"
 surah_count: 3
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَضْعَفُ", "استضعف"]
 ---
 
 # AstDEf - were oppressed
+
+## At a glance
+
+- **Counts:** 3 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `ضعف` — across all its lemmas the root occurs in 45 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `DEf - double` · `ضِعْف` · 9 ayahs
+- `yDAEf - will doubled` · `يُضاعِفُ` · 9 ayahs
+- `DEyf - weak` · `ضَعِيف` · 8 ayahs
+- `DEf - they weakened` · `ضَعُفَ` · 2 ayahs
+- `DEf - weakness` · `ضَعْف` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 4 shared ayahs
+- `kbr - great` · `كبر` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

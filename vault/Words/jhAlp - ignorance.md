@@ -2,12 +2,48 @@
 type: word
 lemma: "جَهالَة"
 slug: "jhAlp - ignorance"
+root: "jhl"
+root_ar: "جهل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَهالَة", "جهالة"]
 ---
 
 # jhAlp - ignorance
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `جهل` — across all its lemmas the root occurs in 24 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAhl - ignorant` · `جاهِل` · 10 ayahs
+- `yjhl - ignorant` · `يَجْهَلُ` · 5 ayahs
+- `jAhlyp - time ignorance` · `جاهِلِيَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+- `sw' - evil` · `سُوء` · 3 shared ayahs
+- `tAb - repent` · `تابَ` · 3 shared ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `sw> - evil` · `سوأ` · 3 shared ayahs
+- `twb - repent` · `توب` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

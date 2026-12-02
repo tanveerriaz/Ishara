@@ -2,12 +2,50 @@
 type: word
 lemma: "نِعْمَة"
 slug: "nEmp - favor"
+root: "nEm"
+root_ar: "نعم"
 surah_count: 24
 ayah_count: 49
+occurrence_count: 50
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نِعْمَة", "نعمة"]
 ---
 
 # nEmp - favor
+
+## At a glance
+
+- **Counts:** 24 surahs · 49 ayahs · 50 occurrences · 23 written forms
+- **Root:** `نعم` — across all its lemmas the root occurs in 128 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nEm - cattle` · `نَعَم` · 31 ayahs
+- `nEym - delight` · `نَعِيم` · 17 ayahs
+- `>nEm - i bestowed` · `أَنْعَمَ` · 16 ayahs
+- `nEm - excellent` · `نِعْمَ` · 16 ayahs
+- `nEmp - pleasant things` · `نَعْمَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 13 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `bnY - children` · `بُنَىّ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 31 shared ayahs
+- `*kr - reminder` · `ذكر` · 14 shared ayahs
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `rbb - Lord` · `ربب` · 11 shared ayahs
 
 ## Graph connections
 

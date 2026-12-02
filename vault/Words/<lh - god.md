@@ -2,12 +2,42 @@
 type: word
 lemma: "إِلٰه"
 slug: "<lh - god"
+root: ">lh"
+root_ar: "أله"
 surah_count: 45
 ayah_count: 124
+occurrence_count: 147
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِلٰه", "إله"]
 ---
 
 # <lh - god
+
+## At a glance
+
+- **Counts:** 45 surahs · 124 ayahs · 147 occurrences · 43 written forms
+- **Root:** `أله` — across all its lemmas the root occurs in 124 ayahs (45 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 51 shared ayahs
+- `rb - lord` · `رَبّ` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 18 shared ayahs
+- `gyr - without` · `غَيْر` · 18 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 70 shared ayahs
+- `qwl - say` · `قول` · 51 shared ayahs
+- `qwm - upright` · `قوم` · 23 shared ayahs
+- `>x* - take` · `أخذ` · 21 shared ayahs
+- `rbb - Lord` · `ربب` · 21 shared ayahs
 
 ## Graph connections
 

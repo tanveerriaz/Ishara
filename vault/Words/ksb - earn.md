@@ -2,12 +2,46 @@
 type: word
 lemma: "كَسَبَ"
 slug: "ksb - earn"
+root: "ksb"
+root_ar: "كسب"
 surah_count: 25
 ayah_count: 57
+occurrence_count: 62
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَسَبَ", "كسب"]
 ---
 
 # ksb - earn
+
+## At a glance
+
+- **Counts:** 25 surahs · 57 ayahs · 62 occurrences · 17 written forms
+- **Root:** `كسب` — across all its lemmas the root occurs in 60 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Aktsb - they earned` · `اكْتَسَبَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 25 shared ayahs
+- `nfs - themselves` · `نَفْس` · 15 shared ayahs
+- `kl - every` · `كُلّ` · 12 shared ayahs
+- `ywm - day` · `يَوْم` · 11 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 25 shared ayahs
+- `kwn - is` · `كون` · 25 shared ayahs
+- `nfs - themselves` · `نفس` · 15 shared ayahs
+- `kll - every` · `كلل` · 12 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 11 shared ayahs
 
 ## Graph connections
 

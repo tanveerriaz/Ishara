@@ -2,12 +2,42 @@
 type: word
 lemma: "حاجَة"
 slug: "HAjp - need"
+root: "Hwj"
+root_ar: "حوج"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاجَة", "حاجة"]
 ---
 
 # HAjp - need
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `حوج` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sdr - breasts` · `صَدْر` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$H - miserly` · `شُحّ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sdr - breasts` · `صدر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `$HH - miserly` · `شحح` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

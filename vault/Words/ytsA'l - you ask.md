@@ -2,12 +2,48 @@
 type: word
 lemma: "يَتَساءَلُ"
 slug: "ytsA'l - you ask"
+root: "s>l"
+root_ar: "سأل"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَساءَلُ", "يتساءل"]
 ---
 
 # ytsA'l - you ask
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 9 occurrences · 3 written forms
+- **Root:** `سأل` — across all its lemmas the root occurs in 118 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `s>l - ask` · `سَأَلَ` · 96 ayahs
+- `sA}l - ask` · `سائِل` · 7 ayahs
+- `ms}wl - questioned` · `مَسْئُول` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bED - others` · `بَعْض` · 4 shared ayahs
+- `>qbl - will approach` · `أَقْبَلَ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bED - others` · `بعض` · 4 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

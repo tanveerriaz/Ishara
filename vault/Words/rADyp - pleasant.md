@@ -2,12 +2,46 @@
 type: word
 lemma: "راضِيَة"
 slug: "rADyp - pleasant"
+root: "rDw"
+root_ar: "رضو"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["راضِيَة", "راضية"]
 ---
 
 # rADyp - pleasant
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `رضو` — across all its lemmas the root occurs in 64 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rDy - they pleased` · `رَضِيَ` · 31 ayahs
+- `rDwAn - pleasure` · `رِضْوان` · 13 ayahs
+- `mrDAt - pleasure` · `مَرْضات` · 5 ayahs
+- `ArtDY - he approves` · `ارْتَضَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 1 shared ayah
+- `rjE - return` · `رَجَعَ` · 1 shared ayah
+- `sEy - effort` · `سَعْي` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ey$ - life` · `عيش` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 1 shared ayah
+- `rjE - return` · `رجع` · 1 shared ayah
+- `sEy - effort` · `سعي` · 1 shared ayah
 
 ## Graph connections
 

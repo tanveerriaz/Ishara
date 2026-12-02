@@ -2,12 +2,46 @@
 type: word
 lemma: "زادَ"
 slug: "zAd - increase"
+root: "zyd"
+root_ar: "زيد"
 surah_count: 27
 ayah_count: 47
+occurrence_count: 49
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زادَ", "زاد"]
 ---
 
 # zAd - increase
+
+## At a glance
+
+- **Counts:** 27 surahs · 47 ayahs · 49 occurrences · 37 written forms
+- **Root:** `زيد` — across all its lemmas the root occurs in 59 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AzdAd - they increased` · `ازْدادُ` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `$A' - he wills` · `شاءَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 19 shared ayahs
+- `rbb - Lord` · `ربب` · 16 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
 
 ## Graph connections
 

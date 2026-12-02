@@ -2,12 +2,50 @@
 type: word
 lemma: "كَبُرَ"
 slug: "kbr - difficult"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَبُرَ", "كبر"]
 ---
 
 # kbr - difficult
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+- `kbyrp - great` · `كَبِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "نَهَى"
 slug: "nhY - forbid"
+root: "nhy"
+root_ar: "نهي"
 surah_count: 18
 ayah_count: 31
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَهَى", "نهى"]
 ---
 
 # nhY - forbid
+
+## At a glance
+
+- **Counts:** 18 surahs · 31 ayahs · 32 occurrences · 21 written forms
+- **Root:** `نهي` — across all its lemmas the root occurs in 54 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AnthY - you desist` · `انتَهَى` · 16 ayahs
+- `nhY - intelligence` · `نُهَى` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 12 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 10 shared ayahs
+- `mnkr - wrong` · `مُنكَر` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `mErwf - fair manner` · `مَعْرُوف` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `kwn - is` · `كون` · 12 shared ayahs
+- `>mr - command` · `أمر` · 10 shared ayahs
+- `nkr - wrong` · `نكر` · 10 shared ayahs
+- `qwl - say` · `قول` · 10 shared ayahs
 
 ## Graph connections
 

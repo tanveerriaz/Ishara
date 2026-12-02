@@ -2,12 +2,48 @@
 type: word
 lemma: "قَوْل"
 slug: "qwl - speech"
+root: "qwl"
+root_ar: "قول"
 surah_count: 43
 ayah_count: 90
+occurrence_count: 92
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَوْل", "قول"]
 ---
 
 # qwl - speech
+
+## At a glance
+
+- **Counts:** 43 surahs · 90 ayahs · 92 occurrences · 35 written forms
+- **Root:** `قول` — across all its lemmas the root occurs in 1,383 ayahs (84 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qAl - say` · `قالَ` · 1,321 ayahs
+- `qA}l - speaker` · `قائِل` · 5 ayahs
+- `qyl - saying` · `قِيل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 21 shared ayahs
+- `rb - lord` · `رَبّ` · 16 shared ayahs
+- `Elm - know` · `عَلِمَ` · 10 shared ayahs
+- `Amn - believe` · `آمَنَ` · 9 shared ayahs
+- `Hq - was obligated` · `حَقَّ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 29 shared ayahs
+- `kwn - is` · `كون` · 21 shared ayahs
+- `rbb - Lord` · `ربب` · 17 shared ayahs
+- `Elm - knowledge` · `علم` · 15 shared ayahs
+- `Hqq - truth` · `حقق` · 13 shared ayahs
 
 ## Graph connections
 

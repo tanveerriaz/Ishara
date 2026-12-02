@@ -2,12 +2,50 @@
 type: word
 lemma: "خَسِرَ"
 slug: "xsr - lost"
+root: "xsr"
+root_ar: "خسر"
 surah_count: 11
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَسِرَ", "خسر"]
 ---
 
 # xsr - lost
+
+## At a glance
+
+- **Counts:** 11 surahs · 16 ayahs · 16 occurrences · 4 written forms
+- **Root:** `خسر` — across all its lemmas the root occurs in 60 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAsr - losers` · `خاسِر` · 32 ayahs
+- `>xsr - greatest losers` · `أَخْسَر` · 4 ayahs
+- `xsAr - loss` · `خَسار` · 3 ayahs
+- `xsrAn - loss` · `خُسْران` · 3 ayahs
+- `xsr - loss` · `خُسْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `nfs - themselves` · `نفس` · 8 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
+- `ywm - day` · `يوم` · 6 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
 
 ## Graph connections
 

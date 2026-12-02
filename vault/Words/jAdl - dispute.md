@@ -2,12 +2,42 @@
 type: word
 lemma: "جادَلُ"
 slug: "jAdl - dispute"
+root: "jdl"
+root_ar: "جدل"
 surah_count: 14
 ayah_count: 24
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جادَلُ", "جادل"]
 ---
 
 # jAdl - dispute
+
+## At a glance
+
+- **Counts:** 14 surahs · 24 ayahs · 25 occurrences · 16 written forms
+- **Root:** `جدل` — across all its lemmas the root occurs in 27 ayahs (16 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 7 shared ayahs
+- `gyr - without` · `غَيْر` · 5 shared ayahs
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 14 shared ayahs
+- `>yy - signs` · `أيي` · 7 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `gyr - without` · `غير` · 5 shared ayahs
 
 ## Graph connections
 

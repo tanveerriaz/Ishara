@@ -2,12 +2,42 @@
 type: word
 lemma: "افْتَدَى"
 slug: "AftdY - she ransoms"
+root: "fdy"
+root_ar: "فدي"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["افْتَدَى", "افتدى"]
 ---
 
 # AftdY - she ransoms
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `فدي` — across all its lemmas the root occurs in 13 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `jmyE - all` · `جَمِيع` · 3 shared ayahs
+- `mvl - like` · `مِثْل` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
+- `jmE - all` · `جمع` · 3 shared ayahs
+- `mvl - example` · `مثل` · 3 shared ayahs
 
 ## Graph connections
 

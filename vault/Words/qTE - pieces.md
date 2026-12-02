@@ -2,12 +2,49 @@
 type: word
 lemma: "قِطَع"
 slug: "qTE - pieces"
+root: "qTE"
+root_ar: "قطع"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِطَع", "قطع"]
 ---
 
 # qTE - pieces
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `قطع` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 12 ayahs
+- `qTE - they cut` · `قُطِعَ` · 12 ayahs
+- `tqTE - cut pieces` · `تَقَطَّعَ` · 5 ayahs
+- `qTE - part` · `قِطْع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*lp - humiliation` · `ذِلَّة` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>g$yt - he covers` · `أُغْشِيَتْ` · 1 shared ayah
+- `>kl - its harvest` · `أُكُل` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `ESm - hold fast` · `عصم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "فَحْشاء"
 slug: "fH$A' - immorality"
+root: "fH$"
+root_ar: "فحش"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَحْشاء", "فحشاء"]
 ---
 
 # fH$A' - immorality
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `فحش` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fAH$p - immorality` · `فاحِشَة` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - enjoin` · `أَمَرَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `mnkr - wrong` · `مُنكَر` · 3 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>mr - command` · `أمر` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `nkr - wrong` · `نكر` · 3 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
 
 ## Graph connections
 

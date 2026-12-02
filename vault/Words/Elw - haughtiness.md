@@ -2,12 +2,50 @@
 type: word
 lemma: "عُلُوّ"
 slug: "Elw - haughtiness"
+root: "Elw"
+root_ar: "علو"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُلُوّ", "علو"]
 ---
 
 # Elw - haughtiness
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `Ely - high` · `عَلِيّ` · 11 ayahs
+- `>ElY - highest` · `أَعْلَى` · 9 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `ElA - exalt yourselves` · `عَلا` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `EAqbp - end` · `عاقِبَة` · 2 shared ayahs
+- `kbyr - great` · `كَبِير` · 2 shared ayahs
+- `>fsd - spread corruption` · `أَفْسَدُ` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `fsd - corrupters` · `فسد` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Eqb - end` · `عقب` · 2 shared ayahs
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 1 shared ayah
 
 ## Graph connections
 

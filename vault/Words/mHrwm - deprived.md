@@ -2,12 +2,44 @@
 type: word
 lemma: "مَحْرُوم"
 slug: "mHrwm - deprived"
+root: "Hrm"
+root_ar: "حرم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَحْرُوم", "محروم"]
 ---
 
 # mHrwm - deprived
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حرم` — across all its lemmas the root occurs in 71 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hrm - made unlawful` · `حَرَّمَ` · 34 ayahs
+- `HrAm - al-haraam` · `حَرام` · 28 ayahs
+- `mHrm - was forbidden` · `مُحَرَّم` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `sA}l - ask` · `سائِل` · 2 shared ayahs
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `mAl - wealth` · `مال` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `s>l - ask` · `سأل` · 2 shared ayahs
+- `Hqq - truth` · `حقق` · 1 shared ayah
+- `mwl - wealth` · `مول` · 1 shared ayah
 
 ## Graph connections
 

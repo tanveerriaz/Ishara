@@ -2,12 +2,47 @@
 type: word
 lemma: "تُقْسِطُ"
 slug: "tqsT - act justly"
+root: "qsT"
+root_ar: "قسط"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تُقْسِطُ", "تقسط"]
 ---
 
 # tqsT - act justly
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قسط` — across all its lemmas the root occurs in 22 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qsT - justice` · `قِسْط` · 15 ayahs
+- `mqsT - act justly` · `مُقْسِط` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+- `qAtl - fight` · `قاتَلَ` · 2 shared ayahs
+- `<HdY - one them` · `إِحْدَى` · 1 shared ayah
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+- `>dnY - nearer` · `أَدْنَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Edl - justice` · `عدل` · 2 shared ayahs
+- `Hbb - love` · `حبب` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qtl - kill` · `قتل` · 2 shared ayahs
+- `>Hd - anyone` · `أحد` · 1 shared ayah
 
 ## Graph connections
 

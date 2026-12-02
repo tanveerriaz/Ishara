@@ -2,12 +2,50 @@
 type: word
 lemma: "أَلْقَى"
 slug: ">lqY - throw"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 30
 ayah_count: 67
+occurrence_count: 71
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلْقَى", "ألقى"]
 ---
 
 # >lqY - throw
+
+## At a glance
+
+- **Counts:** 30 surahs · 67 ayahs · 71 occurrences · 44 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+- `tlqY - then received` · `تَلَقَّى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `jA' - came them` · `جاءَ` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 22 shared ayahs
+- `allah - God` · `الله` · 14 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `sHr - magic` · `سحر` · 9 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
 
 ## Graph connections
 

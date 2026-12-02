@@ -2,12 +2,50 @@
 type: word
 lemma: "تَنَزَّلَتْ"
 slug: "tnzlt - descend"
+root: "nzl"
+root_ar: "نزل"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَنَزَّلَتْ", "تنزلت"]
 ---
 
 # tnzlt - descend
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `نزل` — across all its lemmas the root occurs in 257 ayahs (60 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 162 ayahs
+- `nzl - sends down` · `نَزَّلَ` · 61 ayahs
+- `tnzyl - revelation` · `تَنزِيل` · 15 ayahs
+- `nzl - hospitality` · `نُزُل` · 8 ayahs
+- `nzl - descends` · `نَزَلَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

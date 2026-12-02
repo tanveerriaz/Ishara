@@ -2,12 +2,48 @@
 type: word
 lemma: "نُشُور"
 slug: "n$wr - resurrection"
+root: "n$r"
+root_ar: "نشر"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُشُور", "نشور"]
 ---
 
 # n$wr - resurrection
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `نشر` — across all its lemmas the root occurs in 20 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>n$r - raise dead` · `أَنشَرَ` · 3 ayahs
+- `n$rt - will spread` · `نُشِرَتْ` · 3 ayahs
+- `tnt$r - then disperse` · `تَنتَشِرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `mwt - death` · `مَوْت` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `mwt - death` · `موت` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

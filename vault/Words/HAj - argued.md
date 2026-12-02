@@ -2,12 +2,47 @@
 type: word
 lemma: "حاجَّ"
 slug: "HAj - argued"
+root: "Hjj"
+root_ar: "حجج"
 surah_count: 4
 ayah_count: 10
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاجَّ", "حاج"]
 ---
 
 # HAj - argued
+
+## At a glance
+
+- **Counts:** 4 surahs · 10 ayahs · 12 occurrences · 11 written forms
+- **Root:** `حجج` — across all its lemmas the root occurs in 26 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hjp - argument` · `حُجَّة` · 7 ayahs
+- `Hj - by hajj` · `حَجّ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 3 shared ayahs
+- `End - near` · `عِند` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `hdy - guide` · `هدي` · 4 shared ayahs
 
 ## Graph connections
 

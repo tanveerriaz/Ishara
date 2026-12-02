@@ -14,31 +14,31 @@ The Night · 21 ayahs
 
 ## Words in this surah (graph)
 
-- [[AstgnY - self-sufficient]] — `اسْتَغْنَى` · self-sufficient
-- [[*kr - male]] — `ذَكَر` · male
-- [[rb - lord]] — `رَبّ` · lord
-- [[nEmp - favor]] — `نِعْمَة` · favor
-- [[>ETY - they given]] — `أَعْطَى` · they given
-- [[wjh - faces]] — `وَجْه` · faces
-- [[tzkY - purifies himself]] — `تَزَكَّى` · purifies himself
-- [[$tY - diverse]] — `شَتَّى` · diverse
-- [[>ElY - highest]] — `أَعْلَى` · highest
-- [[Sdq - found true]] — `صَدَّقَ` · found true
-- [[sEy - effort]] — `سَعْي` · effort
-- [[jzY - we recompense]] — `جَزَى` · we recompense
-- [[lyl - night]] — `لَيْل` · night
-- [[AtY - give]] — `آتَى` · give
 - [[HsnY - best]] — `حُسْنَى` · best
-- [[Axr - hereafter]] — `آخِر` · hereafter
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[ysr - ease]] — `يَسَّرَ` · ease
-- [[xlq - created]] — `خَلَقَ` · created
-- [[End - near]] — `عِند` · near
-- [[rDy - they pleased]] — `رَضِيَ` · they pleased
-- [[AbtgA' - seeking]] — `ابْتِغاء` · seeking
+- [[k*b - denied]] — `كَذَّبَ` · denied
 - [[mAl - wealth]] — `مال` · wealth
+- [[ysr - ease]] — `يَسَّرَ` · ease
+- [[$tY - diverse]] — `شَتَّى` · diverse
+- [[*kr - male]] — `ذَكَر` · male
+- [[>$qY - wretched one]] — `أَشْقَى` · wretched one
+- [[>ETY - they given]] — `أَعْطَى` · they given
+- [[>ElY - highest]] — `أَعْلَى` · highest
+- [[>Hd - anyone]] — `أَحَد` · anyone
+- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
+- [[>n*r - warn]] — `أَنذَرَ` · warn
+- [[>nvY - female]] — `أُنثَى` · female
+- [[>wl - first]] — `أَوَّل` · first
+- [[AbtgA' - seeking]] — `ابْتِغاء` · seeking
+- [[AstgnY - self-sufficient]] — `اسْتَغْنَى` · self-sufficient
+- [[AtY - give]] — `آتَى` · give
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[End - near]] — `عِند` · near
+- [[Sdq - found true]] — `صَدَّقَ` · found true
+- [[bxl - withhold]] — `بَخِلَ` · withhold
 - [[g$y - overcoming]] — `غَشِيَ` · overcoming
-- [[nAr - fire]] — `نار` · fire
+- [[hdY - guidance]] — `هُدًى` · guidance
+- [[jzY - we recompense]] — `جَزَى` · we recompense
 
 ## Roots
 

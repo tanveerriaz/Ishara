@@ -2,12 +2,42 @@
 type: word
 lemma: "عَقِيم"
 slug: "Eqym - barren"
+root: "Eqm"
+root_ar: "عقم"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَقِيم", "عقيم"]
 ---
 
 # Eqym - barren
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عقم` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - male` · `ذَكَر` · 1 shared ayah
+- `>nvY - female` · `أُنثَى` · 1 shared ayah
+- `>qbl - will approach` · `أَقْبَلَ` · 1 shared ayah
+- `>rsl - we sent` · `أَرْسَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>nv - female` · `أنث` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "أَنذَرَ"
 slug: ">n*r - warn"
+root: "n*r"
+root_ar: "نذر"
 surah_count: 25
 ayah_count: 40
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنذَرَ", "أنذر"]
 ---
 
 # >n*r - warn
+
+## At a glance
+
+- **Counts:** 25 surahs · 40 ayahs · 44 occurrences · 31 written forms
+- **Root:** `نذر` — across all its lemmas the root occurs in 115 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `n*yr - warner` · `نَذِير` · 54 ayahs
+- `mn*r - warners` · `مُنذِر` · 15 ayahs
+- `mn*r - were warned` · `مُنذَر` · 5 ayahs
+- `n*r - you vow` · `نَذَرْ` · 4 ayahs
+- `n*r - vows` · `نَذْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `ywm - day` · `يَوْم` · 9 shared ayahs
+- `qwm - people` · `قَوْم` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 11 shared ayahs
+- `qwm - upright` · `قوم` · 11 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `ywm - day` · `يوم` · 9 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "مُكْرَم"
 slug: "mkrm - honored"
+root: "krm"
+root_ar: "كرم"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُكْرَم", "مكرم"]
 ---
 
 # mkrm - honored
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `كرم` — across all its lemmas the root occurs in 46 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krym - noble` · `كَرِيم` · 30 ayahs
+- `>krm - make comfortable` · `أَكْرَمَ` · 3 ayahs
+- `>krm - noble you` · `أَكْرَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+- `Dyf - guests` · `ضَيْف` · 1 shared ayah
+- `Ebd - slaves` · `عَبْد` · 1 shared ayah
+- `Hdyv - statement` · `حَدِيث` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Dyf - guests` · `ضيف` · 1 shared ayah
+- `Ebd - worship` · `عبد` · 1 shared ayah
+- `Hdv - statement` · `حدث` · 1 shared ayah
 
 ## Graph connections
 

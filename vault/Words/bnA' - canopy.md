@@ -2,12 +2,50 @@
 type: word
 lemma: "بِناء"
 slug: "bnA' - canopy"
+root: "bny"
+root_ar: "بني"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بِناء", "بناء"]
 ---
 
 # bnA' - canopy
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `بني` — across all its lemmas the root occurs in 150 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bnY - children` · `بُنَىّ` · 77 ayahs
+- `Abn - son` · `ابْن` · 57 ayahs
+- `bnt - daughters` · `بِنْت` · 12 ayahs
+- `bnY - construct` · `بَنَى` · 11 ayahs
+- `bnyAn - building` · `بُنْيان` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `>Hsn - do good` · `أَحْسَنَ` · 1 shared ayah
+- `>ndAd - rivals` · `أَنداد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `rzq - provision` · `رزق` · 2 shared ayahs
 
 ## Graph connections
 

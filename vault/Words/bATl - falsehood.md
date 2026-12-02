@@ -2,12 +2,47 @@
 type: word
 lemma: "باطِل"
 slug: "bATl - falsehood"
+root: "bTl"
+root_ar: "بطل"
 surah_count: 21
 ayah_count: 25
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["باطِل", "باطل"]
 ---
 
 # bATl - falsehood
+
+## At a glance
+
+- **Counts:** 21 surahs · 25 ayahs · 26 occurrences · 11 written forms
+- **Root:** `بطل` — across all its lemmas the root occurs in 34 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mbTl - falsifiers` · `مُبْطِل` · 5 ayahs
+- `ybTl - render vain` · `يُبْطِلَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 13 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+- `nAs - people` · `ناس` · 6 shared ayahs
+- `byn - between them` · `بَيْن` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hqq - truth` · `حقق` · 13 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `kfr - disbelieve` · `كفر` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `>ns - people` · `أنس` · 6 shared ayahs
 
 ## Graph connections
 

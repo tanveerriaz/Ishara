@@ -2,12 +2,46 @@
 type: word
 lemma: "تَنازَعُ"
 slug: "tnAzE - you disagree"
+root: "nzE"
+root_ar: "نزع"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَنازَعُ", "تنازع"]
 ---
 
 # tnAzE - you disagree
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `نزع` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nzE - stripping` · `نَزَعَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mr - command` · `أَمْر` · 5 shared ayahs
+- `>TAE - obey` · `أَطاعَ` · 2 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `r>Y - you see` · `رَأَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mr - command` · `أمر` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>xr - hereafter` · `أخر` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

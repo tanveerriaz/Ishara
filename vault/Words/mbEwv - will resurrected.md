@@ -2,12 +2,47 @@
 type: word
 lemma: "مَبْعُوث"
 slug: "mbEwv - will resurrected"
+root: "bEv"
+root_ar: "بعث"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَبْعُوث", "مبعوث"]
 ---
 
 # mbEwv - will resurrected
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 3 written forms
+- **Root:** `بعث` — across all its lemmas the root occurs in 64 ayahs (33 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bEv - we sent` · `بَعَثَ` · 50 ayahs
+- `bEv - resurrection` · `بَعْث` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `EZAm - bones` · `عِظام` · 5 shared ayahs
+- `mAt - died` · `ماتَ` · 4 shared ayahs
+- `trAb - dust` · `تُراب` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `EZm - great` · `عظم` · 5 shared ayahs
+- `mwt - death` · `موت` · 5 shared ayahs
+- `trb - dust` · `ترب` · 3 shared ayahs
 
 ## Graph connections
 

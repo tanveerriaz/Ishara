@@ -14,31 +14,31 @@ The Stories · 88 ayahs
 
 ## Words in this surah (graph)
 
-- [[mdyn - madyan]] — `مَدْيَن` · madyan
-- [[jAnb - side]] — `جانِب` · side
-- [[<HdY - one them]] — `إِحْدَى` · one them
-- [[sqY - water]] — `سَقَى` · water
-- [[brhAn - proof]] — `بُرْهان` · proof
-- [[ym - sea]] — `يَمّ` · sea
-- [[fsAd - corruption]] — `فَساد` · corruption
-- [[Amn - secure]] — `آمِن` · secure
-- [[Zhyr - assistants]] — `ظَهِير` · assistants
-- [[mk - we established]] — `مَكَّ` · we established
-- [[mdynp - city]] — `مَدِينَة` · city
-- [[xsf - becomes dark]] — `خَسَفَ` · becomes dark
-- [[<mAm - leaders]] — `إِمام` · leaders
-- [[AstDEf - were oppressed]] — `اسْتَضْعَفُ` · were oppressed
-- [[$yEp - sects]] — `شِيعَة` · sects
-- [[wArv - inheritors]] — `وارِث` · inheritors
-- [[Twr - mount]] — `طُور` · mount
-- [[mn - bestowed favor]] — `مَنَّ` · bestowed favor
-- [[zEm - claim]] — `زَعَمَ` · claim
-- [[nASH - sincere advisors]] — `ناصِح` · sincere advisors
-- [[vwAb - reward]] — `ثَواب` · reward
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[rswl - messenger]] — `رَسُول` · messenger
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[allah - God]] — `الله` · God
+- [[rb - lord]] — `رَبّ` · lord
+- [[AtY - give]] — `آتَى` · give
+- [[>rD - earth]] — `أَرْض` · earth
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[ywm - day]] — `يَوْم` · day
+- [[qwm - people]] — `قَوْم` · people
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elm - know]] — `عَلِمَ` · know
+- [[jA' - came them]] — `جاءَ` · came them
+- [[>hl - people]] — `أَهْل` · people
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[End - near]] — `عِند` · near
+- [[Hq - truth]] — `حَقّ` · truth
+- [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
+- [[gyr - without]] — `غَيْر` · without
+- [[qbl - before]] — `قَبْل` · before
+- [[<lh - god]] — `إِلٰه` · god
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
 - [[dEA - call]] — `دَعا` · call
+- [[dnyA - world]] — `دُنْيا` · world
 
 ## Roots
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "تَذْكِرَة"
 slug: "t*krp - reminder"
+root: "*kr"
+root_ar: "ذكر"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَذْكِرَة", "تذكرة"]
 ---
 
 # t*krp - reminder
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 5 written forms
+- **Root:** `ذكر` — across all its lemmas the root occurs in 264 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 79 ayahs
+- `*kr - reminder` · `ذِكْر` · 71 ayahs
+- `t*kr - remember` · `تَذَكَّرَ` · 50 ayahs
+- `*krY - reminder` · `ذِكْرَى` · 23 ayahs
+- `*kr - male` · `ذَكَر` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `sbyl - way` · `سَبِيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `sbl - way` · `سبل` · 2 shared ayahs
 
 ## Graph connections
 

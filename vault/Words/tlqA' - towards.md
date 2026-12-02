@@ -2,12 +2,50 @@
 type: word
 lemma: "تِلْقاء"
 slug: "tlqA' - towards"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تِلْقاء", "تلقاء"]
 ---
 
 # tlqA' - towards
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+- `>wHY - we revealed` · `أَوْحَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

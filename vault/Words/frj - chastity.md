@@ -2,12 +2,42 @@
 type: word
 lemma: "فَرْج"
 slug: "frj - chastity"
+root: "frj"
+root_ar: "فرج"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرْج", "فرج"]
 ---
 
 # frj - chastity
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `فرج` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HAfZ - guardians` · `حافِظ` · 3 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `>HSnt - guarded` · `أَحْصَنَتْ` · 2 shared ayahs
+- `Abn - son` · `ابْن` · 2 shared ayahs
+- `HfZ - guard` · `حَفِظَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `HfZ - guardian` · `حفظ` · 5 shared ayahs
+- `bny - son` · `بني` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

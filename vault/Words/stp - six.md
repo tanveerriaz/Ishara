@@ -2,12 +2,42 @@
 type: word
 lemma: "سِتَّة"
 slug: "stp - six"
+root: "stt"
+root_ar: "ستت"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِتَّة", "ستة"]
 ---
 
 # stp - six
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 1 written form
+- **Root:** `ستت` — across all its lemmas the root occurs in 8 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `smA' - heavens` · `سَماء` · 7 shared ayahs
+- `xlq - created` · `خَلَقَ` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `Er$ - throne` · `عَرْش` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 7 shared ayahs
+- `smw - name` · `سمو` · 7 shared ayahs
+- `xlq - create` · `خلق` · 7 shared ayahs
+- `ywm - day` · `يوم` · 7 shared ayahs
+- `Er$ - throne` · `عرش` · 6 shared ayahs
 
 ## Graph connections
 

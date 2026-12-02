@@ -14,31 +14,31 @@ Explained in Detail · 54 ayahs
 
 ## Words in this surah (graph)
 
-- [[jlwd - skins]] — `جُلُود` · skins
-- [[AstqAm - stand firm]] — `اسْتَقامُ` · stand firm
-- [[SAEqp - thunderbolt]] — `صاعِقَة` · thunderbolt
-- [[Erby - arabic]] — `عَرَبِيّ` · arabic
-- [[<ns - men]] — `إِنس` · men
-- [[tnzyl - revelation]] — `تَنزِيل` · revelation
-- [[wqr - deafness]] — `وَقْر` · deafness
-- [[bArk - we blessed]] — `بارَكَ` · we blessed
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[allah - God]] — `الله` · God
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Ayp - signs]] — `آيَة` · signs
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[ywm - day]] — `يَوْم` · day
+- [[byn - between them]] — `بَيْن` · between them
+- [[kl - every]] — `كُلّ` · every
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>rD - earth]] — `أَرْض` · earth
+- [[E*Ab - punishment]] — `عَذاب` · punishment
 - [[Zn - thought]] — `ظَنَّ` · thought
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[xrj - come forth]] — `خَرَجَ` · come forth
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[ydE - they call]] — `يَدَّعُ` · they call
-- [[EdAwp - enmity]] — `عَداوَة` · enmity
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[EAml - working]] — `عامِل` · working
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[mSbAH - lamp]] — `مِصْباح` · lamp
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[xAsr - losers]] — `خاسِر` · losers
+- [[nAr - fire]] — `نار` · fire
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$hd - bear witness]] — `شَهِدَ` · bear witness
+- [[>*Aq - surely]] — `أَذاقَ` · surely
+- [[>ErD - turn away]] — `أَعْرَضَ` · turn away
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[End - near]] — `عِند` · near
 - [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[mlk - angels]] — `مَلَك` · angels
 
 ## Roots
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "ظاهَرُ"
 slug: "ZAhr - pronounce zihar"
+root: "Zhr"
+root_ar: "ظهر"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظاهَرُ", "ظاهر"]
 ---
 
 # ZAhr - pronounce zihar
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `ظهر` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zhr - backs` · `ظَهْر` · 15 ayahs
+- `Zhr - apparent` · `ظَهَرَ` · 9 ayahs
+- `>Zhr - manifest it` · `أَظْهَرَ` · 8 ayahs
+- `ZAhr - apparent` · `ظاهِر` · 8 ayahs
+- `Zhyr - assistants` · `ظَهِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `nsA' - women` · `نِساء` · 2 shared ayahs
+- `qlb - hearts` · `قَلْب` · 2 shared ayahs
+- `qwl - speech` · `قَوْل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `nsw - women` · `نسو` · 2 shared ayahs
+- `qlb - hearts` · `قلب` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "حَبِطَ"
 slug: "HbT - became worthless"
+root: "HbT"
+root_ar: "حبط"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَبِطَ", "حبط"]
 ---
 
 # HbT - became worthless
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `حبط` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - deeds` · `عَمَل` · 10 shared ayahs
+- `Axr - hereafter` · `آخِر` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `xAsr - losers` · `خاسِر` · 4 shared ayahs
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 12 shared ayahs
+- `>xr - hereafter` · `أخر` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 4 shared ayahs
 
 ## Graph connections
 

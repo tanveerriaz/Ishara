@@ -14,16 +14,16 @@ Mankind · 6 ayahs
 
 ## Words in this surah (graph)
 
-- [[rb - lord]] — `رَبّ` · lord
-- [[jnp - madness]] — `جِنَّة` · madness
 - [[nAs - people]] — `ناس` · people
-- [[wsws - then whispered]] — `وَسْوَسَ` · then whispered
 - [[$r - evil]] — `شَرّ` · evil
-- [[qAl - say]] — `قالَ` · say
-- [[mlk - king]] — `مَلِك` · king
 - [[<lh - god]] — `إِلٰه` · god
-- [[Sdr - breasts]] — `صَدْر` · breasts
 - [[E* - seek refuge]] — `عُذْ` · seek refuge
+- [[Sdr - breasts]] — `صَدْر` · breasts
+- [[jnp - madness]] — `جِنَّة` · madness
+- [[mlk - king]] — `مَلِك` · king
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[wsws - then whispered]] — `وَسْوَسَ` · then whispered
 
 ## Roots
 

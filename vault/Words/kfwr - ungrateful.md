@@ -2,12 +2,50 @@
 type: word
 lemma: "كَفُور"
 slug: "kfwr - ungrateful"
+root: "kfr"
+root_ar: "كفر"
 surah_count: 9
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَفُور", "كفور"]
 ---
 
 # kfwr - ungrateful
+
+## At a glance
+
+- **Counts:** 9 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `كفر` — across all its lemmas the root occurs in 465 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 269 ayahs
+- `kAfr - disbelievers` · `كافِر` · 152 ayahs
+- `kfr - disbelief` · `كُفْر` · 34 ayahs
+- `kfr - remove` · `كَفَّرَ` · 14 ayahs
+- `kfAr - disbeliever` · `كَفّار` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<nsAn - man` · `إِنسان` · 5 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `>*Aq - surely` · `أَذاقَ` · 2 shared ayahs
+- `>ErD - turn away` · `أَعْرَضَ` · 2 shared ayahs
+- `br - land` · `بَرّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 5 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `*wq - taste` · `ذوق` · 2 shared ayahs
+- `ErD - turn away` · `عرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "صِراط"
 slug: "SrAT - path"
+root: "SrT"
+root_ar: "صرط"
 surah_count: 25
 ayah_count: 45
+occurrence_count: 45
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صِراط", "صراط"]
 ---
 
 # SrAT - path
+
+## At a glance
+
+- **Counts:** 25 surahs · 45 ayahs · 45 occurrences · 11 written forms
+- **Root:** `صرط` — across all its lemmas the root occurs in 45 ayahs (25 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mstqym - straight` · `مُسْتَقِيم` · 33 shared ayahs
+- `hdY - guide` · `هَدَى` · 21 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `$A' - he wills` · `شاءَ` · 7 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 33 shared ayahs
+- `hdy - guide` · `هدي` · 24 shared ayahs
+- `allah - God` · `الله` · 19 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `$y> - thing` · `شيأ` · 8 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "تَوَفَّى"
 slug: "twfY - dies"
+root: "wfy"
+root_ar: "وفي"
 surah_count: 16
 ayah_count: 24
+occurrence_count: 24
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَوَفَّى", "توفى"]
 ---
 
 # twfY - dies
+
+## At a glance
+
+- **Counts:** 16 surahs · 24 ayahs · 24 occurrences · 16 written forms
+- **Root:** `وفي` — across all its lemmas the root occurs in 64 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>wfY - fulfil` · `أَوْفَى` · 18 ayahs
+- `wfY - repaid full` · `وَفَّى` · 18 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `mlk - angels` · `مَلَك` · 6 shared ayahs
+- `nfs - themselves` · `نَفْس` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>jl - term` · `أَجَل` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `mlk - sovereignty` · `ملك` · 7 shared ayahs
+- `nfs - themselves` · `نفس` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
 
 ## Graph connections
 

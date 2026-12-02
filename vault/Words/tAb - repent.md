@@ -2,12 +2,47 @@
 type: word
 lemma: "تابَ"
 slug: "tAb - repent"
+root: "twb"
+root_ar: "توب"
 surah_count: 22
 ayah_count: 56
+occurrence_count: 63
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تابَ", "تاب"]
 ---
 
 # tAb - repent
+
+## At a glance
+
+- **Counts:** 22 surahs · 56 ayahs · 63 occurrences · 22 written forms
+- **Root:** `توب` — across all its lemmas the root occurs in 69 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `twAb - oft-returning` · `تَوّاب` · 12 ayahs
+- `twbp - repentance` · `تَوْبَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 23 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 15 shared ayahs
+- `rb - lord` · `رَبّ` · 15 shared ayahs
+- `Eml - do` · `عَمِلَ` · 14 shared ayahs
+- `bEd - after` · `بَعْد` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 32 shared ayahs
+- `rHm - mercy` · `رحم` · 24 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 22 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 17 shared ayahs
+- `>mn - believe` · `أمن` · 15 shared ayahs
 
 ## Graph connections
 

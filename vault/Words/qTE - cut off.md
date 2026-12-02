@@ -2,12 +2,49 @@
 type: word
 lemma: "قَطَّعَ"
 slug: "qTE - cut off"
+root: "qTE"
+root_ar: "قطع"
 surah_count: 8
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَطَّعَ", "قطع"]
 ---
 
 # qTE - cut off
+
+## At a glance
+
+- **Counts:** 8 surahs · 12 ayahs · 12 occurrences · 10 written forms
+- **Root:** `قطع` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qTE - they cut` · `قُطِعَ` · 12 ayahs
+- `tqTE - cut pieces` · `تَقَطَّعَ` · 5 ayahs
+- `qTE - part` · `قِطْع` · 2 ayahs
+- `qTE - pieces` · `قِطَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `yd - hands` · `يَد` · 6 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rjl - feet` · `رِجْل` · 4 shared ayahs
+- `xlAf - opposite sides` · `خِلاف` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ydy - hands` · `يدي` · 6 shared ayahs
+- `xlf - differ` · `خلف` · 5 shared ayahs
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `Slb - loins` · `صلب` · 4 shared ayahs
 
 ## Graph connections
 

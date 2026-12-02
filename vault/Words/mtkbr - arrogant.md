@@ -2,12 +2,50 @@
 type: word
 lemma: "مُتَكَبِّر"
 slug: "mtkbr - arrogant"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُتَكَبِّر", "متكبر"]
 ---
 
 # mtkbr - arrogant
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mvwY - abode` · `مَثْوًى` · 4 shared ayahs
+- `bAb - gate` · `باب` · 3 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 3 shared ayahs
+- `dxl - enter` · `دَخَلَ` · 3 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `vwy - abode` · `ثوي` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `b>s - wretched` · `بأس` · 3 shared ayahs
+- `bwb - gate` · `بوب` · 3 shared ayahs
 
 ## Graph connections
 

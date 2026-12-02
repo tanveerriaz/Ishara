@@ -2,12 +2,50 @@
 type: word
 lemma: "صالِح"
 slug: "SAlH - righteous"
+root: "SlH"
+root_ar: "صلح"
 surah_count: 38
 ayah_count: 73
+occurrence_count: 74
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صالِح", "صالح"]
 ---
 
 # SAlH - righteous
+
+## At a glance
+
+- **Counts:** 38 surahs · 73 ayahs · 74 occurrences · 19 written forms
+- **Root:** `صلح` — across all its lemmas the root occurs in 170 ayahs (54 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAlHp - righteous deeds` · `صالِحَة` · 61 ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 27 ayahs
+- `<SlAH - reconciliation` · `إِصْلاح` · 7 ayahs
+- `mSlH - reformers` · `مُصْلِح` · 5 ayahs
+- `SlH - were righteous` · `صَلَحَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 28 shared ayahs
+- `rb - lord` · `رَبّ` · 22 shared ayahs
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `Amn - believe` · `آمَنَ` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 32 shared ayahs
+- `allah - God` · `الله` · 27 shared ayahs
+- `rbb - Lord` · `ربب` · 22 shared ayahs
+- `>mn - believe` · `أمن` · 19 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
 
 ## Graph connections
 

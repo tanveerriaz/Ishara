@@ -2,12 +2,50 @@
 type: word
 lemma: "تَحِيَّة"
 slug: "tHyp - greeting"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَحِيَّة", "تحية"]
 ---
 
 # tHyp - greeting
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `>HyA - gives life` · `أَحْيا` · 47 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `ystHY - letting live` · `يَسْتَحْىِۦ` · 8 ayahs
+- `HY - we live` · `حَىَّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `slAm - peace` · `سَلام` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `slm - peace` · `سلم` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `dxl - enter` · `دخل` · 2 shared ayahs
+- `lqy - meeting` · `لقي` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

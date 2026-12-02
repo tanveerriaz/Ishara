@@ -2,12 +2,50 @@
 type: word
 lemma: "مَلَك"
 slug: "mlk - angels"
+root: "mlk"
+root_ar: "ملك"
 surah_count: 37
 ayah_count: 86
+occurrence_count: 88
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَلَك", "ملك"]
 ---
 
 # mlk - angels
+
+## At a glance
+
+- **Counts:** 37 surahs · 86 ayahs · 88 occurrences · 26 written forms
+- **Root:** `ملك` — across all its lemmas the root occurs in 191 ayahs (63 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mlk - dominion` · `مُلْك` · 43 ayahs
+- `mlkt - possess` · `مَلَكَتْ` · 42 ayahs
+- `mlk - king` · `مَلِك` · 15 ayahs
+- `mAlk - master` · `مالِك` · 4 ayahs
+- `mlkwt - dominion` · `مَلَكُوت` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 38 shared ayahs
+- `kAn - is` · `كانَ` · 25 shared ayahs
+- `rb - lord` · `رَبّ` · 25 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 11 shared ayahs
+- `kl - every` · `كُلّ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 38 shared ayahs
+- `qwl - say` · `قول` · 38 shared ayahs
+- `kwn - is` · `كون` · 25 shared ayahs
+- `rbb - Lord` · `ربب` · 25 shared ayahs
+- `nzl - was revealed` · `نزل` · 19 shared ayahs
 
 ## Graph connections
 

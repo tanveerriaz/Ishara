@@ -2,12 +2,42 @@
 type: word
 lemma: "فارَ"
 slug: "fAr - overflowed"
+root: "fwr"
+root_ar: "فور"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فارَ", "فار"]
 ---
 
 # fAr - overflowed
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فور` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+- `Avnyn - two` · `اثْنَيْن` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

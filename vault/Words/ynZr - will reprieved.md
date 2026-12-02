@@ -2,12 +2,50 @@
 type: word
 lemma: "يُنظَرُ"
 slug: "ynZr - will reprieved"
+root: "nZr"
+root_ar: "نظر"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُنظَرُ", "ينظر"]
 ---
 
 # ynZr - will reprieved
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 4 written forms
+- **Root:** `نظر` — across all its lemmas the root occurs in 115 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nZr - see` · `نَظَرَ` · 83 ayahs
+- `yntZr - wait` · `يَنتَظِرُ` · 7 ayahs
+- `mnZr - given respite` · `مُنظَر` · 6 ayahs
+- `mntZr - ones wait` · `مُنتَظِر` · 6 ayahs
+- `nAZr - observers` · `ناظِر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `bEv - we sent` · `بَعَثَ` · 3 shared ayahs
+- `xff - will lightened` · `خَفَّفَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `ywm - day` · `يوم` · 4 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
+- `bEv - we sent` · `بعث` · 3 shared ayahs
+- `xff - will lightened` · `خفف` · 3 shared ayahs
 
 ## Graph connections
 

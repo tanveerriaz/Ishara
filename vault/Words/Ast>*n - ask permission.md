@@ -2,12 +2,49 @@
 type: word
 lemma: "اسْتَأْذَنَ"
 slug: "Ast>*n - ask permission"
+root: ">*n"
+root_ar: "أذن"
 surah_count: 3
 ayah_count: 9
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَأْذَنَ", "استأذن"]
 ---
 
 # Ast>*n - ask permission
+
+## At a glance
+
+- **Counts:** 3 surahs · 9 ayahs · 12 occurrences · 10 written forms
+- **Root:** `أذن` — across all its lemmas the root occurs in 90 ayahs (38 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `<*n - by permission` · `إِذْن` · 35 ayahs
+- `>*n - permits` · `أَذِنَ` · 23 ayahs
+- `>*n - ears` · `أُذُن` · 16 ayahs
+- `>*n - called out` · `أَذَّنَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `Twf - group` · `طوف` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

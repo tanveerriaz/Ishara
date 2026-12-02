@@ -14,31 +14,31 @@ He Frowned · 42 ayahs
 
 ## Words in this surah (graph)
 
-- [[tzkY - purifies himself]] — `تَزَكَّى` · purifies himself
-- [[krym - noble]] — `كَرِيم` · noble
-- [[nxl - date-palms]] — `نَخْل` · date-palms
-- [[SAHbp - wife]] — `صاحِبَة` · wife
-- [[fjAr - wicked]] — `فُجّار` · wicked
-- [[nZr - see]] — `نَظَرَ` · see
-- [[>n$r - raise dead]] — `أَنشَرَ` · raise dead
-- [[>x - brother]] — `أَخ` · brother
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[frt - you flee]] — `فَرَّتْ` · you flee
-- [[Enb - grapes]] — `عِنَب` · grapes
-- [[>b - father]] — `أَب` · father
-- [[nEm - cattle]] — `نَعَم` · cattle
-- [[mThrp - purified]] — `مُطَهَّرَة` · purified
-- [[Sb - will poured]] — `صَبَّ` · will poured
-- [[t*kr - remember]] — `تَذَكَّرَ` · remember
-- [[yrhq - will cover]] — `يَرْهَقُ` · will cover
-- [[$>n - any situation]] — `شَأْن` · any situation
-- [[wjh - faces]] — `وَجْه` · faces
-- [[HdA}q - gardens]] — `حَدائِق` · gardens
-- [[bnY - children]] — `بُنَىّ` · children
+- [[ywm - day]] — `يَوْم` · day
 - [[jA' - came them]] — `جاءَ` · came them
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[<nsAn - man]] — `إِنسان` · man
+- [[tzkY - purifies himself]] — `تَزَكَّى` · purifies himself
+- [[wjh - faces]] — `وَجْه` · faces
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$>n - any situation]] — `شَأْن` · any situation
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[*krY - reminder]] — `ذِكْرَى` · reminder
 - [[>EmY - blind]] — `أَعْمَى` · blind
-- [[br - land]] — `بَرّ` · land
-- [[nTfp - semen-drop]] — `نُطْفَة` · semen-drop
+- [[>b - father]] — `أَب` · father
+- [[>drY - can make you]] — `أَدْرَى` · can make you
+- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
+- [[>m - mother]] — `أُمّ` · mother
+- [[>mAt - causes death]] — `أَماتَ` · causes death
+- [[>mr - enjoin]] — `أَمَرَ` · enjoin
+- [[>n$r - raise dead]] — `أَنشَرَ` · raise dead
+- [[>nbt - grows]] — `أَنۢبَتَ` · grows
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>x - brother]] — `أَخ` · brother
+- [[>y - o you]] — `أَيّ` · o you
+- [[Amr} - person]] — `امْرِئ` · person
+- [[AstgnY - self-sufficient]] — `اسْتَغْنَى` · self-sufficient
 
 ## Roots
 

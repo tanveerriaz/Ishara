@@ -2,12 +2,42 @@
 type: word
 lemma: "شَكّ"
 slug: "$k - doubt"
+root: "$kk"
+root_ar: "شكك"
 surah_count: 11
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَكّ", "شك"]
 ---
 
 # $k - doubt
+
+## At a glance
+
+- **Counts:** 11 surahs · 15 ayahs · 15 occurrences · 3 written forms
+- **Root:** `شكك` — across all its lemmas the root occurs in 15 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `mryb - suspicious` · `مُرِيب` · 6 shared ayahs
+- `byn - between them` · `بَيْن` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `qbl - before` · `قَبْل` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 8 shared ayahs
+- `ryb - doubt` · `ريب` · 7 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
 
 ## Graph connections
 

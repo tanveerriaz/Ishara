@@ -14,31 +14,31 @@ Mary · 98 ayahs
 
 ## Words in this surah (graph)
 
-- [[whb - grant]] — `وَهَبَ` · grant
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
 - [[rHmn - gracious]] — `رَحْمٰن` · gracious
-- [[glAm - boy]] — `غُلام` · boy
-- [[swy - even]] — `سَوِيّ` · even
-- [[wrv - will inherit]] — `وَرِثَ` · will inherit
-- [[Ed - number]] — `عَدّ` · number
-- [[Sdyq - truthful]] — `صِدِّيق` · truthful
-- [[EbAdt - worship]] — `عِبادَت` · worship
-- [[qrn - generations]] — `قَرْن` · generations
-- [[AEtzl - they withdraw you]] — `اعْتَزَلَ` · they withdraw you
-- [[Aty - surely coming]] — `آتِي` · surely coming
-- [[>bSr - see]] — `أَبْصَرَ` · see
-- [[Ely - high]] — `عَلِيّ` · high
-- [[jbAr - tyrant]] — `جَبّار` · tyrant
-- [[Hy - living]] — `حَيّ` · living
-- [[dEA' - call]] — `دُعاء` · call
-- [[lsAn - tongues]] — `لِسان` · tongues
-- [[yHyY - will yahya]] — `يَحْيَى` · will yahya
-- [[xr - fell down]] — `خَرَّ` · fell down
-- [[wld - he begot]] — `وَلَدَ` · he begot
-- [[Ed - you count]] — `عَدَّ` · you count
-- [[md - extension]] — `مَدّ` · extension
-- [[E$y - evening]] — `عَشِيّ` · evening
-- [[md - spread]] — `مَدَّ` · spread
-- [[bgy - unchaste]] — `بَغِيّ` · unchaste
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[allah - God]] — `الله` · God
+- [[nby - prophet]] — `نَبِيّ` · prophet
+- [[ywm - day]] — `يَوْم` · day
+- [[Atx* - take]] — `اتَّخَذَ` · take
+- [[ktAb - book]] — `كِتاب` · book
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[qbl - before]] — `قَبْل` · before
+- [[>b - father]] — `أَب` · father
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[whb - grant]] — `وَهَبَ` · grant
+- [[wld - children]] — `وَلَد` · children
+- [[$yTAn - shaitaan]] — `شَيْطان` · shaitaan
+- [[>mr - command]] — `أَمْر` · command
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[End - near]] — `عِند` · near
 
 ## Roots
 

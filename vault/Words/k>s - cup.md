@@ -2,12 +2,42 @@
 type: word
 lemma: "كَأْس"
 slug: "k>s - cup"
+root: "k>s"
+root_ar: "كأس"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَأْس", "كأس"]
 ---
 
 # k>s - cup
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `كأس` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `mEyn - water springs` · `مَعِين` · 2 shared ayahs
+- `$rb - drink` · `شَرِبَ` · 1 shared ayah
+- `>kwAb - cups` · `أَكْواب` · 1 shared ayah
+- `>sqy - we give you` · `أَسْقَيْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `>vm - sin` · `أثم` · 1 shared ayah
+- `Twf - group` · `طوف` · 1 shared ayah
 
 ## Graph connections
 

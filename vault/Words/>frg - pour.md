@@ -2,12 +2,42 @@
 type: word
 lemma: "أَفْرِغْ"
 slug: ">frg - pour"
+root: "frg"
+root_ar: "فرغ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَفْرِغْ", "أفرغ"]
 ---
 
 # >frg - pour
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فرغ` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sbr - patience` · `صَبْر` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sbr - patient` · `صبر` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
 
 ## Graph connections
 

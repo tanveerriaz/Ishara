@@ -2,12 +2,50 @@
 type: word
 lemma: "ابْن"
 slug: "Abn - son"
+root: "bny"
+root_ar: "بني"
 surah_count: 27
 ayah_count: 57
+occurrence_count: 63
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ابْن", "ابن"]
 ---
 
 # Abn - son
+
+## At a glance
+
+- **Counts:** 27 surahs · 57 ayahs · 63 occurrences · 26 written forms
+- **Root:** `بني` — across all its lemmas the root occurs in 150 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bnY - children` · `بُنَىّ` · 77 ayahs
+- `bnt - daughters` · `بِنْت` · 12 ayahs
+- `bnY - construct` · `بَنَى` · 11 ayahs
+- `bnyAn - building` · `بُنْيان` · 6 ayahs
+- `bnA' - canopy` · `بِناء` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 27 shared ayahs
+- `kAn - is` · `كانَ` · 19 shared ayahs
+- `Hq - truth` · `حَقّ` · 11 shared ayahs
+- `nsA' - women` · `نِساء` · 11 shared ayahs
+- `rswl - messenger` · `رَسُول` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 35 shared ayahs
+- `qwl - say` · `قول` · 29 shared ayahs
+- `kwn - is` · `كون` · 19 shared ayahs
+- `Elm - knowledge` · `علم` · 13 shared ayahs
+- `>ty - give` · `أتي` · 12 shared ayahs
 
 ## Graph connections
 

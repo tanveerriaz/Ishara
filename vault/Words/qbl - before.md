@@ -2,12 +2,50 @@
 type: word
 lemma: "قَبْل"
 slug: "qbl - before"
+root: "qbl"
+root_ar: "قبل"
 surah_count: 61
 ayah_count: 235
+occurrence_count: 242
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَبْل", "قبل"]
 ---
 
 # qbl - before
+
+## At a glance
+
+- **Counts:** 61 surahs · 235 ayahs · 242 occurrences · 33 written forms
+- **Root:** `قبل` — across all its lemmas the root occurs in 282 ayahs (64 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>qbl - will approach` · `أَقْبَلَ` · 9 ayahs
+- `yqbl - will accepted` · `يَقْبَلُ` · 9 ayahs
+- `tqbl - accept` · `تَقَبَّلَ` · 8 ayahs
+- `mtqAbl - facing each other` · `مُتَقابِل` · 4 ayahs
+- `qbl - towards` · `قِبَل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 95 shared ayahs
+- `qAl - say` · `قالَ` · 74 shared ayahs
+- `rswl - messenger` · `رَسُول` · 44 shared ayahs
+- `rb - lord` · `رَبّ` · 38 shared ayahs
+- `>tY - comes them` · `أَتَى` · 35 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 97 shared ayahs
+- `allah - God` · `الله` · 82 shared ayahs
+- `qwl - say` · `قول` · 76 shared ayahs
+- `>ty - give` · `أتي` · 56 shared ayahs
+- `rsl - messenger` · `رسل` · 56 shared ayahs
 
 ## Graph connections
 

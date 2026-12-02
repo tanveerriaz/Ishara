@@ -2,12 +2,42 @@
 type: word
 lemma: "عَرْش"
 slug: "Er$ - throne"
+root: "Er$"
+root_ar: "عرش"
 surah_count: 23
 ayah_count: 29
+occurrence_count: 29
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرْش", "عرش"]
 ---
 
 # Er$ - throne
+
+## At a glance
+
+- **Counts:** 23 surahs · 29 ayahs · 29 occurrences · 11 written forms
+- **Root:** `عرش` — across all its lemmas the root occurs in 32 ayahs (25 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 14 shared ayahs
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `smA' - heavens` · `سَماء` · 9 shared ayahs
+- `ywm - day` · `يَوْم` · 9 shared ayahs
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 14 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `smw - name` · `سمو` · 9 shared ayahs
+- `ywm - day` · `يوم` · 9 shared ayahs
 
 ## Graph connections
 

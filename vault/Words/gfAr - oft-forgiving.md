@@ -2,12 +2,49 @@
 type: word
 lemma: "غَفّار"
 slug: "gfAr - oft-forgiving"
+root: "gfr"
+root_ar: "غفر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَفّار", "غفار"]
 ---
 
 # gfAr - oft-forgiving
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 4 written forms
+- **Root:** `غفر` — across all its lemmas the root occurs in 202 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gfwr - oft-forgiving` · `غَفُور` · 91 ayahs
+- `gfr - forgive` · `غَفَرَ` · 62 ayahs
+- `Astgfr - ask forgiveness` · `اسْتَغْفَرَ` · 36 ayahs
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 28 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ezyz - all-mighty` · `عَزِيز` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Ezz - all-mighty` · `عزز` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
 
 ## Graph connections
 

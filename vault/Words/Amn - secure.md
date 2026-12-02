@@ -2,12 +2,50 @@
 type: word
 lemma: "آمِن"
 slug: "Amn - secure"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 13
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آمِن", "آمن"]
 ---
 
 # Amn - secure
+
+## At a glance
+
+- **Counts:** 13 surahs · 16 ayahs · 16 occurrences · 5 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `dxl - enter` · `دَخَلَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `dxl - enter` · `دخل` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

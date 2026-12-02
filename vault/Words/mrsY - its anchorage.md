@@ -2,12 +2,46 @@
 type: word
 lemma: "مُرْسَى"
 slug: "mrsY - its anchorage"
+root: "rsw"
+root_ar: "رسو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُرْسَى", "مرسى"]
 ---
 
 # mrsY - its anchorage
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `رسو` — across all its lemmas the root occurs in 14 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rwAsy - firm mountains` · `رَواسِي` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `s>l - ask` · `سَأَلَ` · 2 shared ayahs
+- `sAEp - hour` · `ساعَة` · 2 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `s>l - ask` · `سأل` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
 
 ## Graph connections
 

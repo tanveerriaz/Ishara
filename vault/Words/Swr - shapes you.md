@@ -2,12 +2,47 @@
 type: word
 lemma: "صَوَّرَ"
 slug: "Swr - shapes you"
+root: "Swr"
+root_ar: "صور"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَوَّرَ", "صور"]
 ---
 
 # Swr - shapes you
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `صور` — across all its lemmas the root occurs in 17 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Swr - trumpet` · `صُور` · 10 ayahs
+- `Swrp - forms` · `صُورَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hsn - do good` · `أَحْسَنَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `xlq - created` · `خَلَقَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `xlq - create` · `خلق` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "مُتَّكِئ"
 slug: "mtk} - reclining"
+root: "wk>"
+root_ar: "وكأ"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُتَّكِئ", "متكئ"]
 ---
 
 # mtk} - reclining
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 3 written forms
+- **Root:** `وكأ` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rA}k - couches` · `أَرائِك` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 2 shared ayahs
+- `xDr - green` · `خُضْر` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `$rAb - drink` · `شَراب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rk - couches` · `أرك` · 3 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `jnn - gardens` · `جنن` · 2 shared ayahs
+- `xDr - green` · `خضر` · 2 shared ayahs
+- `zwj - wives` · `زوج` · 2 shared ayahs
 
 ## Graph connections
 

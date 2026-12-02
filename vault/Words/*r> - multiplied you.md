@@ -2,12 +2,42 @@
 type: word
 lemma: "ذَرَأَ"
 slug: "*r> - multiplied you"
+root: "*r>"
+root_ar: "ذرأ"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَرَأَ", "ذرأ"]
 ---
 
 # *r> - multiplied you
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `ذرأ` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `nEm - cattle` · `نَعَم` · 3 shared ayahs
+- `H$r - will gathered` · `حَشَرَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `nEm - favor` · `نعم` · 3 shared ayahs
+- `H$r - will gathered` · `حشر` · 2 shared ayahs
+- `bSr - all-seer` · `بصر` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
 
 ## Graph connections
 

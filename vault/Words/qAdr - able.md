@@ -2,12 +2,50 @@
 type: word
 lemma: "قادِر"
 slug: "qAdr - able"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 11
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قادِر", "قادر"]
 ---
 
 # qAdr - able
+
+## At a glance
+
+- **Counts:** 11 surahs · 14 ayahs · 14 occurrences · 8 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+- `qdr - power` · `قَدْر` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `smA' - heavens` · `سَماء` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `xlq - created` · `خَلَقَ` · 3 shared ayahs
+- `>HyA - gives life` · `أَحْيا` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `smw - name` · `سمو` · 5 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `Hyy - life` · `حيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

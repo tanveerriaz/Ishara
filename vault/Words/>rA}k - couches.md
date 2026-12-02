@@ -2,12 +2,42 @@
 type: word
 lemma: "أَرائِك"
 slug: ">rA}k - couches"
+root: ">rk"
+root_ar: "أرك"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرائِك", "أرائك"]
 ---
 
 # >rA}k - couches
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `أرك` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mtk} - reclining` · `مُتَّكِئ` · 3 shared ayahs
+- `nZr - see` · `نَظَرَ` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `*hb - gold` · `ذَهَب` · 1 shared ayah
+- `>sAwr - bracelets` · `أَساوِر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wk> - reclining` · `وكأ` · 3 shared ayahs
+- `nZr - see` · `نظر` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `Hly - ornaments` · `حلي` · 1 shared ayah
 
 ## Graph connections
 

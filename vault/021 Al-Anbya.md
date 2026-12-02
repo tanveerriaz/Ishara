@@ -14,31 +14,31 @@ The Prophets · 112 ayahs
 
 ## Words in this surah (graph)
 
-- [[EAbd - worshippers]] — `عابِد` · worshippers
-- [[fAEl - doers]] — `فاعِل` · doers
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[ySf - they attribute]] — `يَصِفُ` · they attribute
-- [[m$fq - fearful]] — `مُشْفِق` · fearful
-- [[Aqtrb - has approached]] — `اقْتَرَبَ` · has approached
-- [[xyrp - good deeds]] — `خَيْرَة` · good deeds
-- [[bArk - we blessed]] — `بارَكَ` · we blessed
-- [[sw' - evil 2]] — `سَوْء` · evil
-- [[>HSnt - guarded]] — `أَحْصَنَتْ` · guarded
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[ynTq - speak]] — `يَنطِقُ` · speak
-- [[gflp - heedlessness]] — `غَفْلَة` · heedlessness
-- [[EAlm - knower]] — `عالِم` · knower
-- [[Dr - adversity]] — `ضُرّ` · adversity
-- [[jsd - body]] — `جَسَد` · body
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[EbAdt - worship]] — `عِبادَت` · worship
-- [[dEA - call]] — `دَعا` · call
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[>Hs - perceived]] — `أَحَسَّ` · perceived
-- [[byn - between them]] — `بَيْن` · between them
-- [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[brhAn - proof]] — `بُرْهان` · proof
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[<lh - god]] — `إِلٰه` · god
+- [[>rD - earth]] — `أَرْض` · earth
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[rb - lord]] — `رَبّ` · lord
+- [[kl - every]] — `كُلّ` · every
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[qbl - before]] — `قَبْل` · before
 - [[>tY - comes them]] — `أَتَى` · comes them
+- [[Elm - know]] — `عَلِمَ` · know
+- [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
+- [[dwn - besides]] — `دُون` · besides
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[qwm - people]] — `قَوْم` · people
+- [[AtY - give]] — `آتَى` · give
+- [[Atx* - take]] — `اتَّخَذَ` · take
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[Hq - truth]] — `حَقّ` · truth
+- [[allah - God]] — `الله` · God
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[rjE - return]] — `رَجَعَ` · return
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>mr - command]] — `أَمْر` · command
 
 ## Roots
 

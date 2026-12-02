@@ -2,12 +2,50 @@
 type: word
 lemma: "كُفْر"
 slug: "kfr - disbelief"
+root: "kfr"
+root_ar: "كفر"
 surah_count: 13
 ayah_count: 34
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كُفْر", "كفر"]
 ---
 
 # kfr - disbelief
+
+## At a glance
+
+- **Counts:** 13 surahs · 34 ayahs · 37 occurrences · 22 written forms
+- **Root:** `كفر` — across all its lemmas the root occurs in 465 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kfr - disbelieved` · `كَفَرَ` · 269 ayahs
+- `kAfr - disbelievers` · `كافِر` · 152 ayahs
+- `kfr - remove` · `كَفَّرَ` · 14 ayahs
+- `kfwr - ungrateful` · `كَفُور` · 12 ayahs
+- `kfAr - disbeliever` · `كَفّار` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 12 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 8 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `qlb - hearts` · `قَلْب` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `>mn - believe` · `أمن` · 17 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `qlb - hearts` · `قلب` · 7 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "قِسْمَة"
 slug: "qsmp - division"
+root: "qsm"
+root_ar: "قسم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِسْمَة", "قسمة"]
 ---
 
 # qsmp - division
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قسم` — across all its lemmas the root occurs in 31 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>qsm - i swear` · `أَقْسَمُ` · 19 ayahs
+- `qsm - surely oath` · `قَسَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$rb - share drink` · `شِرْب` · 1 shared ayah
+- `HDr - approaches` · `حَضَرَ` · 1 shared ayah
+- `byn - between them` · `بَيْن` · 1 shared ayah
+- `kl - every` · `كُلّ` · 1 shared ayah
+- `mA' - water` · `ماء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `HDr - will brought` · `حضر` · 2 shared ayahs
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `Erf - fair manner` · `عرف` · 1 shared ayah
+- `byn - clear` · `بين` · 1 shared ayah
+- `kll - every` · `كلل` · 1 shared ayah
 
 ## Graph connections
 

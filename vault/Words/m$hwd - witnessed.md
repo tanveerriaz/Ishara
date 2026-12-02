@@ -2,12 +2,50 @@
 type: word
 lemma: "مَشْهُود"
 slug: "m$hwd - witnessed"
+root: "$hd"
+root_ar: "شهد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَشْهُود", "مشهود"]
 ---
 
 # m$hwd - witnessed
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `شهد` — across all its lemmas the root occurs in 123 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$hyd - witness` · `شَهِيد` · 47 ayahs
+- `$hd - bear witness` · `شَهِدَ` · 38 ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 23 ayahs
+- `$Ahd - witnesses` · `شاهِد` · 21 ayahs
+- `>$hd - take witness` · `أَشْهَدَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `>qAm - establish` · `أَقامَ` · 1 shared ayah
+- `Axr - hereafter` · `آخِر` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$ms - sun` · `شمس` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `E*b - punishment` · `عذب` · 1 shared ayah
 
 ## Graph connections
 

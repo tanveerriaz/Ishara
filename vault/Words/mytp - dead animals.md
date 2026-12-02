@@ -2,12 +2,50 @@
 type: word
 lemma: "مَيْتَة"
 slug: "mytp - dead animals"
+root: "mwt"
+root_ar: "موت"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَيْتَة", "ميتة"]
 ---
 
 # mytp - dead animals
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `موت` — across all its lemmas the root occurs in 143 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mwt - death` · `مَوْت` · 47 ayahs
+- `mAt - died` · `ماتَ` · 38 ayahs
+- `myt - dead` · `مَيِّت` · 32 ayahs
+- `>mAt - causes death` · `أَماتَ` · 20 ayahs
+- `myt - dead 2` · `مَيْت` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - dedicated` · `أُهِلَّ` · 4 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 4 shared ayahs
+- `dm - blood` · `دَم` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hrm - al-haraam` · `حرم` · 5 shared ayahs
+- `Drr - adversity` · `ضرر` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `dmw - blood` · `دمو` · 4 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 4 shared ayahs
 
 ## Graph connections
 

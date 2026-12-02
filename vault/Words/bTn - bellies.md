@@ -2,12 +2,46 @@
 type: word
 lemma: "بَطْن"
 slug: "bTn - bellies"
+root: "bTn"
+root_ar: "بطن"
 surah_count: 14
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَطْن", "بطن"]
 ---
 
 # bTn - bellies
+
+## At a glance
+
+- **Counts:** 14 surahs · 17 ayahs · 17 occurrences · 10 written forms
+- **Root:** `بطن` — across all its lemmas the root occurs in 25 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bTn - concealed` · `بَطَنَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>kl - eat` · `أَكَلَ` · 4 shared ayahs
+- `nEm - cattle` · `نَعَم` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>m - mother` · `أُمّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>kl - eat` · `أكل` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `nEm - favor` · `نعم` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

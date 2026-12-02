@@ -2,12 +2,42 @@
 type: word
 lemma: "أُهِلَّ"
 slug: ">hl - dedicated"
+root: "hll"
+root_ar: "هلل"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أُهِلَّ", "أهل"]
 ---
 
 # >hl - dedicated
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `هلل` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ADTr - forced` · `اضْطُرَّ` · 4 shared ayahs
+- `dm - blood` · `دَم` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+- `lHm - flesh` · `لَحْم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Drr - adversity` · `ضرر` · 4 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `dmw - blood` · `دمو` · 4 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 4 shared ayahs
 
 ## Graph connections
 

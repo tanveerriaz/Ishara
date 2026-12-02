@@ -2,12 +2,47 @@
 type: word
 lemma: "حَزَن"
 slug: "Hzn - sorrow"
+root: "Hzn"
+root_ar: "حزن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَزَن", "حزن"]
 ---
 
 # Hzn - sorrow
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حزن` — across all its lemmas the root occurs in 42 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yHzn - will grieve` · `يَحْزُن` · 37 ayahs
+- `Hzn - grief` · `حُزْن` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$kwr - grateful` · `شَكُور` · 1 shared ayah
+- `>*hb - remove` · `أَذْهَبَ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+- `>tY - comes them` · `أَتَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>ty - give` · `أتي` · 1 shared ayah
+- `>wl - first` · `أول` · 1 shared ayah
 
 ## Graph connections
 

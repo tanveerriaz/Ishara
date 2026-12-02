@@ -2,12 +2,50 @@
 type: word
 lemma: "بَيِّنَة"
 slug: "bynp - clear proofs"
+root: "byn"
+root_ar: "بين"
 surah_count: 32
 ayah_count: 69
+occurrence_count: 71
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَيِّنَة", "بينة"]
 ---
 
 # bynp - clear proofs
+
+## At a glance
+
+- **Counts:** 32 surahs · 69 ayahs · 71 occurrences · 19 written forms
+- **Root:** `بين` — across all its lemmas the root occurs in 454 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byn - between them` · `بَيْن` · 217 ayahs
+- `mbyn - clear` · `مُبِين` · 119 ayahs
+- `byn - makes clear` · `بَيَّنُ` · 35 ayahs
+- `tbyn - became clear` · `تَبَيَّنَ` · 17 ayahs
+- `mbynp - clear` · `مُبَيِّنَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 39 shared ayahs
+- `kAn - is` · `كانَ` · 31 shared ayahs
+- `qAl - say` · `قالَ` · 31 shared ayahs
+- `rswl - messenger` · `رَسُول` · 22 shared ayahs
+- `Ayp - signs` · `آيَة` · 20 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jy> - came them` · `جيأ` · 39 shared ayahs
+- `allah - God` · `الله` · 36 shared ayahs
+- `kwn - is` · `كون` · 31 shared ayahs
+- `qwl - say` · `قول` · 31 shared ayahs
+- `>ty - give` · `أتي` · 23 shared ayahs
 
 ## Graph connections
 

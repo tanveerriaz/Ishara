@@ -2,12 +2,42 @@
 type: word
 lemma: "حَرَصْ"
 slug: "HrS - you desire"
+root: "HrS"
+root_ar: "حرص"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرَصْ", "حرص"]
 ---
 
 # HrS - you desire
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حرص` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>SlH - reforms` · `أَصْلَحَ` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `AstTAE - they able` · `اسْتَطاعَ` · 1 shared ayah
+- `AtqY - fear` · `اتَّقَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>ns - people` · `أنس` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `Edl - justice` · `عدل` · 1 shared ayah
 
 ## Graph connections
 

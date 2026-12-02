@@ -2,12 +2,50 @@
 type: word
 lemma: "عُدْوان"
 slug: "EdwAn - transgression"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 5
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عُدْوان", "عدوان"]
 ---
 
 # EdwAn - transgression
+
+## At a glance
+
+- **Counts:** 5 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+- `mEtdy - transgressors` · `مُعْتَدي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 5 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `>vm - sin` · `أثم` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

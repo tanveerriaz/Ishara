@@ -2,12 +2,42 @@
 type: word
 lemma: "أَبَى"
 slug: ">bY - he refused"
+root: ">by"
+root_ar: "أبي"
 surah_count: 8
 ayah_count: 12
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبَى", "أبى"]
 ---
 
 # >bY - he refused
+
+## At a glance
+
+- **Counts:** 8 surahs · 12 ayahs · 13 occurrences · 10 written forms
+- **Root:** `أبي` — across all its lemmas the root occurs in 12 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 3 shared ayahs
+- `kfwr - disbelief` · `كُفُور` · 3 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
 
 ## Graph connections
 

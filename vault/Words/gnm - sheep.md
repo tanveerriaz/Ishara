@@ -2,12 +2,46 @@
 type: word
 lemma: "غَنَم"
 slug: "gnm - sheep"
+root: "gnm"
+root_ar: "غنم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["غَنَم", "غنم"]
 ---
 
 # gnm - sheep
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `غنم` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `gnm - you obtain as` · `غَنِمْ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Ahd - witnesses` · `شاهِد` · 1 shared ayah
+- `Axr - other` · `آخَر` · 1 shared ayah
+- `AxtlT - joined` · `اخْتَلَطَ` · 1 shared ayah
+- `ESA - staff` · `عَصا` · 1 shared ayah
+- `Hkm - judge` · `حَكَمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `ESw - staff` · `عصو` · 1 shared ayah
+- `EZm - great` · `عظم` · 1 shared ayah
+- `Hkm - all-wise` · `حكم` · 1 shared ayah
 
 ## Graph connections
 

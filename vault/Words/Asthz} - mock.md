@@ -2,12 +2,46 @@
 type: word
 lemma: "اسْتُهْزِئَ"
 slug: "Asthz} - mock"
+root: "hz>"
+root_ar: "هزأ"
 surah_count: 17
 ayah_count: 19
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتُهْزِئَ", "استهزئ"]
 ---
 
 # Asthz} - mock
+
+## At a glance
+
+- **Counts:** 17 surahs · 19 ayahs · 21 occurrences · 6 written forms
+- **Root:** `هزأ` — across all its lemmas the root occurs in 32 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hzw - ridicule` · `هُزُو` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `HAq - enveloped` · `حاقَ` · 8 shared ayahs
+- `rswl - messenger` · `رَسُول` · 7 shared ayahs
+- `>tY - comes them` · `أَتَى` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 16 shared ayahs
+- `Hyq - enveloped` · `حيق` · 8 shared ayahs
+- `rsl - messenger` · `رسل` · 7 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "سافِل"
 slug: "sAfl - its downside"
+root: "sfl"
+root_ar: "سفل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سافِل", "سافل"]
 ---
 
 # sAfl - its downside
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `سفل` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>sfl - lowest` · `أَسْفَل` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mTrt - we rained` · `أُمْطِرَتْ` · 2 shared ayahs
+- `EAly - its upside` · `عالِي` · 2 shared ayahs
+- `HjArp - stones` · `حِجارَة` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `sjyl - baked clay` · `سِجِّيل` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elw - high` · `علو` · 2 shared ayahs
+- `Hjr - stones` · `حجر` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `mTr - rain` · `مطر` · 2 shared ayahs
+- `sjl - baked clay` · `سجل` · 2 shared ayahs
 
 ## Graph connections
 

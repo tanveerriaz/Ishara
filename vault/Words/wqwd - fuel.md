@@ -2,12 +2,46 @@
 type: word
 lemma: "وَقُود"
 slug: "wqwd - fuel"
+root: "wqd"
+root_ar: "وقد"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَقُود", "وقود"]
 ---
 
 # wqwd - fuel
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `وقد` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>wqd - they kindled` · `أَوْقَدُ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `HjArp - stones` · `حِجارَة` · 2 shared ayahs
+- `fEl - you do` · `فَعَلَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nwr - fire` · `نور` · 4 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Hjr - stones` · `حجر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `fEl - you do` · `فعل` · 2 shared ayahs
 
 ## Graph connections
 

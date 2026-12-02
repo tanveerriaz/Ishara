@@ -2,12 +2,49 @@
 type: word
 lemma: "شَرِيك"
 slug: "$ryk - partners"
+root: "$rk"
+root_ar: "شرك"
 surah_count: 17
 ayah_count: 34
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَرِيك", "شريك"]
 ---
 
 # $ryk - partners
+
+## At a glance
+
+- **Counts:** 17 surahs · 34 ayahs · 40 occurrences · 26 written forms
+- **Root:** `شرك` — across all its lemmas the root occurs in 143 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 67 ayahs
+- `m$rk - polytheists` · `مُشْرِك` · 43 ayahs
+- `$rk - associating partners` · `شِرْك` · 5 ayahs
+- `m$rkp - polytheist women` · `مُشْرِكَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `dEA - call` · `دَعا` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 20 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `kwn - is` · `كون` · 16 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `xlq - create` · `خلق` · 7 shared ayahs
 
 ## Graph connections
 

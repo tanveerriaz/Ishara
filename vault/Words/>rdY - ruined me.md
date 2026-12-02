@@ -2,12 +2,42 @@
 type: word
 lemma: "أَرْدَى"
 slug: ">rdY - ruined me"
+root: "rdy"
+root_ar: "ردي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْدَى", "أردى"]
 ---
 
 # >rdY - ruined me
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ردي` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$ryk - partners` · `شَرِيك` · 1 shared ayah
+- `>SbH - they became` · `أَصْبَحَ` · 1 shared ayah
+- `AftrY - invent` · `افْتَرَى` · 1 shared ayah
+- `Zn - assumption` · `ظَنّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `SbH - morning` · `صبح` · 1 shared ayah
+- `Znn - assumption` · `ظنن` · 1 shared ayah
 
 ## Graph connections
 

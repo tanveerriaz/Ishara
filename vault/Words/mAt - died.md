@@ -2,12 +2,50 @@
 type: word
 lemma: "ماتَ"
 slug: "mAt - died"
+root: "mwt"
+root_ar: "موت"
 surah_count: 21
 ayah_count: 38
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ماتَ", "مات"]
 ---
 
 # mAt - died
+
+## At a glance
+
+- **Counts:** 21 surahs · 38 ayahs · 39 occurrences · 22 written forms
+- **Root:** `موت` — across all its lemmas the root occurs in 143 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mwt - death` · `مَوْت` · 47 ayahs
+- `myt - dead` · `مَيِّت` · 32 ayahs
+- `>mAt - causes death` · `أَماتَ` · 20 ayahs
+- `mytp - dead animals` · `مَيْتَة` · 6 ayahs
+- `myt - dead 2` · `مَيْت` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 11 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 6 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+- `trAb - dust` · `تُراب` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 17 shared ayahs
+- `Hyy - life` · `حيي` · 11 shared ayahs
+- `qwl - say` · `قول` · 11 shared ayahs
+- `kfr - disbelieve` · `كفر` · 9 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
 
 ## Graph connections
 

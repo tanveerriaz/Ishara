@@ -2,12 +2,49 @@
 type: word
 lemma: "حُبّ"
 slug: "Hb - love"
+root: "Hbb"
+root_ar: "حبب"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُبّ", "حب"]
 ---
 
 # Hb - love
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 9 occurrences · 7 written forms
+- **Root:** `حبب` — across all its lemmas the root occurs in 85 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hbb - love` · `أَحْبَبْ` · 59 ayahs
+- `Hb - grain` · `حَبّ` · 7 ayahs
+- `AstHb - they prefer` · `اسْتَحَبُّ` · 4 ayahs
+- `Hbp - grain` · `حَبَّة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$dyd - severe` · `شَدِيد` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `mAl - wealth` · `مال` · 2 shared ayahs
+- `mskyn - needy` · `مِسْكِين` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `bny - son` · `بني` · 2 shared ayahs
 
 ## Graph connections
 

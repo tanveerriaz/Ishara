@@ -2,12 +2,47 @@
 type: word
 lemma: "مَفْعُول"
 slug: "mfEwl - fulfilled"
+root: "fEl"
+root_ar: "فعل"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَفْعُول", "مفعول"]
 ---
 
 # mfEwl - fulfilled
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `فعل` — across all its lemmas the root occurs in 102 ayahs (44 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fEl - you do` · `فَعَلَ` · 83 ayahs
+- `fAEl - doers` · `فاعِل` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `>mr - command` · `أَمْر` · 4 shared ayahs
+- `qDY - surely` · `قَضَى` · 3 shared ayahs
+- `wEd - promise` · `وَعْد` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 7 shared ayahs
+- `>mr - command` · `أمر` · 4 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `wEd - promise` · `وعد` · 4 shared ayahs
+- `qDy - surely` · `قضي` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "حَشَرَ"
 slug: "H$r - will gathered"
+root: "H$r"
+root_ar: "حشر"
 surah_count: 23
 ayah_count: 37
+occurrence_count: 37
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَشَرَ", "حشر"]
 ---
 
 # H$r - will gathered
+
+## At a glance
+
+- **Counts:** 23 surahs · 37 ayahs · 37 occurrences · 23 written forms
+- **Root:** `حشر` — across all its lemmas the root occurs in 43 ayahs (28 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `H$r - gathering` · `حَشْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 15 shared ayahs
+- `allah - God` · `الله` · 13 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `Ebd - worship` · `عبد` · 6 shared ayahs
 
 ## Graph connections
 

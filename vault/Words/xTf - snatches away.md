@@ -2,12 +2,46 @@
 type: word
 lemma: "خَطِفَ"
 slug: "xTf - snatches away"
+root: "xTf"
+root_ar: "خطف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَطِفَ", "خطف"]
 ---
 
 # xTf - snatches away
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `خطف` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ytxTf - might do away` · `يَتَخَطَّفَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$hAb - burning flame` · `شِهاب` · 1 shared ayah
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `$hb - burning flame` · `شهب` · 1 shared ayah
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*hb - go` · `ذهب` · 1 shared ayah
 
 ## Graph connections
 

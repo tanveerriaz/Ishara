@@ -2,12 +2,46 @@
 type: word
 lemma: "دار"
 slug: "dAr - home"
+root: "dwr"
+root_ar: "دور"
 surah_count: 23
 ayah_count: 47
+occurrence_count: 48
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دار"]
 ---
 
 # dAr - home
+
+## At a glance
+
+- **Counts:** 23 surahs · 47 ayahs · 48 occurrences · 22 written forms
+- **Root:** `دور` — across all its lemmas the root occurs in 53 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dA}rp - misfortune` · `دائِرَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 14 shared ayahs
+- `Axr - hereafter` · `آخِر` · 10 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 22 shared ayahs
+- `kwn - is` · `كون` · 14 shared ayahs
+- `xrj - brings forth` · `خرج` · 12 shared ayahs
+- `>xr - hereafter` · `أخر` · 10 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
 
 ## Graph connections
 

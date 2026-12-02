@@ -2,12 +2,50 @@
 type: word
 lemma: "شَهِدَ"
 slug: "$hd - bear witness"
+root: "$hd"
+root_ar: "شهد"
 surah_count: 21
 ayah_count: 38
+occurrence_count: 44
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَهِدَ", "شهد"]
 ---
 
 # $hd - bear witness
+
+## At a glance
+
+- **Counts:** 21 surahs · 38 ayahs · 44 occurrences · 30 written forms
+- **Root:** `شهد` — across all its lemmas the root occurs in 123 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$hyd - witness` · `شَهِيد` · 47 ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 23 ayahs
+- `$Ahd - witnesses` · `شاهِد` · 21 ayahs
+- `>$hd - take witness` · `أَشْهَدَ` · 7 ayahs
+- `m$hwd - witnessed` · `مَشْهُود` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 19 shared ayahs
+- `kAn - is` · `كانَ` · 13 shared ayahs
+- `rswl - messenger` · `رَسُول` · 7 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 23 shared ayahs
+- `qwl - say` · `قول` · 19 shared ayahs
+- `kwn - is` · `كون` · 13 shared ayahs
+- `>mn - believe` · `أمن` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
 
 ## Graph connections
 

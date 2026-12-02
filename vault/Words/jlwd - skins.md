@@ -2,12 +2,42 @@
 type: word
 lemma: "جُلُود"
 slug: "jlwd - skins"
+root: "jld"
+root_ar: "جلد"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جُلُود", "جلود"]
 ---
 
 # jlwd - skins
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 9 occurrences · 9 written forms
+- **Root:** `جلد` — across all its lemmas the root occurs in 9 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hd - bear witness` · `شَهِدَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `bSr - vision` · `بَصَر` · 2 shared ayahs
+- `smE - hearing` · `سَمْع` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `$hd - witness` · `شهد` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "سَوْءَة"
 slug: "sw'p - shame"
+root: "sw>"
+root_ar: "سوأ"
 surah_count: 3
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَوْءَة", "سوءة"]
 ---
 
 # sw'p - shame
+
+## At a glance
+
+- **Counts:** 3 surahs · 6 ayahs · 7 occurrences · 5 written forms
+- **Root:** `سوأ` — across all its lemmas the root occurs in 151 ayahs (45 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sy}p - evil deeds` · `سَيِّئَة` · 53 ayahs
+- `sw' - evil` · `سُوء` · 50 ayahs
+- `sA' - evil` · `ساءَ` · 30 ayahs
+- `sw' - evil 2` · `سَوْء` · 8 ayahs
+- `>sA' - does evil` · `أَساءَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 3 shared ayahs
+- `Adm - o adam` · `آدَم` · 3 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 3 shared ayahs
+- `>dm - o adam` · `أدم` · 3 shared ayahs
+- `bdw - you reveal` · `بدو` · 3 shared ayahs
+- `jnn - gardens` · `جنن` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

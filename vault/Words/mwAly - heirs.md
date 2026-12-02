@@ -2,12 +2,50 @@
 type: word
 lemma: "مَوالِي"
 slug: "mwAly - heirs"
+root: "wly"
+root_ar: "ولي"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَوالِي", "موالي"]
 ---
 
 # mwAly - heirs
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `ولي` — across all its lemmas the root occurs in 202 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wly - protector` · `وَلِيّ` · 80 ayahs
+- `twlY - turns away` · `تَوَلَّى` · 76 ayahs
+- `wlY - so turn` · `وَلَّى` · 27 ayahs
+- `mwlY - protector` · `مَوْلَى` · 14 ayahs
+- `>wlY - woe` · `أَوْلَى` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$hyd - witness` · `شَهِيد` · 1 shared ayah
+- `>qrb - nearer` · `أَقْرَب` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>bw - forefathers` · `أبو` · 1 shared ayah
 
 ## Graph connections
 

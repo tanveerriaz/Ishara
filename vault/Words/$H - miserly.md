@@ -2,12 +2,42 @@
 type: word
 lemma: "شُحّ"
 slug: "$H - miserly"
+root: "$HH"
+root_ar: "شحح"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شُحّ", "شح"]
 ---
 
 # $H - miserly
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 3 written forms
+- **Root:** `شحح` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `xyr - better` · `خَيْر` · 3 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `mflH - successful ones` · `مُفْلِح` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `wqy - fear` · `وقي` · 3 shared ayahs
+- `xyr - better` · `خير` · 3 shared ayahs
 
 ## Graph connections
 

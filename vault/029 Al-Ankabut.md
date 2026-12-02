@@ -14,31 +14,31 @@ The Spider · 69 ayahs
 
 ## Words in this surah (graph)
 
-- [[jHd - they reject]] — `جَحَدُ` · they reject
-- [[gAbr - remain behind]] — `غابِر` · remain behind
-- [[jwAb - answer]] — `جَواب` · answer
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[>jl - term]] — `أَجَل` · term
-- [[wAsEp - spacious]] — `واسِعَة` · spacious
-- [[mhAjr - emigrants]] — `مُهاجِر` · emigrants
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[EAml - working]] — `عامِل` · working
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[whb - grant]] — `وَهَبَ` · grant
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[DAq - was straitened]] — `ضاقَ` · was straitened
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Elm - know]] — `عَلِمَ` · know
+- [[qwm - people]] — `قَوْم` · people
+- [[Ayp - signs]] — `آيَة` · signs
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[nZr - see]] — `نَظَرَ` · see
+- [[Eml - do]] — `عَمِلَ` · do
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[ktAb - book]] — `كِتاب` · book
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>hl - people]] — `أَهْل` · people
+- [[dwn - besides]] — `دُون` · besides
+- [[rb - lord]] — `رَبّ` · lord
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[AtY - give]] — `آتَى` · give
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[EAlm - worlds]] — `عالَم` · worlds
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kl - every]] — `كُلّ` · every
 
 ## Roots
 

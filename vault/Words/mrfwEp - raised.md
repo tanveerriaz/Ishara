@@ -2,12 +2,42 @@
 type: word
 lemma: "مَرْفُوعَة"
 slug: "mrfwEp - raised"
+root: "rfE"
+root_ar: "رفع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرْفُوعَة", "مرفوعة"]
 ---
 
 # mrfwEp - raised
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `رفع` — across all its lemmas the root occurs in 29 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rfE - we raised` · `رَفَعَ` · 22 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `frA$ - couches` · `فِراش` · 1 shared ayah
+- `mThrp - purified` · `مُطَهَّرَة` · 1 shared ayah
+- `srr - thrones` · `سُرُر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Thr - purer` · `طهر` · 1 shared ayah
+- `fr$ - couches` · `فرش` · 1 shared ayah
+- `srr - secretly` · `سرر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "دانِيَة"
 slug: "dAnyp - hanging low"
+root: "dnw"
+root_ar: "دنو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دانِيَة", "دانية"]
 ---
 
 # dAnyp - hanging low
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `دنو` — across all its lemmas the root occurs in 128 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dnyA - world` · `دُنْيا` · 111 ayahs
+- `>dnY - nearer` · `أَدْنَى` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `>xrj - brings forth` · `أَخْرَجَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$bh - similar` · `شبه` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*ll - humiliation` · `ذلل` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "مُتَّخِذ"
 slug: "mtx* - take"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُتَّخِذ", "متخذ"]
 ---
 
 # mtx* - take
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 118 ayahs
+- `>x* - we took` · `أَخَذَ` · 114 ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 7 ayahs
+- `>x* - seizure` · `أَخْذ` · 5 ayahs
+- `Ax* - take it` · `آخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<ymAn - faith` · `إِيمان` · 2 shared ayahs
+- `>jr - reward` · `أَجْر` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `gyr - without` · `غَيْر` · 2 shared ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jr - reward` · `أجر` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `HSn - chaste women` · `حصن` · 2 shared ayahs
+- `gyr - without` · `غير` · 2 shared ayahs
 
 ## Graph connections
 

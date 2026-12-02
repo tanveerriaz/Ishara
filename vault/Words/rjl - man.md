@@ -2,12 +2,47 @@
 type: word
 lemma: "رَجُل"
 slug: "rjl - man"
+root: "rjl"
+root_ar: "رجل"
 surah_count: 19
 ayah_count: 25
+occurrence_count: 29
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَجُل", "رجل"]
 ---
 
 # rjl - man
+
+## At a glance
+
+- **Counts:** 19 surahs · 25 ayahs · 29 occurrences · 14 written forms
+- **Root:** `رجل` — across all its lemmas the root occurs in 66 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rjAl - men` · `رِجال` · 27 ayahs
+- `rjl - feet` · `رِجْل` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `kAn - is` · `كانَ` · 8 shared ayahs
+- `jA' - came them` · `جاءَ` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 15 shared ayahs
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 8 shared ayahs
+- `jy> - came them` · `جيأ` · 7 shared ayahs
+- `byn - clear` · `بين` · 6 shared ayahs
 
 ## Graph connections
 

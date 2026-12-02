@@ -2,12 +2,42 @@
 type: word
 lemma: "كَرْب"
 slug: "krb - distress"
+root: "krb"
+root_ar: "كرب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَرْب", "كرب"]
 ---
 
 # krb - distress
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `كرب` — across all its lemmas the root occurs in 4 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `njY - we saved` · `نَجَّى` · 4 shared ayahs
+- `EZym - great` · `عَظِيم` · 3 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+- `AstjAb - respond` · `اسْتَجابَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `njw - we saved` · `نجو` · 4 shared ayahs
+- `EZm - great` · `عظم` · 3 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

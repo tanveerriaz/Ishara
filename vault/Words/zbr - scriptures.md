@@ -2,12 +2,46 @@
 type: word
 lemma: "زُبُر"
 slug: "zbr - scriptures"
+root: "zbr"
+root_ar: "زبر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُبُر", "زبر"]
 ---
 
 # zbr - scriptures
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `زبر` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `zbwr - scripture` · `زَبُور` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bynp - clear proofs` · `بَيِّنَة` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `ktAb - book` · `كِتاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 4 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `k*b - denied` · `كذب` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `ktb - book` · `كتب` · 2 shared ayahs
 
 ## Graph connections
 

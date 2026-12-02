@@ -2,12 +2,49 @@
 type: word
 lemma: "رَضِيَ"
 slug: "rDy - they pleased"
+root: "rDw"
+root_ar: "رضو"
 surah_count: 18
 ayah_count: 31
+occurrence_count: 38
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَضِيَ", "رضي"]
 ---
 
 # rDy - they pleased
+
+## At a glance
+
+- **Counts:** 18 surahs · 31 ayahs · 38 occurrences · 23 written forms
+- **Root:** `رضو` — across all its lemmas the root occurs in 64 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rDwAn - pleasure` · `رِضْوان` · 13 ayahs
+- `mrDAt - pleasure` · `مَرْضات` · 5 ayahs
+- `rADyp - pleasant` · `راضِيَة` · 4 ayahs
+- `ArtDY - he approves` · `ارْتَضَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 10 shared ayahs
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `Eml - do` · `عَمِلَ` · 5 shared ayahs
+- `qlb - hearts` · `قَلْب` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 20 shared ayahs
+- `qwl - say` · `قول` · 12 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
 
 ## Graph connections
 

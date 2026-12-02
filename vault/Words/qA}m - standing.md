@@ -2,12 +2,50 @@
 type: word
 lemma: "قائِم"
 slug: "qA}m - standing"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 12
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قائِم", "قائم"]
 ---
 
 # qA}m - standing
+
+## At a glance
+
+- **Counts:** 12 surahs · 17 ayahs · 17 occurrences · 13 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `jnb - sides` · `جَنب` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
 
 ## Graph connections
 

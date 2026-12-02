@@ -2,12 +2,42 @@
 type: word
 lemma: "كَرَّة"
 slug: "krp - return"
+root: "krr"
+root_ar: "كرر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَرَّة", "كرة"]
 ---
 
 # krp - return
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `كرر` — across all its lemmas the root occurs in 6 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>md - reinforces you` · `أَمَدَّ` · 1 shared ayah
+- `>ry - show me` · `أَرَيْ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hsr - regret` · `حسر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `r>y - you see` · `رأي` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

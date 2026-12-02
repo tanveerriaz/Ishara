@@ -2,12 +2,42 @@
 type: word
 lemma: "أَنداد"
 slug: ">ndAd - rivals"
+root: "ndd"
+root_ar: "ندد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَنداد", "أنداد"]
 ---
 
 # >ndAd - rivals
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 2 written forms
+- **Root:** `ندد` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>Dl - mislead` · `أَضَلَّ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

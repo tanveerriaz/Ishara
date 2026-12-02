@@ -2,12 +2,47 @@
 type: word
 lemma: "مَدّ"
 slug: "md - extension"
+root: "mdd"
+root_ar: "مدد"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَدّ", "مد"]
 ---
 
 # md - extension
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `مدد` — across all its lemmas the root occurs in 29 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `md - spread` · `مَدَّ` · 13 ayahs
+- `>md - reinforces you` · `أَمَدَّ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `DlAlp - error` · `ضَلالَة` · 1 shared ayah
+- `Elm - know` · `عَلِمَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `DEf - weak` · `ضعف` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
 
 ## Graph connections
 

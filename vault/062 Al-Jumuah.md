@@ -14,31 +14,31 @@ The Congregation, Friday · 11 ayahs
 
 ## Words in this surah (graph)
 
-- [[ytmn - then wish]] — `يَتَمَنَّ` · then wish
-- [[zEm - claim]] — `زَعَمَ` · claim
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[tlY - recited]] — `تَلَى` · recited
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[frt - you flee]] — `فَرَّتْ` · you flee
-- [[>flH - successful]] — `أَفْلَحَ` · successful
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[Elm - know]] — `عَلِمَ` · know
-- [[nAdY - he called]] — `نادَى` · he called
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
 - [[qAl - say]] — `قالَ` · say
-- [[wly - protector]] — `وَلِيّ` · protector
-- [[Hml - lay us]] — `حُمِّلَ` · lay us
-- [[Amn - believe]] — `آمَنَ` · believe
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>y - o you]] — `أَيّ` · o you
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
+- [[SlAp - prayer]] — `صَلاة` · prayer
 - [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
-- [[y*r - leave]] — `يَذَرَ` · leave
-- [[dwn - besides]] — `دُون` · besides
-- [[kvyr - many]] — `كَثِير` · many
-- [[tnt$r - then disperse]] — `تَنتَشِرُ` · then disperse
-- [[qbl - before]] — `قَبْل` · before
-- [[tjArp - commerce]] — `تِجارَة` · commerce
-- [[Eml - do]] — `عَمِلَ` · do
+- [[fDl - bounty]] — `فَضْل` · bounty
+- [[mwt - death]] — `مَوْت` · death
+- [[xyr - better]] — `خَيْر` · better
+- [[ytmn - then wish]] — `يَتَمَنَّ` · then wish
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[>bdA - ever]] — `أَبَدًا` · ever
+- [[>flH - successful]] — `أَفْلَحَ` · successful
+- [[>my - unlettered]] — `أُمِّيّ` · unlettered
+- [[AbtgY - seek]] — `ابْتَغَى` · seek
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AnfD - they rushed]] — `انفَضُّ` · they rushed
+- [[AtY - give]] — `آتَى` · give
 
 ## Roots
 

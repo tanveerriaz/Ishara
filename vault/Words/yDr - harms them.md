@@ -2,12 +2,49 @@
 type: word
 lemma: "يَضُرَّ"
 slug: "yDr - harms them"
+root: "Drr"
+root_ar: "ضرر"
 surah_count: 13
 ayah_count: 19
+occurrence_count: 19
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَضُرَّ", "يضر"]
 ---
 
 # yDr - harms them
+
+## At a glance
+
+- **Counts:** 13 surahs · 19 ayahs · 19 occurrences · 15 written forms
+- **Root:** `ضرر` — across all its lemmas the root occurs in 70 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Dr - adversity` · `ضُرّ` · 16 ayahs
+- `Dr - any harm` · `ضَرّ` · 10 ayahs
+- `DrA' - hardship` · `ضَرّاء` · 9 ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 10 shared ayahs
+- `nfE - benefits` · `نَفَعَ` · 8 shared ayahs
+- `dwn - besides` · `دُون` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 16 shared ayahs
+- `$y> - thing` · `شيأ` · 10 shared ayahs
+- `nfE - benefits` · `نفع` · 8 shared ayahs
+- `dwn - besides` · `دون` · 6 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
 
 ## Graph connections
 

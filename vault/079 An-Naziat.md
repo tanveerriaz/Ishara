@@ -14,31 +14,31 @@ Those who drag forth · 46 ayahs
 
 ## Words in this surah (graph)
 
-- [[kbrY - greatest]] — `كُبْرَى` · greatest
-- [[TgY - has transgressed]] — `طَغَى` · has transgressed
-- [[DHY - its brightness]] — `ضُحًى` · its brightness
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[lyl - night]] — `لَيْل` · night
-- [[bEd - after]] — `بَعْد` · after
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[>x* - we took]] — `أَخَذَ` · we took
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[ESA - they disobeyed]] — `عَصا` · they disobeyed
-- [[rfE - we raised]] — `رَفَعَ` · we raised
-- [[nEm - cattle]] — `نَعَم` · cattle
-- [[xAf - fear]] — `خافَ` · fear
-- [[nAdY - he called]] — `نادَى` · he called
+- [[rb - lord]] — `رَبّ` · lord
 - [[qAl - say]] — `قالَ` · say
-- [[t*kr - remember]] — `تَذَكَّرَ` · remember
-- [[tbE - follows]] — `تَبِعَ` · follows
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[sAEp - hour]] — `ساعَة` · hour
-- [[bSr - vision]] — `بَصَر` · vision
-- [[Avr - but prefer]] — `آثَرَ` · but prefer
+- [[ywm - day]] — `يَوْم` · day
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[x$y - fear]] — `خَشِيَ` · fear
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[DHY - its brightness]] — `ضُحًى` · its brightness
+- [[TgY - has transgressed]] — `طَغَى` · has transgressed
+- [[jHym - hellfire]] — `جَحِيم` · hellfire
+- [[kbrY - greatest]] — `كُبْرَى` · greatest
+- [[m>wY - abode]] — `مَأْوَى` · abode
+- [[nAdY - he called]] — `نادَى` · he called
+- [[sEY - strive]] — `سَعَى` · strive
 - [[*hb - go]] — `ذَهَبَ` · go
-- [[jA' - came them]] — `جاءَ` · came them
+- [[*krY - reminder]] — `ذِكْرَى` · reminder
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>$d - stronger]] — `أَشَدّ` · stronger
+- [[>ElY - highest]] — `أَعْلَى` · highest
+- [[>dbr - turned back]] — `أَدْبَرَ` · turned back
+- [[>mr - command]] — `أَمْر` · command
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[>wl - first]] — `أَوَّل` · first
+- [[>x* - we took]] — `أَخَذَ` · we took
+- [[Avr - but prefer]] — `آثَرَ` · but prefer
 
 ## Roots
 

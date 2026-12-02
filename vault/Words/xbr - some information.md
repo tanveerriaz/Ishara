@@ -2,12 +2,48 @@
 type: word
 lemma: "خَبَر"
 slug: "xbr - some information"
+root: "xbr"
+root_ar: "خبر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَبَر", "خبر"]
 ---
 
 # xbr - some information
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `خبر` — across all its lemmas the root occurs in 52 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xbyr - all-aware` · `خَبِير` · 45 ayahs
+- `>xbAr - news` · `أَخْبار` · 3 ayahs
+- `xbr - any knowledge` · `خُبْر` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `Ans - you perceive` · `آنَسَ` · 2 shared ayahs
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Sly - burn therein` · `صلي` · 2 shared ayahs
+- `nwr - fire` · `نور` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "شَمْس"
 slug: "$ms - sun"
+root: "$ms"
+root_ar: "شمس"
 surah_count: 28
 ayah_count: 32
+occurrence_count: 33
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَمْس", "شمس"]
 ---
 
 # $ms - sun
+
+## At a glance
+
+- **Counts:** 28 surahs · 32 ayahs · 33 occurrences · 10 written forms
+- **Root:** `شمس` — across all its lemmas the root occurs in 32 ayahs (28 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qmr - moon` · `قَمَر` · 18 shared ayahs
+- `lyl - night` · `لَيْل` · 12 shared ayahs
+- `nhAr - day` · `نَهار` · 10 shared ayahs
+- `r>Y - you see` · `رَأَى` · 9 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qmr - moon` · `قمر` · 18 shared ayahs
+- `lyl - night` · `ليل` · 12 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `nhr - day` · `نهر` · 10 shared ayahs
+- `r>y - you see` · `رأي` · 9 shared ayahs
 
 ## Graph connections
 

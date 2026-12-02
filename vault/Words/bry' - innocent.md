@@ -2,12 +2,46 @@
 type: word
 lemma: "بَرِيء"
 slug: "bry' - innocent"
+root: "br>"
+root_ar: "برأ"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَرِيء", "بريء"]
 ---
 
 # bry' - innocent
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 12 occurrences · 4 written forms
+- **Root:** `برأ` — across all its lemmas the root occurs in 28 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tbr> - will disown` · `تَبَرَّأَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `>$rk - associate` · `أَشْرَكَ` · 3 shared ayahs
+- `>kbr - greater` · `أَكْبَر` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 9 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `$rk - polytheists` · `شرك` · 4 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
 
 ## Graph connections
 

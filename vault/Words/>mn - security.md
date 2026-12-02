@@ -2,12 +2,50 @@
 type: word
 lemma: "أَمْن"
 slug: ">mn - security"
+root: ">mn"
+root_ar: "أمن"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَمْن", "أمن"]
 ---
 
 # >mn - security
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `أمن` — across all its lemmas the root occurs in 723 ayahs (77 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amn - believe` · `آمَنَ` · 478 ayahs
+- `m&mn - believers` · `مُؤْمِن` · 193 ayahs
+- `<ymAn - faith` · `إِيمان` · 41 ayahs
+- `m&mnp - believing women` · `مُؤْمِنَة` · 24 ayahs
+- `>mn - you secure` · `أَمِنَ` · 16 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>$rk - associate` · `أَشْرَكَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `xwf - fear` · `خَوْف` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `xwf - fear` · `خوف` · 3 shared ayahs
+- `$rk - polytheists` · `شرك` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "سَبَب"
 slug: "sbb - course"
+root: "sbb"
+root_ar: "سبب"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَبَب", "سبب"]
 ---
 
 # sbb - course
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 9 occurrences · 7 written forms
+- **Root:** `سبب` — across all its lemmas the root occurs in 10 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tbE - he followed` · `أَتْبَعَ` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Zn - thought` · `ظَنَّ` · 2 shared ayahs
+- `kyd - plot` · `كَيْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `tbE - follow` · `تبع` · 4 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `Znn - assumption` · `ظنن` · 2 shared ayahs
+- `kyd - plot` · `كيد` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "آن"
 slug: "An - now"
+root: ">wn"
+root_ar: "أون"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آن"]
 ---
 
 # An - now
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `أون` — across all its lemmas the root occurs in 8 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Hq - truth` · `حَقّ` · 2 shared ayahs
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 2 shared ayahs
 
 ## Graph connections
 

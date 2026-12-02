@@ -2,12 +2,47 @@
 type: word
 lemma: "انتَهَى"
 slug: "AnthY - you desist"
+root: "nhy"
+root_ar: "نهي"
 surah_count: 11
 ayah_count: 16
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انتَهَى", "انتهى"]
 ---
 
 # AnthY - you desist
+
+## At a glance
+
+- **Counts:** 11 surahs · 16 ayahs · 16 occurrences · 9 written forms
+- **Root:** `نهي` — across all its lemmas the root occurs in 54 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nhY - forbid` · `نَهَى` · 31 ayahs
+- `nhY - intelligence` · `نُهَى` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `dyn - religion` · `دِين` · 4 shared ayahs
+- `<lh - god` · `إِلٰه` · 3 shared ayahs
+- `EAd - you return` · `عادَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `dyn - judgment` · `دين` · 4 shared ayahs
+- `>lh - god` · `أله` · 3 shared ayahs
 
 ## Graph connections
 

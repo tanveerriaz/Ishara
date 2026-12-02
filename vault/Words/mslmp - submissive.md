@@ -2,12 +2,50 @@
 type: word
 lemma: "مُسْلِمَة"
 slug: "mslmp - submissive"
+root: "slm"
+root_ar: "سلم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُسْلِمَة", "مسلمة"]
 ---
 
 # mslmp - submissive
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `m&mnp - believing women` · `مُؤْمِنَة` · 2 shared ayahs
+- `qAntp - obedient` · `قانِتَة` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `qnt - devoutly obedient` · `قنت` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `twb - repent` · `توب` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

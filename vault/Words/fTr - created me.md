@@ -2,12 +2,46 @@
 type: word
 lemma: "فَطَرَ"
 slug: "fTr - created me"
+root: "fTr"
+root_ar: "فطر"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَطَرَ", "فطر"]
 ---
 
 # fTr - created me
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 7 written forms
+- **Root:** `فطر` — across all its lemmas the root occurs in 19 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fATr - creator` · `فاطِر` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `Hnyf - upright` · `حَنِيف` · 2 shared ayahs
+- `kAd - almost` · `كادَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 4 shared ayahs
+- `smw - name` · `سمو` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Hnf - upright` · `حنف` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

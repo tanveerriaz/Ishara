@@ -2,12 +2,46 @@
 type: word
 lemma: "حَرِّقُ"
 slug: "Hrq - burn him"
+root: "Hrq"
+root_ar: "حرق"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرِّقُ", "حرق"]
 ---
 
 # Hrq - burn him
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `حرق` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hryq - burning fire` · `حَرِيق` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `<lh - god` · `إِلٰه` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>njY - we saved` · `أَنجَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>lh - god` · `أله` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `*hb - go` · `ذهب` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

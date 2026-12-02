@@ -2,12 +2,46 @@
 type: word
 lemma: "حُلُم"
 slug: "Hlm - dreams"
+root: "Hlm"
+root_ar: "حلم"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حُلُم", "حلم"]
 ---
 
 # Hlm - dreams
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 5 written forms
+- **Root:** `حلم` — across all its lemmas the root occurs in 20 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hlym - forbearing` · `حَلِيم` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `Ast>*n - ask permission` · `اسْتَأْذَنَ` · 2 shared ayahs
+- `Dgv - confused` · `ضِغْث` · 2 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 2 shared ayahs
+- `Hkym - all-wise` · `حَكِيم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `>wl - first` · `أول` · 2 shared ayahs
+- `Dgv - confused` · `ضغث` · 2 shared ayahs
 
 ## Graph connections
 

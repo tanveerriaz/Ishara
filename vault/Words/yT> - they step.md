@@ -2,12 +2,42 @@
 type: word
 lemma: "يَطَأُ"
 slug: "yT> - they step"
+root: "wT>"
+root_ar: "وطأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَطَأُ", "يطأ"]
 ---
 
 # yT> - they step
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `وطأ` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SAb - befalls you` · `أَصابَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>DAE - allow lost` · `أَضاعُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Swb - befalls you` · `صوب` · 2 shared ayahs
+- `kfr - disbelieve` · `كفر` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

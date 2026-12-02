@@ -2,12 +2,47 @@
 type: word
 lemma: "جَرَيْ"
 slug: "jry - flow"
+root: "jry"
+root_ar: "جري"
 surah_count: 38
 ayah_count: 57
+occurrence_count: 57
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَرَيْ", "جري"]
 ---
 
 # jry - flow
+
+## At a glance
+
+- **Counts:** 38 surahs · 57 ayahs · 57 occurrences · 7 written forms
+- **Root:** `جري` — across all its lemmas the root occurs in 64 ayahs (43 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAryp - sailing` · `جارِيَة` · 3 ayahs
+- `jwAr - ships` · `جَوار` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nhr - rivers` · `نَهَر` · 41 shared ayahs
+- `tHt - underneath it` · `تَحْت` · 40 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 37 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 21 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nhr - day` · `نهر` · 45 shared ayahs
+- `tHt - underneath it` · `تحت` · 40 shared ayahs
+- `jnn - gardens` · `جنن` · 37 shared ayahs
+- `allah - God` · `الله` · 34 shared ayahs
+- `xld - abiding forever` · `خلد` · 21 shared ayahs
 
 ## Graph connections
 

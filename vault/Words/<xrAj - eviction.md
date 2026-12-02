@@ -2,12 +2,50 @@
 type: word
 lemma: "إِخْراج"
 slug: "<xrAj - eviction"
+root: "xrj"
+root_ar: "خرج"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِخْراج", "إخراج"]
 ---
 
 # <xrAj - eviction
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `خرج` — across all its lemmas the root occurs in 157 ayahs (56 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>xrj - brings forth` · `أَخْرَجَ` · 90 ayahs
+- `xrj - come forth` · `خَرَجَ` · 51 ayahs
+- `mxrj - will removed` · `مُخْرَج` · 5 ayahs
+- `xrwj - go forth` · `خُرُوج` · 5 ayahs
+- `Astxrj - bring forth` · `اسْتَخْرَجَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAtl - fight` · `قاتَلَ` · 3 shared ayahs
+- `dAr - home` · `دار` · 2 shared ayahs
+- `dnyA - world` · `دُنْيا` · 2 shared ayahs
+- `dyn - religion` · `دِين` · 2 shared ayahs
+- `fEl - you do` · `فَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `qtl - kill` · `قتل` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 2 shared ayahs
 
 ## Graph connections
 

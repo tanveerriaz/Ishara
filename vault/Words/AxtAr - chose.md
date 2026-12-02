@@ -2,12 +2,48 @@
 type: word
 lemma: "اخْتارَ"
 slug: "AxtAr - chose"
+root: "xyr"
+root_ar: "خير"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْتارَ", "اختار"]
 ---
 
 # AxtAr - chose
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `خير` — across all its lemmas the root occurs in 178 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xyr - better` · `خَيْر` · 162 ayahs
+- `xyrp - good deeds` · `خَيْرَة` · 10 ayahs
+- `xyrp - choice` · `خِيَرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+- `>Dl - mislead` · `أَضَلَّ` · 1 shared ayah
+- `>hlk - we destroyed` · `أَهْلَكَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `$rk - polytheists` · `شرك` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "فائِز"
 slug: "fA}z - successful ones"
+root: "fwz"
+root_ar: "فوز"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فائِز", "فائز"]
 ---
 
 # fA}z - successful ones
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 1 written form
+- **Root:** `فوز` — across all its lemmas the root occurs in 27 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fwz - success` · `فَوْز` · 19 ayahs
+- `fAz - he successful` · `فازَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>EZm - greater` · `أَعْظَم` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AstwY - equal` · `اسْتَوَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `EZm - great` · `عظم` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
+- `SHb - companion` · `صحب` · 1 shared ayah
 
 ## Graph connections
 

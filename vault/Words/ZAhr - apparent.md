@@ -2,12 +2,50 @@
 type: word
 lemma: "ظاهِر"
 slug: "ZAhr - apparent"
+root: "Zhr"
+root_ar: "ظهر"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ظاهِر", "ظاهر"]
 ---
 
 # ZAhr - apparent
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `ظهر` — across all its lemmas the root occurs in 57 ayahs (30 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Zhr - backs` · `ظَهْر` · 15 ayahs
+- `Zhr - apparent` · `ظَهَرَ` · 9 ayahs
+- `>Zhr - manifest it` · `أَظْهَرَ` · 8 ayahs
+- `ZAhr - pronounce zihar` · `ظاهَرُ` · 6 ayahs
+- `Zhyr - assistants` · `ظَهِير` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `bTn - bellies` · `بطن` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يُنقَصُ"
 slug: "ynqS - decrease"
+root: "nqS"
+root_ar: "نقص"
 surah_count: 7
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُنقَصُ", "ينقص"]
 ---
 
 # ynqS - decrease
+
+## At a glance
+
+- **Counts:** 7 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `نقص` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `r>Y - you see` · `رَأَى` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `Emr - life` · `عُمُر` · 2 shared ayahs
+- `Trf - its borders` · `طَرَف` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `r>y - you see` · `رأي` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
 
 ## Graph connections
 

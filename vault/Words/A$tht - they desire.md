@@ -2,12 +2,47 @@
 type: word
 lemma: "اشْتَهَتْ"
 slug: "A$tht - they desire"
+root: "$hw"
+root_ar: "شهو"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اشْتَهَتْ", "اشتهت"]
 ---
 
 # A$tht - they desire
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `شهو` — across all its lemmas the root occurs in 13 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$hwp - passions` · `شَهَوَة` · 3 ayahs
+- `$hwp - lustfully` · `شَهْوَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `lHm - flesh` · `لَحْم` · 2 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 2 shared ayahs
+- `$k - doubt` · `شَكّ` · 1 shared ayah
+- `$yEp - sects` · `شِيعَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `fkh - fruits` · `فكه` · 2 shared ayahs
+- `lHm - flesh` · `لحم` · 2 shared ayahs
+- `xld - abiding forever` · `خلد` · 2 shared ayahs
+- `$kk - doubt` · `شكك` · 1 shared ayah
 
 ## Graph connections
 

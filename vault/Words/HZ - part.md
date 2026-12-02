@@ -2,12 +2,42 @@
 type: word
 lemma: "حَظّ"
 slug: "HZ - part"
+root: "HZZ"
+root_ar: "حظظ"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَظّ", "حظ"]
 ---
 
 # HZ - part
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 3 written forms
+- **Root:** `حظظ` — across all its lemmas the root occurs in 7 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `EZym - great` · `عَظِيم` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `mvl - like` · `مِثْل` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `*kr - reminder` · `ذكر` · 4 shared ayahs
+- `EZm - great` · `عظم` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `mvl - example` · `مثل` · 3 shared ayahs
 
 ## Graph connections
 

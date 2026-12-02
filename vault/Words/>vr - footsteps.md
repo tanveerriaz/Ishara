@@ -2,12 +2,46 @@
 type: word
 lemma: "أَثَر"
 slug: ">vr - footsteps"
+root: ">vr"
+root_ar: "أثر"
 surah_count: 10
 ayah_count: 14
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَثَر", "أثر"]
 ---
 
 # >vr - footsteps
+
+## At a glance
+
+- **Counts:** 10 surahs · 14 ayahs · 14 occurrences · 8 written forms
+- **Root:** `أثر` — across all its lemmas the root occurs in 21 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Avr - but prefer` · `آثَرَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kyf - how` · `كَيْف` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
+- `$dd - severe` · `شدد` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 3 shared ayahs
 
 ## Graph connections
 

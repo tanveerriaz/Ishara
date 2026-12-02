@@ -2,12 +2,47 @@
 type: word
 lemma: "امْرَأَت"
 slug: "Amr>t - wife"
+root: "mr>"
+root_ar: "مرأ"
 surah_count: 15
 ayah_count: 25
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["امْرَأَت", "امرأت"]
 ---
 
 # Amr>t - wife
+
+## At a glance
+
+- **Counts:** 15 surahs · 25 ayahs · 26 occurrences · 17 written forms
+- **Root:** `مرأ` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Amr} - person` · `امْرِئ` · 5 ayahs
+- `mr' - man` · `مَرْء` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 6 shared ayahs
+- `>hl - people` · `أَهْل` · 5 shared ayahs
+- `gAbr - remain behind` · `غابِر` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 14 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `Elm - knowledge` · `علم` · 7 shared ayahs
+- `rbb - Lord` · `ربب` · 6 shared ayahs
 
 ## Graph connections
 

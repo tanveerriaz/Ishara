@@ -2,12 +2,47 @@
 type: word
 lemma: "رُوح"
 slug: "rwH - spirit"
+root: "rwH"
+root_ar: "روح"
 surah_count: 18
 ayah_count: 20
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رُوح", "روح"]
 ---
 
 # rwH - spirit
+
+## At a glance
+
+- **Counts:** 18 surahs · 20 ayahs · 21 occurrences · 14 written forms
+- **Root:** `روح` — across all its lemmas the root occurs in 52 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ryH - wind` · `رِيح` · 28 ayahs
+- `rwH - mercy allah` · `رَوْح` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `nfx - will blown` · `نَفَخَ` · 6 shared ayahs
+- `>mr - command` · `أَمْر` · 5 shared ayahs
+- `ktAb - book` · `كِتاب` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bny - son` · `بني` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `ktb - book` · `كتب` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `nfx - will blown` · `نفخ` · 6 shared ayahs
 
 ## Graph connections
 

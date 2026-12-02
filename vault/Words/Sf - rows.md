@@ -2,12 +2,46 @@
 type: word
 lemma: "صَفّ"
 slug: "Sf - rows"
+root: "Sff"
+root_ar: "صفف"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صَفّ", "صف"]
 ---
 
 # Sf - rows
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 7 occurrences · 3 written forms
+- **Root:** `صفف` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAfp - wings outspread` · `صافَّة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `mlk - angels` · `مَلَك` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `>*n - permits` · `أَذِنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `>*n - by permission` · `أذن` · 1 shared ayah
 
 ## Graph connections
 

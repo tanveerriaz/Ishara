@@ -2,12 +2,42 @@
 type: word
 lemma: "حَلَفْ"
 slug: "Hlf - they swear"
+root: "Hlf"
+root_ar: "حلف"
 surah_count: 4
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَلَفْ", "حلف"]
 ---
 
 # Hlf - they swear
+
+## At a glance
+
+- **Counts:** 4 surahs · 11 ayahs · 12 occurrences · 7 written forms
+- **Root:** `حلف` — across all its lemmas the root occurs in 12 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `kA*b - liars` · `كاذِب` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `k*b - denied` · `كذب` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
 
 ## Graph connections
 

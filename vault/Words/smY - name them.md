@@ -2,12 +2,48 @@
 type: word
 lemma: "سَمَّى"
 slug: "smY - name them"
+root: "smw"
+root_ar: "سمو"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَمَّى", "سمى"]
 ---
 
 # smY - name them
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 6 written forms
+- **Root:** `سمو` — across all its lemmas the root occurs in 352 ayahs (81 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smA' - heavens` · `سَماء` · 297 ayahs
+- `Asm - name` · `اسْم` · 36 ayahs
+- `msmY - appointed` · `مُسَمًّى` · 21 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AbA' - forefathers` · `آباء` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `slTAn - authority` · `سُلْطان` · 3 shared ayahs
+- `>nvY - female` · `أُنثَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>bw - forefathers` · `أبو` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

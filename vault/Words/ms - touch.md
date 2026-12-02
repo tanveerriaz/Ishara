@@ -2,12 +2,46 @@
 type: word
 lemma: "مَسّ"
 slug: "ms - touch"
+root: "mss"
+root_ar: "مسس"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَسّ", "مس"]
 ---
 
 # ms - touch
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `مسس` — across all its lemmas the root occurs in 57 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ms - touches` · `مَسَّ` · 52 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `>Hl - made lawful` · `أَحَلَّ` · 1 shared ayah
+- `>SHAb - companions` · `أَصْحاب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nwr - fire` · `نور` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `*wq - taste` · `ذوق` · 1 shared ayah
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
 
 ## Graph connections
 

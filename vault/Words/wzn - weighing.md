@@ -2,12 +2,47 @@
 type: word
 lemma: "وَزْن"
 slug: "wzn - weighing"
+root: "wzn"
+root_ar: "وزن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَزْن", "وزن"]
 ---
 
 # wzn - weighing
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `وزن` — across all its lemmas the root occurs in 21 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `myzAn - scales` · `مِيزان` · 16 ayahs
+- `wzn - weigh` · `وَزَنُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 1 shared ayah
+- `Eml - deeds` · `عَمَل` · 1 shared ayah
+- `HbT - became worthless` · `حَبِطَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 1 shared ayah
+- `Eml - do` · `عمل` · 1 shared ayah
+- `HbT - became worthless` · `حبط` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "مَهْلِك"
 slug: "mhlk - destruction"
+root: "hlk"
+root_ar: "هلك"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَهْلِك", "مهلك"]
 ---
 
 # mhlk - destruction
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `هلك` — across all its lemmas the root occurs in 63 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>hlk - we destroyed` · `أَهْلَكَ` · 49 ayahs
+- `mhlk - one destroys` · `مُهْلِك` · 5 ayahs
+- `hlk - died` · `هَلَكَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+- `>hl - people` · `أَهْل` · 1 shared ayah
+- `SAdq - truthful` · `صادِق` · 1 shared ayah
+- `Zlm - wronged` · `ظَلَمَ` · 1 shared ayah
+- `byt - surely` · `بَيَّتَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>hl - people` · `أهل` · 1 shared ayah
+- `Sdq - truthful` · `صدق` · 1 shared ayah
+- `Zlm - wrongdoers` · `ظلم` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
 
 ## Graph connections
 

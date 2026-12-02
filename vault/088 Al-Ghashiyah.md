@@ -14,31 +14,31 @@ The Overwhelming · 26 ayahs
 
 ## Words in this surah (graph)
 
-- [[HsAb - account]] — `حِساب` · account
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[wjh - faces]] — `وَجْه` · faces
-- [[allah - God]] — `الله` · God
-- [[nZr - see]] — `نَظَرَ` · see
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[srr - thrones]] — `سُرُر` · thrones
-- [[sEy - effort]] — `سَعْي` · effort
-- [[>rD - earth]] — `أَرْض` · earth
-- [[lys - not]] — `لَيْسَ` · not
+- [[kyf - how]] — `كَيْف` · how
 - [[Eyn - eyes]] — `عَيْن` · eyes
-- [[jnp - gardens]] — `جَنَّة` · gardens
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[smE - we heard]] — `سَمِعَ` · we heard
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[xlq - created]] — `خَلَقَ` · created
-- [[jAryp - sailing]] — `جارِيَة` · sailing
+- [[lys - not]] — `لَيْسَ` · not
+- [[wjh - faces]] — `وَجْه` · faces
 - [[ywm - day]] — `يَوْم` · day
-- [[nAr - fire]] — `نار` · fire
-- [[rADyp - pleasant]] — `راضِيَة` · pleasant
+- [[*kr - they reminded]] — `ذُكِّرَ` · they reminded
+- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
+- [[>kbr - greater]] — `أَكْبَر` · greater
 - [[>kwAb - cups]] — `أَكْواب` · cups
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[E*b - punishes]] — `عَذَّبَ` · punishes
 - [[Hdyv - statement]] — `حَدِيث` · statement
+- [[HsAb - account]] — `حِساب` · account
+- [[TEAm - food]] — `طَعام` · food
+- [[allah - God]] — `الله` · God
+- [[gA$yp - overwhelming]] — `غاشِيَة` · overwhelming
+- [[jAryp - sailing]] — `جارِيَة` · sailing
+- [[jbl - mountains]] — `جَبَل` · mountains
+- [[jnp - gardens]] — `جَنَّة` · gardens
 - [[jwE - hunger]] — `جُوع` · hunger
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[mrfwEp - raised]] — `مَرْفُوعَة` · raised
+- [[nAr - fire]] — `نار` · fire
 
 ## Roots
 

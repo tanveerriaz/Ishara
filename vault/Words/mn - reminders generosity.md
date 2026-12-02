@@ -2,12 +2,47 @@
 type: word
 lemma: "مَنّ"
 slug: "mn - reminders generosity"
+root: "mnn"
+root_ar: "منن"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَنّ", "من"]
 ---
 
 # mn - reminders generosity
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `منن` — across all its lemmas the root occurs in 25 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mn - bestowed favor` · `مَنَّ` · 14 ayahs
+- `mmnwn - ending` · `مَمْنُون` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `slwY - quails` · `سَلْوَى` · 3 shared ayahs
+- `>*Y - hurt` · `أَذًى` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>nfq - spend` · `أَنفَقَ` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `slw - quails` · `سلو` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>*y - hurt` · `أذي` · 2 shared ayahs
 
 ## Graph connections
 

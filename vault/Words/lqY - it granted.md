@@ -2,12 +2,50 @@
 type: word
 lemma: "لَقَّى"
 slug: "lqY - it granted"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَقَّى", "لقى"]
 ---
 
 # lqY - it granted
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 6 occurrences · 4 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `AltqY - met` · `الْتَقَى` · 7 ayahs
+- `tlqY - then received` · `تَلَقَّى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Sbr - patient` · `صَبَرَ` · 2 shared ayahs
+- `$r - evil` · `شَرّ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `AtY - give` · `آتَى` · 1 shared ayah
+- `EZym - great` · `عَظِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Sbr - patient` · `صبر` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$rr - evil` · `شرر` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

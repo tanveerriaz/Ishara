@@ -2,12 +2,48 @@
 type: word
 lemma: "يَمْتَرُ"
 slug: "ymtr - doubt"
+root: "mry"
+root_ar: "مري"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَمْتَرُ", "يمتر"]
 ---
 
 # ymtr - doubt
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `مري` — across all its lemmas the root occurs in 19 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mryp - doubt` · `مِرْيَة` · 5 ayahs
+- `mmtry - doubters` · `مُمْتَري` · 4 ayahs
+- `tmAr - dispute` · `تَمارَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>jl - term` · `أَجَل` · 1 shared ayah
+- `Abn - son` · `ابْن` · 1 shared ayah
+- `AtbE - follow` · `اتَّبَعَ` · 1 shared ayah
+- `Elm - knowledge` · `عِلْم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>jl - term` · `أجل` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `End - near` · `عند` · 1 shared ayah
 
 ## Graph connections
 

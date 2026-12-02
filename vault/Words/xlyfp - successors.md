@@ -2,12 +2,50 @@
 type: word
 lemma: "خَلِيفَة"
 slug: "xlyfp - successors"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَلِيفَة", "خليفة"]
 ---
 
 # xlyfp - successors
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `AxtlAf - alternation` · `اخْتِلاف` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 9 shared ayahs
+- `>rD - earth` · `أَرْض` · 7 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `bEd - after` · `بَعْد` · 3 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jEl - we made` · `جعل` · 9 shared ayahs
+- `>rD - earth` · `أرض` · 7 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `*kr - reminder` · `ذكر` · 3 shared ayahs
 
 ## Graph connections
 

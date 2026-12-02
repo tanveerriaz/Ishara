@@ -2,12 +2,50 @@
 type: word
 lemma: "هاد"
 slug: "hAd - guide"
+root: "hdy"
+root_ar: "هدي"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هاد"]
 ---
 
 # hAd - guide
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `هدي` — across all its lemmas the root occurs in 268 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `hdY - guide` · `هَدَى` · 132 ayahs
+- `hdY - guidance` · `هُدًى` · 77 ayahs
+- `AhtdY - guided` · `اهْتَدَى` · 36 ayahs
+- `mhtdy - guided ones` · `مُهْتَدي` · 17 ayahs
+- `>hdY - better guided` · `أَهْدَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Dl - mislead` · `أَضَلَّ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dll - astray` · `ضلل` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

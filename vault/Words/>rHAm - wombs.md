@@ -2,12 +2,50 @@
 type: word
 lemma: "أَرْحام"
 slug: ">rHAm - wombs"
+root: "rHm"
+root_ar: "رحم"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَرْحام", "أرحام"]
 ---
 
 # >rHAm - wombs
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 8 written forms
+- **Root:** `رحم` — across all its lemmas the root occurs in 313 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 116 ayahs
+- `rHmp - mercy` · `رَحْمَة` · 112 ayahs
+- `rHmn - gracious` · `رَحْمٰن` · 56 ayahs
+- `rHm - receive mercy` · `رَحِمَ` · 28 ayahs
+- `rAHm - merciful` · `راحِم` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Elm - knowledge` · `عِلْم` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+- `zwj - wives` · `زَوْج` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `nfs - themselves` · `نفس` · 4 shared ayahs
 
 ## Graph connections
 

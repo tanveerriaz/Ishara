@@ -2,12 +2,46 @@
 type: word
 lemma: "بَدا"
 slug: "bdA - will appear"
+root: "bdw"
+root_ar: "بدو"
 surah_count: 9
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَدا", "بدا"]
 ---
 
 # bdA - will appear
+
+## At a glance
+
+- **Counts:** 9 surahs · 10 ayahs · 11 occurrences · 6 written forms
+- **Root:** `بدو` — across all its lemmas the root occurs in 29 ayahs (16 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ybdy - you reveal` · `يُبْدِيَ` · 14 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>xfy - you conceal` · `أُخْفِيَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 6 shared ayahs
+- `sw> - evil` · `سوأ` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
 
 ## Graph connections
 

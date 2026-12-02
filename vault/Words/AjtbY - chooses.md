@@ -2,12 +2,42 @@
 type: word
 lemma: "اجْتَبَى"
 slug: "AjtbY - chooses"
+root: "jby"
+root_ar: "جبي"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اجْتَبَى", "اجتبى"]
 ---
 
 # AjtbY - chooses
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 10 written forms
+- **Root:** `جبي` — across all its lemmas the root occurs in 12 ayahs (12 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `hdY - guide` · `هَدَى` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 2 shared ayahs
+- `>qAm - establish` · `أَقامَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `hdy - guide` · `هدي` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `nEm - favor` · `نعم` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

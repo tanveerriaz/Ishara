@@ -2,12 +2,48 @@
 type: word
 lemma: "مُفْسِد"
 slug: "mfsd - corrupters"
+root: "fsd"
+root_ar: "فسد"
 surah_count: 12
 ayah_count: 21
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُفْسِد", "مفسد"]
 ---
 
 # mfsd - corrupters
+
+## At a glance
+
+- **Counts:** 12 surahs · 21 ayahs · 21 occurrences · 7 written forms
+- **Root:** `فسد` — across all its lemmas the root occurs in 47 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>fsd - spread corruption` · `أَفْسَدُ` · 15 ayahs
+- `fsAd - corruption` · `فَساد` · 11 ayahs
+- `fsdt - certainly would have` · `فَسَدَتِ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `qwm - people` · `قَوْم` · 5 shared ayahs
+- `tEv - act wickedly` · `تَعْثَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 10 shared ayahs
+- `allah - God` · `الله` · 9 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
+- `qwm - upright` · `قوم` · 6 shared ayahs
+- `Evw - act wickedly` · `عثو` · 5 shared ayahs
 
 ## Graph connections
 

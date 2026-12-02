@@ -2,12 +2,46 @@
 type: word
 lemma: "خَبِيث"
 slug: "xbyv - evil"
+root: "xbv"
+root_ar: "خبث"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَبِيث", "خبيث"]
 ---
 
 # xbyv - evil
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 9 occurrences · 5 written forms
+- **Root:** `خبث` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xbyvp - evil` · `خَبِيثَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Tyb - good` · `طَيِّب` · 5 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 2 shared ayahs
+- `Tybp - good things` · `طَيِّبَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Tyb - good things` · `طيب` · 6 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
+- `myz - separate distinguish` · `ميز` · 2 shared ayahs
 
 ## Graph connections
 

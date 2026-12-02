@@ -2,12 +2,46 @@
 type: word
 lemma: "مَرَّة"
 slug: "mrp - time"
+root: "mrr"
+root_ar: "مرر"
 surah_count: 12
 ayah_count: 19
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرَّة", "مرة"]
 ---
 
 # mrp - time
+
+## At a glance
+
+- **Counts:** 12 surahs · 19 ayahs · 20 occurrences · 12 written forms
+- **Root:** `مرر` — across all its lemmas the root occurs in 32 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mr - they pass` · `مَرَّ` · 9 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>wl - first` · `أَوَّل` · 9 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `jA' - came them` · `جاءَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>wl - first` · `أول` · 9 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `xlq - create` · `خلق` · 5 shared ayahs
+- `kll - every` · `كلل` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

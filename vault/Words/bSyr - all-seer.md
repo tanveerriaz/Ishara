@@ -2,12 +2,49 @@
 type: word
 lemma: "بَصِير"
 slug: "bSyr - all-seer"
+root: "bSr"
+root_ar: "بصر"
 surah_count: 29
 ayah_count: 51
+occurrence_count: 51
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَصِير", "بصير"]
 ---
 
 # bSyr - all-seer
+
+## At a glance
+
+- **Counts:** 29 surahs · 51 ayahs · 51 occurrences · 11 written forms
+- **Root:** `بصر` — across all its lemmas the root occurs in 139 ayahs (62 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bSr - vision` · `بَصَر` · 44 ayahs
+- `>bSr - see` · `أَبْصَرَ` · 26 ayahs
+- `bSyrp - enlightenment` · `بَصِيرَة` · 7 ayahs
+- `mbSr - giving visibility` · `مُبْصِر` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 20 shared ayahs
+- `kAn - is` · `كانَ` · 15 shared ayahs
+- `smyE - all-hearer` · `سَمِيع` · 12 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 10 shared ayahs
+- `qAl - say` · `قالَ` · 9 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 34 shared ayahs
+- `Eml - do` · `عمل` · 20 shared ayahs
+- `kwn - is` · `كون` · 15 shared ayahs
+- `smE - all-hearer` · `سمع` · 12 shared ayahs
+- `Ebd - worship` · `عبد` · 10 shared ayahs
 
 ## Graph connections
 

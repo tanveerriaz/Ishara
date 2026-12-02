@@ -2,12 +2,50 @@
 type: word
 lemma: "دَعْوَى"
 slug: "dEwY - plea"
+root: "dEw"
+root_ar: "دعو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَعْوَى", "دعوى"]
 ---
 
 # dEwY - plea
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 1 written form
+- **Root:** `دعو` — across all its lemmas the root occurs in 182 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dEA - call` · `دَعا` · 155 ayahs
+- `dEA' - call` · `دُعاء` · 21 ayahs
+- `dEwp - call` · `دَعْوَة` · 6 ayahs
+- `dAEy - caller` · `داعِي` · 4 ayahs
+- `ydE - they call` · `يَدَّعُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - hereafter` · `آخِر` · 1 shared ayah
+- `EAlm - worlds` · `عالَم` · 1 shared ayah
+- `HSyd - harvest clean-mown` · `حَصِيد` · 1 shared ayah
+- `Hmd - all praise` · `حَمْد` · 1 shared ayah
+- `ZAlm - wrongdoers` · `ظالِم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
+- `HSd - harvest clean-mown` · `حصد` · 1 shared ayah
+- `Hmd - praise` · `حمد` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "جاءَ"
 slug: "jA' - came them"
+root: "jy>"
+root_ar: "جيأ"
 surah_count: 62
 ayah_count: 262
+occurrence_count: 278
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جاءَ", "جاء"]
 ---
 
 # jA' - came them
+
+## At a glance
+
+- **Counts:** 62 surahs · 262 ayahs · 278 occurrences · 72 written forms
+- **Root:** `جيأ` — across all its lemmas the root occurs in 262 ayahs (62 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 116 shared ayahs
+- `kAn - is` · `كانَ` · 72 shared ayahs
+- `rswl - messenger` · `رَسُول` · 54 shared ayahs
+- `rb - lord` · `رَبّ` · 52 shared ayahs
+- `Hq - truth` · `حَقّ` · 39 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 118 shared ayahs
+- `allah - God` · `الله` · 95 shared ayahs
+- `kwn - is` · `كون` · 73 shared ayahs
+- `byn - clear` · `بين` · 65 shared ayahs
+- `rsl - messenger` · `رسل` · 62 shared ayahs
 
 ## Graph connections
 

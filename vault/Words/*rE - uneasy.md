@@ -2,12 +2,42 @@
 type: word
 lemma: "ذَرْع"
 slug: "*rE - uneasy"
+root: "*rE"
+root_ar: "ذرع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ذَرْع", "ذرع"]
 ---
 
 # *rE - uneasy
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ذرع` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `DAq - was straitened` · `ضاقَ` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `rswl - messenger` · `رَسُول` · 2 shared ayahs
+- `sA' - evil` · `ساءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Dyq - was straitened` · `ضيق` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
+- `sw> - evil` · `سوأ` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "وَجِلَتْ"
 slug: "wjlt - feel fear"
+root: "wjl"
+root_ar: "وجل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَجِلَتْ", "وجلت"]
 ---
 
 # wjlt - feel fear
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `وجل` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+- `qlb - hearts` · `قَلْب` · 2 shared ayahs
+- `<ymAn - faith` · `إِيمان` · 1 shared ayah
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+- `>nfq - spend` · `أَنفَقَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `*kr - reminder` · `ذكر` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `qlb - hearts` · `قلب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>yy - signs` · `أيي` · 1 shared ayah
 
 ## Graph connections
 

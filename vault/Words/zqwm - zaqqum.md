@@ -2,12 +2,41 @@
 type: word
 lemma: "زَقُّوم"
 slug: "zqwm - zaqqum"
+root: "zqm"
+root_ar: "زقم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زَقُّوم", "زقوم"]
 ---
 
 # zqwm - zaqqum
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `زقم` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$jrp - tree` · `شَجَرَة` · 2 shared ayahs
+- `$jr - trees` · `شَجَر` · 1 shared ayah
+- `Akl - eat` · `آكِل` · 1 shared ayah
+- `nzl - hospitality` · `نُزُل` · 1 shared ayah
+- `xyr - better` · `خَيْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$jr - tree` · `شجر` · 3 shared ayahs
+- `>kl - eat` · `أكل` · 1 shared ayah
+- `nzl - was revealed` · `نزل` · 1 shared ayah
+- `xyr - better` · `خير` · 1 shared ayah
 
 ## Graph connections
 

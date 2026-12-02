@@ -2,12 +2,50 @@
 type: word
 lemma: "قَدْر"
 slug: "qdr - power"
+root: "qdr"
+root_ar: "قدر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدْر", "قدر"]
 ---
 
 # qdr - power
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `قدر` — across all its lemmas the root occurs in 121 ayahs (58 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdyr - all-powerful` · `قَدِير` · 45 ayahs
+- `qdr - restricts` · `قَدَرَ` · 25 ayahs
+- `qdr - determined it` · `قَدَّرَ` · 16 ayahs
+- `qAdr - able` · `قادِر` · 14 ayahs
+- `qdr - due measure` · `قَدَر` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hq - truth` · `حَقّ` · 3 shared ayahs
+- `lylp - nights` · `لَيْلَة` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `Hqq - truth` · `حقق` · 3 shared ayahs
+- `lyl - night` · `ليل` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
 
 ## Graph connections
 

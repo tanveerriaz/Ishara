@@ -2,12 +2,48 @@
 type: word
 lemma: "فَسَدَتِ"
 slug: "fsdt - certainly would have"
+root: "fsd"
+root_ar: "فسد"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَسَدَتِ", "فسدت"]
 ---
 
 # fsdt - certainly would have
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `فسد` — across all its lemmas the root occurs in 47 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mfsd - corrupters` · `مُفْسِد` · 21 ayahs
+- `>fsd - spread corruption` · `أَفْسَدُ` · 15 ayahs
+- `fsAd - corruption` · `فَساد` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `<lh - god` · `إِلٰه` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `*kr - reminder` · `ذكر` · 1 shared ayah
 
 ## Graph connections
 

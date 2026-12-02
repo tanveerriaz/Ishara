@@ -2,12 +2,49 @@
 type: word
 lemma: "اسْتَمَعَ"
 slug: "AstmE - listen"
+root: "smE"
+root_ar: "سمع"
 surah_count: 14
 ayah_count: 15
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَمَعَ", "استمع"]
 ---
 
 # AstmE - listen
+
+## At a glance
+
+- **Counts:** 14 surahs · 15 ayahs · 16 occurrences · 9 written forms
+- **Root:** `سمع` — across all its lemmas the root occurs in 163 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 70 ayahs
+- `smyE - all-hearer` · `سَمِيع` · 47 ayahs
+- `smE - hearing` · `سَمْع` · 21 ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 10 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `AtbE - follow` · `اتَّبَعَ` · 3 shared ayahs
+- `qr'An - quran` · `قُرْءان` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `>wHY - we revealed` · `أَوْحَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qr> - quran` · `قرأ` · 3 shared ayahs
 
 ## Graph connections
 

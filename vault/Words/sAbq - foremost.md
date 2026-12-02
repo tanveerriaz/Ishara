@@ -2,12 +2,47 @@
 type: word
 lemma: "سابِق"
 slug: "sAbq - foremost"
+root: "sbq"
+root_ar: "سبق"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سابِق", "سابق"]
 ---
 
 # sAbq - foremost
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 7 occurrences · 6 written forms
+- **Root:** `سبق` — across all its lemmas the root occurs in 35 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sbq - preceded` · `سَبَقَ` · 20 ayahs
+- `Astbq - so race` · `اسْتَبَقَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xyrp - good deeds` · `خَيْرَة` · 2 shared ayahs
+- `$ms - sun` · `شَمْس` · 1 shared ayah
+- `<*n - by permission` · `إِذْن` · 1 shared ayah
+- `<HsAn - good` · `إِحْسان` · 1 shared ayah
+- `>Ed - prepared` · `أَعَدَّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `nhr - day` · `نهر` · 2 shared ayahs
+- `xyr - better` · `خير` · 2 shared ayahs
+- `$ms - sun` · `شمس` · 1 shared ayah
 
 ## Graph connections
 

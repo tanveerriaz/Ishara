@@ -2,12 +2,49 @@
 type: word
 lemma: "ضَرّاء"
 slug: "DrA' - hardship"
+root: "Drr"
+root_ar: "ضرر"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَرّاء", "ضراء"]
 ---
 
 # DrA' - hardship
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 9 occurrences · 4 written forms
+- **Root:** `ضرر` — across all its lemmas the root occurs in 70 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yDr - harms them` · `يَضُرَّ` · 19 ayahs
+- `Dr - adversity` · `ضُرّ` · 16 ayahs
+- `Dr - any harm` · `ضَرّ` · 10 ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ms - touches` · `مَسَّ` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `b>sA' - adversity` · `بَأْساء` · 4 shared ayahs
+- `>*Aq - surely` · `أَذاقَ` · 3 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mss - touches` · `مسس` · 5 shared ayahs
+- `qwl - say` · `قول` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `b>s - wretched` · `بأس` · 4 shared ayahs
+- `rsl - messenger` · `رسل` · 4 shared ayahs
 
 ## Graph connections
 

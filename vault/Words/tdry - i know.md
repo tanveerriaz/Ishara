@@ -2,12 +2,46 @@
 type: word
 lemma: "تَدْرِي"
 slug: "tdry - i know"
+root: "dry"
+root_ar: "دري"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَدْرِي", "تدري"]
 ---
 
 # tdry - i know
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 12 occurrences · 7 written forms
+- **Root:** `دري` — across all its lemmas the root occurs in 28 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>drY - can make you` · `أَدْرَى` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `>yy - signs` · `أيي` · 3 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
 
 ## Graph connections
 

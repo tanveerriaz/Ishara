@@ -2,12 +2,47 @@
 type: word
 lemma: "تَوّاب"
 slug: "twAb - oft-returning"
+root: "twb"
+root_ar: "توب"
 surah_count: 6
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["تَوّاب", "تواب"]
 ---
 
 # twAb - oft-returning
+
+## At a glance
+
+- **Counts:** 6 surahs · 12 ayahs · 12 occurrences · 6 written forms
+- **Root:** `توب` — across all its lemmas the root occurs in 69 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tAb - repent` · `تابَ` · 56 ayahs
+- `twbp - repentance` · `تَوْبَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 9 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `>Hbb - love` · `أَحْبَبْ` · 2 shared ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rHm - mercy` · `رحم` · 10 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `>*y - hurt` · `أذي` · 2 shared ayahs
 
 ## Graph connections
 

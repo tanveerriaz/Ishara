@@ -2,12 +2,47 @@
 type: word
 lemma: "وَصَّى"
 slug: "wSY - enjoined"
+root: "wSy"
+root_ar: "وصي"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَصَّى", "وصى"]
 ---
 
 # wSY - enjoined
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 11 occurrences · 6 written forms
+- **Root:** `وصي` — across all its lemmas the root occurs in 21 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wSyp - any will` · `وَصِيَّة` · 5 ayahs
+- `twAS - enjoin each other` · `تَواصَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `<nsAn - man` · `إِنسان` · 3 shared ayahs
+- `wAldy - parents` · `والِدَي` · 3 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `Hsn - good` · `حسن` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,49 @@
 type: word
 lemma: "مُعَذِّب"
 slug: "mE*b - punish them"
+root: "E*b"
+root_ar: "عذب"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُعَذِّب", "معذب"]
 ---
 
 # mE*b - punish them
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عذب` — across all its lemmas the root occurs in 336 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 306 ayahs
+- `E*b - punishes` · `عَذَّبَ` · 38 ayahs
+- `mE*b - will punished` · `مُعَذَّب` · 4 ayahs
+- `E*b - palatable` · `عَذْب` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 2 shared ayahs
+- `mhlk - one destroys` · `مُهْلِك` · 2 shared ayahs
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `AhtdY - guided` · `اهْتَدَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `$dd - severe` · `شدد` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `hlk - we destroyed` · `هلك` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
 
 ## Graph connections
 

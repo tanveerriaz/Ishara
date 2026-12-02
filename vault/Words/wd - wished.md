@@ -2,12 +2,46 @@
 type: word
 lemma: "وَدَّ"
 slug: "wd - wished"
+root: "wdd"
+root_ar: "ودد"
 surah_count: 10
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَدَّ", "ود"]
 ---
 
 # wd - wished
+
+## At a glance
+
+- **Counts:** 10 surahs · 17 ayahs · 17 occurrences · 10 written forms
+- **Root:** `ودد` — across all its lemmas the root occurs in 28 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mwdp - love` · `مَوَدَّة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 9 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 6 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 4 shared ayahs
+- `ywm - day` · `يَوْم` · 4 shared ayahs
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 10 shared ayahs
+- `kwn - is` · `كون` · 9 shared ayahs
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
+- `ktb - book` · `كتب` · 4 shared ayahs
 
 ## Graph connections
 

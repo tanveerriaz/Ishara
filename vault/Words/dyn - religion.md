@@ -2,12 +2,46 @@
 type: word
 lemma: "دِين"
 slug: "dyn - religion"
+root: "dyn"
+root_ar: "دين"
 surah_count: 40
 ayah_count: 82
+occurrence_count: 92
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دِين", "دين"]
 ---
 
 # dyn - religion
+
+## At a glance
+
+- **Counts:** 40 surahs · 82 ayahs · 92 occurrences · 28 written forms
+- **Root:** `دين` — across all its lemmas the root occurs in 87 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dyn - any debt` · `دَيْن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 21 shared ayahs
+- `kAn - is` · `كانَ` · 20 shared ayahs
+- `qAl - say` · `قالَ` · 15 shared ayahs
+- `kl - every` · `كُلّ` · 13 shared ayahs
+- `Amn - believe` · `آمَنَ` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 50 shared ayahs
+- `ywm - day` · `يوم` · 21 shared ayahs
+- `kwn - is` · `كون` · 20 shared ayahs
+- `qwm - upright` · `قوم` · 16 shared ayahs
+- `qwl - say` · `قول` · 15 shared ayahs
 
 ## Graph connections
 

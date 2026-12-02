@@ -2,12 +2,40 @@
 type: word
 lemma: "مَتِين"
 slug: "mtyn - firm"
+root: "mtn"
+root_ar: "متن"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَتِين", "متين"]
 ---
 
 # mtyn - firm
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `متن` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>mlY - dictated` · `أَمْلَى` · 2 shared ayahs
+- `kyd - plot` · `كَيْد` · 2 shared ayahs
+- `qwp - strength` · `قُوَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kyd - plot` · `كيد` · 2 shared ayahs
+- `mlw - dictated` · `ملو` · 2 shared ayahs
+- `allah - God` · `الله` · 1 shared ayah
+- `qwy - strength` · `قوي` · 1 shared ayah
+- `rzq - provision` · `رزق` · 1 shared ayah
 
 ## Graph connections
 

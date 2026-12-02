@@ -2,12 +2,50 @@
 type: word
 lemma: "نَعِيم"
 slug: "nEym - delight"
+root: "nEm"
+root_ar: "نعم"
 surah_count: 15
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَعِيم", "نعيم"]
 ---
 
 # nEym - delight
+
+## At a glance
+
+- **Counts:** 15 surahs · 17 ayahs · 17 occurrences · 6 written forms
+- **Root:** `نعم` — across all its lemmas the root occurs in 128 ayahs (61 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nEmp - favor` · `نِعْمَة` · 49 ayahs
+- `nEm - cattle` · `نَعَم` · 31 ayahs
+- `>nEm - i bestowed` · `أَنْعَمَ` · 16 ayahs
+- `nEm - excellent` · `نِعْمَ` · 16 ayahs
+- `nEmp - pleasant things` · `نَعْمَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jnp - gardens` · `جَنَّة` · 12 shared ayahs
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `Eml - do` · `عَمِلَ` · 3 shared ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnn - gardens` · `جنن` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Eml - do` · `عمل` · 3 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "عَقِب"
 slug: "Eqb - heels"
+root: "Eqb"
+root_ar: "عقب"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَقِب", "عقب"]
 ---
 
 # Eqb - heels
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 6 written forms
+- **Root:** `عقب` — across all its lemmas the root occurs in 74 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EAqbp - end` · `عاقِبَة` · 32 ayahs
+- `EqAb - penalty` · `عِقاب` · 20 ayahs
+- `EAqb - you retaliate` · `عاقَبَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Anqlb - turns back` · `انقَلَبَ` · 3 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `hdY - guide` · `هَدَى` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `qlb - hearts` · `قلب` · 3 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

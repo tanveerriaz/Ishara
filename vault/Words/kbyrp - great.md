@@ -2,12 +2,50 @@
 type: word
 lemma: "كَبِيرَة"
 slug: "kbyrp - great"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَبِيرَة", "كبيرة"]
 ---
 
 # kbyrp - great
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 6 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `kbyr - great` · `كَبِير` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ajtnb - avoid` · `اجْتَنَبُ` · 3 shared ayahs
+- `<vm - sin` · `إِثْم` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `fAH$p - immorality` · `فاحِشَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jnb - side` · `جنب` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>vm - sin` · `أثم` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

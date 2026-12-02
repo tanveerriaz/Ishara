@@ -14,31 +14,31 @@ The Ant · 93 ayahs
 
 ## Words in this surah (graph)
 
-- [[jn - gardens]] — `جِنّ` · gardens
-- [[mdbr - fleeing]] — `مُدْبِر` · fleeing
-- [[mkr - plan]] — `مَكْر` · plan
-- [[wqE - became incumbent]] — `وَقَعَ` · became incumbent
-- [[>Eln - they declare]] — `أَعْلَن` · they declare
-- [[jnd - hosts]] — `جُند` · hosts
-- [[ywqn - certain]] — `يُوقِنُ` · certain
-- [[k$f - we removed]] — `كَشَفَ` · we removed
-- [[>smE - cause hear]] — `أَسْمَعَ` · cause hear
-- [[>*lp - weak]] — `أَذِلَّة` · weak
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
-- [[mkr - plotted]] — `مَكَرَ` · plotted
-- [[dEA - call]] — `دَعا` · call
-- [[dAxr - humble]] — `داخِر` · humble
-- [[byn - between them]] — `بَيْن` · between them
-- [[mn*r - were warned]] — `مُنذَر` · were warned
-- [[>slm - submits]] — `أَسْلَمَ` · submits
-- [[brhAn - proof]] — `بُرْهان` · proof
+- [[qAl - say]] — `قالَ` · say
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qwm - people]] — `قَوْم` · people
+- [[>rD - earth]] — `أَرْض` · earth
 - [[>tY - comes them]] — `أَتَى` · comes them
-- [[jAn - any jinn]] — `جانّ` · any jinn
-- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
-- [[wEd - promise]] — `وَعْد` · promise
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[Elw - haughtiness]] — `عُلُوّ` · haughtiness
+- [[Ayp - signs]] — `آيَة` · signs
+- [[rb - lord]] — `رَبّ` · lord
+- [[jA' - came them]] — `جاءَ` · came them
+- [[nZr - see]] — `نَظَرَ` · see
+- [[<lh - god]] — `إِلٰه` · god
+- [[AtY - give]] — `آتَى` · give
+- [[kl - every]] — `كُلّ` · every
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[qbl - before]] — `قَبْل` · before
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>y - o you]] — `أَيّ` · o you
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Elm - knowledge]] — `عِلْم` · knowledge
+- [[Er$ - throne]] — `عَرْش` · throne
+- [[mslm - muslims]] — `مُسْلِم` · muslims
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>hl - people]] — `أَهْل` · people
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
 
 ## Roots
 

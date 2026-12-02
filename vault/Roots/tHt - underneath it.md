@@ -2,10 +2,46 @@
 type: root
 arabic_root: "تحت"
 slug: "tHt - underneath it"
+root: "tHt"
+surah_count: 30
+ayah_count: 50
+occurrence_count: 51
+word_count: 1
 tags: [root, meaning]
+cssclasses: [ishara-root]
+aliases: ["تحت"]
 ---
 
 # tHt - underneath it
+
+## At a glance
+
+- **Counts (all lemmas of this root):** 30 surahs · 50 ayahs · 51 occurrences
+- **Lemmas:** 1 in the corpus · 1 with a word note here, covering 50 ayahs
+
+### Top related words
+
+**Words of this root** (by ayahs):
+
+- `tHt - underneath it` · `تَحْت` · 50 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jry - flow` · `جَرَيْ` · 40 shared ayahs
+- `nhr - rivers` · `نَهَر` · 40 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 37 shared ayahs
+- `xAld - abiding forever` · `خالِد` · 21 shared ayahs
+- `>dxl - will admit` · `أُدْخِلَ` · 16 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `jry - flow` · `جري` · 40 shared ayahs
+- `nhr - day` · `نهر` · 40 shared ayahs
+- `jnn - gardens` · `جنن` · 38 shared ayahs
+- `allah - God` · `الله` · 28 shared ayahs
+- `xld - abiding forever` · `خلد` · 21 shared ayahs
 
 ## Graph connections
 
@@ -16,4 +52,4 @@ tags: [root, meaning]
 - [[tHt - underneath it]]
 
 ### Surahs where this root appears
-`002, 003, 004, 005, 006, 007, 009, 010, 013, 014, 016, 018, 019, 020, 022, 025, 029, 039, 041, 043, 047, 048, 057, 058, 061 …+5` · open those surah notes from [[Surah Index]]
+`2, 3, 4, 5, 6, 7, 9, 10, 13, 14, 16, 18, 19, 20, 22, 25, 29, 39, 41, 43, 47, 48, 57, 58, 61 …+5` · open those surah notes from [[Surah Index]]

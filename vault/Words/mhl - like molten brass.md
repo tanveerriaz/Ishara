@@ -2,12 +2,46 @@
 type: word
 lemma: "مُهْل"
 slug: "mhl - like molten brass"
+root: "mhl"
+root_ar: "مهل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُهْل", "مهل"]
 ---
 
 # mhl - like molten brass
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 1 written form
+- **Root:** `مهل` — across all its lemmas the root occurs in 5 ayahs (5 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mhl - allow them respite` · `مَهِّلِ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$rAb - drink` · `شَراب` · 1 shared ayah
+- `>Etdt - she prepared` · `أَعْتَدَتْ` · 1 shared ayah
+- `>HAT - they encompass` · `أَحاطَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Etd - she prepared` · `عتد` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
 
 ## Graph connections
 

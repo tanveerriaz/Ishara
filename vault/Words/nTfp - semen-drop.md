@@ -2,12 +2,42 @@
 type: word
 lemma: "نُطْفَة"
 slug: "nTfp - semen-drop"
+root: "nTf"
+root_ar: "نطف"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نُطْفَة", "نطفة"]
 ---
 
 # nTfp - semen-drop
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 4 written forms
+- **Root:** `نطف` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - created` · `خَلَقَ` · 9 shared ayahs
+- `trAb - dust` · `تُراب` · 4 shared ayahs
+- `<nsAn - man` · `إِنسان` · 3 shared ayahs
+- `Elqp - clinging substance` · `عَلَقَة` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 9 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
+- `trb - dust` · `ترب` · 4 shared ayahs
+- `Elq - clinging substance` · `علق` · 3 shared ayahs
+- `byn - clear` · `بين` · 3 shared ayahs
 
 ## Graph connections
 

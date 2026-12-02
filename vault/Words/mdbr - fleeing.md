@@ -2,12 +2,50 @@
 type: word
 lemma: "مُدْبِر"
 slug: "mdbr - fleeing"
+root: "dbr"
+root_ar: "دبر"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُدْبِر", "مدبر"]
 ---
 
 # mdbr - fleeing
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 3 written forms
+- **Root:** `دبر` — across all its lemmas the root occurs in 44 ayahs (31 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dbr - backs` · `دُبُر` · 18 ayahs
+- `>dbr - turned back` · `أَدْبَرَ` · 4 ayahs
+- `dAbr - roots` · `دابِر` · 4 ayahs
+- `ydbr - disposing` · `يُدَبِّرُ` · 4 ayahs
+- `ytdbr - they ponder` · `يَتَدَبَّرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wlY - so turn` · `وَلَّى` · 7 shared ayahs
+- `>Sm - deaf` · `أَصَمّ` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `>smE - cause hear` · `أَسْمَعَ` · 2 shared ayahs
+- `Ahtzt - moving` · `اهْتَزَّتْ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wly - protector` · `ولي` · 8 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
+- `Eqb - end` · `عقب` · 2 shared ayahs
+- `Smm - deaf` · `صمم` · 2 shared ayahs
 
 ## Graph connections
 

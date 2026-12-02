@@ -2,12 +2,48 @@
 type: word
 lemma: "حَقَّ"
 slug: "Hq - was obligated"
+root: "Hqq"
+root_ar: "حقق"
 surah_count: 16
 ayah_count: 20
+occurrence_count: 20
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَقَّ", "حق"]
 ---
 
 # Hq - was obligated
+
+## At a glance
+
+- **Counts:** 16 surahs · 20 ayahs · 20 occurrences · 6 written forms
+- **Root:** `حقق` — across all its lemmas the root occurs in 263 ayahs (59 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hq - truth` · `حَقّ` · 231 ayahs
+- `>Hq - more worthy` · `أَحَقّ` · 10 ayahs
+- `yHq - justify` · `يُحِقَّ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qwl - speech` · `قَوْل` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `klmp - words` · `كَلِمَة` · 5 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 9 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
+- `klm - words` · `كلم` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>ns - people` · `أنس` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "اسْتَخَفَّ"
 slug: "Astxf - you find light"
+root: "xff"
+root_ar: "خفف"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَخَفَّ", "استخف"]
 ---
 
 # Astxf - you find light
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `خفف` — across all its lemmas the root occurs in 17 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xff - will lightened` · `خَفَّفَ` · 8 ayahs
+- `xft - light` · `خَفَّتْ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `Hq - truth` · `حَقّ` · 1 shared ayah
+- `Hyn - time` · `حِين` · 1 shared ayah
+- `Sbr - patient` · `صَبَرَ` · 1 shared ayah
+- `byt - houses` · `بَيْت` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `Hqq - truth` · `حقق` · 1 shared ayah
+- `Hyn - time` · `حين` · 1 shared ayah
 
 ## Graph connections
 

@@ -36,6 +36,7 @@ MAX_WORDS_PER_SURAH = 25
 MAX_SURAHS_LISTED = 25
 MAX_WORDS_PER_ROOT = 25
 MAX_OCC_LINES = 10  # full verses per word note (Arabic + SI + Yusuf Ali + Urdu)
+TOP_RELATED = 5  # "Top related words/roots" per note (plain text + counts, never wikilinks)
 
 AR_TO_BW = {
     "ء": "'", "آ": "A", "أ": ">", "ؤ": "&", "إ": "<", "ئ": "}",
@@ -409,6 +410,9 @@ def main():
     lemma_meta: dict = {}
     surah_lemma_keys: dict[int, set] = defaultdict(set)
     surah_root_keys: dict[int, set] = defaultdict(set)
+    # ayah "s:a" -> lemma keys / root keys with at least one token in it (for co-occurrence)
+    ayah_lemma_keys: dict[str, set] = defaultdict(set)
+    ayah_root_keys: dict[str, set] = defaultdict(set)
     # Keep one sample ayah per surah for the hub note (tiny)
     surah_sample: dict[int, dict] = {}
 
@@ -437,12 +441,22 @@ def main():
 
             rm = root_meta.setdefault(
                 root_key,
-                {"root_ar": root_ar, "glosses": Counter(), "lemmas": set(), "surahs": set(), "occs": []},
+                {
+                    "root_ar": root_ar,
+                    "glosses": Counter(),
+                    "lemmas": set(),
+                    "surahs": set(),
+                    "ayahs": set(),
+                    "tokens": 0,
+                    "occs": [],
+                },
             )
             if gloss:
                 rm["glosses"][sanitize_gloss(gloss)] += 1
             rm["lemmas"].add(lk)
             rm["surahs"].add(s)
+            rm["ayahs"].add(f"{s}:{a}")
+            rm["tokens"] += 1
             if len(rm["occs"]) < 8:
                 rm["occs"].append((s, a, ar_w, gloss))
 
@@ -459,6 +473,7 @@ def main():
                     "all_occs": [],
                     "occ_keys": set(),
                     "forms": Counter(),
+                    "tokens": 0,
                 },
             )
             if gloss:
@@ -466,6 +481,9 @@ def main():
             lm["surahs"].add(s)
             lm["ayahs"].add(f"{s}:{a}")
             lm["forms"][ar_w] += 1
+            lm["tokens"] += 1
+            ayah_lemma_keys[f"{s}:{a}"].add(lk)
+            ayah_root_keys[f"{s}:{a}"].add(root_key)
             # Store every unique ayah once; markdown samples only use occs[:MAX_OCC_LINES]
             vk = f"{s}:{a}"
             if vk not in lm["occ_keys"]:
@@ -576,6 +594,60 @@ def main():
         )
         word_slug[lk] = unique_slug(f"{lem_bw} - {pick_word_gloss(meta)}", used_word)
 
+    # --- "At a glance" / "Top related" (derived only from the Quranic Arabic Corpus + WBW data
+    # indexed above; plain text and inline code, deliberately NOT wikilinks, so Obsidian's
+    # startup link resolution does not grow). Every item named has a note in this vault.
+    word_lks = {lk for lk in keep_lemmas if lk != "ALLAH"}  # lemmas that get a Words/ file
+    root_family: dict[str, list[str]] = defaultdict(list)  # root key -> kept lemma keys
+    for lk in sorted(word_lks):
+        root_family[lemma_meta[lk]["root_key"]].append(lk)
+
+    def n_of(n: int, noun: str) -> str:
+        return f"{n:,} {noun}{'' if n == 1 else 's'}"
+
+    def word_ref(lk: str) -> str:
+        return f"`{word_slug[lk]}` · `{lemma_meta[lk]['lemma']}`"
+
+    def root_ref(rk: str) -> str:
+        return f"`{root_slug[rk]}` · `{'الله' if rk == 'ALLAH' else root_meta[rk]['root_ar']}`"
+
+    def related_sections(own_ayahs: set, root_key: str, self_lk: str | None, same_root_title: str) -> list[str]:
+        """Markdown lines for '### Top related words' and '### Top related roots' (may be empty)."""
+        family = root_family.get(root_key, [])
+        siblings = sorted(
+            (lk for lk in family if lk != self_lk),
+            key=lambda lk: (-len(lemma_meta[lk]["ayahs"]), word_slug[lk]),
+        )[:TOP_RELATED]
+        family_set = set(family)
+        word_counts: Counter = Counter()
+        root_counts: Counter = Counter()
+        for vk in own_ayahs:
+            for lk2 in ayah_lemma_keys[vk]:
+                if lk2 in word_lks and lk2 not in family_set:
+                    word_counts[lk2] += 1
+            for rk2 in ayah_root_keys[vk]:
+                if rk2 in keep_roots and rk2 != root_key:
+                    root_counts[rk2] += 1
+        co_words = sorted(word_counts.items(), key=lambda kv: (-kv[1], word_slug[kv[0]]))[:TOP_RELATED]
+        co_roots = sorted(root_counts.items(), key=lambda kv: (-kv[1], root_slug[kv[0]]))[:TOP_RELATED]
+
+        out: list[str] = []
+        if siblings or co_words:
+            out += ["### Top related words", ""]
+            if siblings:
+                out += [f"**{same_root_title}** (by ayahs):", ""]
+                out += [f"- {word_ref(lk)} · {n_of(len(lemma_meta[lk]['ayahs']), 'ayah')}" for lk in siblings]
+                out.append("")
+            if co_words:
+                out += ["**Same ayah, words of other roots** (by shared ayahs):", ""]
+                out += [f"- {word_ref(lk)} · {n_of(c, 'shared ayah')}" for lk, c in co_words]
+                out.append("")
+        if co_roots:
+            out += ["### Top related roots", "", "**Same ayah** (by shared ayahs):", ""]
+            out += [f"- {root_ref(rk)} · {n_of(c, 'shared ayah')}" for rk, c in co_roots]
+            out.append("")
+        return out
+
     # Roots
     print("Writing roots…")
     for rk, slug in root_slug.items():
@@ -585,22 +657,50 @@ def main():
             for lk in sorted(meta["lemmas"], key=lambda x: word_slug.get(x, ""))
             if lk in word_slug and lk != "ALLAH"
         ][:MAX_WORDS_PER_ROOT]
-        # Plain-text surah list (no wikilinks) — avoids tens of thousands of root↔surah edges
-        surahs_plain = ", ".join(
-            f"{sid:03d}" for sid in sorted(meta["surahs"])[:MAX_SURAHS_LISTED]
-        )
+        # Plain-text surah list (no wikilinks) — avoids tens of thousands of root↔surah edges.
+        # Unpadded in prose (padded numbers are only for link targets).
+        surahs_plain = ", ".join(str(sid) for sid in sorted(meta["surahs"])[:MAX_SURAHS_LISTED])
         extra = f" …+{len(meta['surahs']) - MAX_SURAHS_LISTED}" if len(meta["surahs"]) > MAX_SURAHS_LISTED else ""
         extension = CURATED_ROOT_EXTENSIONS.get(meta["root_ar"])
         extension_line = f"\n**Extended semantic connection:** {extension}\n" if extension else ""
+
+        kept_family = root_family.get(rk, [])
+        covered_ayahs: set = set()
+        for lk in kept_family:
+            covered_ayahs |= lemma_meta[lk]["ayahs"]
+        lemmas_line = f"- **Lemmas:** {len(meta['lemmas']):,} in the corpus · {len(kept_family):,} with a word note here"
+        if kept_family:
+            lemmas_line += f", covering {n_of(len(covered_ayahs), 'ayah')}"
+        glance = "\n".join(
+            [
+                "## At a glance",
+                "",
+                f"- **Counts (all lemmas of this root):** {n_of(len(meta['surahs']), 'surah')}"
+                f" · {n_of(len(meta['ayahs']), 'ayah')} · {n_of(meta['tokens'], 'occurrence')}",
+                lemmas_line,
+                "",
+                *related_sections(meta["ayahs"], rk, None, "Words of this root"),
+            ]
+        ).rstrip()
+        root_head = slug.split(" - ", 1)[0]
         (ROOT_DIR / f"{slug}.md").write_text(
             f"""---
 type: root
 arabic_root: "{meta['root_ar']}"
 slug: "{slug}"
+root: "{root_head}"
+surah_count: {len(meta['surahs'])}
+ayah_count: {len(meta['ayahs'])}
+occurrence_count: {meta['tokens']}
+word_count: {len(kept_family)}
 tags: [root, meaning]
+cssclasses: [ishara-root]
+aliases: ["{meta['root_ar']}"]
 ---
 
 # {slug}
+
+{glance}
 
 ## Graph connections
 
@@ -665,17 +765,40 @@ tags: [root, meaning]
             else ""
         )
 
+        rmeta = root_meta[meta["root_key"]]
+        plain_lemma = strip_diacritics(meta["lemma"])
+        aliases = [meta["lemma"]] + ([plain_lemma] if plain_lemma and plain_lemma != meta["lemma"] else [])
+        aliases_yaml = ", ".join(f'"{x}"' for x in aliases)
+        glance = "\n".join(
+            [
+                "## At a glance",
+                "",
+                f"- **Counts:** {n_of(len(meta['surahs']), 'surah')} · {n_of(len(meta['ayahs']), 'ayah')}"
+                f" · {n_of(meta['tokens'], 'occurrence')} · {n_of(len(meta['forms']), 'written form')}",
+                f"- **Root:** `{meta['root_ar']}` — across all its lemmas the root occurs in"
+                f" {n_of(len(rmeta['ayahs']), 'ayah')} ({n_of(len(rmeta['surahs']), 'surah')})",
+                "",
+                *related_sections(meta["ayahs"], meta["root_key"], lk, "Other words of this root"),
+            ]
+        ).rstrip()
         (WORD_DIR / f"{slug}.md").write_text(
             f"""---
 type: word
 lemma: "{meta['lemma']}"
 slug: "{slug}"
+root: "{rslug.split(' - ', 1)[0]}"
+root_ar: "{meta['root_ar']}"
 surah_count: {len(meta['surahs'])}
 ayah_count: {len(meta['ayahs'])}
+occurrence_count: {meta['tokens']}
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: [{aliases_yaml}]
 ---
 
 # {slug}
+
+{glance}
 
 ## Graph connections
 
@@ -724,7 +847,9 @@ Arabic + English (Sahih International) + English (Yusuf Ali) + Urdu. Showing up 
     print("Building gloss→Urdu highlight map…")
     gloss_map = build_gloss_urdu_map(web_full_verses)
     gloss_map_path = DATA / "gloss_urdu_map.json"
-    gloss_map_path.write_text(json.dumps(gloss_map, ensure_ascii=False, indent=2), encoding="utf-8")
+    gloss_map_path.write_text(
+        json.dumps(gloss_map, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
+    )
     print(f"  {len(gloss_map)} gloss stems → {gloss_map_path}")
     for slug, verses in web_full_verses.items():
         sense = slug_sense(slug)
@@ -746,27 +871,20 @@ Arabic + English (Sahih International) + English (Yusuf Ali) + Urdu. Showing up 
 
     # Surah hubs — LIGHT (no full mushaf text)
     print("Writing surah hubs…")
+    # Per-lemma ayah counts by surah (exact, from every occurrence — not the 10-verse sample).
+    lemma_surah_ayahs: dict[str, Counter] = {
+        lk: Counter(int(k.split(":", 1)[0]) for k in lemma_meta[lk]["ayahs"]) for lk in keep_lemmas
+    }
     for ch in chapters:
         s = ch["id"]
         fname = surah_filename(s, ch["name_simple"])
-        freq = Counter()
-        for lk in surah_lemma_keys[s]:
-            if lk not in keep_lemmas:
-                continue
-            freq[lk] = sum(1 for ss, _a, _ar, _g in lemma_meta[lk]["occs"] if ss == s) + len(
-                [1 for ss in lemma_meta[lk]["surahs"] if ss == s]
-            )
-        # better freq: count from surah's lemmas by how often they appear in this surah via occs
-        freq = Counter()
-        for lk in surah_lemma_keys[s]:
-            if lk not in word_slug and lk != "ALLAH":
-                continue
-            if lk not in keep_lemmas:
-                continue
-            freq[lk] = sum(1 for ss, _a, _ar, _g in lemma_meta[lk]["occs"] if ss == s) or 1
+        # Top words of this surah: rank by ayahs of THIS surah containing the lemma, ties by slug.
+        # (Was: matches inside each lemma's first-10 sample occurrences, over an unordered set —
+        # mostly 1s, so the top-25 differed on every run. Now byte-identical across runs.)
+        freq = {lk: lemma_surah_ayahs[lk][s] for lk in surah_lemma_keys[s] if lk in keep_lemmas}
 
         word_lines = []
-        for lk, _ in freq.most_common(MAX_WORDS_PER_SURAH):
+        for lk in sorted(freq, key=lambda k: (-freq[k], word_slug[k]))[:MAX_WORDS_PER_SURAH]:
             slug = word_slug[lk]
             gloss = "God" if lk == "ALLAH" else pick_word_gloss(lemma_meta[lk])
             lem = "الله" if lk == "ALLAH" else lemma_meta[lk]["lemma"]
@@ -825,7 +943,9 @@ tags: [surah]
     # Indexes + welcome
     top = sorted(
         ((lk, lemma_meta[lk]) for lk in keep_lemmas),
-        key=lambda x: -len(x[1]["surahs"]),
+        # ties: more ayahs first, then lemma key — keep_lemmas is a set, so without this the
+        # ordering (and which words make the top 100) changed on every run.
+        key=lambda x: (-len(x[1]["surahs"]), -len(x[1]["ayahs"]), x[0]),
     )[:100]
     idx = [
         "---",

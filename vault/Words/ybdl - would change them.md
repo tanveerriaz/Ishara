@@ -2,12 +2,49 @@
 type: word
 lemma: "يُبْدِلَ"
 slug: "ybdl - would change them"
+root: "bdl"
+root_ar: "بدل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُبْدِلَ", "يبدل"]
 ---
 
 # ybdl - would change them
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `بدل` — across all its lemmas the root occurs in 40 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bdl - but changed` · `بَدَّلَ` · 21 ayahs
+- `tbdyl - change` · `تَبْدِيل` · 7 ayahs
+- `ystbdl - would you exchange` · `يَسْتَبْدِلْ` · 3 ayahs
+- `ytbdl - exchange` · `يَتَبَدَّلِ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `xyr - better` · `خَيْر` · 3 shared ayahs
+- `EsY - perhaps` · `عَسَى` · 2 shared ayahs
+- `>qrb - nearer` · `أَقْرَب` · 1 shared ayah
+- `>rAd - he intends` · `أَرادَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `xyr - better` · `خير` · 3 shared ayahs
+- `Esy - perhaps` · `عسي` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Ebd - worship` · `عبد` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "دَعا"
 slug: "dEA - call"
+root: "dEw"
+root_ar: "دعو"
 surah_count: 52
 ayah_count: 155
+occurrence_count: 170
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَعا", "دعا"]
 ---
 
 # dEA - call
+
+## At a glance
+
+- **Counts:** 52 surahs · 155 ayahs · 170 occurrences · 79 written forms
+- **Root:** `دعو` — across all its lemmas the root occurs in 182 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dEA' - call` · `دُعاء` · 21 ayahs
+- `dEwp - call` · `دَعْوَة` · 6 ayahs
+- `dAEy - caller` · `داعِي` · 4 ayahs
+- `dEwY - plea` · `دَعْوَى` · 3 ayahs
+- `ydE - they call` · `يَدَّعُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 53 shared ayahs
+- `kAn - is` · `كانَ` · 47 shared ayahs
+- `rb - lord` · `رَبّ` · 43 shared ayahs
+- `dwn - besides` · `دُون` · 34 shared ayahs
+- `>rD - earth` · `أَرْض` · 13 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 79 shared ayahs
+- `qwl - say` · `قول` · 53 shared ayahs
+- `kwn - is` · `كون` · 48 shared ayahs
+- `rbb - Lord` · `ربب` · 43 shared ayahs
+- `dwn - besides` · `دون` · 34 shared ayahs
 
 ## Graph connections
 

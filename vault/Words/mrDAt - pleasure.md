@@ -2,12 +2,49 @@
 type: word
 lemma: "مَرْضات"
 slug: "mrDAt - pleasure"
+root: "rDw"
+root_ar: "رضو"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَرْضات", "مرضات"]
 ---
 
 # mrDAt - pleasure
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `رضو` — across all its lemmas the root occurs in 64 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rDy - they pleased` · `رَضِيَ` · 31 ayahs
+- `rDwAn - pleasure` · `رِضْوان` · 13 ayahs
+- `rADyp - pleasant` · `راضِيَة` · 4 ayahs
+- `ArtDY - he approves` · `ارْتَضَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `AbtgA' - seeking` · `ابْتِغاء` · 4 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `AtY - give` · `آتَى` · 2 shared ayahs
+- `fEl - you do` · `فَعَلَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `bgy - seeking` · `بغي` · 5 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

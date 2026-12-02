@@ -2,12 +2,49 @@
 type: word
 lemma: "فِصال"
 slug: "fSAl - weaning"
+root: "fSl"
+root_ar: "فصل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فِصال", "فصال"]
 ---
 
 # fSAl - weaning
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `فصل` — across all its lemmas the root occurs in 42 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fSl - we explain` · `فَصَّلَ` · 17 ayahs
+- `fSl - judgment` · `فَصْل` · 9 ayahs
+- `fSl - will judge` · `فَصَلَ` · 5 ayahs
+- `tfSyl - explanation` · `تَفْصِيل` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$kr - grateful` · `شَكَرَ` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>m - mother` · `أُمّ` · 2 shared ayahs
+- `Eml - do` · `عَمِلَ` · 2 shared ayahs
+- `Hml - will bear` · `حَمَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wld - children` · `ولد` · 3 shared ayahs
+- `$kr - gratitude` · `شكر` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
 
 ## Graph connections
 

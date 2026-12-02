@@ -14,31 +14,31 @@ The Prohibition · 12 ayahs
 
 ## Words in this surah (graph)
 
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[mlk - angels]] — `مَلَك` · angels
-- [[mSyr - destination]] — `مَصِير` · destination
-- [[byn - between them]] — `بَيْن` · between them
-- [[bEd - after]] — `بَعْد` · after
-- [[yEt*r - make excuse]] — `يَعْتَذِرُ` · make excuse
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
-- [[sy}p - evil deeds]] — `سَيِّئَة` · evil deeds
-- [[frD - undertakes]] — `فَرَضَ` · undertakes
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[ESA - they disobeyed]] — `عَصا` · they disobeyed
-- [[>Zhr - manifest it]] — `أَظْهَرَ` · manifest it
-- [[klmp - words]] — `كَلِمَة` · words
-- [[SAlH - righteous]] — `صالِح` · righteous
-- [[>ErD - turn away]] — `أَعْرَضَ` · turn away
-- [[>tm - complete]] — `أَتَمَّ` · complete
+- [[allah - God]] — `الله` · God
+- [[>y - o you]] — `أَيّ` · o you
+- [[nby - prophet]] — `نَبِيّ` · prophet
 - [[qAl - say]] — `قالَ` · say
-- [[rHym - merciful]] — `رَحِيم` · merciful
-- [[qAnt - devoutly obedient]] — `قانِت` · devoutly obedient
-- [[jry - flow]] — `جَرَيْ` · flow
-- [[gfr - forgive]] — `غَفَرَ` · forgive
-- [[Zhyr - assistants]] — `ظَهِير` · assistants
-- [[Ebd - slaves]] — `عَبْد` · slaves
-- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
+- [[rb - lord]] — `رَبّ` · lord
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kAn - is]] — `كانَ` · is
+- [[zwj - wives]] — `زَوْج` · wives
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[Amr>t - wife]] — `امْرَأَت` · wife
+- [[Drb - strike]] — `ضَرَبَ` · strike
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[EsY - perhaps]] — `عَسَى` · perhaps
+- [[SAlH - righteous]] — `صالِح` · righteous
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[mlk - angels]] — `مَلَك` · angels
+- [[mvl - example]] — `مَثَل` · example
+- [[mwlY - protector]] — `مَوْلَى` · protector
+- [[nAr - fire]] — `نار` · fire
+- [[tAb - repent]] — `تابَ` · repent
+- [[tHt - underneath it]] — `تَحْت` · underneath it
+- [[ymyn - oaths]] — `يَمِين` · oaths
+- [[ywm - day]] — `يَوْم` · day
+- [[$dyd - severe]] — `شَدِيد` · severe
 
 ## Roots
 

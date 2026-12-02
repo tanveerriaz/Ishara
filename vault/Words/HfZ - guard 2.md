@@ -2,12 +2,49 @@
 type: word
 lemma: "حِفْظ"
 slug: "HfZ - guard 2"
+root: "HfZ"
+root_ar: "حفظ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِفْظ", "حفظ"]
 ---
 
 # HfZ - guard 2
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حفظ` — across all its lemmas the root occurs in 42 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HAfZ - guardians` · `حافِظ` · 13 ayahs
+- `HfyZ - guardian` · `حَفِيظ` · 12 ayahs
+- `HfZ - guard` · `حَفِظَ` · 7 ayahs
+- `yHAfZ - guard strictly` · `يُحافِظُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `smA' - heavens` · `سَماء` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$yTAn - shaitaan` · `شَيْطان` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `smw - name` · `سمو` · 2 shared ayahs
+- `$Tn - shaitaan` · `شطن` · 1 shared ayah
+- `$fE - intercession` · `شفع` · 1 shared ayah
 
 ## Graph connections
 

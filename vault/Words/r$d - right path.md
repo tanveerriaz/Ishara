@@ -2,12 +2,46 @@
 type: word
 lemma: "رُشْد"
 slug: "r$d - right path"
+root: "r$d"
+root_ar: "رشد"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رُشْد", "رشد"]
 ---
 
 # r$d - right path
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `رشد` — across all its lemmas the root occurs in 19 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `r$d - right path 2` · `رَشَد` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `gy - error` · `غَيّ` · 2 shared ayahs
+- `>$hd - take witness` · `أَشْهَدَ` · 1 shared ayah
+- `>$rk - associate` · `أَشْرَكَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `gwy - deviators` · `غوي` · 2 shared ayahs
 
 ## Graph connections
 

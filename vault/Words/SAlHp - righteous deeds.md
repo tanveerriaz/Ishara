@@ -2,12 +2,50 @@
 type: word
 lemma: "صالِحَة"
 slug: "SAlHp - righteous deeds"
+root: "SlH"
+root_ar: "صلح"
 surah_count: 36
 ayah_count: 61
+occurrence_count: 62
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صالِحَة", "صالحة"]
 ---
 
 # SAlHp - righteous deeds
+
+## At a glance
+
+- **Counts:** 36 surahs · 61 ayahs · 62 occurrences · 6 written forms
+- **Root:** `صلح` — across all its lemmas the root occurs in 170 ayahs (54 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAlH - righteous` · `صالِح` · 73 ayahs
+- `>SlH - reforms` · `أَصْلَحَ` · 27 ayahs
+- `<SlAH - reconciliation` · `إِصْلاح` · 7 ayahs
+- `mSlH - reformers` · `مُصْلِح` · 5 ayahs
+- `SlH - were righteous` · `صَلَحَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eml - do` · `عَمِلَ` · 58 shared ayahs
+- `Amn - believe` · `آمَنَ` · 51 shared ayahs
+- `jnp - gardens` · `جَنَّة` · 20 shared ayahs
+- `>jr - reward` · `أَجْر` · 15 shared ayahs
+- `jry - flow` · `جَرَيْ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eml - do` · `عمل` · 58 shared ayahs
+- `>mn - believe` · `أمن` · 57 shared ayahs
+- `jnn - gardens` · `جنن` · 20 shared ayahs
+- `allah - God` · `الله` · 17 shared ayahs
+- `>jr - reward` · `أجر` · 15 shared ayahs
 
 ## Graph connections
 

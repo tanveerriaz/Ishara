@@ -2,12 +2,50 @@
 type: word
 lemma: "حَسْب"
 slug: "Hsb - sufficient us"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَسْب", "حسب"]
 ---
 
 # Hsb - sufficient us
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HAsb - will call you` · `حاسَبْ` · 3 ayahs
+- `HsbAn - reckoning` · `حُسْبان` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 7 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `twkl - put trust` · `تَوَكَّلْ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `<vm - sin` · `إِثْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 11 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `wkl - put trust` · `وكل` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
 
 ## Graph connections
 

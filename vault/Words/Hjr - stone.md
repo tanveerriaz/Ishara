@@ -2,12 +2,47 @@
 type: word
 lemma: "حَجَر"
 slug: "Hjr - stone"
+root: "Hjr"
+root_ar: "حجر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَجَر", "حجر"]
 ---
 
 # Hjr - stone
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `حجر` — across all its lemmas the root occurs in 18 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HjArp - stones` · `حِجارَة` · 9 ayahs
+- `Hjr - partition` · `حِجْر` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `Avntyn - two` · `اثْنَتَيْن` · 2 shared ayahs
+- `Drb - strike` · `ضَرَبَ` · 2 shared ayahs
+- `E$rp - twelve` · `عَشْرَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$rb - drink` · `شرب` · 2 shared ayahs
+- `>kl - eat` · `أكل` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `Drb - strike` · `ضرب` · 2 shared ayahs
+- `E$r - ten` · `عشر` · 2 shared ayahs
 
 ## Graph connections
 

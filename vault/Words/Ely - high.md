@@ -2,12 +2,50 @@
 type: word
 lemma: "عَلِيّ"
 slug: "Ely - high"
+root: "Elw"
+root_ar: "علو"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَلِيّ", "علي"]
 ---
 
 # Ely - high
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 6 written forms
+- **Root:** `علو` — across all its lemmas the root occurs in 68 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tEAlY - exalted he` · `تَعالَى` · 14 ayahs
+- `>ElY - highest` · `أَعْلَى` · 9 ayahs
+- `tEAl - come` · `تَعالَ` · 8 ayahs
+- `ElA - exalt yourselves` · `عَلا` · 6 ayahs
+- `EAly - its upside` · `عالِي` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kbyr - great` · `كَبِير` · 5 shared ayahs
+- `Hq - truth` · `حَقّ` · 3 shared ayahs
+- `dEA - call` · `دَعا` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `<*n - by permission` · `إِذْن` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `kbr - great` · `كبر` · 5 shared ayahs
+- `>*n - by permission` · `أذن` · 3 shared ayahs
+- `Hkm - all-wise` · `حكم` · 3 shared ayahs
+- `Hqq - truth` · `حقق` · 3 shared ayahs
 
 ## Graph connections
 

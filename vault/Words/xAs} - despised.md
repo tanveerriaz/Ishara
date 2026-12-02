@@ -2,12 +2,42 @@
 type: word
 lemma: "خاسِئ"
 slug: "xAs} - despised"
+root: "xs>"
+root_ar: "خسأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خاسِئ", "خاسئ"]
 ---
 
 # xAs} - despised
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `خسأ` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `qrdp - apes` · `قِرَدَة` · 2 shared ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 1 shared ayah
+- `Anqlb - turns back` · `انقَلَبَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `qrd - apes` · `قرد` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `Edw - enemy` · `عدو` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

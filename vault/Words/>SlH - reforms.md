@@ -2,12 +2,50 @@
 type: word
 lemma: "أَصْلَحَ"
 slug: ">SlH - reforms"
+root: "SlH"
+root_ar: "صلح"
 surah_count: 18
 ayah_count: 27
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصْلَحَ", "أصلح"]
 ---
 
 # >SlH - reforms
+
+## At a glance
+
+- **Counts:** 18 surahs · 27 ayahs · 28 occurrences · 16 written forms
+- **Root:** `صلح` — across all its lemmas the root occurs in 170 ayahs (54 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `SAlH - righteous` · `صالِح` · 73 ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 61 ayahs
+- `<SlAH - reconciliation` · `إِصْلاح` · 7 ayahs
+- `mSlH - reformers` · `مُصْلِح` · 5 ayahs
+- `SlH - were righteous` · `صَلَحَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rHym - merciful` · `رَحِيم` · 9 shared ayahs
+- `tAb - repent` · `تابَ` · 9 shared ayahs
+- `byn - between them` · `بَيْن` · 7 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 7 shared ayahs
+- `AtqY - fear` · `اتَّقَى` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 15 shared ayahs
+- `rHm - mercy` · `رحم` · 10 shared ayahs
+- `twb - repent` · `توب` · 9 shared ayahs
+- `byn - clear` · `بين` · 8 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 8 shared ayahs
 
 ## Graph connections
 

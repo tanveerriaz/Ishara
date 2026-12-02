@@ -14,31 +14,31 @@ She that is to be examined · 13 ayahs
 
 ## Words in this surah (graph)
 
-- [[mwdp - love]] — `مَوَدَّة` · love
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[EdAwp - enmity]] — `عَداوَة` · enmity
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dAr - home]] — `دار` · home
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[EAqb - you retaliate]] — `عاقَبَ` · you retaliate
-- [[mSyr - destination]] — `مَصِير` · destination
+- [[allah - God]] — `الله` · God
 - [[byn - between them]] — `بَيْن` · between them
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[bgDA' - hatred]] — `بَغْضاء` · hatred
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[>y - o you]] — `أَيّ` · o you
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kAn - is]] — `كانَ` · is
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[$Y' - thing]] — `شَىْء` · thing
 - [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
-- [[>Hbb - love]] — `أَحْبَبْ` · love
-- [[ZAhr - pronounce zihar]] — `ظاهَرُ` · pronounce zihar
-- [[ESA - they disobeyed]] — `عَصا` · they disobeyed
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[rb - lord]] — `رَبّ` · lord
+- [[twlY - turns away]] — `تَوَلَّى` · turns away
+- [[>Elm - knowing]] — `أَعْلَم` · knowing
+- [[>nfq - spend]] — `أَنفَقَ` · spend
+- [[Astgfr - ask forgiveness]] — `اسْتَغْفَرَ` · ask forgiveness
+- [[AtY - give]] — `آتَى` · give
+- [[Axr - hereafter]] — `آخِر` · hereafter
 - [[Edw - enemy]] — `عَدُوّ` · enemy
-- [[>b - father]] — `أَب` · father
-- [[Elm - know]] — `عَلِمَ` · know
-- [[<xrAj - eviction]] — `إِخْراج` · eviction
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
+- [[Hsnp - good]] — `حَسَنَة` · good
+- [[dAr - home]] — `دار` · home
+- [[dyn - religion]] — `دِين` · religion
+- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[m&mnp - believing women]] — `مُؤْمِنَة` · believing women
 
 ## Roots
 

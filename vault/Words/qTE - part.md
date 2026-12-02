@@ -2,12 +2,49 @@
 type: word
 lemma: "قِطْع"
 slug: "qTE - part"
+root: "qTE"
+root_ar: "قطع"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِطْع", "قطع"]
 ---
 
 # qTE - part
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `قطع` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 12 ayahs
+- `qTE - they cut` · `قُطِعَ` · 12 ayahs
+- `tqTE - cut pieces` · `تَقَطَّعَ` · 5 ayahs
+- `qTE - pieces` · `قِطَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Hd - anyone` · `أَحَد` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `>srY - so travel` · `أَسْرَى` · 2 shared ayahs
+- `lyl - night` · `لَيْل` · 2 shared ayahs
+- `>SAb - befalls you` · `أَصابَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>Hd - anyone` · `أحد` · 2 shared ayahs
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `lft - twist` · `لفت` · 2 shared ayahs
+- `lyl - night` · `ليل` · 2 shared ayahs
+- `sry - so travel` · `سري` · 2 shared ayahs
 
 ## Graph connections
 

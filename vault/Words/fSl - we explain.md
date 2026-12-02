@@ -2,12 +2,49 @@
 type: word
 lemma: "فَصَّلَ"
 slug: "fSl - we explain"
+root: "fSl"
+root_ar: "فصل"
 surah_count: 9
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَصَّلَ", "فصل"]
 ---
 
 # fSl - we explain
+
+## At a glance
+
+- **Counts:** 9 surahs · 17 ayahs · 17 occurrences · 7 written forms
+- **Root:** `فصل` — across all its lemmas the root occurs in 42 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `fSl - judgment` · `فَصْل` · 9 ayahs
+- `fSl - will judge` · `فَصَلَ` · 5 ayahs
+- `tfSyl - explanation` · `تَفْصِيل` · 5 ayahs
+- `fSAl - weaning` · `فِصال` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 15 shared ayahs
+- `qwm - people` · `قَوْم` · 10 shared ayahs
+- `Elm - know` · `عَلِمَ` · 6 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 15 shared ayahs
+- `qwm - upright` · `قوم` · 10 shared ayahs
+- `Elm - knowledge` · `علم` · 8 shared ayahs
+- `jEl - we made` · `جعل` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
 
 ## Graph connections
 

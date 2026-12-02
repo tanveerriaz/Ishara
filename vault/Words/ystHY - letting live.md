@@ -2,12 +2,50 @@
 type: word
 lemma: "يَسْتَحْىِۦ"
 slug: "ystHY - letting live"
+root: "Hyy"
+root_ar: "حيي"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَحْىِۦ", "يستحىۦ"]
 ---
 
 # ystHY - letting live
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 9 occurrences · 7 written forms
+- **Root:** `حيي` — across all its lemmas the root occurs in 166 ayahs (50 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HyAp - life` · `حَياة` · 73 ayahs
+- `>HyA - gives life` · `أَحْيا` · 47 ayahs
+- `Hy - living` · `حَيّ` · 20 ayahs
+- `HY - we live` · `حَىَّ` · 6 ayahs
+- `tHyp - greeting` · `تَحِيَّة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Abn - son` · `ابْن` · 6 shared ayahs
+- `nsA' - women` · `نِساء` · 6 shared ayahs
+- `EZym - great` · `عَظِيم` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bny - son` · `بني` · 6 shared ayahs
+- `nsw - women` · `نسو` · 6 shared ayahs
+- `EZm - great` · `عظم` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

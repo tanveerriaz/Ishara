@@ -2,12 +2,46 @@
 type: word
 lemma: "بَرّ"
 slug: "br - land"
+root: "brr"
+root_ar: "برر"
 surah_count: 15
 ayah_count: 22
+occurrence_count: 22
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَرّ", "بر"]
 ---
 
 # br - land
+
+## At a glance
+
+- **Counts:** 15 surahs · 22 ayahs · 22 occurrences · 7 written forms
+- **Root:** `برر` — across all its lemmas the root occurs in 30 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `br - righteousness` · `بِرّ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `bHr - sea` · `بَحْر` · 9 shared ayahs
+- `dEA - call` · `دَعا` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `Zlmp - darknesses` · `ظُلُمَة` · 4 shared ayahs
+- `njY - we saved` · `نَجَّى` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `bHr - sea` · `بحر` · 9 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `dEw - call` · `دعو` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `njw - we saved` · `نجو` · 5 shared ayahs
 
 ## Graph connections
 

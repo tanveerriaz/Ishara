@@ -2,12 +2,48 @@
 type: word
 lemma: "أَكْرَمَ"
 slug: ">krm - make comfortable"
+root: "krm"
+root_ar: "كرم"
 surah_count: 2
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَكْرَمَ", "أكرم"]
 ---
 
 # >krm - make comfortable
+
+## At a glance
+
+- **Counts:** 2 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `كرم` — across all its lemmas the root occurs in 46 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `krym - noble` · `كَرِيم` · 30 ayahs
+- `mkrm - honored` · `مُكْرَم` · 5 ayahs
+- `>krm - noble you` · `أَكْرَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>kvr - them` · `أَكْثَر` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$ry - exchange` · `شري` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "حاسَبْ"
 slug: "HAsb - will call you"
+root: "Hsb"
+root_ar: "حسب"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حاسَبْ", "حاسب"]
 ---
 
 # HAsb - will call you
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حسب` — across all its lemmas the root occurs in 102 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hsb - think` · `حَسِبَ` · 43 ayahs
+- `HsAb - account` · `حِساب` · 37 ayahs
+- `Hsb - sufficient us` · `حَسْب` · 11 ayahs
+- `Hsyb - as reckoner` · `حَسِيب` · 4 ayahs
+- `HsbAn - reckoning` · `حُسْبان` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*b - punishes` · `عَذَّبَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>mr - command` · `أَمْر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>mr - command` · `أمر` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
 
 ## Graph connections
 

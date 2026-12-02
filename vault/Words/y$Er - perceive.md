@@ -2,12 +2,48 @@
 type: word
 lemma: "يَشْعُرُ"
 slug: "y$Er - perceive"
+root: "$Er"
+root_ar: "شعر"
 surah_count: 14
 ayah_count: 25
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَشْعُرُ", "يشعر"]
 ---
 
 # y$Er - perceive
+
+## At a glance
+
+- **Counts:** 14 surahs · 25 ayahs · 25 occurrences · 2 written forms
+- **Root:** `شعر` — across all its lemmas the root occurs in 40 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `$AEr - poet` · `شاعِر` · 5 ayahs
+- `$EA}r - symbols` · `شَعائِر` · 4 ayahs
+- `y$Er - let aware` · `يُشْعِرُ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 9 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 6 shared ayahs
+- `bgtp - suddenly` · `بَغْتَة` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `mkr - plotted` · `مَكَرَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ty - give` · `أتي` · 9 shared ayahs
+- `qwl - say` · `قول` · 7 shared ayahs
+- `E*b - punishment` · `عذب` · 6 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `bgt - suddenly` · `بغت` · 6 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "مَعْذِرَة"
 slug: "mE*rp - absolved"
+root: "E*r"
+root_ar: "عذر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعْذِرَة", "معذرة"]
 ---
 
 # mE*rp - absolved
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `عذر` — across all its lemmas the root occurs in 11 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yEt*r - make excuse` · `يَعْتَذِرُ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfE - benefits` · `نَفَعَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+- `>mp - nation` · `أُمَّة` · 1 shared ayah
+- `AtqY - fear` · `اتَّقَى` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
+- `nfE - benefits` · `نفع` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
 
 ## Graph connections
 

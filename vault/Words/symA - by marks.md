@@ -2,12 +2,47 @@
 type: word
 lemma: "سِيما"
 slug: "symA - by marks"
+root: "swm"
+root_ar: "سوم"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِيما", "سيما"]
 ---
 
 # symA - by marks
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `سوم` — across all its lemmas the root occurs in 15 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yswm - were afflicting you` · `يَسُومُ` · 4 ayahs
+- `mswmp - marked` · `مُسَوَّمَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Erf - they recognize` · `عَرَفَ` · 5 shared ayahs
+- `>SHAb - companions` · `أَصْحاب` · 2 shared ayahs
+- `byn - between them` · `بَيْن` · 2 shared ayahs
+- `nAdY - he called` · `نادَى` · 2 shared ayahs
+- `rjAl - men` · `رِجال` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Erf - fair manner` · `عرف` · 5 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Eml - do` · `عمل` · 2 shared ayahs
+- `SHb - companion` · `صحب` · 2 shared ayahs
 
 ## Graph connections
 

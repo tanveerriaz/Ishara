@@ -14,31 +14,31 @@ The Dawn · 30 ayahs
 
 ## Words in this surah (graph)
 
+- [[rb - lord]] — `رَبّ` · lord
+- [[qAl - say]] — `قالَ` · say
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>Hd - anyone]] — `أَحَد` · anyone
 - [[>krm - make comfortable]] — `أَكْرَمَ` · make comfortable
 - [[AbtlY - tried]] — `ابْتَلَى` · tried
-- [[rb - lord]] — `رَبّ` · lord
-- [[*krY - reminder]] — `ذِكْرَى` · reminder
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[qdr - restricts]] — `قَدَرَ` · restricts
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[>kvr - made much]] — `أَكْثَرُ` · made much
-- [[fjr - dawn]] — `فَجْر` · dawn
-- [[Hb - love]] — `حُبّ` · love
-- [[mlk - angels]] — `مَلَك` · angels
-- [[rjE - return]] — `رَجَعَ` · return
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[fsAd - corruption]] — `فَساد` · corruption
-- [[lyl - night]] — `لَيْل` · night
-- [[>rD - earth]] — `أَرْض` · earth
-- [[jA' - came them]] — `جاءَ` · came them
-- [[TgY - has transgressed]] — `طَغَى` · has transgressed
+- [[bld - city]] — `بَلَد` · city
 - [[dxl - enter]] — `دَخَلَ` · enter
-- [[jnp - gardens]] — `جَنَّة` · gardens
-- [[mskyn - needy]] — `مِسْكِين` · needy
+- [[jA' - came them]] — `جاءَ` · came them
+- [[lyl - night]] — `لَيْل` · night
+- [[ywm - day]] — `يَوْم` · day
+- [[*krY - reminder]] — `ذِكْرَى` · reminder
+- [[>Hbb - love]] — `أَحْبَبْ` · love
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[>kl - eating]] — `أَكْل` · eating
+- [[>kvr - made much]] — `أَكْثَرُ` · made much
+- [[>rD - earth]] — `أَرْض` · earth
 - [[>wtAd - stakes]] — `أَوْتاد` · stakes
 - [[>y - o you]] — `أَيّ` · o you
-- [[Sf - rows]] — `صَفّ` · rows
-- [[xlq - created]] — `خَلَقَ` · created
+- [[E$r - ten]] — `عَشْر` · ten
+- [[E*b - punishes]] — `عَذَّبَ` · punishes
+- [[EAd - aad]] — `عاد` · aad
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[Hb - love]] — `حُبّ` · love
 
 ## Roots
 

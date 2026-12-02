@@ -2,12 +2,50 @@
 type: word
 lemma: "مُخْتَلِف"
 slug: "mxtlf - various"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 7
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُخْتَلِف", "مختلف"]
 ---
 
 # mxtlf - various
+
+## At a glance
+
+- **Counts:** 7 surahs · 9 ayahs · 10 occurrences · 7 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Axtlf - differ` · `اخْتَلَفَ` · 29 ayahs
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+- `AxtlAf - alternation` · `اخْتِلاف` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lwn - colors` · `لَوْن` · 5 shared ayahs
+- `nAs - people` · `ناس` · 3 shared ayahs
+- `>kl - eat` · `أَكَلَ` · 2 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `lwn - colors` · `لون` · 5 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `vmr - fruits` · `ثمر` · 3 shared ayahs
+- `xrj - brings forth` · `خرج` · 3 shared ayahs
 
 ## Graph connections
 

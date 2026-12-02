@@ -2,12 +2,50 @@
 type: word
 lemma: "مُبَيِّنَة"
 slug: "mbynp - clear"
+root: "byn"
+root_ar: "بين"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبَيِّنَة", "مبينة"]
 ---
 
 # mbynp - clear
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `بين` — across all its lemmas the root occurs in 454 ayahs (71 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `byn - between them` · `بَيْن` · 217 ayahs
+- `mbyn - clear` · `مُبِين` · 119 ayahs
+- `bynp - clear proofs` · `بَيِّنَة` · 69 ayahs
+- `byn - makes clear` · `بَيَّنُ` · 35 ayahs
+- `tbyn - became clear` · `تَبَيَّنَ` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 3 shared ayahs
+- `fAH$p - immorality` · `فاحِشَة` · 3 shared ayahs
+- `nsA' - women` · `نِساء` · 3 shared ayahs
+- `>nzl - was revealed` · `أَنزَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `fH$ - immorality` · `فحش` · 3 shared ayahs
+- `nsw - women` · `نسو` · 3 shared ayahs
 
 ## Graph connections
 

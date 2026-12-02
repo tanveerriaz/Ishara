@@ -2,12 +2,50 @@
 type: word
 lemma: "قُرْبَى"
 slug: "qrbY - relatives"
+root: "qrb"
+root_ar: "قرب"
 surah_count: 13
 ayah_count: 15
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُرْبَى", "قربى"]
 ---
 
 # qrbY - relatives
+
+## At a glance
+
+- **Counts:** 13 surahs · 15 ayahs · 16 occurrences · 6 written forms
+- **Root:** `قرب` — across all its lemmas the root occurs in 91 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qryb - near` · `قَرِيب` · 26 ayahs
+- `>qrb - nearer` · `أَقْرَب` · 18 ayahs
+- `yqrb - go near` · `يَقْرَبُ` · 11 ayahs
+- `mqrb - brought near` · `مُقَرَّب` · 8 ayahs
+- `Aqtrb - has approached` · `اقْتَرَبَ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 9 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `sbyl - way` · `سَبِيل` · 7 shared ayahs
+- `ytym - orphans` · `يَتِيم` · 7 shared ayahs
+- `Abn - son` · `ابْن` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 12 shared ayahs
+- `skn - needy` · `سكن` · 9 shared ayahs
+- `>ty - give` · `أتي` · 7 shared ayahs
+- `bny - son` · `بني` · 7 shared ayahs
+- `kwn - is` · `كون` · 7 shared ayahs
 
 ## Graph connections
 

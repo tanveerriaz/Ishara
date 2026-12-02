@@ -2,12 +2,49 @@
 type: word
 lemma: "عَرَض"
 slug: "ErD - goods"
+root: "ErD"
+root_ar: "عرض"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرَض", "عرض"]
 ---
 
 # ErD - goods
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 6 occurrences · 3 written forms
+- **Root:** `عرض` — across all its lemmas the root occurs in 72 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 30 ayahs
+- `mErD - turn away` · `مُعْرِض` · 19 ayahs
+- `ErD - will presented` · `عَرَضَ` · 11 ayahs
+- `ErD - its width` · `عَرْض` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dnyA - world` · `دُنْيا` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `AbtgY - seek` · `ابْتَغَى` · 2 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `dnw - world` · `دنو` · 4 shared ayahs
+- `bEd - after` · `بعد` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
 
 ## Graph connections
 

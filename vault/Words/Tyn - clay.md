@@ -2,12 +2,42 @@
 type: word
 lemma: "طِين"
 slug: "Tyn - clay"
+root: "Tyn"
+root_ar: "طين"
 surah_count: 11
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طِين", "طين"]
 ---
 
 # Tyn - clay
+
+## At a glance
+
+- **Counts:** 11 surahs · 12 ayahs · 12 occurrences · 3 written forms
+- **Root:** `طين` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - created` · `خَلَقَ` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `<*n - by permission` · `إِذْن` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 2 shared ayahs
+- `Tyr - birds` · `طَيْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 10 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `>ns - people` · `أنس` · 3 shared ayahs
+- `>*n - by permission` · `أذن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
 
 ## Graph connections
 

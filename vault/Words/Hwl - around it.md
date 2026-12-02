@@ -2,12 +2,46 @@
 type: word
 lemma: "حَوْل"
 slug: "Hwl - around it"
+root: "Hwl"
+root_ar: "حول"
 surah_count: 13
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَوْل", "حول"]
 ---
 
 # Hwl - around it
+
+## At a glance
+
+- **Counts:** 13 surahs · 17 ayahs · 17 occurrences · 12 written forms
+- **Root:** `حول` — across all its lemmas the root occurs in 25 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HAl - comes` · `حالَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `qryp - town` · `قَرْيَة` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
+- `sbH - glory` · `سبح` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
 
 ## Graph connections
 

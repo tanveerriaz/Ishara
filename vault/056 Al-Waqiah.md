@@ -14,31 +14,31 @@ The Inevitable · 96 ayahs
 
 ## Words in this surah (graph)
 
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[mknwn - well-protected]] — `مَكْنُون` · well-protected
-- [[fAkhp - fruits]] — `فاكِهَة` · fruits
-- [[$Arb - drinkers]] — `شارِب` · drinkers
-- [[nzl - hospitality]] — `نُزُل` · hospitality
-- [[mqrb - brought near]] — `مُقَرَّب` · brought near
-- [[mk*b - deniers]] — `مُكَذِّب` · deniers
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[frA$ - couches]] — `فِراش` · couches
+- [[kAn - is]] — `كانَ` · is
+- [[>SHAb - companions]] — `أَصْحاب` · companions
+- [[>wl - first]] — `أَوَّل` · first
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[krym - noble]] — `كَرِيم` · noble
-- [[mEyn - water springs]] — `مَعِين` · water springs
-- [[Asm - name]] — `اسْم` · name
-- [[xAlq - creator]] — `خالِق` · creator
-- [[Zl - shade]] — `ظِلّ` · shade
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[nZr - see]] — `نَظَرَ` · see
-- [[lHm - flesh]] — `لَحْم` · flesh
-- [[mtk} - reclining]] — `مُتَّكِئ` · reclining
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[byn - between them]] — `بَيْن` · between them
+- [[EZym - great]] — `عَظِيم` · great
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[ymyn - oaths]] — `يَمِين` · oaths
 - [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[myqAt - appointment]] — `مِيقات` · appointment
-- [[kvyrp - many]] — `كَثِيرَة` · many
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hmym - scalding water]] — `حَمِيم` · scalding water
+- [[rb - lord]] — `رَبّ` · lord
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Arb - drinkers]] — `شارِب` · drinkers
+- [[Asm - name]] — `اسْم` · name
+- [[DAl - astray]] — `ضالّ` · astray
+- [[Zl - shade]] — `ظِلّ` · shade
+- [[fAkhp - fruits]] — `فاكِهَة` · fruits
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[krym - noble]] — `كَرِيم` · noble
+- [[mA' - water]] — `ماء` · water
+- [[mk*b - deniers]] — `مُكَذِّب` · deniers
+- [[mknwn - well-protected]] — `مَكْنُون` · well-protected
+- [[mqrb - brought near]] — `مُقَرَّب` · brought near
+- [[mvl - example]] — `مَثَل` · example
 
 ## Roots
 

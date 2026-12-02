@@ -2,12 +2,48 @@
 type: word
 lemma: "انتَقَمْ"
 slug: "Antqm - so we took"
+root: "nqm"
+root_ar: "نقم"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["انتَقَمْ", "انتقم"]
 ---
 
 # Antqm - so we took
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `نقم` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AntqAm - retribution` · `انتِقام` · 4 ayahs
+- `nqm - you resent` · `نَقَمُ` · 4 ayahs
+- `mntqm - will take retribution` · `مُنتَقِم` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `>grq - we drowned` · `أُغْرِقُ` · 2 shared ayahs
+- `*Aq - taste` · `ذاقُ` · 1 shared ayah
+- `<mAm - leaders` · `إِمام` · 1 shared ayah
+- `>jmE - all` · `أَجْمَع` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `grq - we drowned` · `غرق` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "حِين"
 slug: "Hyn - time"
+root: "Hyn"
+root_ar: "حين"
 surah_count: 23
 ayah_count: 33
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حِين", "حين"]
 ---
 
 # Hyn - time
+
+## At a glance
+
+- **Counts:** 23 surahs · 33 ayahs · 35 occurrences · 8 written forms
+- **Root:** `حين` — across all its lemmas the root occurs in 33 ayahs (23 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `mtAE - enjoyment` · `مَتاع` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `>rD - earth` · `أَرْض` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `mtE - enjoyment` · `متع` · 8 shared ayahs
+- `>mn - believe` · `أمن` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 5 shared ayahs
 
 ## Graph connections
 

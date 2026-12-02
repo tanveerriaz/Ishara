@@ -2,12 +2,50 @@
 type: word
 lemma: "اخْتَلَفَ"
 slug: "Axtlf - differ"
+root: "xlf"
+root_ar: "خلف"
 surah_count: 18
 ayah_count: 29
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اخْتَلَفَ", "اختلف"]
 ---
 
 # Axtlf - differ
+
+## At a glance
+
+- **Counts:** 18 surahs · 29 ayahs · 35 occurrences · 12 written forms
+- **Root:** `خلف` — across all its lemmas the root occurs in 116 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xlf - behind them` · `خَلْف` · 22 ayahs
+- `>xlf - break` · `أَخْلَفُ` · 14 ayahs
+- `mxtlf - various` · `مُخْتَلِف` · 9 ayahs
+- `xlyfp - successors` · `خَلِيفَة` · 9 ayahs
+- `AxtlAf - alternation` · `اخْتِلاف` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `ywm - day` · `يَوْم` · 10 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `Hkm - judge` · `حَكَمَ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 24 shared ayahs
+- `allah - God` · `الله` · 16 shared ayahs
+- `kwn - is` · `كون` · 16 shared ayahs
+- `Hkm - all-wise` · `حكم` · 10 shared ayahs
+- `qwm - upright` · `قوم` · 10 shared ayahs
 
 ## Graph connections
 

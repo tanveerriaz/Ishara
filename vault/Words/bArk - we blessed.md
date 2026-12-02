@@ -2,12 +2,48 @@
 type: word
 lemma: "بارَكَ"
 slug: "bArk - we blessed"
+root: "brk"
+root_ar: "برك"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بارَكَ", "بارك"]
 ---
 
 # bArk - we blessed
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 8 occurrences · 4 written forms
+- **Root:** `برك` — across all its lemmas the root occurs in 32 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `tbArk - blessed` · `تَبارَكَ` · 9 ayahs
+- `mbArk - blessed` · `مُبارَك` · 8 ayahs
+- `mbArkp - blessed` · `مُبارَكَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `EAlm - worlds` · `عالَم` · 2 shared ayahs
+- `Hwl - around it` · `حَوْل` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `Hwl - around it` · `حول` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

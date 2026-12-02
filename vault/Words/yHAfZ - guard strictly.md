@@ -2,12 +2,49 @@
 type: word
 lemma: "يُحافِظُ"
 slug: "yHAfZ - guard strictly"
+root: "HfZ"
+root_ar: "حفظ"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُحافِظُ", "يحافظ"]
 ---
 
 # yHAfZ - guard strictly
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `حفظ` — across all its lemmas the root occurs in 42 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HAfZ - guardians` · `حافِظ` · 13 ayahs
+- `HfyZ - guardian` · `حَفِيظ` · 12 ayahs
+- `HfZ - guard` · `حَفِظَ` · 7 ayahs
+- `HfZ - guard 2` · `حِفْظ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `SlAp - prayer` · `صَلاة` · 4 shared ayahs
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>n*r - warn` · `أَنذَرَ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Slw - prayer` · `صلو` · 4 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Hwl - around it` · `حول` · 1 shared ayah
 
 ## Graph connections
 

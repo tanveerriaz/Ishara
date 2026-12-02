@@ -2,12 +2,49 @@
 type: word
 lemma: "وَلَدَ"
 slug: "wld - he begot"
+root: "wld"
+root_ar: "ولد"
 surah_count: 7
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَلَدَ", "ولد"]
 ---
 
 # wld - he begot
+
+## At a glance
+
+- **Counts:** 7 surahs · 8 ayahs · 9 occurrences · 8 written forms
+- **Root:** `ولد` — across all its lemmas the root occurs in 80 ayahs (39 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wld - children` · `وَلَد` · 47 ayahs
+- `wAld - parents` · `والِد` · 12 ayahs
+- `wAldy - parents` · `والِدَي` · 8 ayahs
+- `wlyd - children` · `وَلِيد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hy - living` · `حَيّ` · 2 shared ayahs
+- `bEv - we sent` · `بَعَثَ` · 2 shared ayahs
+- `mAt - died` · `ماتَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `slAm - peace` · `سَلام` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `bEv - we sent` · `بعث` · 2 shared ayahs
+- `mwt - death` · `موت` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

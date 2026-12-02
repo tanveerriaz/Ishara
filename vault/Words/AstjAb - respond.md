@@ -2,12 +2,47 @@
 type: word
 lemma: "اسْتَجابَ"
 slug: "AstjAb - respond"
+root: "jwb"
+root_ar: "جوب"
 surah_count: 17
 ayah_count: 27
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اسْتَجابَ", "استجاب"]
 ---
 
 # AstjAb - respond
+
+## At a glance
+
+- **Counts:** 17 surahs · 27 ayahs · 28 occurrences · 13 written forms
+- **Root:** `جوب` — across all its lemmas the root occurs in 41 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>jybt - respond` · `أُجِيبَت` · 8 ayahs
+- `jwAb - answer` · `جَواب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `dEA - call` · `دَعا` · 12 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `ywm - day` · `يَوْم` · 5 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `dEw - call` · `دعو` · 12 shared ayahs
+- `allah - God` · `الله` · 11 shared ayahs
+- `rbb - Lord` · `ربب` · 8 shared ayahs
+- `kfr - disbelieve` · `كفر` · 5 shared ayahs
+- `ywm - day` · `يوم` · 5 shared ayahs
 
 ## Graph connections
 

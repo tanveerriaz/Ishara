@@ -2,12 +2,47 @@
 type: word
 lemma: "مَنَّ"
 slug: "mn - bestowed favor"
+root: "mnn"
+root_ar: "منن"
 surah_count: 13
 ayah_count: 14
+occurrence_count: 16
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَنَّ", "من"]
 ---
 
 # mn - bestowed favor
+
+## At a glance
+
+- **Counts:** 13 surahs · 14 ayahs · 16 occurrences · 11 written forms
+- **Root:** `منن` — across all its lemmas the root occurs in 25 ayahs (20 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mn - reminders generosity` · `مَنّ` · 6 ayahs
+- `mmnwn - ending` · `مَمْنُون` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `Ebd - slaves` · `عَبْد` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `Ebd - worship` · `عبد` · 3 shared ayahs
 
 ## Graph connections
 

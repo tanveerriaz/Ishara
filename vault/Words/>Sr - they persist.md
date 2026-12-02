@@ -2,12 +2,42 @@
 type: word
 lemma: "أَصَرُّ"
 slug: ">Sr - they persist"
+root: "Srr"
+root_ar: "صرر"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصَرُّ", "أصر"]
 ---
 
 # >Sr - they persist
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 4 written forms
+- **Root:** `صرر` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `gfr - forgive` · `غَفَرَ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+- `*nb - sins` · `ذَنب` · 1 shared ayah
+- `>*n - ears` · `أُذُن` · 1 shared ayah
+- `>lym - painful` · `أَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 2 shared ayahs
+- `kbr - great` · `كبر` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `*nb - sin` · `ذنب` · 1 shared ayah
 
 ## Graph connections
 

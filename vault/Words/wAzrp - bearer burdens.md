@@ -2,12 +2,47 @@
 type: word
 lemma: "وازِرَة"
 slug: "wAzrp - bearer burdens"
+root: "wzr"
+root_ar: "وزر"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وازِرَة", "وازرة"]
 ---
 
 # wAzrp - bearer burdens
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 1 written form
+- **Root:** `وزر` — across all its lemmas the root occurs in 14 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wzr - burden` · `وِزْر` · 11 ayahs
+- `yzr - will bear` · `يَزِرُ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Axr - other` · `آخَر` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `nfs - themselves` · `نَفْس` · 3 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>xr - hereafter` · `أخر` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `nfs - themselves` · `نفس` · 3 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
 
 ## Graph connections
 

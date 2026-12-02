@@ -2,12 +2,48 @@
 type: word
 lemma: "أَتَى"
 slug: ">tY - comes them"
+root: ">ty"
+root_ar: "أتي"
 surah_count: 64
 ayah_count: 240
+occurrence_count: 264
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَتَى", "أتى"]
 ---
 
 # >tY - comes them
+
+## At a glance
+
+- **Counts:** 64 surahs · 240 ayahs · 264 occurrences · 135 written forms
+- **Root:** `أتي` — across all its lemmas the root occurs in 486 ayahs (72 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AtY - give` · `آتَى` · 240 ayahs
+- `Aty - surely coming` · `آتِي` · 9 ayahs
+- `<ytA' - giving` · `إِيتاء` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 92 shared ayahs
+- `kAn - is` · `كانَ` · 69 shared ayahs
+- `rb - lord` · `رَبّ` · 38 shared ayahs
+- `qbl - before` · `قَبْل` · 35 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 31 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 94 shared ayahs
+- `allah - God` · `الله` · 83 shared ayahs
+- `kwn - is` · `كون` · 72 shared ayahs
+- `qbl - before` · `قبل` · 41 shared ayahs
+- `qwm - upright` · `قوم` · 40 shared ayahs
 
 ## Graph connections
 

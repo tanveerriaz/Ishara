@@ -2,12 +2,50 @@
 type: word
 lemma: "يَسْتَبْشِرُ"
 slug: "ystb$r - rejoice"
+root: "b$r"
+root_ar: "بشر"
 surah_count: 5
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَسْتَبْشِرُ", "يستبشر"]
 ---
 
 # ystb$r - rejoice
+
+## At a glance
+
+- **Counts:** 5 surahs · 7 ayahs · 7 occurrences · 4 written forms
+- **Root:** `بشر` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `b$r - give tidings` · `بُشِّرَ` · 37 ayahs
+- `b$r - man` · `بَشَر` · 37 ayahs
+- `b$rY - glad tidings` · `بُشْرَى` · 15 ayahs
+- `mb$r - as bearer glad` · `مُبَشِّر` · 9 ayahs
+- `b$yr - bearer glad tidings` · `بَشِير` · 8 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `fDl - bounty` · `فَضْل` · 2 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `fDl - bounty` · `فضل` · 2 shared ayahs
+- `$ry - exchange` · `شري` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
 
 ## Graph connections
 

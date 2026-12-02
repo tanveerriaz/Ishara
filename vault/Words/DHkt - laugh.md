@@ -2,12 +2,42 @@
 type: word
 lemma: "ضَحِكَتْ"
 slug: "DHkt - laugh"
+root: "DHk"
+root_ar: "ضحك"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ضَحِكَتْ", "ضحكت"]
 ---
 
 # DHkt - laugh
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `ضحك` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `bkt - weeping` · `بَكَتْ` · 2 shared ayahs
+- `*kr - reminder` · `ذِكْر` · 1 shared ayah
+- `>jrm - committed crimes` · `أَجْرَمُ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
+- `bky - weeping` · `بكي` · 2 shared ayahs
+- `*kr - reminder` · `ذكر` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
 
 ## Graph connections
 

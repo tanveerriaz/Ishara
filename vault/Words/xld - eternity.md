@@ -2,12 +2,46 @@
 type: word
 lemma: "خُلْد"
 slug: "xld - eternity"
+root: "xld"
+root_ar: "خلد"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خُلْد", "خلد"]
 ---
 
 # xld - eternity
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `خلد` — across all its lemmas the root occurs in 86 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `xAld - abiding forever` · `خالِد` · 74 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `*Aq - taste` · `ذاقُ` · 2 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 2 shared ayahs
+- `jzA' - recompense` · `جَزاء` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `jzy - recompense` · `جزي` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `*wq - taste` · `ذوق` · 2 shared ayahs
+- `E*b - punishment` · `عذب` · 2 shared ayahs
 
 ## Graph connections
 

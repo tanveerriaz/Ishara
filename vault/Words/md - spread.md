@@ -2,12 +2,47 @@
 type: word
 lemma: "مَدَّ"
 slug: "md - spread"
+root: "mdd"
+root_ar: "مدد"
 surah_count: 11
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَدَّ", "مد"]
 ---
 
 # md - spread
+
+## At a glance
+
+- **Counts:** 11 surahs · 13 ayahs · 13 occurrences · 9 written forms
+- **Root:** `مدد` — across all its lemmas the root occurs in 29 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>md - reinforces you` · `أَمَدَّ` · 10 ayahs
+- `md - extension` · `مَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 5 shared ayahs
+- `zwj - wives` · `زَوْج` · 4 shared ayahs
+- `kl - every` · `كُلّ` · 3 shared ayahs
+- `rwAsy - firm mountains` · `رَواسِي` · 3 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 5 shared ayahs
+- `zwj - wives` · `زوج` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `kll - every` · `كلل` · 3 shared ayahs
+- `rsw - firm mountains` · `رسو` · 3 shared ayahs
 
 ## Graph connections
 

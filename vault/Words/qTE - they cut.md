@@ -2,12 +2,49 @@
 type: word
 lemma: "قُطِعَ"
 slug: "qTE - they cut"
+root: "qTE"
+root_ar: "قطع"
 surah_count: 12
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُطِعَ", "قطع"]
 ---
 
 # qTE - they cut
+
+## At a glance
+
+- **Counts:** 12 surahs · 12 ayahs · 12 occurrences · 11 written forms
+- **Root:** `قطع` — across all its lemmas the root occurs in 36 ayahs (23 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qTE - cut off` · `قَطَّعَ` · 12 ayahs
+- `tqTE - cut pieces` · `تَقَطَّعَ` · 5 ayahs
+- `qTE - part` · `قِطْع` · 2 ayahs
+- `qTE - pieces` · `قِطَع` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `dAbr - roots` · `دابِر` · 3 shared ayahs
+- `>fsd - spread corruption` · `أَفْسَدُ` · 2 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 2 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `dbr - turn back` · `دبر` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
 
 ## Graph connections
 

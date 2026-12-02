@@ -2,12 +2,47 @@
 type: word
 lemma: "آل"
 slug: "Al - people"
+root: ">wl"
+root_ar: "أول"
 surah_count: 14
 ayah_count: 23
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آل"]
 ---
 
 # Al - people
+
+## At a glance
+
+- **Counts:** 14 surahs · 23 ayahs · 26 occurrences · 6 written forms
+- **Root:** `أول` — across all its lemmas the root occurs in 119 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>wl - first` · `أَوَّل` · 82 ayahs
+- `t>wyl - interpretation` · `تَأْوِيل` · 15 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `EZym - great` · `عَظِيم` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rbb - Lord` · `ربب` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `njw - we saved` · `نجو` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 5 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
 
 ## Graph connections
 

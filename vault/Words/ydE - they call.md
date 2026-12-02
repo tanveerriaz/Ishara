@@ -2,12 +2,50 @@
 type: word
 lemma: "يَدَّعُ"
 slug: "ydE - they call"
+root: "dEw"
+root_ar: "دعو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَدَّعُ", "يدع"]
 ---
 
 # ydE - they call
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `دعو` — across all its lemmas the root occurs in 182 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `dEA - call` · `دَعا` · 155 ayahs
+- `dEA' - call` · `دُعاء` · 21 ayahs
+- `dEwp - call` · `دَعْوَة` · 6 ayahs
+- `dAEy - caller` · `داعِي` · 4 ayahs
+- `dEwY - plea` · `دَعْوَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `A$tht - they desire` · `اشْتَهَتْ` · 1 shared ayah
+- `Axr - hereafter` · `آخِر` · 1 shared ayah
+- `HyAp - life` · `حَياة` · 1 shared ayah
+- `dnyA - world` · `دُنْيا` · 1 shared ayah
+- `fAkhp - fruits` · `فاكِهَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$hw - they desire` · `شهو` · 1 shared ayah
+- `>xr - hereafter` · `أخر` · 1 shared ayah
+- `Hyy - life` · `حيي` · 1 shared ayah
+- `dnw - world` · `دنو` · 1 shared ayah
+- `fkh - fruits` · `فكه` · 1 shared ayah
 
 ## Graph connections
 

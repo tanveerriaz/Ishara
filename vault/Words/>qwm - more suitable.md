@@ -2,12 +2,50 @@
 type: word
 lemma: "أَقْوَم"
 slug: ">qwm - more suitable"
+root: "qwm"
+root_ar: "قوم"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَقْوَم", "أقوم"]
 ---
 
 # >qwm - more suitable
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `قوم` — across all its lemmas the root occurs in 597 ayahs (79 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qwm - people` · `قَوْم` · 347 ayahs
+- `qyAmp - resurrection` · `قِيامَة` · 70 ayahs
+- `>qAm - establish` · `أَقامَ` · 53 ayahs
+- `mstqym - straight` · `مُسْتَقِيم` · 37 ayahs
+- `qAm - stand` · `قامَ` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `kbyr - great` · `كَبِير` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$hAdp - witnessed` · `شَهادَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `TwE - obey` · `طوع` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `dyn - judgment` · `دين` · 2 shared ayahs
+- `kbr - great` · `كبر` · 2 shared ayahs
 
 ## Graph connections
 

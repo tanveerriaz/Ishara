@@ -2,12 +2,42 @@
 type: word
 lemma: "أَحْصَى"
 slug: ">HSY - best calculated"
+root: "HSy"
+root_ar: "حصي"
 surah_count: 10
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَحْصَى", "أحصى"]
 ---
 
 # >HSY - best calculated
+
+## At a glance
+
+- **Counts:** 10 surahs · 11 ayahs · 11 occurrences · 9 written forms
+- **Root:** `حصي` — across all its lemmas the root occurs in 11 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kl - every` · `كُلّ` · 5 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `Ed - you count` · `عَدَّ` · 3 shared ayahs
+- `Elm - know` · `عَلِمَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Edd - number` · `عدد` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `kll - every` · `كلل` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

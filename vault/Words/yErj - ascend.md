@@ -2,12 +2,42 @@
 type: word
 lemma: "يَعْرُجُ"
 slug: "yErj - ascend"
+root: "Erj"
+root_ar: "عرج"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَعْرُجُ", "يعرج"]
 ---
 
 # yErj - ascend
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `عرج` — across all its lemmas the root occurs in 9 ayahs (8 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>lf - thousand` · `أَلْف` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 4 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
+- `>lf - thousand` · `ألف` · 2 shared ayahs
 
 ## Graph connections
 

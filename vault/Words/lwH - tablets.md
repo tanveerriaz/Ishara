@@ -2,12 +2,42 @@
 type: word
 lemma: "لَوْح"
 slug: "lwH - tablets"
+root: "lwH"
+root_ar: "لوح"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَوْح", "لوح"]
 ---
 
 # lwH - tablets
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `لوح` — across all its lemmas the root occurs in 6 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>Hsn - best` · `أَحْسَن` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `>mr - command` · `أمر` · 2 shared ayahs
+- `gDb - wrath` · `غضب` · 2 shared ayahs
+- `qwm - upright` · `قوم` · 2 shared ayahs
+- `rbb - Lord` · `ربب` · 2 shared ayahs
 
 ## Graph connections
 

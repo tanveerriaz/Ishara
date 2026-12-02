@@ -2,12 +2,49 @@
 type: word
 lemma: "سِحْر"
 slug: "sHr - magic"
+root: "sHr"
+root_ar: "سحر"
 surah_count: 19
 ayah_count: 28
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سِحْر", "سحر"]
 ---
 
 # sHr - magic
+
+## At a glance
+
+- **Counts:** 19 surahs · 28 ayahs · 28 occurrences · 15 written forms
+- **Root:** `سحر` — across all its lemmas the root occurs in 59 ayahs (27 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `sAHr - magician` · `ساحِر` · 21 ayahs
+- `msHwr - bewitched` · `مَسْحُور` · 4 ayahs
+- `sHr - before dawn` · `سَحَر` · 3 ayahs
+- `sHr - they bewitched` · `سَحَرُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 23 shared ayahs
+- `jA' - came them` · `جاءَ` · 13 shared ayahs
+- `mbyn - clear` · `مُبِين` · 9 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 7 shared ayahs
+- `Hq - truth` · `حَقّ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 23 shared ayahs
+- `jy> - came them` · `جيأ` · 13 shared ayahs
+- `byn - clear` · `بين` · 12 shared ayahs
+- `kfr - disbelieve` · `كفر` · 8 shared ayahs
+- `>yy - signs` · `أيي` · 7 shared ayahs
 
 ## Graph connections
 

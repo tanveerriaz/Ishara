@@ -2,12 +2,50 @@
 type: word
 lemma: "قُرَّة"
 slug: "qrp - comfort"
+root: "qrr"
+root_ar: "قرر"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قُرَّة", "قرة"]
 ---
 
 # qrp - comfort
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `قرر` — across all its lemmas the root occurs in 37 ayahs (22 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mstqr - dwelling place` · `مُسْتَقَرّ` · 10 ayahs
+- `qrAr - settlement` · `قَرار` · 9 ayahs
+- `tqr - may cooled` · `تَقَرَّ` · 5 ayahs
+- `>qrr - you ratified` · `أَقْرَرْ` · 3 ayahs
+- `mstqr - placed` · `مُسْتَقِرّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+- `<mAm - leaders` · `إِمام` · 1 shared ayah
+- `>xfy - you conceal` · `أُخْفِيَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Eyn - eyes` · `عين` · 3 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$Er - perceive` · `شعر` · 1 shared ayah
+- `*rr - offspring` · `ذرر` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
 
 ## Graph connections
 

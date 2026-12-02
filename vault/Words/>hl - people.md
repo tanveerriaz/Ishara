@@ -2,12 +2,42 @@
 type: word
 lemma: "أَهْل"
 slug: ">hl - people"
+root: ">hl"
+root_ar: "أهل"
 surah_count: 40
 ayah_count: 120
+occurrence_count: 127
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَهْل", "أهل"]
 ---
 
 # >hl - people
+
+## At a glance
+
+- **Counts:** 40 surahs · 120 ayahs · 127 occurrences · 44 written forms
+- **Root:** `أهل` — across all its lemmas the root occurs in 120 ayahs (40 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 45 shared ayahs
+- `kAn - is` · `كانَ` · 33 shared ayahs
+- `ktAb - book` · `كِتاب` · 32 shared ayahs
+- `Amn - believe` · `آمَنَ` · 16 shared ayahs
+- `qryp - town` · `قَرْيَة` · 14 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 46 shared ayahs
+- `allah - God` · `الله` · 41 shared ayahs
+- `kwn - is` · `كون` · 34 shared ayahs
+- `ktb - book` · `كتب` · 33 shared ayahs
+- `>mn - believe` · `أمن` · 28 shared ayahs
 
 ## Graph connections
 

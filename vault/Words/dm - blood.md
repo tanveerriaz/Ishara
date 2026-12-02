@@ -2,12 +2,42 @@
 type: word
 lemma: "دَم"
 slug: "dm - blood"
+root: "dmw"
+root_ar: "دمو"
 surah_count: 7
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["دَم", "دم"]
 ---
 
 # dm - blood
+
+## At a glance
+
+- **Counts:** 7 surahs · 10 ayahs · 10 occurrences · 8 written forms
+- **Root:** `دمو` — across all its lemmas the root occurs in 10 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `lHm - flesh` · `لَحْم` · 5 shared ayahs
+- `>hl - dedicated` · `أُهِلَّ` · 4 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 6 shared ayahs
+- `lHm - flesh` · `لحم` · 5 shared ayahs
+- `Drr - adversity` · `ضرر` · 4 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 4 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يَتَفَكَّرُ"
 slug: "ytfkr - reflect"
+root: "fkr"
+root_ar: "فكر"
 surah_count: 12
 ayah_count: 17
+occurrence_count: 17
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَفَكَّرُ", "يتفكر"]
 ---
 
 # ytfkr - reflect
+
+## At a glance
+
+- **Counts:** 12 surahs · 17 ayahs · 17 occurrences · 6 written forms
+- **Root:** `فكر` — across all its lemmas the root occurs in 18 ayahs (13 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Ayp - signs` · `آيَة` · 10 shared ayahs
+- `qwm - people` · `قَوْم` · 8 shared ayahs
+- `>rD - earth` · `أَرْض` · 6 shared ayahs
+- `nAs - people` · `ناس` · 6 shared ayahs
+- `kl - every` · `كُلّ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>yy - signs` · `أيي` · 10 shared ayahs
+- `qwm - upright` · `قوم` · 10 shared ayahs
+- `allah - God` · `الله` · 8 shared ayahs
+- `byn - clear` · `بين` · 7 shared ayahs
+- `>ns - people` · `أنس` · 6 shared ayahs
 
 ## Graph connections
 

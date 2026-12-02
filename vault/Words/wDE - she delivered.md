@@ -2,12 +2,42 @@
 type: word
 lemma: "وَضَعَ"
 slug: "wDE - she delivered"
+root: "wDE"
+root_ar: "وضع"
 surah_count: 15
 ayah_count: 19
+occurrence_count: 21
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَضَعَ", "وضع"]
 ---
 
 # wDE - she delivered
+
+## At a glance
+
+- **Counts:** 15 surahs · 19 ayahs · 21 occurrences · 17 written forms
+- **Root:** `وضع` — across all its lemmas the root occurs in 24 ayahs (18 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hml - burden` · `حَمْل` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>nvY - female` · `أُنثَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `Elm - knowledge` · `علم` · 6 shared ayahs
+- `Hml - will bear` · `حمل` · 6 shared ayahs
+- `ktb - book` · `كتب` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
 
 ## Graph connections
 

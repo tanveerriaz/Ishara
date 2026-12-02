@@ -2,12 +2,46 @@
 type: word
 lemma: "يُحَذِّرُ"
 slug: "yH*r - warns you"
+root: "H*r"
+root_ar: "حذر"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُحَذِّرُ", "يحذر"]
 ---
 
 # yH*r - warns you
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `حذر` — across all its lemmas the root occurs in 19 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `yH*r - beware` · `يَحْذَرُ` · 11 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfs - themselves` · `نَفْس` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>md - was distance` · `أَمَد` · 1 shared ayah
+- `AtqY - fear` · `اتَّقَى` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `nfs - themselves` · `نفس` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>md - was distance` · `أمد` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

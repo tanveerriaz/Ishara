@@ -2,12 +2,42 @@
 type: word
 lemma: "لِسان"
 slug: "lsAn - tongues"
+root: "lsn"
+root_ar: "لسن"
 surah_count: 18
 ayah_count: 24
+occurrence_count: 25
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لِسان", "لسان"]
 ---
 
 # lsAn - tongues
+
+## At a glance
+
+- **Counts:** 18 surahs · 24 ayahs · 25 occurrences · 23 written forms
+- **Root:** `لسن` — across all its lemmas the root occurs in 24 ayahs (18 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `qAl - say` · `قالَ` · 6 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 3 shared ayahs
+- `Erby - arabic` · `عَرَبِيّ` · 3 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `qwl - say` · `قول` · 6 shared ayahs
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `Erb - bedouins` · `عرب` · 4 shared ayahs
 
 ## Graph connections
 

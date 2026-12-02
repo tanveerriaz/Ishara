@@ -2,12 +2,49 @@
 type: word
 lemma: "عَشَرَة"
 slug: "E$rp - ten days"
+root: "E$r"
+root_ar: "عشر"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَشَرَة", "عشرة"]
 ---
 
 # E$rp - ten days
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `عشر` — across all its lemmas the root occurs in 26 ayahs (19 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E$r - ten` · `عَشْر` · 7 ayahs
+- `E$r - ten 2` · `عَشَر` · 4 ayahs
+- `E$yrt - kindred` · `عَشِيرَت` · 3 ayahs
+- `E$rp - twelve` · `عَشْرَة` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `SyAm - fasting` · `صِيام` · 2 shared ayahs
+- `vlAvp - three` · `ثَلاثَة` · 2 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `Swm - fasting` · `صوم` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `vlv - three` · `ثلث` · 2 shared ayahs
+- `wjd - we found` · `وجد` · 2 shared ayahs
 
 ## Graph connections
 

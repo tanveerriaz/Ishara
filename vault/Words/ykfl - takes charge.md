@@ -2,12 +2,46 @@
 type: word
 lemma: "يَكْفُلُ"
 slug: "ykfl - takes charge"
+root: "kfl"
+root_ar: "كفل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَكْفُلُ", "يكفل"]
 ---
 
 # ykfl - takes charge
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `كفل` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `kfl - dhul-kifl` · `كِفْل` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 2 shared ayahs
+- `dl - direct you` · `دَلَّ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `>lqY - throw` · `أَلْقَى` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 2 shared ayahs
+- `dll - direct you` · `دلل` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

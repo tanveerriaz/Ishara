@@ -2,12 +2,42 @@
 type: word
 lemma: "جَحِيم"
 slug: "jHym - hellfire"
+root: "jHm"
+root_ar: "جحم"
 surah_count: 18
 ayah_count: 26
+occurrence_count: 26
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["جَحِيم", "جحيم"]
 ---
 
 # jHym - hellfire
+
+## At a glance
+
+- **Counts:** 18 surahs · 26 ayahs · 26 occurrences · 6 written forms
+- **Root:** `جحم` — across all its lemmas the root occurs in 26 ayahs (18 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>SHAb - companions` · `أَصْحاب` · 6 shared ayahs
+- `Ayp - signs` · `آيَة` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 3 shared ayahs
+- `k*b - denied` · `كَذَّبَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `SHb - companion` · `صحب` · 6 shared ayahs
+- `>yy - signs` · `أيي` · 4 shared ayahs
+- `Sly - burn therein` · `صلي` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `E*b - punishment` · `عذب` · 3 shared ayahs
 
 ## Graph connections
 

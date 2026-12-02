@@ -2,12 +2,42 @@
 type: word
 lemma: "أَطْفَأَ"
 slug: ">Tf> - extinguish"
+root: "Tf>"
+root_ar: "طفأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَطْفَأَ", "أطفأ"]
 ---
 
 # >Tf> - extinguish
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `طفأ` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>fwAh - mouths` · `أَفْواه` · 2 shared ayahs
+- `>rAd - he intends` · `أَرادَ` · 2 shared ayahs
+- `kAfr - disbelievers` · `كافِر` · 2 shared ayahs
+- `krh - dislike it` · `كَرِهَ` · 2 shared ayahs
+- `nwr - light` · `نُور` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `fwh - mouths` · `فوه` · 2 shared ayahs
+- `krh - dislike it` · `كره` · 2 shared ayahs
 
 ## Graph connections
 

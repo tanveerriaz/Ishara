@@ -2,12 +2,50 @@
 type: word
 lemma: "أَخَذَ"
 slug: ">x* - we took"
+root: ">x*"
+root_ar: "أخذ"
 surah_count: 41
 ayah_count: 114
+occurrence_count: 127
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَخَذَ", "أخذ"]
 ---
 
 # >x* - we took
+
+## At a glance
+
+- **Counts:** 41 surahs · 114 ayahs · 127 occurrences · 69 written forms
+- **Root:** `أخذ` — across all its lemmas the root occurs in 244 ayahs (55 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Atx* - take` · `اتَّخَذَ` · 118 ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 7 ayahs
+- `>x* - seizure` · `أَخْذ` · 5 ayahs
+- `Ax* - take it` · `آخِذ` · 3 ayahs
+- `mtx* - take` · `مُتَّخِذ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 28 shared ayahs
+- `qAl - say` · `قالَ` · 27 shared ayahs
+- `AtY - give` · `آتَى` · 17 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 16 shared ayahs
+- `myvAq - covenant` · `مِيثاق` · 14 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 39 shared ayahs
+- `kwn - is` · `كون` · 32 shared ayahs
+- `qwl - say` · `قول` · 27 shared ayahs
+- `>ty - give` · `أتي` · 23 shared ayahs
+- `qwm - upright` · `قوم` · 20 shared ayahs
 
 ## Graph connections
 

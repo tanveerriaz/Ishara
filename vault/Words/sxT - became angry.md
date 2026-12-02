@@ -2,12 +2,42 @@
 type: word
 lemma: "سَخِطَ"
 slug: "sxT - became angry"
+root: "sxT"
+root_ar: "سخط"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَخِطَ", "سخط"]
 ---
 
 # sxT - became angry
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 2 written forms
+- **Root:** `سخط` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>ETY - they given` · `أَعْطَى` · 1 shared ayah
+- `E*Ab - punishment` · `عَذاب` · 1 shared ayah
+- `Sdqp - charities` · `صَدَقَة` · 1 shared ayah
+- `b}s - wretched` · `بِئْسَ` · 1 shared ayah
+- `kfr - disbelieved` · `كَفَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 1 shared ayah
+- `ETw - gift` · `عطو` · 1 shared ayah
+- `Sdq - truthful` · `صدق` · 1 shared ayah
+- `allah - God` · `الله` · 1 shared ayah
+- `b>s - wretched` · `بأس` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "مَهْد"
 slug: "mhd - cradle"
+root: "mhd"
+root_ar: "مهد"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَهْد", "مهد"]
 ---
 
 # mhd - cradle
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `مهد` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mhAd - resting place` · `مِهاد` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `klm - spoke` · `كَلَّمَ` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>xrj - brings forth` · `أَخْرَجَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `klm - words` · `كلم` · 3 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `jEl - we made` · `جعل` · 2 shared ayahs
+- `kwn - is` · `كون` · 2 shared ayahs
 
 ## Graph connections
 

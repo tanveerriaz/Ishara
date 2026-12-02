@@ -2,12 +2,42 @@
 type: word
 lemma: "أَلِيم"
 slug: ">lym - painful"
+root: ">lm"
+root_ar: "ألم"
 surah_count: 42
 ayah_count: 72
+occurrence_count: 72
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَلِيم", "أليم"]
 ---
 
 # >lym - painful
+
+## At a glance
+
+- **Counts:** 42 surahs · 72 ayahs · 72 occurrences · 11 written forms
+- **Root:** `ألم` — across all its lemmas the root occurs in 73 ayahs (42 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 70 shared ayahs
+- `qAl - say` · `قالَ` · 16 shared ayahs
+- `Amn - believe` · `آمَنَ` · 15 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 15 shared ayahs
+- `Ayp - signs` · `آيَة` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `E*b - punishment` · `عذب` · 70 shared ayahs
+- `allah - God` · `الله` · 35 shared ayahs
+- `kfr - disbelieve` · `كفر` · 22 shared ayahs
+- `>mn - believe` · `أمن` · 18 shared ayahs
+- `>yy - signs` · `أيي` · 16 shared ayahs
 
 ## Graph connections
 

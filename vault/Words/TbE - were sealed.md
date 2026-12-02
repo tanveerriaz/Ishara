@@ -2,12 +2,42 @@
 type: word
 lemma: "طَبَعَ"
 slug: "TbE - were sealed"
+root: "TbE"
+root_ar: "طبع"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["طَبَعَ", "طبع"]
 ---
 
 # TbE - were sealed
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 7 written forms
+- **Root:** `طبع` — across all its lemmas the root occurs in 11 ayahs (9 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qlb - hearts` · `قَلْب` · 11 shared ayahs
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qlb - hearts` · `قلب` · 11 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
 
 ## Graph connections
 

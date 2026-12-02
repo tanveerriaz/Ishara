@@ -2,12 +2,47 @@
 type: word
 lemma: "صُور"
 slug: "Swr - trumpet"
+root: "Swr"
+root_ar: "صور"
 surah_count: 10
 ayah_count: 10
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صُور", "صور"]
 ---
 
 # Swr - trumpet
+
+## At a glance
+
+- **Counts:** 10 surahs · 10 ayahs · 10 occurrences · 2 written forms
+- **Root:** `صور` — across all its lemmas the root occurs in 17 ayahs (17 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Swr - shapes you` · `صَوَّرَ` · 4 ayahs
+- `Swrp - forms` · `صُورَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nfx - will blown` · `نَفَخَ` · 10 shared ayahs
+- `ywm - day` · `يَوْم` · 7 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+- `smA' - heavens` · `سَماء` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nfx - will blown` · `نفخ` · 10 shared ayahs
+- `ywm - day` · `يوم` · 7 shared ayahs
+- `>rD - earth` · `أرض` · 3 shared ayahs
+- `smw - name` · `سمو` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

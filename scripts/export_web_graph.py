@@ -364,8 +364,13 @@ def write_neighborhoods(nodes: list[dict], links: list[dict], meta: dict) -> Non
         )
 
 
+# Fields that live only in the compact search index, not in graph.json / neighborhoods.
+# (`lemma` stays in graph.json / neighborhoods: the 3D view draws Arabic labels from it.)
+SEARCH_ONLY_FIELDS = {"searchText"}
+
+
 def slim_node(node: dict) -> dict:
-    return {k: v for k, v in node.items() if k != "searchText"}
+    return {k: v for k, v in node.items() if k not in SEARCH_ONLY_FIELDS}
 
 
 VERSE_BLOCK = re.compile(
@@ -444,6 +449,10 @@ def wikilinks(body: str) -> list[str]:
 
 def strip_md_noise(body: str) -> str:
     # Keep readable Qur’an content; drop vault/tooling chrome
+    # "At a glance" + "Top related …" are vault-only (counts and co-occurrence lists written by
+    # build_full_quran_vault.py). The web NotePanel renders word/root notes from structured fields,
+    # never from `html`, so shipping them would only add ~4 MB to the static site.
+    body = re.sub(r"(?ms)^## At a glance\n.*?(?=^## )", "", body)
     body = re.sub(r"^Open \*\*Local graph\*\*.*$", "", body, flags=re.M)
     body = re.sub(r"(?i)obsidian", "", body)
     body = re.sub(r"(?im)^.*(github\.com|quran-gbrain|OPEN-IN-OBSIDIAN).*$", "", body)
@@ -593,7 +602,7 @@ def main() -> None:
             print("Building gloss→Urdu highlight map…")
             gloss_map = build_gloss_urdu_map(full_verses)
             gloss_map_path.write_text(
-                json.dumps(gloss_map, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps(gloss_map, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
             )
             print(f"  {len(gloss_map)} gloss stems → {gloss_map_path}")
             for slug, verses in full_verses.items():
@@ -884,9 +893,13 @@ def main() -> None:
     (OUT / "graph.json").write_text(json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     write_neighborhoods(nodes, links, graph_meta)
 
-    # Compact search index (ids + searchText only) — full graph also works
-    search_docs = [
-        {
+    # Compact search index (ids + searchText only) — full graph also works.
+    # `lemma` (Arabic lemma / root from vault front matter) is optional: the UI uses it
+    # only to tell apart results whose English label and Buckwalter head are identical
+    # (see web/src/searchLabels.ts, scripts/audit_search_labels.py). It is not searched.
+    search_docs = []
+    for n in nodes:
+        doc = {
             "id": n["id"],
             "slug": n["slug"],
             "type": n["type"],
@@ -894,8 +907,9 @@ def main() -> None:
             "title": n["title"],
             "searchText": n["searchText"],
         }
-        for n in nodes
-    ]
+        if n.get("lemma"):
+            doc["lemma"] = n["lemma"]
+        search_docs.append(doc)
     (OUT / "search.json").write_text(json.dumps(search_docs, ensure_ascii=False), encoding="utf-8")
 
     print(f"Exported {len(nodes)} nodes, {len(links)} links → {OUT}")

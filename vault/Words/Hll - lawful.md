@@ -2,12 +2,49 @@
 type: word
 lemma: "حَلَلْ"
 slug: "Hll - lawful"
+root: "Hll"
+root_ar: "حلل"
 surah_count: 9
 ayah_count: 13
+occurrence_count: 14
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَلَلْ", "حلل"]
 ---
 
 # Hll - lawful
+
+## At a glance
+
+- **Counts:** 9 surahs · 13 ayahs · 14 occurrences · 10 written forms
+- **Root:** `حلل` — across all its lemmas the root occurs in 43 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Hl - made lawful` · `أَحَلَّ` · 18 ayahs
+- `HlAl - lawful` · `حَلال` · 6 ayahs
+- `Hl - lawful` · `حِلّ` · 4 ayahs
+- `mHl - its destination` · `مَحِلّ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 5 shared ayahs
+- `>tY - comes them` · `أَتَى` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+- `>y - o you` · `أَيّ` · 3 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 8 shared ayahs
+- `>ty - give` · `أتي` · 6 shared ayahs
+- `qwm - upright` · `قوم` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `$y> - thing` · `شيأ` · 4 shared ayahs
 
 ## Graph connections
 

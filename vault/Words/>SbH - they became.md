@@ -2,12 +2,48 @@
 type: word
 lemma: "أَصْبَحَ"
 slug: ">SbH - they became"
+root: "SbH"
+root_ar: "صبح"
 surah_count: 17
 ayah_count: 28
+occurrence_count: 28
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَصْبَحَ", "أصبح"]
 ---
 
 # >SbH - they became
+
+## At a glance
+
+- **Counts:** 17 surahs · 28 ayahs · 28 occurrences · 14 written forms
+- **Root:** `صبح` — across all its lemmas the root occurs in 43 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mSbH - morning` · `مُصْبِح` · 5 ayahs
+- `SbH - morning` · `صُبْح` · 4 ayahs
+- `mSbAH - lamp` · `مِصْباح` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 9 shared ayahs
+- `>x* - we took` · `أَخَذَ` · 5 shared ayahs
+- `dAr - home` · `دار` · 5 shared ayahs
+- `jAvm - fallen prone` · `جاثِم` · 5 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `qwl - say` · `قول` · 9 shared ayahs
+- `dwr - home` · `دور` · 6 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `>mn - believe` · `أمن` · 5 shared ayahs
 
 ## Graph connections
 

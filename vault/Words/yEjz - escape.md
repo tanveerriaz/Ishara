@@ -2,12 +2,47 @@
 type: word
 lemma: "يُعْجِزَ"
 slug: "yEjz - escape"
+root: "Ejz"
+root_ar: "عجز"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يُعْجِزَ", "يعجز"]
 ---
 
 # yEjz - escape
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 4 occurrences · 4 written forms
+- **Root:** `عجز` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mEjz - can escape` · `مُعْجِز` · 12 ayahs
+- `Ejwz - old woman` · `عَجُوز` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>$d - stronger` · `أَشَدّ` · 1 shared ayah
+- `EAqbp - end` · `عاقِبَة` · 1 shared ayah
+- `Elym - all-knower` · `عَلِيم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `$dd - severe` · `شدد` · 1 shared ayah
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

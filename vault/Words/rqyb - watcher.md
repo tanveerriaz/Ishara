@@ -2,12 +2,47 @@
 type: word
 lemma: "رَقِيب"
 slug: "rqyb - watcher"
+root: "rqb"
+root_ar: "رقب"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَقِيب", "رقيب"]
 ---
 
 # rqyb - watcher
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `رقب` — across all its lemmas the root occurs in 20 ayahs (14 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rqbp - slave` · `رَقَبَة` · 7 ayahs
+- `Artqb - watch` · `ارْتَقِبْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `kl - every` · `كُلّ` · 2 shared ayahs
+- `nsA' - women` · `نِساء` · 2 shared ayahs
+- `rb - lord` · `رَبّ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 4 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `kll - every` · `كلل` · 2 shared ayahs
+- `nsw - women` · `نسو` · 2 shared ayahs
 
 ## Graph connections
 

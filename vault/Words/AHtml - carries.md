@@ -2,12 +2,49 @@
 type: word
 lemma: "احْتَمَلَ"
 slug: "AHtml - carries"
+root: "Hml"
+root_ar: "حمل"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["احْتَمَلَ", "احتمل"]
 ---
 
 # AHtml - carries
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 3 written forms
+- **Root:** `حمل` — across all its lemmas the root occurs in 50 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Hml - will bear` · `حَمَلَ` · 37 ayahs
+- `Hml - burden` · `حَمْل` · 5 ayahs
+- `Hml - lay us` · `حُمِّلَ` · 4 ayahs
+- `Hml - load` · `حِمْل` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 2 shared ayahs
+- `bhtAn - slander` · `بُهْتان` · 2 shared ayahs
+- `mbyn - clear` · `مُبِين` · 2 shared ayahs
+- `*hb - go` · `ذَهَبَ` · 1 shared ayah
+- `>nzl - was revealed` · `أَنزَلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>vm - sin` · `أثم` · 2 shared ayahs
+- `bht - slander` · `بهت` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
+- `ksb - earn` · `كسب` · 2 shared ayahs
+- `*hb - go` · `ذهب` · 1 shared ayah
 
 ## Graph connections
 

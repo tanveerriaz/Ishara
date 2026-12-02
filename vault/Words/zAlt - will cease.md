@@ -2,12 +2,42 @@
 type: word
 lemma: "زالَت"
 slug: "zAlt - will cease"
+root: "zyl"
+root_ar: "زيل"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زالَت", "زالت"]
 ---
 
 # zAlt - will cease
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 8 occurrences · 5 written forms
+- **Root:** `زيل` — across all its lemmas the root occurs in 10 ayahs (10 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `jEl - we made` · `جَعَلَ` · 3 shared ayahs
+- `$A' - he wills` · `شاءَ` · 2 shared ayahs
+- `>tY - comes them` · `أَتَى` · 2 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 2 shared ayahs
+- `nAs - people` · `ناس` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `jEl - we made` · `جعل` · 3 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
 
 ## Graph connections
 

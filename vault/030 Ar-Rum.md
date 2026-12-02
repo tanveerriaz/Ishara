@@ -14,31 +14,31 @@ The Romans · 60 ayahs
 
 ## Words in this surah (graph)
 
-- [[qym - right]] — `قَيِّم` · right
-- [[bd> - originates]] — `بَدَأَ` · originates
-- [[>vAr - plough]] — `أَثارُ` · plough
-- [[bsT - extends]] — `بَسَطَ` · extends
-- [[mnyb - turning]] — `مُنِيب` · turning
-- [[>smE - cause hear]] — `أَسْمَعَ` · cause hear
-- [[sAr - travel]] — `سارَ` · travel
-- [[>jl - term]] — `أَجَل` · term
+- [[allah - God]] — `الله` · God
+- [[Ayp - signs]] — `آيَة` · signs
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kAn - is]] — `كانَ` · is
+- [[nAs - people]] — `ناس` · people
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[bEd - after]] — `بَعْد` · after
+- [[ywm - day]] — `يَوْم` · day
+- [[Elm - know]] — `عَلِمَ` · know
+- [[qbl - before]] — `قَبْل` · before
+- [[qwm - people]] — `قَوْم` · people
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[rHmp - mercy]] — `رَحْمَة` · mercy
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[>*Aq - surely]] — `أَذاقَ` · surely
 - [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEwp - call]] — `دَعْوَة` · call
-- [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[nZr - see]] — `نَظَرَ` · see
-- [[snyn - years]] — `سِنِين` · years
-- [[qAm - stand]] — `قامَ` · stand
-- [[ytfkr - reflect]] — `يَتَفَكَّرُ` · reflect
-- [[glb - overcame]] — `غَلَبُ` · overcame
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[skn - dwell]] — `سَكَنَ` · dwell
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[Astxf - you find light]] — `اسْتَخَفَّ` · you find light
-- [[lyl - night]] — `لَيْل` · night
+- [[>kvr - them]] — `أَكْثَر` · them
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtY - give]] — `آتَى` · give
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Hq - truth]] — `حَقّ` · truth
+- [[kl - every]] — `كُلّ` · every
 
 ## Roots
 

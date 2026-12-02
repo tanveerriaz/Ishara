@@ -2,12 +2,42 @@
 type: word
 lemma: "حَبْل"
 slug: "Hbl - rope"
+root: "Hbl"
+root_ar: "حبل"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَبْل", "حبل"]
 ---
 
 # Hbl - rope
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 7 occurrences · 7 written forms
+- **Root:** `حبل` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `ESw - staff` · `عصو` · 2 shared ayahs
+- `Edw - enemy` · `عدو` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

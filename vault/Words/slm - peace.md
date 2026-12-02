@@ -2,12 +2,50 @@
 type: word
 lemma: "سَلَم"
 slug: "slm - peace"
+root: "slm"
+root_ar: "سلم"
 surah_count: 3
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَلَم", "سلم"]
 ---
 
 # slm - peace
+
+## At a glance
+
+- **Counts:** 3 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `سلم` — across all its lemmas the root occurs in 127 ayahs (48 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mslm - muslims` · `مُسْلِم` · 39 ayahs
+- `slAm - peace` · `سَلام` · 39 ayahs
+- `>slm - submits` · `أَسْلَمَ` · 19 ayahs
+- `<slAm - pretense islam` · `إِسْلام` · 8 ayahs
+- `slm - you pay` · `سَلَّمَ` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 4 shared ayahs
+- `AEtzl - they withdraw you` · `اعْتَزَلَ` · 2 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 2 shared ayahs
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `lqy - meeting` · `لقي` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `Ezl - they withdraw you` · `عزل` · 2 shared ayahs
+- `byn - clear` · `بين` · 2 shared ayahs
 
 ## Graph connections
 

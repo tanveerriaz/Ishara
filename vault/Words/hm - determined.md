@@ -2,12 +2,42 @@
 type: word
 lemma: "هَمَّ"
 slug: "hm - determined"
+root: "hmm"
+root_ar: "همم"
 surah_count: 6
 ayah_count: 7
+occurrence_count: 8
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["هَمَّ", "هم"]
 ---
 
 # hm - determined
+
+## At a glance
+
+- **Counts:** 6 surahs · 7 ayahs · 8 occurrences · 7 written forms
+- **Root:** `همم` — across all its lemmas the root occurs in 8 ayahs (6 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 3 shared ayahs
+- `rswl - messenger` · `رَسُول` · 3 shared ayahs
+- `TA}fp - group` · `طائِفَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `rsl - messenger` · `رسل` · 3 shared ayahs
 
 ## Graph connections
 

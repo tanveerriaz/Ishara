@@ -14,31 +14,31 @@ The Thunder · 43 ayahs
 
 ## Words in this surah (graph)
 
-- [[>EmY - blind]] — `أَعْمَى` · blind
-- [[AbtgA' - seeking]] — `ابْتِغاء` · seeking
-- [[frH - rejoice]] — `فَرِحَ` · rejoice
-- [[hAd - guide]] — `هاد` · guide
-- [[mkr - plan]] — `مَكْر` · plan
-- [[ySl - joined]] — `يَصِلُ` · joined
-- [[>kl - its harvest]] — `أُكُل` · its harvest
-- [[nqDt - break]] — `نَقَضَتْ` · break
-- [[xlq - creation]] — `خَلْق` · creation
-- [[Zl - shade]] — `ظِلّ` · shade
-- [[mAb - place return]] — `مَآب` · place return
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[Enq - necks]] — `عُنُق` · necks
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
-- [[mkr - plotted]] — `مَكَرَ` · plotted
+- [[allah - God]] — `الله` · God
+- [[rb - lord]] — `رَبّ` · lord
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kl - every]] — `كُلّ` · every
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[Ayp - signs]] — `آيَة` · signs
+- [[qAl - say]] — `قالَ` · say
+- [[$A' - he wills]] — `شاءَ` · he wills
 - [[dAr - home]] — `دار` · home
-- [[byn - between them]] — `بَيْن` · between them
-- [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[brq - lightning]] — `بَرْق` · lightning
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wEd - promise]] — `وَعْد` · promise
-- [[qArEp - striking calamity]] — `قارِعَة` · striking calamity
+- [[ktAb - book]] — `كِتاب` · book
+- [[qbl - before]] — `قَبْل` · before
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hq - truth]] — `حَقّ` · truth
+- [[HsAb - account]] — `حِساب` · account
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[nAs - people]] — `ناس` · people
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[qwm - people]] — `قَوْم` · people
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[sw' - evil]] — `سُوء` · evil
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>mr - command]] — `أَمْر` · command
+- [[>mr - enjoin]] — `أَمَرَ` · enjoin
 
 ## Roots
 

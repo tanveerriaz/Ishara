@@ -2,12 +2,42 @@
 type: word
 lemma: "وَسْوَسَ"
 slug: "wsws - then whispered"
+root: "wsws"
+root_ar: "وسوس"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَسْوَسَ", "وسوس"]
 ---
 
 # wsws - then whispered
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `وسوس` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$jrp - tree` · `شَجَرَة` · 2 shared ayahs
+- `$yTAn - shaitaan` · `شَيْطان` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<nsAn - man` · `إِنسان` · 1 shared ayah
+- `>qrb - nearer` · `أَقْرَب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 2 shared ayahs
+- `$jr - tree` · `شجر` · 2 shared ayahs
+- `>ns - people` · `أنس` · 2 shared ayahs
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
 
 ## Graph connections
 

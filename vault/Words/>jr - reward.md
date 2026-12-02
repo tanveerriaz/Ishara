@@ -2,12 +2,42 @@
 type: word
 lemma: "أَجْر"
 slug: ">jr - reward"
+root: ">jr"
+root_ar: "أجر"
 surah_count: 39
 ayah_count: 97
+occurrence_count: 105
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَجْر", "أجر"]
 ---
 
 # >jr - reward
+
+## At a glance
+
+- **Counts:** 39 surahs · 97 ayahs · 105 occurrences · 32 written forms
+- **Root:** `أجر` — across all its lemmas the root occurs in 99 ayahs (39 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 25 shared ayahs
+- `AtY - give` · `آتَى` · 22 shared ayahs
+- `Eml - do` · `عَمِلَ` · 20 shared ayahs
+- `s>l - ask` · `سَأَلَ` · 19 shared ayahs
+- `EZym - great` · `عَظِيم` · 18 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 53 shared ayahs
+- `>mn - believe` · `أمن` · 35 shared ayahs
+- `Eml - do` · `عمل` · 24 shared ayahs
+- `SlH - righteous deeds` · `صلح` · 24 shared ayahs
+- `>ty - give` · `أتي` · 23 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "شَيْطان"
 slug: "$yTAn - shaitaan"
+root: "$Tn"
+root_ar: "شطن"
 surah_count: 36
 ayah_count: 78
+occurrence_count: 88
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["شَيْطان", "شيطان"]
 ---
 
 # $yTAn - shaitaan
+
+## At a glance
+
+- **Counts:** 36 surahs · 78 ayahs · 88 occurrences · 18 written forms
+- **Root:** `شطن` — across all its lemmas the root occurs in 78 ayahs (36 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 20 shared ayahs
+- `kAn - is` · `كانَ` · 18 shared ayahs
+- `rb - lord` · `رَبّ` · 13 shared ayahs
+- `Edw - enemy` · `عَدُوّ` · 12 shared ayahs
+- `mbyn - clear` · `مُبِين` · 10 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 28 shared ayahs
+- `qwl - say` · `قول` · 22 shared ayahs
+- `kwn - is` · `كون` · 18 shared ayahs
+- `byn - clear` · `بين` · 15 shared ayahs
+- `Edw - enemy` · `عدو` · 13 shared ayahs
 
 ## Graph connections
 

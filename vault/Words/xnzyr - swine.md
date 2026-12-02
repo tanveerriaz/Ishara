@@ -2,12 +2,42 @@
 type: word
 lemma: "خِنزِير"
 slug: "xnzyr - swine"
+root: "xnzr"
+root_ar: "خنزر"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خِنزِير", "خنزير"]
 ---
 
 # xnzyr - swine
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 5 occurrences · 3 written forms
+- **Root:** `خنزر` — across all its lemmas the root occurs in 5 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - dedicated` · `أُهِلَّ` · 4 shared ayahs
+- `ADTr - forced` · `اضْطُرَّ` · 4 shared ayahs
+- `dm - blood` · `دَم` · 4 shared ayahs
+- `gfwr - oft-forgiving` · `غَفُور` · 4 shared ayahs
+- `gyr - without` · `غَيْر` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `Drr - adversity` · `ضرر` · 4 shared ayahs
+- `Hrm - al-haraam` · `حرم` · 4 shared ayahs
+- `dmw - blood` · `دمو` · 4 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 4 shared ayahs
 
 ## Graph connections
 

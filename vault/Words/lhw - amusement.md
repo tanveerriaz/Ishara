@@ -2,12 +2,46 @@
 type: word
 lemma: "لَهْو"
 slug: "lhw - amusement"
+root: "lhw"
+root_ar: "لهو"
 surah_count: 8
 ayah_count: 9
+occurrence_count: 10
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَهْو", "لهو"]
 ---
 
 # lhw - amusement
+
+## At a glance
+
+- **Counts:** 8 surahs · 9 ayahs · 10 occurrences · 9 written forms
+- **Root:** `لهو` — across all its lemmas the root occurs in 15 ayahs (13 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lhY - diverted them` · `أَلْهَى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `HyAp - life` · `حَياة` · 6 shared ayahs
+- `dnyA - world` · `دُنْيا` · 6 shared ayahs
+- `lEb - play` · `لَعِب` · 6 shared ayahs
+- `kAn - is` · `كانَ` · 5 shared ayahs
+- `Atx* - take` · `اتَّخَذَ` · 4 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hyy - life` · `حيي` · 6 shared ayahs
+- `dnw - world` · `دنو` · 6 shared ayahs
+- `lEb - play` · `لعب` · 6 shared ayahs
+- `kwn - is` · `كون` · 5 shared ayahs
+- `>x* - take` · `أخذ` · 4 shared ayahs
 
 ## Graph connections
 

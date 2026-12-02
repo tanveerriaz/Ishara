@@ -2,12 +2,46 @@
 type: word
 lemma: "رَجِيم"
 slug: "rjym - accursed"
+root: "rjm"
+root_ar: "رجم"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رَجِيم", "رجيم"]
 ---
 
 # rjym - accursed
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 4 written forms
+- **Root:** `رجم` — across all its lemmas the root occurs in 14 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `rjm - surely` · `رَجَمْ` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$yTAn - shaitaan` · `شَيْطان` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `xrj - come forth` · `خَرَجَ` · 2 shared ayahs
+- `*kr - male` · `ذَكَر` · 1 shared ayah
+- `*ryp - offspring` · `ذُرِّيَّة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `$Tn - shaitaan` · `شطن` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `Ew* - seek refuge` · `عوذ` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `xrj - brings forth` · `خرج` · 2 shared ayahs
 
 ## Graph connections
 

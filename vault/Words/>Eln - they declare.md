@@ -2,12 +2,46 @@
 type: word
 lemma: "أَعْلَن"
 slug: ">Eln - they declare"
+root: "Eln"
+root_ar: "علن"
 surah_count: 10
 ayah_count: 12
+occurrence_count: 12
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَعْلَن", "أعلن"]
 ---
 
 # >Eln - they declare
+
+## At a glance
+
+- **Counts:** 10 surahs · 12 ayahs · 12 occurrences · 7 written forms
+- **Root:** `علن` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `ElAnyp - openly` · `عَلانِيَة` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 10 shared ayahs
+- `>sr - they conceal` · `أَسَرَّ` · 8 shared ayahs
+- `Sdr - breasts` · `صَدْر` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 4 shared ayahs
+- `>rD - earth` · `أَرْض` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 11 shared ayahs
+- `srr - secretly` · `سرر` · 8 shared ayahs
+- `allah - God` · `الله` · 7 shared ayahs
+- `Sdr - breasts` · `صدر` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 4 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "صاحِبَة"
 slug: "SAHbp - wife"
+root: "SHb"
+root_ar: "صحب"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صاحِبَة", "صاحبة"]
 ---
 
 # SAHbp - wife
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `صحب` — across all its lemmas the root occurs in 89 ayahs (47 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>SHAb - companions` · `أَصْحاب` · 70 ayahs
+- `SAHb - companion` · `صاحِب` · 12 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wld - children` · `وَلَد` · 2 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `>rD - earth` · `أَرْض` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `Atx* - take` · `اتَّخَذَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `wld - children` · `ولد` · 2 shared ayahs
+- `$y> - thing` · `شيأ` · 1 shared ayah
+- `>rD - earth` · `أرض` · 1 shared ayah
+- `>x* - take` · `أخذ` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
 
 ## Graph connections
 

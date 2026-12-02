@@ -2,12 +2,42 @@
 type: word
 lemma: "صابِئ"
 slug: "SAb} - sabians"
+root: "Sb>"
+root_ar: "صبأ"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["صابِئ", "صابئ"]
 ---
 
 # SAb} - sabians
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `صبأ` — across all its lemmas the root occurs in 3 ayahs (3 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+- `hAd - jews` · `هادُ` · 3 shared ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `Axr - hereafter` · `آخِر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `hwd - jews` · `هود` · 3 shared ayahs
+- `nSr - christians` · `نصر` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "زُلْفَى"
 slug: "zlfY - position"
+root: "zlf"
+root_ar: "زلف"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["زُلْفَى", "زلفى"]
 ---
 
 # zlfY - position
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 2 written forms
+- **Root:** `زلف` — across all its lemmas the root occurs in 10 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>zlft - brought near` · `أُزْلِفَتْ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 3 shared ayahs
+- `Hsn - good 2` · `حُسْن` · 2 shared ayahs
+- `mAb - place return` · `مَآب` · 2 shared ayahs
+- `qrb - both offered` · `قَرَّبَ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `End - near` · `عند` · 3 shared ayahs
+- `>wb - place return` · `أوب` · 2 shared ayahs
+- `Hsn - good` · `حسن` · 2 shared ayahs
+- `qrb - near` · `قرب` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 1 shared ayah
 
 ## Graph connections
 

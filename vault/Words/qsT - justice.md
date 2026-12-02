@@ -2,12 +2,47 @@
 type: word
 lemma: "قِسْط"
 slug: "qsT - justice"
+root: "qsT"
+root_ar: "قسط"
 surah_count: 10
 ayah_count: 15
+occurrence_count: 15
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قِسْط", "قسط"]
 ---
 
 # qsT - justice
+
+## At a glance
+
+- **Counts:** 10 surahs · 15 ayahs · 15 occurrences · 4 written forms
+- **Root:** `قسط` — across all its lemmas the root occurs in 22 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mqsT - act justly` · `مُقْسِط` · 3 ayahs
+- `tqsT - act justly` · `تُقْسِطُ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 6 shared ayahs
+- `myzAn - scales` · `مِيزان` · 5 shared ayahs
+- `nfs - themselves` · `نَفْس` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 3 shared ayahs
+- `Amn - believe` · `آمَنَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 9 shared ayahs
+- `qwm - upright` · `قوم` · 9 shared ayahs
+- `kwn - is` · `كون` · 6 shared ayahs
+- `wzn - scales` · `وزن` · 5 shared ayahs
+- `byn - clear` · `بين` · 4 shared ayahs
 
 ## Graph connections
 

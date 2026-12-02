@@ -2,12 +2,49 @@
 type: word
 lemma: "عَذْب"
 slug: "E*b - palatable"
+root: "E*b"
+root_ar: "عذب"
 surah_count: 2
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَذْب", "عذب"]
 ---
 
 # E*b - palatable
+
+## At a glance
+
+- **Counts:** 2 surahs · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `عذب` — across all its lemmas the root occurs in 336 ayahs (68 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `E*Ab - punishment` · `عَذاب` · 306 ayahs
+- `E*b - punishes` · `عَذَّبَ` · 38 ayahs
+- `mE*b - punish them` · `مُعَذِّب` · 4 ayahs
+- `mE*b - will punished` · `مُعَذَّب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>jAj - bitter` · `أُجاج` · 2 shared ayahs
+- `bHr - sea` · `بَحْر` · 2 shared ayahs
+- `frAt - sweet` · `فُرات` · 2 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 1 shared ayah
+- `$rAb - drink` · `شَراب` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>jj - bitter` · `أجج` · 2 shared ayahs
+- `bHr - sea` · `بحر` · 2 shared ayahs
+- `frt - sweet` · `فرت` · 2 shared ayahs
+- `$kr - gratitude` · `شكر` · 1 shared ayah
+- `$rb - drink` · `شرب` · 1 shared ayah
 
 ## Graph connections
 

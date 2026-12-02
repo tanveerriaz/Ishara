@@ -2,12 +2,47 @@
 type: word
 lemma: "مُبْطِل"
 slug: "mbTl - falsifiers"
+root: "bTl"
+root_ar: "بطل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مُبْطِل", "مبطل"]
 ---
 
 # mbTl - falsifiers
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 2 written forms
+- **Root:** `بطل` — across all its lemmas the root occurs in 34 ayahs (24 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bATl - falsehood` · `باطِل` · 25 ayahs
+- `ybTl - render vain` · `يُبْطِلَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qbl - before` · `قَبْل` · 3 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `jA' - came them` · `جاءَ` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qbl - before` · `قبل` · 3 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `jy> - came them` · `جيأ` · 2 shared ayahs
 
 ## Graph connections
 

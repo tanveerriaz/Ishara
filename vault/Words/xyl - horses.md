@@ -2,12 +2,46 @@
 type: word
 lemma: "خَيْل"
 slug: "xyl - horses"
+root: "xyl"
+root_ar: "خيل"
 surah_count: 5
 ayah_count: 5
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["خَيْل", "خيل"]
 ---
 
 # xyl - horses
+
+## At a glance
+
+- **Counts:** 5 surahs · 5 ayahs · 5 occurrences · 5 written forms
+- **Root:** `خيل` — across all its lemmas the root occurs in 9 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mxtAl - proud` · `مُخْتال` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `AstTAE - they able` · `اسْتَطاعَ` · 2 shared ayahs
+- `Elm - know` · `عَلِمَ` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$hwp - passions` · `شَهَوَة` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `TwE - obey` · `طوع` · 2 shared ayahs
+- `rkb - embark` · `ركب` · 2 shared ayahs
 
 ## Graph connections
 

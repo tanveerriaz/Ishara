@@ -2,12 +2,46 @@
 type: word
 lemma: "مَكَّ"
 slug: "mk - we established"
+root: "mkn"
+root_ar: "مكن"
 surah_count: 8
 ayah_count: 11
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَكَّ", "مك"]
 ---
 
 # mk - we established
+
+## At a glance
+
+- **Counts:** 8 surahs · 11 ayahs · 13 occurrences · 9 written forms
+- **Root:** `مكن` — across all its lemmas the root occurs in 16 ayahs (12 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mkyn - firmly established` · `مَكِين` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>rD - earth` · `أَرْض` · 9 shared ayahs
+- `$Y' - thing` · `شَىْء` · 4 shared ayahs
+- `jEl - we made` · `جَعَلَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>kvr - them` · `أَكْثَر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>rD - earth` · `أرض` · 9 shared ayahs
+- `$y> - thing` · `شيأ` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `jEl - we made` · `جعل` · 4 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

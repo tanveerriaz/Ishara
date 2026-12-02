@@ -2,12 +2,48 @@
 type: word
 lemma: "يَتَمَنَّ"
 slug: "ytmn - then wish"
+root: "mny"
+root_ar: "مني"
 surah_count: 4
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَمَنَّ", "يتمن"]
 ---
 
 # ytmn - then wish
+
+## At a glance
+
+- **Counts:** 4 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `مني` — across all its lemmas the root occurs in 19 ayahs (10 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>mnyt - wishful thinking` · `أُمْنِيَّت` · 5 ayahs
+- `tmnY - he recited` · `تَمَنَّى` · 3 ayahs
+- `ymnY - it emitted` · `يُمْنَى` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `Elym - all-knower` · `عَلِيم` · 3 shared ayahs
+- `mwt - death` · `مَوْت` · 3 shared ayahs
+- `>bdA - ever` · `أَبَدًا` · 2 shared ayahs
+- `SAdq - truthful` · `صادِق` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `mwt - death` · `موت` · 3 shared ayahs
+- `>bd - ever` · `أبد` · 2 shared ayahs
 
 ## Graph connections
 

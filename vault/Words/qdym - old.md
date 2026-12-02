@@ -2,12 +2,49 @@
 type: word
 lemma: "قَدِيم"
 slug: "qdym - old"
+root: "qdm"
+root_ar: "قدم"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["قَدِيم", "قديم"]
 ---
 
 # qdym - old
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `قدم` — across all its lemmas the root occurs in 48 ayahs (37 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `qdm - sent forth` · `قَدَّمَ` · 27 ayahs
+- `qdm - feet` · `قَدَم` · 8 ayahs
+- `ystqdm - seek advance it` · `يَسْتَقْدِمُ` · 4 ayahs
+- `qdm - he will precede` · `قَدِمْ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `<fk - lie` · `إِفْك` · 1 shared ayah
+- `AhtdY - guided` · `اهْتَدَى` · 1 shared ayah
+- `Amn - believe` · `آمَنَ` · 1 shared ayah
+- `DlAl - error` · `ضَلال` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 2 shared ayahs
+- `>fk - lie` · `أفك` · 1 shared ayah
+- `>mn - believe` · `أمن` · 1 shared ayah
+- `Dll - astray` · `ضلل` · 1 shared ayah
+- `Ewd - aad` · `عود` · 1 shared ayah
 
 ## Graph connections
 

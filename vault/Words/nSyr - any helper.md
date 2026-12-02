@@ -2,12 +2,50 @@
 type: word
 lemma: "نَصِير"
 slug: "nSyr - any helper"
+root: "nSr"
+root_ar: "نصر"
 surah_count: 16
 ayah_count: 32
+occurrence_count: 35
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["نَصِير", "نصير"]
 ---
 
 # nSyr - any helper
+
+## At a glance
+
+- **Counts:** 16 surahs · 32 ayahs · 35 occurrences · 16 written forms
+- **Root:** `نصر` — across all its lemmas the root occurs in 137 ayahs (46 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nSr - will helped` · `نَصَرَ` · 53 ayahs
+- `nSr - help` · `نَصْر` · 21 ayahs
+- `nSrAny - christians` · `نَصْرانِيّ` · 14 ayahs
+- `nASr - helpers` · `ناصِر` · 11 ayahs
+- `AntSr - defend themselves` · `انتَصَرَ` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `wly - protector` · `وَلِيّ` · 15 shared ayahs
+- `wjd - we found` · `وَجَدَ` · 10 shared ayahs
+- `dwn - besides` · `دُون` · 9 shared ayahs
+- `qAl - say` · `قالَ` · 8 shared ayahs
+- `ZAlm - wrongdoers` · `ظالِم` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 24 shared ayahs
+- `wly - protector` · `ولي` · 17 shared ayahs
+- `wjd - we found` · `وجد` · 10 shared ayahs
+- `dwn - besides` · `دون` · 9 shared ayahs
+- `qwl - say` · `قول` · 8 shared ayahs
 
 ## Graph connections
 

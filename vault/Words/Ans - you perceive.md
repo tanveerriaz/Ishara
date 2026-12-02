@@ -2,12 +2,48 @@
 type: word
 lemma: "آنَسَ"
 slug: "Ans - you perceive"
+root: ">ns"
+root_ar: "أنس"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 5
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["آنَسَ", "آنس"]
 ---
 
 # Ans - you perceive
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 5 occurrences · 3 written forms
+- **Root:** `أنس` — across all its lemmas the root occurs in 317 ayahs (76 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nAs - people` · `ناس` · 225 ayahs
+- `<nsAn - man` · `إِنسان` · 69 ayahs
+- `<ns - men` · `إِنس` · 17 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>hl - people` · `أَهْل` · 3 shared ayahs
+- `>tY - comes them` · `أَتَى` · 3 shared ayahs
+- `nAr - fire` · `نار` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `mkv - stay here` · `مَكَثَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>hl - people` · `أهل` · 3 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
+- `nwr - fire` · `نور` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `Sly - burn therein` · `صلي` · 2 shared ayahs
 
 ## Graph connections
 

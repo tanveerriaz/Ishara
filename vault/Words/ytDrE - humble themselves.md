@@ -2,12 +2,42 @@
 type: word
 lemma: "يَتَضَرَّعُ"
 slug: "ytDrE - humble themselves"
+root: "DrE"
+root_ar: "ضرع"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَضَرَّعُ", "يتضرع"]
 ---
 
 # ytDrE - humble themselves
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ضرع` — across all its lemmas the root occurs in 8 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>x* - we took` · `أَخَذَ` · 3 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+- `DrA' - hardship` · `ضَرّاء` · 2 shared ayahs
+- `b>sA' - adversity` · `بَأْساء` · 2 shared ayahs
+- `>hl - people` · `أَهْل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>x* - take` · `أخذ` · 3 shared ayahs
+- `Drr - adversity` · `ضرر` · 2 shared ayahs
+- `b>s - wretched` · `بأس` · 2 shared ayahs
+- `rsl - messenger` · `رسل` · 2 shared ayahs
+- `>hl - people` · `أهل` · 1 shared ayah
 
 ## Graph connections
 

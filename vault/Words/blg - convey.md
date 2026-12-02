@@ -2,12 +2,50 @@
 type: word
 lemma: "بَلَّغْ"
 slug: "blg - convey"
+root: "blg"
+root_ar: "بلغ"
 surah_count: 4
 ayah_count: 5
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَلَّغْ", "بلغ"]
 ---
 
 # blg - convey
+
+## At a glance
+
+- **Counts:** 4 surahs · 5 ayahs · 6 occurrences · 5 written forms
+- **Root:** `بلغ` — across all its lemmas the root occurs in 73 ayahs (36 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `blg - he reached` · `بَلَغَ` · 38 ayahs
+- `blAg - conveyance` · `بَلاغ` · 15 ayahs
+- `bAlg - reaching` · `بالِغ` · 6 ayahs
+- `>blg - escort him` · `أَبْلَغُ` · 5 ayahs
+- `bAlgp - conclusive` · `بالِغَة` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `rsAlp - messages` · `رِسالَة` · 4 shared ayahs
+- `rb - lord` · `رَبّ` · 3 shared ayahs
+- `qwm - people` · `قَوْم` · 2 shared ayahs
+- `>Hd - anyone` · `أَحَد` · 1 shared ayah
+- `>myn - trustworthy` · `أَمِين` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `rsl - messenger` · `رسل` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `rbb - Lord` · `ربب` · 3 shared ayahs
+- `Elm - knowledge` · `علم` · 2 shared ayahs
+- `nSH - i advise` · `نصح` · 2 shared ayahs
 
 ## Graph connections
 

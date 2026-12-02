@@ -2,12 +2,42 @@
 type: word
 lemma: "مَهِين"
 slug: "mhyn - despised"
+root: "mhn"
+root_ar: "مهن"
 surah_count: 4
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَهِين", "مهين"]
 ---
 
 # mhyn - despised
+
+## At a glance
+
+- **Counts:** 4 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `مهن` — across all its lemmas the root occurs in 4 ayahs (4 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mA' - water` · `ماء` · 2 shared ayahs
+- `>TAE - obey` · `أَطاعَ` · 1 shared ayah
+- `jEl - we made` · `جَعَلَ` · 1 shared ayah
+- `kAd - almost` · `كادَ` · 1 shared ayah
+- `kl - every` · `كُلّ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwh - water` · `موه` · 2 shared ayahs
+- `Hlf - they swear` · `حلف` · 1 shared ayah
+- `TwE - obey` · `طوع` · 1 shared ayah
+- `byn - clear` · `بين` · 1 shared ayah
+- `jEl - we made` · `جعل` · 1 shared ayah
 
 ## Graph connections
 

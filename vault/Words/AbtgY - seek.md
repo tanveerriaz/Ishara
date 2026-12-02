@@ -2,12 +2,50 @@
 type: word
 lemma: "ابْتَغَى"
 slug: "AbtgY - seek"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 22
 ayah_count: 33
+occurrence_count: 34
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ابْتَغَى", "ابتغى"]
 ---
 
 # AbtgY - seek
+
+## At a glance
+
+- **Counts:** 22 surahs · 33 ayahs · 34 occurrences · 20 written forms
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `bgY - seek it` · `بَغَى` · 24 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `bgy - rebellion` · `بَغْي` · 11 ayahs
+- `ynbgy - appropriate` · `يَنۢبَغِي` · 6 ayahs
+- `bAg - being disobedient` · `باغ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `fDl - bounty` · `فَضْل` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `rb - lord` · `رَبّ` · 7 shared ayahs
+- `$kr - grateful` · `شَكَرَ` · 6 shared ayahs
+- `>y - o you` · `أَيّ` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 21 shared ayahs
+- `fDl - bounty` · `فضل` · 14 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `>yy - signs` · `أيي` · 10 shared ayahs
+- `rHm - mercy` · `رحم` · 9 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,46 @@
 type: word
 lemma: "فَرَّتْ"
 slug: "frt - you flee"
+root: "frr"
+root_ar: "فرر"
 surah_count: 6
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["فَرَّتْ", "فرت"]
 ---
 
 # frt - you flee
+
+## At a glance
+
+- **Counts:** 6 surahs · 6 ayahs · 6 occurrences · 6 written forms
+- **Root:** `فرر` — across all its lemmas the root occurs in 10 ayahs (9 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `frAr - flight` · `فِرار` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mwt - death` · `مَوْت` · 2 shared ayahs
+- `qAl - say` · `قالَ` · 2 shared ayahs
+- `$hAdp - witnessed` · `شَهادَة` · 1 shared ayah
+- `>x - brother` · `أَخ` · 1 shared ayah
+- `EAlm - knower` · `عالِم` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `mwt - death` · `موت` · 2 shared ayahs
+- `qwl - say` · `قول` · 2 shared ayahs
+- `$hd - witness` · `شهد` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `Elm - knowledge` · `علم` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,47 @@
 type: word
 lemma: "مَثْنَى"
 slug: "mvnY - two"
+root: "vny"
+root_ar: "ثني"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَثْنَى", "مثنى"]
 ---
 
 # mvnY - two
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `ثني` — across all its lemmas the root occurs in 24 ayahs (18 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Avnyn - two` · `اثْنَيْن` · 11 ayahs
+- `Avntyn - two` · `اثْنَتَيْن` · 5 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `vlAv - three 2` · `ثُلاث` · 2 shared ayahs
+- `wAHdp - single` · `واحِدَة` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `$dyd - severe` · `شَدِيد` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 2 shared ayahs
+- `mlk - sovereignty` · `ملك` · 2 shared ayahs
+- `rbE - four` · `ربع` · 2 shared ayahs
+- `vlv - three` · `ثلث` · 2 shared ayahs
+- `wHd - one` · `وحد` · 2 shared ayahs
 
 ## Graph connections
 

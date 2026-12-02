@@ -2,12 +2,49 @@
 type: word
 lemma: "مَعْرُوف"
 slug: "mErwf - fair manner"
+root: "Erf"
+root_ar: "عرف"
 surah_count: 11
 ayah_count: 35
+occurrence_count: 38
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَعْرُوف", "معروف"]
 ---
 
 # mErwf - fair manner
+
+## At a glance
+
+- **Counts:** 11 surahs · 35 ayahs · 38 occurrences · 17 written forms
+- **Root:** `عرف` — across all its lemmas the root occurs in 63 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Erf - they recognize` · `عَرَفَ` · 17 ayahs
+- `AEtrf - have acknowledged` · `اعْتَرَفُ` · 3 ayahs
+- `Erf - good` · `عُرْف` · 2 ayahs
+- `Erf - he has made` · `عَرَّفَ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 11 shared ayahs
+- `>mr - enjoin` · `أَمَرَ` · 9 shared ayahs
+- `AtY - give` · `آتَى` · 9 shared ayahs
+- `mnkr - wrong` · `مُنكَر` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 24 shared ayahs
+- `>mn - believe` · `أمن` · 13 shared ayahs
+- `>mr - command` · `أمر` · 12 shared ayahs
+- `kwn - is` · `كون` · 11 shared ayahs
+- `>ty - give` · `أتي` · 10 shared ayahs
 
 ## Graph connections
 

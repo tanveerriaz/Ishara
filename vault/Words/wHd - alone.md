@@ -2,12 +2,47 @@
 type: word
 lemma: "وَحْد"
 slug: "wHd - alone"
+root: "wHd"
+root_ar: "وحد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["وَحْد", "وحد"]
 ---
 
 # wHd - alone
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `وحد` — across all its lemmas the root occurs in 67 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `wAHdp - single` · `واحِدَة` · 31 ayahs
+- `wAHd - one` · `واحِد` · 30 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Amn - believe` · `آمَنَ` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `*kr - remember` · `ذَكَرَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `>mn - believe` · `أمن` · 4 shared ayahs
+- `kfr - disbelieve` · `كفر` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
 
 ## Graph connections
 

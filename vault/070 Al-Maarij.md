@@ -14,31 +14,31 @@ The Ascending Stairways · 44 ayahs
 
 ## Words in this surah (graph)
 
-- [[sA}l - ask]] — `سائِل` · ask
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[AwY - gave shelter]] — `آوَى` · gave shelter
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[SAHbp - wife]] — `صاحِبَة` · wife
-- [[mlk - angels]] — `مَلَك` · angels
-- [[dEA - call]] — `دَعا` · call
+- [[ywm - day]] — `يَوْم` · day
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[HAfZ - guardians]] — `حافِظ` · guardians
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[>njY - we saved]] — `أَنجَى` · we saved
-- [[wrA' - behind]] — `وَراء` · behind
-- [[>x - brother]] — `أَخ` · brother
-- [[mAl - wealth]] — `مال` · wealth
-- [[>lf - thousand]] — `أَلْف` · thousand
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[SlAp - prayer]] — `صَلاة` · prayer
+- [[gyr - without]] — `غَيْر` · without
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[ms - touches]] — `مَسَّ` · touches
 - [[r>Y - you see]] — `رَأَى` · you see
-- [[Sbr - patient]] — `صَبَرَ` · patient
-- [[Elm - know]] — `عَلِمَ` · know
-- [[xAD - they engage]] — `خاضُ` · they engage
-- [[mkrm - honored]] — `مُكْرَم` · honored
-- [[bEyd - far]] — `بَعِيد` · far
-- [[mlkt - possess]] — `مَلَكَتْ` · possess
-- [[yrhq - will cover]] — `يَرْهَقُ` · will cover
+- [[s>l - ask]] — `سَأَلَ` · ask
+- [[sA}l - ask]] — `سائِل` · ask
+- [[wEd - promised]] — `وَعَدَ` · promised
+- [[xlq - created]] — `خَلَقَ` · created
+- [[xyr - better]] — `خَيْر` · better
+- [[ymyn - oaths]] — `يَمِين` · oaths
+- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
+- [[$mAl - left]] — `شِمال` · left
+- [[$r - evil]] — `شَرّ` · evil
+- [[*lp - humiliation]] — `ذِلَّة` · humiliation
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>dbr - turned back]] — `أَدْبَرَ` · turned back
+- [[>dxl - will admit]] — `أُدْخِلَ` · will admit
+- [[>jdAv - graves]] — `أَجْداث` · graves
+- [[>lf - thousand]] — `أَلْف` · thousand
+- [[>mAnp - trusts]] — `أَمانَة` · trusts
 
 ## Roots
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "يَتَعَدَّ"
 slug: "ytEd - transgresses"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 3
 ayah_count: 3
+occurrence_count: 3
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَتَعَدَّ", "يتعد"]
 ---
 
 # ytEd - transgresses
+
+## At a glance
+
+- **Counts:** 3 surahs · 3 ayahs · 3 occurrences · 2 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `EdAwp - enmity` · `عَداوَة` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hdwd - limits` · `حُدُود` · 3 shared ayahs
+- `$Y' - thing` · `شَىْء` · 1 shared ayah
+- `<HsAn - good` · `إِحْسان` · 1 shared ayah
+- `>HSY - best calculated` · `أَحْصَى` · 1 shared ayah
+- `>dxl - will admit` · `أُدْخِلَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hdd - limits` · `حدد` · 3 shared ayahs
+- `allah - God` · `الله` · 3 shared ayahs
+- `>ty - give` · `أتي` · 2 shared ayahs
+- `Tlq - you divorce` · `طلق` · 2 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 2 shared ayahs
 
 ## Graph connections
 

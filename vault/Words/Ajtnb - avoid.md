@@ -2,12 +2,48 @@
 type: word
 lemma: "اجْتَنَبُ"
 slug: "Ajtnb - avoid"
+root: "jnb"
+root_ar: "جنب"
 surah_count: 8
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["اجْتَنَبُ", "اجتنب"]
 ---
 
 # Ajtnb - avoid
+
+## At a glance
+
+- **Counts:** 8 surahs · 8 ayahs · 9 occurrences · 7 written forms
+- **Root:** `جنب` — across all its lemmas the root occurs in 31 ayahs (21 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `jAnb - side` · `جانِب` · 9 ayahs
+- `jnb - sides` · `جَنب` · 8 ayahs
+- `jnb - farther away` · `جُنُب` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `<vm - sin` · `إِثْم` · 3 shared ayahs
+- `kbyrp - great` · `كَبِيرَة` · 3 shared ayahs
+- `>rD - earth` · `أَرْض` · 2 shared ayahs
+- `>y - o you` · `أَيّ` · 2 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 4 shared ayahs
+- `>vm - sin` · `أثم` · 3 shared ayahs
+- `kbr - great` · `كبر` · 3 shared ayahs
+- `>mm - nation` · `أمم` · 2 shared ayahs
+- `>mn - believe` · `أمن` · 2 shared ayahs
 
 ## Graph connections
 

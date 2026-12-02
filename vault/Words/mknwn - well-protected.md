@@ -2,12 +2,47 @@
 type: word
 lemma: "مَكْنُون"
 slug: "mknwn - well-protected"
+root: "knn"
+root_ar: "كنن"
 surah_count: 3
 ayah_count: 4
+occurrence_count: 4
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَكْنُون", "مكنون"]
 ---
 
 # mknwn - well-protected
+
+## At a glance
+
+- **Counts:** 3 surahs · 4 ayahs · 4 occurrences · 3 written forms
+- **Root:** `كنن` — across all its lemmas the root occurs in 12 ayahs (11 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>knp - coverings` · `أَكِنَّة` · 4 ayahs
+- `>knn - conceals` · `أَكْنَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `l&l& - pearls` · `لُؤْلُؤ` · 2 shared ayahs
+- `TAf - will circulated` · `طافَ` · 1 shared ayah
+- `glAm - boy` · `غُلام` · 1 shared ayah
+- `ktAb - book` · `كِتاب` · 1 shared ayah
+- `mvl - example` · `مَثَل` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `l&l& - pearls` · `لؤلؤ` · 2 shared ayahs
+- `Twf - group` · `طوف` · 1 shared ayah
+- `byD - white` · `بيض` · 1 shared ayah
+- `glm - boy` · `غلم` · 1 shared ayah
+- `ktb - book` · `كتب` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,48 @@
 type: word
 lemma: "حَرَّمَ"
 slug: "Hrm - made unlawful"
+root: "Hrm"
+root_ar: "حرم"
 surah_count: 14
 ayah_count: 34
+occurrence_count: 39
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["حَرَّمَ", "حرم"]
 ---
 
 # Hrm - made unlawful
+
+## At a glance
+
+- **Counts:** 14 surahs · 34 ayahs · 39 occurrences · 15 written forms
+- **Root:** `حرم` — across all its lemmas the root occurs in 71 ayahs (25 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `HrAm - al-haraam` · `حَرام` · 28 ayahs
+- `mHrm - was forbidden` · `مُحَرَّم` · 4 ayahs
+- `mHrwm - deprived` · `مَحْرُوم` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `kAn - is` · `كانَ` · 10 shared ayahs
+- `>Hl - made lawful` · `أَحَلَّ` · 8 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `gyr - without` · `غَيْر` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 26 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `Hll - lawful` · `حلل` · 10 shared ayahs
+- `kwn - is` · `كون` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
 
 ## Graph connections
 

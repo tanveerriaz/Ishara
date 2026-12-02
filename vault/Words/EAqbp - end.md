@@ -2,12 +2,48 @@
 type: word
 lemma: "عاقِبَة"
 slug: "EAqbp - end"
+root: "Eqb"
+root_ar: "عقب"
 surah_count: 20
 ayah_count: 32
+occurrence_count: 32
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عاقِبَة", "عاقبة"]
 ---
 
 # EAqbp - end
+
+## At a glance
+
+- **Counts:** 20 surahs · 32 ayahs · 32 occurrences · 5 written forms
+- **Root:** `عقب` — across all its lemmas the root occurs in 74 ayahs (32 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `EqAb - penalty` · `عِقاب` · 20 ayahs
+- `Eqb - heels` · `عَقِب` · 7 ayahs
+- `EAqb - you retaliate` · `عاقَبَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 27 shared ayahs
+- `kyf - how` · `كَيْف` · 21 shared ayahs
+- `nZr - see` · `نَظَرَ` · 21 shared ayahs
+- `>rD - earth` · `أَرْض` · 14 shared ayahs
+- `sAr - travel` · `سارَ` · 11 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 27 shared ayahs
+- `kyf - how` · `كيف` · 21 shared ayahs
+- `nZr - see` · `نظر` · 21 shared ayahs
+- `>rD - earth` · `أرض` · 14 shared ayahs
+- `syr - travel` · `سير` · 11 shared ayahs
 
 ## Graph connections
 

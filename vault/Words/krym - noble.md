@@ -2,12 +2,48 @@
 type: word
 lemma: "كَرِيم"
 slug: "krym - noble"
+root: "krm"
+root_ar: "كرم"
 surah_count: 21
 ayah_count: 30
+occurrence_count: 30
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَرِيم", "كريم"]
 ---
 
 # krym - noble
+
+## At a glance
+
+- **Counts:** 21 surahs · 30 ayahs · 30 occurrences · 9 written forms
+- **Root:** `كرم` — across all its lemmas the root occurs in 46 ayahs (29 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mkrm - honored` · `مُكْرَم` · 5 ayahs
+- `>krm - make comfortable` · `أَكْرَمَ` · 3 ayahs
+- `>krm - noble you` · `أَكْرَم` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `mgfrp - forgiveness` · `مَغْفِرَة` · 6 shared ayahs
+- `rzq - provision` · `رِزْق` · 6 shared ayahs
+- `>jr - reward` · `أَجْر` · 5 shared ayahs
+- `qAl - say` · `قالَ` · 5 shared ayahs
+- `rb - lord` · `رَبّ` · 5 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 7 shared ayahs
+- `allah - God` · `الله` · 6 shared ayahs
+- `gfr - oft-forgiving` · `غفر` · 6 shared ayahs
+- `rzq - provision` · `رزق` · 6 shared ayahs
+- `>jr - reward` · `أجر` · 5 shared ayahs
 
 ## Graph connections
 

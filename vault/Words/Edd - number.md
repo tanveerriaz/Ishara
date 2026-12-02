@@ -2,12 +2,50 @@
 type: word
 lemma: "عَدَد"
 slug: "Edd - number"
+root: "Edd"
+root_ar: "عدد"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَدَد", "عدد"]
 ---
 
 # Edd - number
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `عدد` — across all its lemmas the root occurs in 50 ayahs (26 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>Ed - prepared` · `أَعَدَّ` · 20 ayahs
+- `Edp - number` · `عِدَّة` · 9 ayahs
+- `Ed - you count` · `عَدَّ` · 7 ayahs
+- `mEdwdp - numbered` · `مَعْدُودَة` · 6 ayahs
+- `Ed - number` · `عَدّ` · 2 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Elm - know` · `عَلِمَ` · 4 shared ayahs
+- `snyn - years` · `سِنِين` · 4 shared ayahs
+- `$Y' - thing` · `شَىْء` · 2 shared ayahs
+- `Ayp - signs` · `آيَة` · 2 shared ayahs
+- `HsAb - account` · `حِساب` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Elm - knowledge` · `علم` · 4 shared ayahs
+- `snw - years` · `سنو` · 4 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
+- `>yy - signs` · `أيي` · 2 shared ayahs
+- `Hsb - account` · `حسب` · 2 shared ayahs
 
 ## Graph connections
 

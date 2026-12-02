@@ -2,12 +2,50 @@
 type: word
 lemma: "سَكِينَة"
 slug: "skynp - tranquility"
+root: "skn"
+root_ar: "سكن"
 surah_count: 3
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["سَكِينَة", "سكينة"]
 ---
 
 # skynp - tranquility
+
+## At a glance
+
+- **Counts:** 3 surahs · 6 ayahs · 6 occurrences · 3 written forms
+- **Root:** `سكن` — across all its lemmas the root occurs in 66 ayahs (40 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `mskyn - needy` · `مِسْكِين` · 23 ayahs
+- `skn - dwell` · `سَكَنَ` · 15 ayahs
+- `mskn - dwellings` · `مَسْكَن` · 12 ayahs
+- `>skn - lodge them` · `أَسْكَن` · 5 ayahs
+- `skn - rest` · `سَكَن` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>nzl - was revealed` · `أَنزَلَ` · 5 shared ayahs
+- `m&mn - believers` · `مُؤْمِن` · 5 shared ayahs
+- `jnd - hosts` · `جُند` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `kfr - disbelieved` · `كَفَرَ` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `>mn - believe` · `أمن` · 5 shared ayahs
+- `allah - God` · `الله` · 5 shared ayahs
+- `nzl - was revealed` · `نزل` · 5 shared ayahs
+- `Elm - knowledge` · `علم` · 3 shared ayahs
+- `jnd - hosts` · `جند` · 3 shared ayahs
 
 ## Graph connections
 

@@ -14,13 +14,13 @@ The Daybreak · 5 ayahs
 
 ## Words in this surah (graph)
 
-- [[xlq - created]] — `خَلَقَ` · created
-- [[Hsd - they jealous]] — `حَسَدَ` · they jealous
-- [[rb - lord]] — `رَبّ` · lord
 - [[$r - evil]] — `شَرّ` · evil
-- [[qAl - say]] — `قالَ` · say
-- [[Eqdp - knot]] — `عُقْدَة` · knot
 - [[E* - seek refuge]] — `عُذْ` · seek refuge
+- [[Eqdp - knot]] — `عُقْدَة` · knot
+- [[Hsd - they jealous]] — `حَسَدَ` · they jealous
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[xlq - created]] — `خَلَقَ` · created
 
 ## Roots
 

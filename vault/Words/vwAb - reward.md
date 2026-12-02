@@ -2,12 +2,47 @@
 type: word
 lemma: "ثَواب"
 slug: "vwAb - reward"
+root: "vwb"
+root_ar: "ثوب"
 surah_count: 5
 ayah_count: 9
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["ثَواب", "ثواب"]
 ---
 
 # vwAb - reward
+
+## At a glance
+
+- **Counts:** 5 surahs · 9 ayahs · 13 occurrences · 6 written forms
+- **Root:** `ثوب` — across all its lemmas the root occurs in 23 ayahs (15 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `vyAb - garments` · `ثِياب` · 8 ayahs
+- `>vAb - rewarded them` · `أَثابَ` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `End - near` · `عِند` · 4 shared ayahs
+- `dnyA - world` · `دُنْيا` · 4 shared ayahs
+- `xyr - better` · `خَيْر` · 4 shared ayahs
+- `AtY - give` · `آتَى` · 3 shared ayahs
+- `Axr - hereafter` · `آخِر` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 7 shared ayahs
+- `End - near` · `عند` · 4 shared ayahs
+- `dnw - world` · `دنو` · 4 shared ayahs
+- `xyr - better` · `خير` · 4 shared ayahs
+- `>ty - give` · `أتي` · 3 shared ayahs
 
 ## Graph connections
 

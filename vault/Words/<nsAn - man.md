@@ -2,12 +2,48 @@
 type: word
 lemma: "إِنسان"
 slug: "<nsAn - man"
+root: ">ns"
+root_ar: "أنس"
 surah_count: 46
 ayah_count: 69
+occurrence_count: 71
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["إِنسان", "إنسان"]
 ---
 
 # <nsAn - man
+
+## At a glance
+
+- **Counts:** 46 surahs · 69 ayahs · 71 occurrences · 10 written forms
+- **Root:** `أنس` — across all its lemmas the root occurs in 317 ayahs (76 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `nAs - people` · `ناس` · 225 ayahs
+- `<ns - men` · `إِنس` · 17 ayahs
+- `Ans - you perceive` · `آنَسَ` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `xlq - created` · `خَلَقَ` · 18 shared ayahs
+- `kAn - is` · `كانَ` · 16 shared ayahs
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 8 shared ayahs
+- `kl - every` · `كُلّ` · 7 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `xlq - create` · `خلق` · 18 shared ayahs
+- `kwn - is` · `كون` · 16 shared ayahs
+- `qwl - say` · `قول` · 14 shared ayahs
+- `kfr - disbelieve` · `كفر` · 9 shared ayahs
+- `dEw - call` · `دعو` · 8 shared ayahs
 
 ## Graph connections
 

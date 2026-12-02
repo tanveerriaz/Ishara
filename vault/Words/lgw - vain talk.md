@@ -2,12 +2,42 @@
 type: word
 lemma: "لَغْو"
 slug: "lgw - vain talk"
+root: "lgw"
+root_ar: "لغو"
 surah_count: 9
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["لَغْو", "لغو"]
 ---
 
 # lgw - vain talk
+
+## At a glance
+
+- **Counts:** 9 surahs · 9 ayahs · 9 occurrences · 6 written forms
+- **Root:** `لغو` — across all its lemmas the root occurs in 11 ayahs (11 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smE - we heard` · `سَمِعَ` · 4 shared ayahs
+- `slAm - peace` · `سَلام` · 2 shared ayahs
+- `y&Ax* - blame me` · `يُؤاخِذُ` · 2 shared ayahs
+- `ymyn - oaths` · `يَمِين` · 2 shared ayahs
+- `$hd - bear witness` · `شَهِدَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smE - all-hearer` · `سمع` · 4 shared ayahs
+- `>vm - sin` · `أثم` · 2 shared ayahs
+- `>x* - take` · `أخذ` · 2 shared ayahs
+- `ErD - turn away` · `عرض` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
 
 ## Graph connections
 

@@ -2,12 +2,50 @@
 type: word
 lemma: "الْتَقَى"
 slug: "AltqY - met"
+root: "lqy"
+root_ar: "لقي"
 surah_count: 4
 ayah_count: 7
+occurrence_count: 7
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["الْتَقَى", "التقى"]
 ---
 
 # AltqY - met
+
+## At a glance
+
+- **Counts:** 4 surahs · 7 ayahs · 7 occurrences · 5 written forms
+- **Root:** `لقي` — across all its lemmas the root occurs in 135 ayahs (53 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>lqY - throw` · `أَلْقَى` · 67 ayahs
+- `lqA' - meeting` · `لِقاء` · 24 ayahs
+- `lq - you meet` · `لَقُ` · 14 ayahs
+- `lqY - it granted` · `لَقَّى` · 5 ayahs
+- `tlqY - then received` · `تَلَقَّى` · 4 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Eyn - eyes` · `عَيْن` · 3 shared ayahs
+- `jmE - two hosts` · `جَمْع` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `ywm - day` · `يَوْم` · 3 shared ayahs
+- `>mr - command` · `أَمْر` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `allah - God` · `الله` · 5 shared ayahs
+- `Eyn - eyes` · `عين` · 3 shared ayahs
+- `jmE - all` · `جمع` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `ywm - day` · `يوم` · 3 shared ayahs
 
 ## Graph connections
 

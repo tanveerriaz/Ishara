@@ -2,12 +2,50 @@
 type: word
 lemma: "كَبِير"
 slug: "kbyr - great"
+root: "kbr"
+root_ar: "كبر"
 surah_count: 24
 ayah_count: 40
+occurrence_count: 40
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["كَبِير", "كبير"]
 ---
 
 # kbyr - great
+
+## At a glance
+
+- **Counts:** 24 surahs · 40 ayahs · 40 occurrences · 12 written forms
+- **Root:** `كبر` — across all its lemmas the root occurs in 153 ayahs (57 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Astkbr - were arrogant` · `اسْتَكْبَرَ` · 40 ayahs
+- `>kbr - greater` · `أَكْبَر` · 22 ayahs
+- `kbr - difficult` · `كَبُرَ` · 8 ayahs
+- `kbrY - greatest` · `كُبْرَى` · 7 ayahs
+- `kbyrp - great` · `كَبِيرَة` · 7 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `qAl - say` · `قالَ` · 14 shared ayahs
+- `rb - lord` · `رَبّ` · 9 shared ayahs
+- `Amn - believe` · `آمَنَ` · 8 shared ayahs
+- `kAn - is` · `كانَ` · 7 shared ayahs
+- `SAlHp - righteous deeds` · `صالِحَة` · 6 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `qwl - say` · `قول` · 14 shared ayahs
+- `allah - God` · `الله` · 12 shared ayahs
+- `>mn - believe` · `أمن` · 10 shared ayahs
+- `rbb - Lord` · `ربب` · 9 shared ayahs
+- `Elw - high` · `علو` · 8 shared ayahs
 
 ## Graph connections
 

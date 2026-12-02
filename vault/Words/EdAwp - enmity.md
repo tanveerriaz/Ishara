@@ -2,12 +2,50 @@
 type: word
 lemma: "عَداوَة"
 slug: "EdAwp - enmity"
+root: "Edw"
+root_ar: "عدو"
 surah_count: 3
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَداوَة", "عداوة"]
 ---
 
 # EdAwp - enmity
+
+## At a glance
+
+- **Counts:** 3 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `عدو` — across all its lemmas the root occurs in 92 ayahs (34 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `Edw - enemy` · `عَدُوّ` · 43 ayahs
+- `AEtdY - transgressed` · `اعْتَدَى` · 13 ayahs
+- `EdwAn - transgression` · `عُدْوان` · 8 ayahs
+- `EAd - transgressor` · `عاد` · 6 ayahs
+- `mEtdy - transgressors` · `مُعْتَدي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `byn - between them` · `بَيْن` · 5 shared ayahs
+- `bgDA' - hatred` · `بَغْضاء` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `Amn - believe` · `آمَنَ` · 2 shared ayahs
+- `Hsnp - good` · `حَسَنَة` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `byn - clear` · `بين` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `bgD - hatred` · `بغض` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
 
 ## Graph connections
 

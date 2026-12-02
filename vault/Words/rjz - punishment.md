@@ -2,12 +2,42 @@
 type: word
 lemma: "رِجْز"
 slug: "rjz - punishment"
+root: "rjz"
+root_ar: "رجز"
 surah_count: 6
 ayah_count: 8
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["رِجْز", "رجز"]
 ---
 
 # rjz - punishment
+
+## At a glance
+
+- **Counts:** 6 surahs · 8 ayahs · 9 occurrences · 5 written forms
+- **Root:** `رجز` — across all its lemmas the root occurs in 9 ayahs (7 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `smA' - heavens` · `سَماء` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `qAl - say` · `قالَ` · 3 shared ayahs
+- `>lym - painful` · `أَلِيم` · 2 shared ayahs
+- `>rsl - we sent` · `أَرْسَلَ` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `smw - name` · `سمو` · 4 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `nzl - was revealed` · `نزل` · 3 shared ayahs
+- `qwl - say` · `قول` · 3 shared ayahs
+- `>lm - painful` · `ألم` · 2 shared ayahs
 
 ## Graph connections
 

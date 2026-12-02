@@ -2,12 +2,42 @@
 type: word
 lemma: "أَبْكَم"
 slug: ">bkm - dumb"
+root: "bkm"
+root_ar: "بكم"
 surah_count: 5
 ayah_count: 6
+occurrence_count: 6
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["أَبْكَم", "أبكم"]
 ---
 
 # >bkm - dumb
+
+## At a glance
+
+- **Counts:** 5 surahs · 6 ayahs · 6 occurrences · 5 written forms
+- **Root:** `بكم` — across all its lemmas the root occurs in 6 ayahs (5 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `>Sm - deaf` · `أَصَمّ` · 5 shared ayahs
+- `>EmY - blind` · `أَعْمَى` · 3 shared ayahs
+- `>Dl - mislead` · `أَضَلَّ` · 2 shared ayahs
+- `Eql - use reason` · `عَقَلُ` · 2 shared ayahs
+- `SrAT - path` · `صِراط` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Smm - deaf` · `صمم` · 5 shared ayahs
+- `allah - God` · `الله` · 4 shared ayahs
+- `Emy - blind` · `عمي` · 3 shared ayahs
+- `qwm - upright` · `قوم` · 3 shared ayahs
+- `$y> - thing` · `شيأ` · 2 shared ayahs
 
 ## Graph connections
 

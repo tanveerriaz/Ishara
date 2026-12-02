@@ -2,12 +2,50 @@
 type: word
 lemma: "بَغِيّ"
 slug: "bgy - unchaste"
+root: "bgy"
+root_ar: "بغي"
 surah_count: 1
 ayah_count: 2
+occurrence_count: 2
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["بَغِيّ", "بغي"]
 ---
 
 # bgy - unchaste
+
+## At a glance
+
+- **Counts:** 1 surah · 2 ayahs · 2 occurrences · 1 written form
+- **Root:** `بغي` — across all its lemmas the root occurs in 90 ayahs (41 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `AbtgY - seek` · `ابْتَغَى` · 33 ayahs
+- `bgY - seek it` · `بَغَى` · 24 ayahs
+- `AbtgA' - seeking` · `ابْتِغاء` · 13 ayahs
+- `bgy - rebellion` · `بَغْي` · 11 ayahs
+- `ynbgy - appropriate` · `يَنۢبَغِي` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `kAn - is` · `كانَ` · 2 shared ayahs
+- `>b - father` · `أَب` · 1 shared ayah
+- `>m - mother` · `أُمّ` · 1 shared ayah
+- `>xt - sisters` · `أُخْت` · 1 shared ayah
+- `b$r - man` · `بَشَر` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `kwn - is` · `كون` · 2 shared ayahs
+- `>bw - forefathers` · `أبو` · 1 shared ayah
+- `>mm - nation` · `أمم` · 1 shared ayah
+- `>xw - brother` · `أخو` · 1 shared ayah
+- `b$r - man` · `بشر` · 1 shared ayah
 
 ## Graph connections
 

@@ -2,12 +2,42 @@
 type: word
 lemma: "يَصْلَى"
 slug: "ySlY - burn therein"
+root: "Sly"
+root_ar: "صلي"
 surah_count: 13
 ayah_count: 13
+occurrence_count: 13
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["يَصْلَى", "يصلى"]
 ---
 
 # ySlY - burn therein
+
+## At a glance
+
+- **Counts:** 13 surahs · 13 ayahs · 13 occurrences · 10 written forms
+- **Root:** `صلي` — across all its lemmas the root occurs in 25 ayahs (21 surahs)
+
+### Top related words
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `nAr - fire` · `نار` · 4 shared ayahs
+- `b}s - wretched` · `بِئْسَ` · 3 shared ayahs
+- `kAn - is` · `كانَ` · 3 shared ayahs
+- `sEyr - blaze` · `سَعِير` · 2 shared ayahs
+- `ywm - day` · `يَوْم` · 2 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `nwr - fire` · `نور` · 4 shared ayahs
+- `b>s - wretched` · `بأس` · 3 shared ayahs
+- `kwn - is` · `كون` · 3 shared ayahs
+- `sEr - blaze` · `سعر` · 2 shared ayahs
+- `ywm - day` · `يوم` · 2 shared ayahs
 
 ## Graph connections
 

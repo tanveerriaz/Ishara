@@ -2,12 +2,46 @@
 type: word
 lemma: "مَآب"
 slug: "mAb - place return"
+root: ">wb"
+root_ar: "أوب"
 surah_count: 4
 ayah_count: 9
+occurrence_count: 9
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["مَآب", "مآب"]
 ---
 
 # mAb - place return
+
+## At a glance
+
+- **Counts:** 4 surahs · 9 ayahs · 9 occurrences · 5 written forms
+- **Root:** `أوب` — across all its lemmas the root occurs in 17 ayahs (8 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>wAb - repeatedly turning` · `أَوّاب` · 6 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `Hsn - good 2` · `حُسْن` · 5 shared ayahs
+- `End - near` · `عِند` · 3 shared ayahs
+- `TAgy - transgressing` · `طاغي` · 2 shared ayahs
+- `zlfY - position` · `زُلْفَى` · 2 shared ayahs
+- `$A' - he wills` · `شاءَ` · 1 shared ayah
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `Hsn - good` · `حسن` · 5 shared ayahs
+- `End - near` · `عند` · 3 shared ayahs
+- `Tgy - transgression` · `طغي` · 2 shared ayahs
+- `allah - God` · `الله` · 2 shared ayahs
+- `zlf - position` · `زلف` · 2 shared ayahs
 
 ## Graph connections
 

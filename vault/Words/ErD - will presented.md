@@ -2,12 +2,49 @@
 type: word
 lemma: "عَرَضَ"
 slug: "ErD - will presented"
+root: "ErD"
+root_ar: "عرض"
 surah_count: 9
 ayah_count: 11
+occurrence_count: 11
 tags: [word, meaning]
+cssclasses: [ishara-word]
+aliases: ["عَرَضَ", "عرض"]
 ---
 
 # ErD - will presented
+
+## At a glance
+
+- **Counts:** 9 surahs · 11 ayahs · 11 occurrences · 8 written forms
+- **Root:** `عرض` — across all its lemmas the root occurs in 72 ayahs (35 surahs)
+
+### Top related words
+
+**Other words of this root** (by ayahs):
+
+- `>ErD - turn away` · `أَعْرَضَ` · 30 ayahs
+- `mErD - turn away` · `مُعْرِض` · 19 ayahs
+- `ErD - goods` · `عَرَض` · 5 ayahs
+- `ErD - its width` · `عَرْض` · 3 ayahs
+
+**Same ayah, words of other roots** (by shared ayahs):
+
+- `ywm - day` · `يَوْم` · 6 shared ayahs
+- `E*Ab - punishment` · `عَذاب` · 4 shared ayahs
+- `kAn - is` · `كانَ` · 4 shared ayahs
+- `qAl - say` · `قالَ` · 4 shared ayahs
+- `nAr - fire` · `نار` · 3 shared ayahs
+
+### Top related roots
+
+**Same ayah** (by shared ayahs):
+
+- `ywm - day` · `يوم` · 6 shared ayahs
+- `E*b - punishment` · `عذب` · 4 shared ayahs
+- `kwn - is` · `كون` · 4 shared ayahs
+- `qwl - say` · `قول` · 4 shared ayahs
+- `Zlm - wrongdoers` · `ظلم` · 3 shared ayahs
 
 ## Graph connections
 
