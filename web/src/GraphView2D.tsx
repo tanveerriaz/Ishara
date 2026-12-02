@@ -21,6 +21,7 @@ import {
   type GraphViewProps,
 } from './graphShared'
 import type { GraphLink, GraphNode } from './types'
+import { GraphLegend } from './GraphLegend'
 
 type SimNode = GraphNode & {
   x?: number
@@ -86,6 +87,8 @@ export function GraphView2D({
   lowPower = false,
   animate = true,
   scope = 'direct',
+  insets,
+  onBackgroundTap,
 }: GraphViewProps) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
   const containerRef = useRef<HTMLDivElement>(null)
@@ -107,6 +110,40 @@ export function GraphView2D({
   const lastBackgroundTap = useRef<{ at: number; x: number; y: number } | null>(null)
   const [size, setSize] = useState({ w: 600, h: 500 })
   const liveAnimate = animate && !lowPower
+  const bgTapTimer = useRef(0)
+  const onBackgroundTapRef = useRef(onBackgroundTap)
+  onBackgroundTapRef.current = onBackgroundTap
+  const sizeRef = useRef(size)
+  sizeRef.current = size
+
+  /**
+   * Fit the whole graph into the part of the pane that nothing covers (search bar on top, bottom sheet
+   * below), centred in it. `zoomToFit` only takes symmetric padding, so the box is fitted by hand.
+   */
+  const fitVisible = useCallback(
+    (ms: number, pad: number) => {
+      const fg = fgRef.current as
+        | (ForceGraphMethods & { getGraphBbox?: () => { x: [number, number]; y: [number, number] } | null })
+        | undefined
+      if (!fg) return
+      const bb = fg.getGraphBbox?.()
+      const { top, bottom } = insets?.get() ?? { top: 0, bottom: 0 }
+      if (!bb || (top === 0 && bottom === 0)) {
+        fg.zoomToFit(ms, pad)
+        return
+      }
+      const { w, h } = sizeRef.current
+      const bw = Math.max(1, bb.x[1] - bb.x[0])
+      const bh = Math.max(1, bb.y[1] - bb.y[0])
+      const visH = Math.max(120, h - top - bottom)
+      const k = Math.min(8, Math.max(0.05, Math.min((w - 2 * pad) / bw, (visH - 2 * pad) / bh)))
+      // The visible area's centre is (top − bottom)/2 px below the canvas centre; centerAt puts a graph point
+      // at the canvas centre, so aim that many px above the box's centre.
+      fg.zoom(k, ms)
+      fg.centerAt((bb.x[0] + bb.x[1]) / 2, (bb.y[0] + bb.y[1]) / 2 - (top - bottom) / (2 * k), ms)
+    },
+    [insets],
+  )
 
   useEffect(() => {
     const el = containerRef.current
@@ -481,6 +518,9 @@ export function GraphView2D({
           rPx: 16,
           paneW: size.w,
           paneH: size.h,
+          // Keep the chip out of the search bar (top) and the bottom sheet (bottom).
+          top: insets?.get().top,
+          bottom: insets?.get().bottom,
         })
         const toGraph = (fg as unknown as { screen2GraphCoords?: (x: number, y: number) => { x: number; y: number } })
           .screen2GraphCoords
@@ -491,7 +531,7 @@ export function GraphView2D({
         }
       }
     },
-    [drawn, lookup, lowPower, size.h, size.w, flushLabels],
+    [drawn, lookup, lowPower, size.h, size.w, flushLabels, insets],
   )
 
   // Test hooks, only with `?debug=1`.
@@ -576,7 +616,7 @@ export function GraphView2D({
     const fitMs = mode === 'local' ? 720 : 860
     const t = window.setTimeout(() => {
       try {
-        fg.zoomToFit(fitMs, mode === 'local' ? 52 : 40)
+        fitVisible(fitMs, mode === 'local' ? 52 : 40)
         fittedFor.current = token
         if (liveAnimate) fgExt.d3AlphaTarget?.(0.006)
       } catch {
@@ -588,7 +628,18 @@ export function GraphView2D({
       clearTimeout(t)
       fgExt.d3AlphaTarget?.(0)
     }
-  }, [focusId, mode, data.nodes.length, lowPower, liveAnimate])
+  }, [focusId, mode, data.nodes.length, lowPower, liveAnimate, fitVisible])
+
+  // When the sheet settles at a new height, refit into what is left.
+  useEffect(() => {
+    if (!insets) return
+    let bottom = insets.get().bottom
+    return insets.subscribe((v) => {
+      if (!v.settled || Math.abs(v.bottom - bottom) < 1) return
+      bottom = v.bottom
+      if (fittedFor.current) fitVisible(320, mode === 'local' ? 52 : 40)
+    })
+  }, [insets, fitVisible, mode])
 
   const onBackgroundClick = useCallback((event: MouseEvent) => {
     const now = performance.now()
@@ -596,7 +647,12 @@ export function GraphView2D({
     const y = event.offsetY
     const last = lastBackgroundTap.current
     lastBackgroundTap.current = { at: now, x, y }
-    if (!last || now - last.at > 340 || Math.hypot(x - last.x, y - last.y) > 42) return
+    window.clearTimeout(bgTapTimer.current)
+    if (!last || now - last.at > 340 || Math.hypot(x - last.x, y - last.y) > 42) {
+      // Not (yet) a double-tap: report it as a background tap unless a second one follows.
+      bgTapTimer.current = window.setTimeout(() => onBackgroundTapRef.current?.(), 340)
+      return
+    }
     const fg = fgRef.current as (ForceGraphMethods & {
       screen2GraphCoords?: (screenX: number, screenY: number) => { x: number; y: number }
     }) | undefined
@@ -607,6 +663,8 @@ export function GraphView2D({
     fg.zoom(nextZoom, 360)
     lastBackgroundTap.current = null
   }, [])
+
+  useEffect(() => () => window.clearTimeout(bgTapTimer.current), [])
 
   return (
     <div
@@ -690,23 +748,7 @@ export function GraphView2D({
         enablePanInteraction
       />
       <GraphChip chipRef={chipRef} />
-      <div className="legend">
-        <span>
-          <i style={{ background: 'var(--word)' }} /> Words
-        </span>
-        <span>
-          <i style={{ background: 'var(--root)' }} /> Roots
-        </span>
-        <span>
-          <i style={{ background: 'var(--surah)' }} /> Surahs
-        </span>
-        {mode === 'local' && scope === 'related' && focusId && (
-          <span>
-            <i className="legend-dim" /> Related · 2 hops
-          </span>
-        )}
-        {directNote && <span className="legend-note">{directNote}</span>}
-      </div>
+      <GraphLegend related={mode === 'local' && scope === 'related' && !!focusId} note={directNote} />
     </div>
   )
 }

@@ -29,6 +29,11 @@ export type LabelContent = {
   arabic?: string
   /** Visual tier: focus > hover > neighbours. */
   tone: 'focus' | 'hover' | 'normal'
+  /**
+   * Font-size multiplier baked into the texture (phones use > 1). Rasterising at the final size,
+   * instead of scaling a smaller texture up, is what keeps the text crisp.
+   */
+  size?: number
 }
 
 export type LabelRequest = {
@@ -48,8 +53,12 @@ const MAX_CACHED = 96
 const GAP_PX = 5
 /** Fallback Arabic line box (x font size) when the browser cannot measure glyph ink. */
 const ARABIC_LINE = 1.65
-/** Arabic font size (CSS px) per label tier; the English line keeps its own sizes. */
-const ARABIC_PX = { focus: 28, hover: 21, normal: 18 } as const
+/**
+ * Font sizes (CSS px) per label tier. The Arabic line is always at least 1.3x the English one
+ * (it carries diacritics that vanish when small): 16 → 28, 15 → 21, 14 → 19.
+ */
+const ENGLISH_PX = { focus: 16, hover: 15, normal: 14 } as const
+const ARABIC_PX = { focus: 28, hover: 21, normal: 19 } as const
 
 const cache = new Map<string, LabelTexture>()
 let textureColorSpace: ColorSpace = SRGBColorSpace
@@ -93,12 +102,11 @@ function measure(): CanvasRenderingContext2D {
 
 function drawLabel(content: LabelContent): LabelTexture {
   const { tone } = content
-  const focus = tone === 'focus'
-  // Neighbours are 14px semibold at rest (never the old 13px/500 hairline text).
-  const enPx = focus ? 16 : tone === 'hover' ? 15 : 14
-  // Arabic steps down with the tier but never below ARABIC_PX.normal: smaller Arabic
-  // loses its diacritics, so neighbours stay readable instead of shrinking further.
-  const arPx = content.arabic ? ARABIC_PX[tone] : 0
+  const mul = content.size ?? 1
+  // Neighbours are semibold at rest (never a hairline). Arabic steps down with the tier but
+  // never below ARABIC_PX.normal: smaller Arabic loses its diacritics.
+  const enPx = ENGLISH_PX[tone] * mul
+  const arPx = content.arabic ? ARABIC_PX[tone] * mul : 0
   const enFont = `${tone === 'normal' ? 600 : 700} ${enPx}px ${UI_FONT}`
   const arFont = `400 ${arPx}px ${AR_FONT}`
   const padX = 10
@@ -111,7 +119,7 @@ function drawLabel(content: LabelContent): LabelTexture {
   // Arabic line box, sized from the glyphs' real ink: stacked marks (hamza + damma,
   // shadda + fatha, dagger alif) rise to ~1.2em above the centre line and kasra/tanwin
   // dip ~0.8em below it, which a fixed multiple of the font size would clip.
-  const arLineWidth = arPx >= 24 ? 5 : 4 // dark halo, a touch lighter on the smaller tiers
+  const arLineWidth = Math.max(4, arPx * 0.18) // dark halo, scaled with the glyphs
   let arW = 0
   let arUp = 0 // box height above the text's centre line
   let arDown = 0 // ...and below it
@@ -132,7 +140,10 @@ function drawLabel(content: LabelContent): LabelTexture {
   const cssW = Math.ceil(Math.max(enW, arW) + padX * 2)
   const cssH = Math.ceil((arW ? arUp + arDown + lineGap : 0) + enPx * 1.3 + padY * 2)
 
-  const density = Math.min(3, Math.max(2, (window.devicePixelRatio || 1) * 1.5))
+  // Rasterise at the device's pixel ratio (cap 3), with a little headroom (x1.25) because the
+  // sprite is scaled up to 1.25x by perspective; never under 2, so a 1x screen still gets a
+  // supersampled, smooth edge.
+  const density = Math.min(3, Math.max(2, (window.devicePixelRatio || 1) * 1.25))
   const canvas = document.createElement('canvas')
   canvas.width = Math.ceil(cssW * density)
   canvas.height = Math.ceil(cssH * density)
@@ -143,9 +154,9 @@ function drawLabel(content: LabelContent): LabelTexture {
     ctx.textBaseline = 'middle'
     ctx.lineJoin = 'round'
     ctx.miterLimit = 2
-    ctx.strokeStyle = 'rgba(14,14,14,0.94)'
-    ctx.shadowColor = 'rgba(0,0,0,0.7)'
-    ctx.shadowBlur = 5
+    ctx.strokeStyle = 'rgba(10,10,10,0.96)'
+    ctx.shadowColor = 'rgba(0,0,0,0.78)'
+    ctx.shadowBlur = 6 * mul
 
     let y = padY
     if (arW) {
@@ -160,7 +171,7 @@ function drawLabel(content: LabelContent): LabelTexture {
     }
     const h = enPx * 1.3
     ctx.font = enFont
-    ctx.lineWidth = 4.5
+    ctx.lineWidth = Math.max(4.5, enPx * 0.32) // dark outline: readable on any node colour behind it
     ctx.fillStyle = tone === 'normal' ? 'rgba(250,242,214,0.98)' : tone === 'hover' ? '#ffffff' : IVORY
     ctx.strokeText(content.text, cssW / 2, y + h / 2)
     ctx.fillText(content.text, cssW / 2, y + h / 2)
@@ -174,7 +185,7 @@ function drawLabel(content: LabelContent): LabelTexture {
 }
 
 function labelKey(c: LabelContent): string {
-  return `${c.tone}|${c.text}|${c.arabic ?? ''}|${textureColorSpace}`
+  return `${c.tone}|${c.size ?? 1}|${c.text}|${c.arabic ?? ''}|${textureColorSpace}|${Math.round((window.devicePixelRatio || 1) * 4)}`
 }
 
 function labelTexture(content: LabelContent): LabelTexture {
@@ -212,6 +223,11 @@ type Placement = 'below' | 'beside' | 'above' | 'left'
 
 const overlaps = (a: Rect, b: Rect) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v))
+/** 0 below `lo`, 1 above `hi`, smooth between. */
+const smooth = (lo: number, hi: number, v: number) => {
+  const t = clamp((v - lo) / (hi - lo), 0, 1)
+  return t * t * (3 - 2 * t)
+}
 
 export type LabelFrame = {
   camera: PerspectiveCamera
@@ -321,7 +337,8 @@ export class LabelLayer {
       const worldPerPx = (2 * dist * tanHalf) / height
       // Perspective still scales labels a little, but never below ~13px for neighbours.
       const tier = req.content.tone === 'focus' ? scale.focus : scale.other
-      const k = clamp(Math.pow(refDistance / dist, 0.5), 0.92, 1.25) * tier
+      const kRaw = Math.pow(refDistance / dist, 0.5)
+      const k = clamp(kRaw, 0.92, 1.25) * tier
       const wPx = slot.tex.cssW * k
       const hPx = slot.tex.cssH * k
       const rPx = anchor.radius / worldPerPx
@@ -364,7 +381,13 @@ export class LabelLayer {
       slot.sprite.position.copy(anchor.position).add(this.offset)
       slot.sprite.scale.set(wPx * worldPerPx, hPx * worldPerPx, 1)
       // focus = hover = 1; neighbours stay clearly readable (0.8–0.96), fading only with hover-dimming.
-      slot.target = req.must ? 1 : clamp(1.12 - dist / (refDistance * 2.6), 0.8, 0.96) * (0.15 + 0.85 * anchor.emphasis)
+      // Neighbours never shrink below ~13 px; instead they fade when their node is far past the
+      // pivot (perspective would make the text tiny) or is itself a sub-pixel speck on screen.
+      const farFade = smooth(0.6, 0.86, kRaw)
+      const speckFade = smooth(1.2, 2.6, rPx)
+      slot.target = req.must
+        ? 1
+        : clamp(1.12 - dist / (refDistance * 2.6), 0.8, 0.96) * (0.15 + 0.85 * anchor.emphasis) * farFade * speckFade
     }
 
     const ease = 1 - Math.exp(-dt / 0.1)

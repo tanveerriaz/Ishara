@@ -35,3 +35,8 @@ export function trailLabel(slugOrTitle: string, meaning?: string): string {
   if (meaning && meaning.trim()) return meaning.trim()
   return displaySlug(slugOrTitle)
 }
+
+/** The headline of a note: its meaning, or the prettified title when the meaning just repeats it. */
+export function noteHeading(note: { meaning?: string; title?: string; slug: string }): string {
+  return note.meaning && note.meaning !== note.title ? note.meaning : displaySlug(note.title || note.slug)
+}

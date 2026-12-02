@@ -18,7 +18,16 @@ import { CopyShader } from 'three/examples/jsm/shaders/CopyShader.js'
 /** Low strength + readable threshold: nodes glow, text and hairlines do not. */
 export const BLOOM = { strength: 0.6, radius: 0.4, threshold: 0.2 } as const
 
-const MSAA_SAMPLES = 4
+export type BloomOptions = {
+  /** MSAA samples on the composer's float targets. */
+  samples: number
+  /**
+   * Multiplier on the bloom's working resolution. three.js already blurs at half the
+   * canvas size; 0.5 halves that again (quarter-res), which a blur cannot show and a
+   * phone's GPU notices.
+   */
+  scale: number
+}
 
 export class BloomPipeline {
   /** Labels live here while bloom is active so they are drawn after the glow. */
@@ -28,6 +37,8 @@ export class BloomPipeline {
   private readonly camera: Camera
   private passes: Pass[] = []
   private bloomPass: UnrealBloomPass | null = null
+  private scale = 1
+  private samples = 0
 
   constructor(composer: EffectComposer, renderer: WebGLRenderer, camera: Camera) {
     this.composer = composer
@@ -39,10 +50,18 @@ export class BloomPipeline {
     return this.passes.length > 0
   }
 
-  enable(): void {
-    if (this.active) return
+  /** Turn bloom on, or retune it (samples / resolution) if it already is. */
+  enable(opts: BloomOptions): void {
+    if (this.active) {
+      this.configure(opts)
+      return
+    }
+    this.scale = opts.scale
     const size = this.renderer.getSize(new Vector2())
     const bloom = new UnrealBloomPass(size, BLOOM.strength, BLOOM.radius, BLOOM.threshold)
+    // The composer hands every pass the full-resolution size; scale it for this one.
+    const setSize = bloom.setSize.bind(bloom)
+    bloom.setSize = (width, height) => setSize(width * this.scale, height * this.scale)
     const labels = new RenderPass(this.labelScene, this.camera)
     labels.clear = false
     labels.clearDepth = true
@@ -50,7 +69,21 @@ export class BloomPipeline {
     this.passes = [bloom, new OutputPass(), labels, new ShaderPass(CopyShader)]
     for (const pass of this.passes) this.composer.addPass(pass)
     // The composer's float targets are not antialiased by default.
-    this.setSamples(MSAA_SAMPLES)
+    this.setSamples(opts.samples)
+    this.resize()
+  }
+
+  private configure(opts: BloomOptions): void {
+    const rescale = opts.scale !== this.scale
+    this.scale = opts.scale
+    if (this.samples !== opts.samples) this.setSamples(opts.samples)
+    if (rescale) this.resize()
+  }
+
+  /** Re-run the composer's sizing so every pass (including the scaled bloom) picks up changes. */
+  private resize(): void {
+    const size = this.renderer.getSize(new Vector2())
+    this.composer.setSize(size.x, size.y)
   }
 
   disable(): void {
@@ -75,6 +108,7 @@ export class BloomPipeline {
   }
 
   private setSamples(samples: number): void {
+    this.samples = samples
     for (const target of [this.composer.renderTarget1, this.composer.renderTarget2]) {
       target.dispose()
       target.samples = samples

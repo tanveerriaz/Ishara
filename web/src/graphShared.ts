@@ -5,6 +5,7 @@
  */
 import { formatSurahLabel } from './display'
 import type { GraphData, GraphLink, GraphNode, NodeType } from './types'
+import type { InsetStore } from './visibleInsets'
 
 export const NODE_COLORS: Record<NodeType, string> = {
   word: '#e15a2b',
@@ -33,6 +34,18 @@ export type GraphViewProps = {
   focusLemma?: string
   /** Local view only: direct neighbours (default) or the wider related cluster. */
   scope?: LocalScope
+  /** True while something else animates (the bottom sheet is dragged): 3D skips frame-time judging. */
+  measurePaused?: boolean
+  /** How much of the pane the search bar and the bottom sheet cover; the graph centres in the rest. */
+  insets?: InsetStore
+  /** A tap on empty graph (not on a node, not the first half of a double-tap, never a drag). */
+  onBackgroundTap?: () => void
+  /**
+   * 3D only: the node/link budget follows the render-quality tier (graph3d/quality.ts), which only the
+   * 3D view knows. It reports `true` while the reduced budget is in force, so the scope control
+   * counts exactly what is drawn.
+   */
+  onGraphBudget?: (reduced: boolean) => void
 }
 
 export type VisibleGraph = { nodes: GraphNode[]; links: GraphLink[] }
@@ -60,7 +73,10 @@ export const CAPS_3D_LOW_POWER: GraphCaps = {
   global: { words: 70, roots: 30, surahs: 40, maxLinks: 380 },
 }
 
-/** Caps of a renderer (2D uses the built-in defaults, so it has none). */
+/**
+ * Caps of a renderer (2D uses the built-in defaults, so it has none). In 3D `lowPower` means "the
+ * reduced budget": the quality tier says so (graph3d/quality.ts `reducedGraph`), not the device guess.
+ */
 export function capsFor(dim: '2d' | '3d', lowPower: boolean): GraphCaps | undefined {
   if (dim === '2d') return undefined
   return lowPower ? CAPS_3D_LOW_POWER : CAPS_3D_DESKTOP

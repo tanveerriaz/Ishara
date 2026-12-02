@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { displaySlug, formatSurahLabel, formatVerseRef, spacedRoot } from './display'
+import { displaySlug, formatSurahLabel, formatVerseRef, noteHeading, spacedRoot } from './display'
 import type { NoteData, NoteVerse, TrMode } from './types'
 
 type Props = {
@@ -8,12 +8,10 @@ type Props = {
   versesLoading?: boolean
   onNavigate: (slug: string) => void
   onNeedAllVerses?: () => void
-  onClose?: () => void
-  onBack?: () => void
-  backTrail?: string | null
-  showSheetChrome?: boolean
   /** Direct links of the note's node in the full graph (read from the graph node when the note lacks it). */
   degree?: number
+  /** Rendered inside the bottom sheet: the sheet's title card carries the headline, Back and Close. */
+  inSheet?: boolean
 }
 
 const VERSE_PAGE = 12
@@ -309,17 +307,60 @@ function VerseCard({
   )
 }
 
+type SheetHeaderProps = {
+  note: NoteData | null
+  loading: boolean
+  expanded: boolean
+  onBack?: () => void
+  backTrail?: string | null
+  onClose?: () => void
+}
+
+/**
+ * The bottom sheet's title card: Back, the note's type badge, its headline, and (once the sheet is
+ * open) a collapse button. It is the only place the headline appears on a phone, and what the
+ * collapsed "peek" shows. Buttons are marked `data-sheet-nodrag` so a press on them is a click,
+ * not the start of a sheet drag.
+ */
+export function NoteSheetHeader({ note, loading, expanded, onBack, backTrail, onClose }: SheetHeaderProps) {
+  const text = note ? noteHeading(note) : loading ? 'Loading…' : ''
+  return (
+    <div className="sheet-title">
+      {onBack && (
+        <button
+          type="button"
+          className="sheet-iconbtn sheet-back"
+          data-sheet-nodrag
+          onClick={onBack}
+          aria-label={backTrail ? `Go back to ${backTrail}` : 'Go back'}
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+          {backTrail ? <span className="sheet-back__label">{backTrail}</span> : null}
+        </button>
+      )}
+      {note && <span className={`badge ${note.type}`}>{note.type}</span>}
+      <span className="sheet-title__text">{text}</span>
+      {expanded && onClose && (
+        <button type="button" className="sheet-iconbtn sheet-close" data-sheet-nodrag onClick={onClose} aria-label="Collapse details">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </button>
+      )}
+    </div>
+  )
+}
+
 export function NotePanel({
   note,
   loading,
   versesLoading,
   onNavigate,
   onNeedAllVerses,
-  onClose,
-  onBack,
-  backTrail,
-  showSheetChrome,
   degree,
+  inSheet,
 }: Props) {
   const paneRef = useRef<HTMLElement>(null)
   const loadMoreRef = useRef<HTMLDivElement>(null)
@@ -341,13 +382,14 @@ export function NotePanel({
     if (!note?.id || loading) return
     paneRef.current?.scrollTo({ top: 0, behavior: 'smooth' })
     setVerseLimit(VERSE_PAGE)
-    // Move focus into the note for screen readers / keyboard after navigation
-    const heading = paneRef.current?.querySelector('h1, h2')
+    // Move focus into the note for screen readers / keyboard after navigation. In the bottom sheet the
+    // note may be collapsed (inert) behind the peek, so focus stays where the reader put it.
+    const heading = inSheet ? null : paneRef.current?.querySelector('h1, h2')
     if (heading instanceof HTMLElement) {
       heading.setAttribute('tabindex', '-1')
       heading.focus({ preventScroll: true })
     }
-  }, [note?.id, loading])
+  }, [note?.id, loading, inSheet])
 
   useEffect(() => {
     const pane = paneRef.current
@@ -378,28 +420,13 @@ export function NotePanel({
     }
   }
 
-  const sheetBar =
-    showSheetChrome && (onBack || onClose) ? (
-      <div className="sheet-chrome">
-        {onBack ? (
-          <button type="button" className="sheet-chrome-btn" onClick={onBack} aria-label="Go back">
-            ← {backTrail ? backTrail : 'Back'}
-          </button>
-        ) : (
-          <span className="sheet-chrome-spacer" />
-        )}
-        {onClose ? (
-          <button type="button" className="sheet-chrome-btn sheet-chrome-close" onClick={onClose} aria-label="Close">
-            Close
-          </button>
-        ) : null}
-      </div>
-    ) : null
+  const paneClass = inSheet ? 'note-pane note-pane--sheet' : 'note-pane'
+  // Inside the sheet this element is the scroll container the sheet arbitrates with.
+  const paneAttrs = inSheet ? { 'data-sheet-scroller': '' } : {}
 
   if (loading) {
     return (
-      <aside className="note-pane" ref={paneRef}>
-        {sheetBar}
+      <aside className={paneClass} ref={paneRef} {...paneAttrs}>
         Loading note…
       </aside>
     )
@@ -407,8 +434,7 @@ export function NotePanel({
 
   if (!note) {
     return (
-      <aside className="note-pane empty" ref={paneRef}>
-        {sheetBar}
+      <aside className={`${paneClass} empty`} ref={paneRef} {...paneAttrs}>
         <div>
           <h2>Ishara</h2>
           <p>
@@ -432,8 +458,7 @@ export function NotePanel({
   const hasStructured =
     (showVerses && (note.meaning || verses.length > 0)) ||
     (isSurah && (!!note.words?.length || !!note.roots?.length || verses.length > 0))
-  const heading =
-    note.meaning && note.meaning !== note.title ? note.meaning : displaySlug(note.title || note.slug)
+  const heading = noteHeading(note)
 
   const rootSense = note.type === 'word' && note.root ? displaySlug(note.root) : null
   const wordSense = note.type === 'word' ? note.meaning || heading : null
@@ -451,11 +476,10 @@ export function NotePanel({
   }
 
   return (
-    <aside className="note-pane" ref={paneRef}>
-      {sheetBar}
+    <aside className={paneClass} ref={paneRef} {...paneAttrs}>
       <div className="note-sticky">
         <div className="note-meta">
-          <span className={`badge ${note.type}`}>{note.type}</span>
+          {!inSheet && <span className={`badge ${note.type}`}>{note.type}</span>}
           <div className="tr-toggle" role="group" aria-label="Translation">
             {(
               [
@@ -475,7 +499,7 @@ export function NotePanel({
             ))}
           </div>
         </div>
-        <h1>{heading}</h1>
+        {!inSheet && <h1>{heading}</h1>}
         {note.lemma && (
           <p className="note-lemma" dir="rtl" lang="ar">
             {note.type === 'root' ? spacedRoot(note.lemma) || note.lemma : note.lemma}

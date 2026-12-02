@@ -12,8 +12,6 @@ import {
   useMemo,
   useRef,
   useState,
-  type MouseEvent as ReactMouseEvent,
-  type PointerEvent as ReactPointerEvent,
 } from 'react'
 import ForceGraph3D, { type ForceGraphMethods } from 'react-force-graph-3d'
 import {
@@ -30,10 +28,12 @@ import {
 } from './graphShared'
 import { installDebug } from './debugHooks'
 import { GraphChip } from './GraphChip'
+import { GraphLegend } from './GraphLegend'
 import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
 import { linkMaterialFor, SCENE_BG } from './graph3d/materials'
-import { createNodeObject, hitMinFor, nodeRadius, type Node3D } from './graph3d/nodeObjects'
+import { createNodeObject, nodeRadius, type Node3D } from './graph3d/nodeObjects'
+import { initialStep, readDevice, settingsFor, type QualitySettings } from './graph3d/quality'
 
 type Props = GraphViewProps & {
   /** The WebGL context was lost; the wrapper falls back to the 2D view. */
@@ -49,10 +49,22 @@ type ForceTuner = {
 const RENDERER_CONFIG = { alpha: false, antialias: true, powerPreference: 'high-performance' } as const
 
 const PARTICLE_LINK_CAP = 24
-const TAP_SLOP_PX = 6
-const DOUBLE_TAP_MS = 340
-const DOUBLE_TAP_SLOP_PX = 42
 const HOVER_PARTICLE_DELAY_MS = 140
+
+/** Phone-sized layout (narrow viewport or touch-first pointer). Drives label sizing only. */
+const COMPACT_MQ = '(max-width: 900px), (pointer: coarse)'
+
+function useCompactViewport(): boolean {
+  const [compact, setCompact] = useState(() => window.matchMedia(COMPACT_MQ).matches)
+  useEffect(() => {
+    const mq = window.matchMedia(COMPACT_MQ)
+    const sync = () => setCompact(mq.matches)
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+  return compact
+}
 
 function usePrefersReducedMotion(): boolean {
   const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches)
@@ -156,6 +168,10 @@ export default function GraphView3D({
   animate = true,
   focusLemma,
   scope = 'direct',
+  onGraphBudget,
+  measurePaused = false,
+  insets,
+  onBackgroundTap,
   onFatal,
 }: Props) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
@@ -164,19 +180,32 @@ export default function GraphView3D({
   const chipRef = useRef<HTMLDivElement>(null)
   const poolRef = useRef(new Map<string, Node3D>())
   const hasData = useRef(false)
-  const pointerDown = useRef<{ x: number; y: number } | null>(null)
-  const lastBackgroundTap = useRef<{ at: number; x: number; y: number } | null>(null)
   const hoverTimer = useRef(0)
   const [size, setSize] = useState({ w: 600, h: 500 })
   const [particleHover, setParticleHover] = useState<string | null>(null)
 
   const reducedMotion = usePrefersReducedMotion()
   const live = animate && !reducedMotion
-  const coarsePointer = useMemo(() => window.matchMedia('(pointer: coarse)').matches, [])
+  const compact = useCompactViewport()
+  // Where on the quality ladder this device starts; GraphScene then adapts it to measured
+  // frame times and reports tier changes back here (node budget, particles).
+  const startStep = useMemo(() => initialStep(readDevice()), [])
+  const [quality, setQuality] = useState<QualitySettings>(() =>
+    settingsFor(startStep, { dpr: window.devicePixelRatio || 1, area: 0, compact }),
+  )
   const onSelectRef = useRef(onSelect)
   onSelectRef.current = onSelect
   const onFatalRef = useRef(onFatal)
   onFatalRef.current = onFatal
+  const onBackgroundTapRef = useRef(onBackgroundTap)
+  onBackgroundTapRef.current = onBackgroundTap
+  const onGraphBudgetRef = useRef(onGraphBudget)
+  onGraphBudgetRef.current = onGraphBudget
+
+  // Tell the app which node budget is in force, so "Direct · N / + Related · M" count what is drawn.
+  useEffect(() => {
+    onGraphBudgetRef.current?.(quality.reducedGraph)
+  }, [quality.reducedGraph])
 
   useEffect(() => {
     const el = containerRef.current
@@ -187,16 +216,39 @@ export default function GraphView3D({
     return () => ro.disconnect()
   }, [])
 
+  // The canvas handles its own wheel and gesture events (graph3d/handControls). The overlays on top
+  // of it (legend, hint) must not let a pinch zoom the page or a sideways swipe go back a page
+  // either, so the pane swallows whatever reaches it. The note panel / sheet are not inside this
+  // pane, so they keep scrolling normally.
+  useEffect(() => {
+    const el = containerRef.current
+    if (!el) return
+    const swallow = (e: Event) => e.preventDefault()
+    const types = ['wheel', 'gesturestart', 'gesturechange', 'gestureend'] as const
+    for (const t of types) el.addEventListener(t, swallow, { passive: false })
+    return () => {
+      for (const t of types) el.removeEventListener(t, swallow)
+    }
+  }, [])
+
   // Scene controller: created once the force graph's renderer exists.
   useLayoutEffect(() => {
     const fg = fgRef.current
     if (!fg) return
     const scene = new GraphScene({
-      lowPower,
+      compact,
       live,
       reducedMotion,
-      coarsePointer,
+      container: containerRef.current,
+      startStep,
       onContextLost: () => onFatalRef.current?.(),
+      onQualityChange: setQuality,
+      onSelect: (id) => onSelectRef.current(id),
+      onBackgroundTap: () => onBackgroundTapRef.current?.(),
+      onHover: (id) => {
+        window.clearTimeout(hoverTimer.current)
+        hoverTimer.current = window.setTimeout(() => setParticleHover(id), HOVER_PARTICLE_DELAY_MS)
+      },
     })
     scene.attach(fg)
     scene.setChip(chipRef.current)
@@ -211,8 +263,19 @@ export default function GraphView3D({
   }, [])
 
   useEffect(() => {
-    sceneRef.current?.setOptions({ lowPower, live, reducedMotion })
-  }, [lowPower, live, reducedMotion])
+    sceneRef.current?.setOptions({ compact, live, reducedMotion })
+  }, [compact, live, reducedMotion])
+
+  useEffect(() => {
+    sceneRef.current?.setMeasurePaused(measurePaused)
+  }, [measurePaused])
+
+  // The covered parts of the pane (search bar, bottom sheet) arrive without a React render per frame.
+  useEffect(() => {
+    if (!insets) return
+    sceneRef.current?.setInsets(insets.get())
+    return insets.subscribe((v) => sceneRef.current?.setInsets(v))
+  }, [insets])
 
   const adj = useMemo(() => buildAdj(graph.links), [graph.links])
   const degree = useMemo(() => degreeMap(graph.links), [graph.links])
@@ -245,11 +308,12 @@ export default function GraphView3D({
         adj,
         focusId,
         mode,
-        lowPower,
-        caps: capsFor('3d', lowPower),
+        // The tier (not the "phone-like" flag) decides the budget; it also picks the hub-link fallback.
+        lowPower: quality.reducedGraph,
+        caps: capsFor('3d', quality.reducedGraph),
         scope,
       }),
-    [quran, graph.links, adj, focusId, mode, lowPower, scope],
+    [quran, graph.links, adj, focusId, mode, quality.reducedGraph, scope],
   )
 
   const data = useMemo(
@@ -279,48 +343,15 @@ export default function GraphView3D({
 
   // ───────────── force-graph accessors (kept referentially stable) ─────────────
 
-  const hitMin = hitMinFor(coarsePointer)
-  const nodeThreeObject = useCallback((node: object) => createNodeObject(node as Node3D, hitMin), [hitMin])
+  const nodeThreeObject = useCallback((node: object) => createNodeObject(node as Node3D), [])
   const linkMaterial = useCallback((link: object) => linkMaterialFor(link as Link3D), [])
 
-  const onNodeHover = useCallback((node: object | null) => {
-    const id = (node as Node3D | null)?.id ?? null
-    sceneRef.current?.setHover(id)
-    window.clearTimeout(hoverTimer.current)
-    hoverTimer.current = window.setTimeout(() => setParticleHover(id), HOVER_PARTICLE_DELAY_MS)
-  }, [])
-
   const particleSet = useMemo(
-    () => (live ? particleLinks(data.links, focusId, particleHover) : new Set<Link3D>()),
-    [live, data.links, focusId, particleHover],
+    () =>
+      live && quality.particles ? particleLinks(data.links, focusId, particleHover) : new Set<Link3D>(),
+    [live, quality.particles, data.links, focusId, particleHover],
   )
   const linkParticles = useCallback((link: object) => (particleSet.has(link as Link3D) ? 2 : 0), [particleSet])
-
-  // ───────────── pointer: tap to select, double-tap background to zoom ─────────────
-
-  const onPointerDown = useCallback((e: ReactPointerEvent<HTMLDivElement>) => {
-    pointerDown.current = { x: e.clientX, y: e.clientY }
-  }, [])
-
-  const onClick = useCallback((e: ReactMouseEvent<HTMLDivElement>) => {
-    const down = pointerDown.current
-    if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > TAP_SLOP_PX) return
-    const scene = sceneRef.current
-    if (!scene) return
-    const id = scene.pickNode(e.clientX, e.clientY)
-    if (id) {
-      lastBackgroundTap.current = null
-      onSelectRef.current(id)
-      return
-    }
-    const now = performance.now()
-    const last = lastBackgroundTap.current
-    lastBackgroundTap.current = { at: now, x: e.clientX, y: e.clientY }
-    if (last && now - last.at <= DOUBLE_TAP_MS && Math.hypot(e.clientX - last.x, e.clientY - last.y) <= DOUBLE_TAP_SLOP_PX) {
-      scene.zoomToward(e.clientX, e.clientY)
-      lastBackgroundTap.current = null
-    }
-  }, [])
 
   const nodeCount = data.nodes.length
   const directNote = useMemo(
@@ -333,12 +364,10 @@ export default function GraphView3D({
       className="graph-pane graph-pane--3d"
       ref={containerRef}
       role="application"
-      aria-label={`3D meaning graph with ${nodeCount} nodes. Drag to rotate, scroll or pinch to zoom, double-tap empty space to zoom in, tap a node to focus it.`}
+      aria-label={`3D meaning graph with ${nodeCount} nodes. Drag anywhere to turn it like an object in your hand, pinch or scroll to zoom, two fingers or right-drag to move it, double-tap to re-centre, tap a node to focus it.`}
       data-node-count={nodeCount}
       data-dim="3d"
       data-scope={mode === 'local' ? scope : undefined}
-      onPointerDown={onPointerDown}
-      onClick={onClick}
     >
       {!focusId && mode === 'local' && (
         <div className="hint">Click a node (or search) — Local graph opens like Obsidian, with details on the side.</div>
@@ -348,7 +377,12 @@ export default function GraphView3D({
         graphData={data}
         width={size.w}
         height={size.h}
-        controlType="orbit"
+        // The camera is driven by graph3d/handControls (an arcball on the canvas); the library's
+        // own controls, node dragging and ray-cast hover are switched off, and the scene picks
+        // nodes itself (see GraphScene.pickNode).
+        enableNavigationControls={false}
+        enablePointerInteraction={false}
+        enableNodeDrag={false}
         rendererConfig={RENDERER_CONFIG}
         backgroundColor={SCENE_BG}
         showNavInfo={false}
@@ -357,7 +391,6 @@ export default function GraphView3D({
         nodeThreeObjectExtend={false}
         linkWidth={0}
         linkMaterial={linkMaterial}
-        linkHoverPrecision={0.001}
         linkDirectionalParticles={linkParticles}
         linkDirectionalParticleSpeed={0.006}
         linkDirectionalParticleWidth={1.2}
@@ -369,38 +402,10 @@ export default function GraphView3D({
         cooldownTime={4500}
         warmupTicks={warmupTicks}
         onEngineStop={() => sceneRef.current?.onEngineStop()}
-        onNodeHover={onNodeHover}
-        // Selection is handled by the pane's click (a fresh pick); this no-op only
-        // makes the library show the pointer cursor over nodes.
-        onNodeClick={() => {}}
-        showPointerCursor={(obj) => Boolean(obj)}
-        enableNodeDrag={!lowPower}
-        onNodeDragEnd={(node) => {
-          const n = node as Node3D
-          n.fx = n.x
-          n.fy = n.y
-          n.fz = n.z
-        }}
       />
       <div className="graph3d-vignette" aria-hidden="true" />
       <GraphChip chipRef={chipRef} />
-      <div className="legend">
-        <span>
-          <i style={{ background: 'var(--word)' }} /> Words
-        </span>
-        <span>
-          <i style={{ background: 'var(--root)' }} /> Roots
-        </span>
-        <span>
-          <i style={{ background: 'var(--surah)' }} /> Surahs
-        </span>
-        {mode === 'local' && scope === 'related' && focusId && (
-          <span>
-            <i className="legend-dim" /> Related · 2 hops
-          </span>
-        )}
-        {directNote && <span className="legend-note">{directNote}</span>}
-      </div>
+      <GraphLegend related={mode === 'local' && scope === 'related' && !!focusId} note={directNote} />
     </div>
   )
 }

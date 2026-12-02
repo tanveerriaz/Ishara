@@ -26,6 +26,16 @@
   will-change: transform;
 }
 
+/* Zero-size element whose side padding resolves the notch safe areas to px, so chipDom can read them. */
+.graph-chip__probe {
+  position: absolute;
+  width: 0;
+  height: 0;
+  padding: 0 var(--safe-right, 0px) 0 var(--safe-left, 0px);
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .graph-chip.is-on {
   opacity: 1;
 }

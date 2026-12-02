@@ -13,6 +13,7 @@ export function GraphChip({ chipRef }: { chipRef: RefObject<HTMLDivElement | nul
       <span className="graph-chip__title" />
       <span className="graph-chip__count" />
       <span className="graph-chip__note" />
+      <span className="graph-chip__probe" />
     </div>
   )
 }
