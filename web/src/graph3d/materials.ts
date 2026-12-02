@@ -23,6 +23,7 @@ const MIN_BRIGHTNESS = 0.2
 export const LINK_EMPHASIS = { dim: 0, idle: 0.4, focus: 0.72, active: 1 } as const
 
 let cores: Record<NodeType, MeshStandardMaterial[]> | null = null
+let focusCores: Record<NodeType, MeshStandardMaterial> | null = null
 let links: LineBasicMaterial[] | null = null
 
 export function brightnessAt(level: number): number {
@@ -55,14 +56,41 @@ export function coreMaterials(type: NodeType): MeshStandardMaterial[] {
   return cores[type]
 }
 
+function buildFocusCore(type: NodeType): MeshStandardMaterial {
+  const base = new Color(NODE_COLORS[type])
+  return protect(
+    new MeshStandardMaterial({
+      color: base,
+      emissive: base.clone().multiplyScalar(0.5),
+      roughness: 0.38,
+      metalness: 0.05,
+    }),
+  )
+}
+
+/**
+ * The focused node is the brightest, most saturated thing on screen: full-strength
+ * colour plus strong emissive, so its shaded side never goes muddy.
+ */
+export function focusCoreMaterial(type: NodeType): MeshStandardMaterial {
+  focusCores ??= {
+    word: buildFocusCore('word'),
+    root: buildFocusCore('root'),
+    surah: buildFocusCore('surah'),
+  }
+  return focusCores[type]
+}
+
 type LinkStop = { at: number; opacity: number; mix: number }
 
 // DESIGN-SCHEME: link default rgba(248,205,55,0.24); active rgba(244,244,240,0.52).
+// Idle links sit below that default: in a 3D close-up dozens of long hairlines cross the
+// view, so quiet ones recede while focus/hover links carry the brightness.
 const LINK_STOPS: LinkStop[] = [
-  { at: LINK_EMPHASIS.dim, opacity: 0.05, mix: 0 },
-  { at: LINK_EMPHASIS.idle, opacity: 0.24, mix: 0 },
-  { at: LINK_EMPHASIS.focus, opacity: 0.4, mix: 0.55 },
-  { at: LINK_EMPHASIS.active, opacity: 0.6, mix: 1 },
+  { at: LINK_EMPHASIS.dim, opacity: 0.035, mix: 0 },
+  { at: LINK_EMPHASIS.idle, opacity: 0.14, mix: 0 },
+  { at: LINK_EMPHASIS.focus, opacity: 0.5, mix: 0.6 },
+  { at: LINK_EMPHASIS.active, opacity: 0.66, mix: 1 },
 ]
 
 function stopAt(emphasis: number): { opacity: number; mix: number } {
@@ -122,5 +150,6 @@ export function linkMaterialFor(link: { __level?: number }): LineBasicMaterial {
 /** Called after `disposeProtected()` so a remount rebuilds the ladders. */
 export function resetMaterialRamps(): void {
   cores = null
+  focusCores = null
   links = null
 }

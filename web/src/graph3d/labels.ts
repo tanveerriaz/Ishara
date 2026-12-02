@@ -26,7 +26,8 @@ import { IVORY } from './materials'
 export type LabelContent = {
   text: string
   arabic?: string
-  tone: 'focus' | 'normal'
+  /** Visual tier: focus > hover > neighbours. */
+  tone: 'focus' | 'hover' | 'normal'
 }
 
 export type LabelRequest = {
@@ -55,9 +56,9 @@ let scratch: CanvasRenderingContext2D | null = null
 export function ensureLabelFonts(): Promise<void> {
   if (typeof document === 'undefined' || !('fonts' in document)) return Promise.resolve()
   return Promise.all([
-    document.fonts.load(`600 16px ${UI_FONT}`),
-    document.fonts.load(`500 13px ${UI_FONT}`),
-    document.fonts.load(`30px ${AR_FONT}`, 'بسم الله'),
+    document.fonts.load(`700 16px ${UI_FONT}`),
+    document.fonts.load(`600 14px ${UI_FONT}`),
+    document.fonts.load(`28px ${AR_FONT}`, 'بسم الله'),
   ]).then(
     () => undefined,
     () => undefined,
@@ -88,10 +89,12 @@ function measure(): CanvasRenderingContext2D {
 }
 
 function drawLabel(content: LabelContent): LabelTexture {
-  const focus = content.tone === 'focus'
-  const enPx = focus ? 16 : 13
-  const arPx = focus ? 30 : 0
-  const enFont = `${focus ? 600 : 500} ${enPx}px ${UI_FONT}`
+  const { tone } = content
+  const focus = tone === 'focus'
+  // Neighbours are 14px semibold at rest (never the old 13px/500 hairline text).
+  const enPx = focus ? 16 : tone === 'hover' ? 15 : 14
+  const arPx = focus ? 28 : 0
+  const enFont = `${tone === 'normal' ? 600 : 700} ${enPx}px ${UI_FONT}`
   const arFont = `400 ${arPx}px ${AR_FONT}`
   const padX = 10
   const padY = 6
@@ -137,8 +140,8 @@ function drawLabel(content: LabelContent): LabelTexture {
     }
     const h = enPx * 1.3
     ctx.font = enFont
-    ctx.lineWidth = 4
-    ctx.fillStyle = focus ? IVORY : 'rgba(250,242,214,0.92)'
+    ctx.lineWidth = 4.5
+    ctx.fillStyle = tone === 'normal' ? 'rgba(250,242,214,0.98)' : tone === 'hover' ? '#ffffff' : IVORY
     ctx.strokeText(content.text, cssW / 2, y + h / 2)
     ctx.fillText(content.text, cssW / 2, y + h / 2)
   }
@@ -185,6 +188,7 @@ type Slot = {
 }
 
 type Rect = { x0: number; x1: number; y0: number; y1: number }
+type Placement = 'below' | 'beside' | 'above' | 'left'
 
 const overlaps = (a: Rect, b: Rect) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v))
@@ -195,6 +199,8 @@ export type LabelFrame = {
   height: number
   /** Camera→orbit-target distance; labels are sized relative to it. */
   refDistance: number
+  /** Extra size multiplier per tier (e.g. a smaller focus label on phones). */
+  scale: { focus: number; other: number }
   locate: (id: string) => LabelAnchor | null
 }
 
@@ -269,7 +275,7 @@ export class LabelLayer {
   }
 
   update(dt: number, frame: LabelFrame): void {
-    const { camera, width, height, refDistance, locate } = frame
+    const { camera, width, height, refDistance, scale, locate } = frame
     camera.updateMatrixWorld()
     this.up.set(0, 1, 0).applyQuaternion(camera.quaternion)
     this.right.set(1, 0, 0).applyQuaternion(camera.quaternion)
@@ -291,40 +297,52 @@ export class LabelLayer {
       }
       const dist = camera.position.distanceTo(anchor.position)
       const worldPerPx = (2 * dist * tanHalf) / height
-      const k = clamp(Math.pow(refDistance / dist, 0.6), 0.78, 1.12)
+      // Perspective still scales labels a little, but never below ~13px for neighbours.
+      const tier = req.content.tone === 'focus' ? scale.focus : scale.other
+      const k = clamp(Math.pow(refDistance / dist, 0.5), 0.92, 1.25) * tier
       const wPx = slot.tex.cssW * k
       const hPx = slot.tex.cssH * k
       const rPx = anchor.radius / worldPerPx
       const sx = (this.ndc.x * 0.5 + 0.5) * width
       const sy = (-this.ndc.y * 0.5 + 0.5) * height
 
-      const below: Rect = { x0: sx - wPx / 2, x1: sx + wPx / 2, y0: sy + rPx + GAP_PX, y1: sy + rPx + GAP_PX + hPx }
-      const beside: Rect = { x0: sx + rPx + GAP_PX, x1: sx + rPx + GAP_PX + wPx, y0: sy - hPx / 2, y1: sy + hPx / 2 }
-      let placement: 'below' | 'beside' | null = null
-      if (req.must || !placed.some((r) => overlaps(r, below))) placement = 'below'
-      else if (!placed.some((r) => overlaps(r, beside))) placement = 'beside'
-      if (!placement) {
+      // Preferred spot first (below the node); crowded centres fall back to the other sides.
+      const reach = rPx + GAP_PX
+      const candidates: Array<[Placement, Rect]> = [
+        ['below', { x0: sx - wPx / 2, x1: sx + wPx / 2, y0: sy + reach, y1: sy + reach + hPx }],
+        ['beside', { x0: sx + reach, x1: sx + reach + wPx, y0: sy - hPx / 2, y1: sy + hPx / 2 }],
+        ['above', { x0: sx - wPx / 2, x1: sx + wPx / 2, y0: sy - reach - hPx, y1: sy - reach }],
+        ['left', { x0: sx - reach - wPx, x1: sx - reach, y0: sy - hPx / 2, y1: sy + hPx / 2 }],
+      ]
+      const chosen = req.must ? candidates[0] : candidates.find(([, rect]) => !placed.some((r) => overlaps(r, rect)))
+      if (!chosen) {
         slot.target = 0
         continue
       }
-      placed.push(placement === 'below' ? below : beside)
-      // Focus / hover nodes are obstacles too, so other labels never print over them.
-      if (req.must) {
-        const d = rPx * 1.3
-        placed.push({ x0: sx - d, x1: sx + d, y0: sy - d, y1: sy + d })
-      }
+      const [placement, rect] = chosen
+      placed.push(rect)
+      // Labelled nodes are obstacles too, so later labels never print over them.
+      const d = rPx * (req.must ? 1.3 : 1.15)
+      placed.push({ x0: sx - d, x1: sx + d, y0: sy - d, y1: sy + d })
 
       const gap = anchor.radius + GAP_PX * worldPerPx
       if (placement === 'below') {
         slot.sprite.center.set(0.5, 1)
         this.offset.copy(this.up).multiplyScalar(-gap)
+      } else if (placement === 'above') {
+        slot.sprite.center.set(0.5, 0)
+        this.offset.copy(this.up).multiplyScalar(gap)
+      } else if (placement === 'left') {
+        slot.sprite.center.set(1, 0.5)
+        this.offset.copy(this.right).multiplyScalar(-gap)
       } else {
         slot.sprite.center.set(0, 0.5)
         this.offset.copy(this.right).multiplyScalar(gap)
       }
       slot.sprite.position.copy(anchor.position).add(this.offset)
       slot.sprite.scale.set(wPx * worldPerPx, hPx * worldPerPx, 1)
-      slot.target = req.must ? 1 : clamp(1.28 - dist / (refDistance * 1.8), 0.5, 1) * (0.15 + 0.85 * anchor.emphasis)
+      // focus = hover = 1; neighbours stay clearly readable (0.8–0.96), fading only with hover-dimming.
+      slot.target = req.must ? 1 : clamp(1.12 - dist / (refDistance * 2.6), 0.8, 0.96) * (0.15 + 0.85 * anchor.emphasis)
     }
 
     const ease = 1 - Math.exp(-dt / 0.1)

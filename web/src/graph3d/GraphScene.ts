@@ -21,7 +21,7 @@ import {
   type Points,
 } from 'three'
 import type { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
-import { displayLabel, linkEndId, type GraphMode } from '../graphShared'
+import { displayLabel, linkEndId, NODE_COLORS, type GraphMode } from '../graphShared'
 import {
   LabelLayer,
   setLabelColorSpace,
@@ -75,7 +75,39 @@ export type SceneOptions = {
 /** Idle time before the slow orbit resumes after the user lets go. */
 const IDLE_MS = 6000
 const LABEL_CAPACITY = 16
+/** Neighbour labels shown besides the focus and hovered node. */
+const NEIGHBOUR_LABELS = { desktop: 10, phone: 5 } as const
+/** Phones get a smaller focus label so it stays in proportion to the graph. */
+const PHONE_FOCUS_LABEL_SCALE = 0.8
+
+/** How much of the narrower viewport dimension the cluster's bounding sphere fills. */
+const FILL_LOCAL = 0.7
+const FILL_GLOBAL = 0.8
+const MIN_FRAME_RADIUS = 30
+/** Ease-in/out duration of the move to a new focus. */
+const FLY_MS = 900
+/** After the layout stops, keep tracking its final extent this long. */
+const SETTLE_MS = 700
+/** Safety stop for the follower if the simulation never reports it has cooled. */
+const FOLLOW_MAX_MS = 6500
+/** Time constant of the follower once the eased fly has finished. */
+const FOLLOW_TAU_S = 0.24
 const clamp = (v: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, v))
+const smootherstep = (t: number) => t * t * t * (t * (t * 6 - 15) + 10)
+
+/**
+ * The camera keeps framing the cluster while the force layout settles: the layout
+ * expands for ~2 s after new data, so a single fly-to computed up front would end up
+ * inside it. The follower re-fits every frame instead and ends exactly on the final size.
+ */
+type Follow = {
+  startedAt: number
+  /** Ease-in/out length; 0 snaps straight to the fit (first view, reduced motion). */
+  duration: number
+  from: { target: Vector3; dist: number }
+  until: number
+  snapPending: boolean
+}
 
 function marker(texture: SpriteMaterial['map'], color: string, opacity: number): Sprite {
   const material = protect(
@@ -106,6 +138,10 @@ export class GraphScene {
   private visuals = new Map<string, NodeVisual>()
   private hitCache: Object3D[] | null = null
   private dense = false
+  private mode: GraphMode = 'local'
+  /** Many-node clusters get larger nodes so they stay legible at the fitted distance. */
+  private sizeMul = 1
+  private auraFor: string | null = null
   private focusId: string | null = null
   private focusLemma: string | undefined
   private hoverId: string | null = null
@@ -128,16 +164,20 @@ export class GraphScene {
 
   private lastInteraction = 0
   private userActive = false
-  private userMovedSinceData = false
   private flyUntil = 0
-  private frameTimer = 0
   private framed = false
+  private follow: Follow | null = null
+  private lastFollowT = 0
 
   private readonly raycaster = new Raycaster()
   private readonly ndc = new Vector2()
   private readonly viewport = new Vector2()
   private readonly origin = new Vector3()
   private readonly scratch = new Vector3()
+  private readonly dirVec = new Vector3()
+  private readonly posVec = new Vector3()
+  private readonly targetVec = new Vector3()
+  private readonly relVec = new Vector3()
 
   constructor(opts: SceneOptions) {
     this.opts = opts
@@ -179,7 +219,7 @@ export class GraphScene {
   dispose(): void {
     this.disposed = true
     cancelAnimationFrame(this.raf)
-    window.clearTimeout(this.frameTimer)
+    this.follow = null
     for (const undo of this.cleanups) undo()
     this.cleanups = []
 
@@ -274,6 +314,7 @@ export class GraphScene {
     this.nodes = nodes
     this.links = links
     this.adj = adj
+    this.mode = mode
     this.nodeById = new Map(nodes.map((n) => [n.id, n]))
     for (const id of [...this.visuals.keys()]) {
       if (!this.nodeById.has(id)) this.visuals.delete(id)
@@ -285,13 +326,13 @@ export class GraphScene {
     this.hitCache = null
     this.needTargets = true
     this.dirty = true
-    this.userMovedSinceData = false
     const dense = nodes.length > 200
     applyLinkDensity(dense)
     this.dense = dense
     this.bloom?.setDense(dense)
     if (this.controls) this.controls.autoRotateSpeed = mode === 'global' ? 0.9 : 0.6
-    this.scheduleFrame(this.framed ? 280 : 90, this.framed ? 900 : 0)
+    if (this.framed) this.lastInteraction = performance.now() // let the new view read before drifting
+    this.beginFollow()
   }
 
   setFocus(id: string | null, lemma: string | undefined): void {
@@ -329,9 +370,9 @@ export class GraphScene {
     }
   }
 
+  /** The layout has cooled: track its final extent for a moment, then let go. */
   onEngineStop(): void {
-    if (this.userMovedSinceData || this.disposed) return
-    this.scheduleFrame(0, this.opts.reducedMotion ? 0 : 800)
+    if (this.follow) this.follow.until = performance.now() + SETTLE_MS
   }
 
   private hitMin(): number {
@@ -357,16 +398,19 @@ export class GraphScene {
       this.recomputeTargets()
     }
     if (this.dirty) this.ease(dt)
+    this.stepFollow(now)
     this.syncMarkers(now)
     this.lighting.follow(camera, target)
     this.updateAutoRotate(now)
 
     const size = fg.renderer().getSize(this.viewport)
+    const phone = this.opts.lowPower
     this.labels.update(dt, {
       camera,
       width: size.x,
       height: size.y,
       refDistance: Math.max(60, camera.position.distanceTo(target)),
+      scale: { focus: phone ? PHONE_FOCUS_LABEL_SCALE : 1, other: 1 },
       locate: (id) => this.locate(id),
     })
   }
@@ -382,10 +426,20 @@ export class GraphScene {
   private recomputeTargets(): void {
     const { hoverId, focusId } = this
     const near = hoverId ? this.adj.get(hoverId) : undefined
+    // Bigger clusters sit farther from the camera once fitted; grow nodes with them
+    // (≈ cube root of the node count, since layouts fill a volume).
+    this.sizeMul = this.mode === 'local' ? clamp(Math.cbrt(this.nodes.length / 34), 1, 1.55) : 1
     for (const vis of this.visuals.values()) {
-      vis.emphTarget = hoverId ? (vis.id === hoverId || near?.has(vis.id) ? 1 : 0) : 1
-      vis.scaleTarget =
-        vis.id === focusId ? Math.max(1, FOCUS_R / vis.baseR) : vis.id === hoverId ? HOVER_GROW : 1
+      const focused = vis.id === focusId
+      if (vis.focused !== focused) {
+        vis.focused = focused
+        applyEmphasis(vis)
+        applyScale(vis, this.hitMin())
+      }
+      // The focus stays at full brightness even while something else is hovered.
+      vis.emphTarget = focused || !hoverId ? 1 : vis.id === hoverId || near?.has(vis.id) ? 1 : 0
+      const grow = focused ? Math.max(1, FOCUS_R / vis.baseR) : vis.id === hoverId ? HOVER_GROW : 1
+      vis.scaleTarget = grow * this.sizeMul
     }
     for (const link of this.links) {
       const s = linkEndId(link.source)
@@ -449,15 +503,21 @@ export class GraphScene {
     const focus = this.focusId ? this.visuals.get(this.focusId) : undefined
     const hover = this.hoverId && this.hoverId !== this.focusId ? this.visuals.get(this.hoverId) : undefined
 
-    this.attachMarker(this.aura, focus, FOCUS_R * 5.4)
-    this.attachMarker(this.focusRing, focus, FOCUS_R * 3.7)
+    const focusR = FOCUS_R * this.sizeMul
+    this.attachMarker(this.aura, focus, focusR * 5.4)
+    this.attachMarker(this.focusRing, focus, focusR * 3.7)
     this.attachMarker(this.hoverRing, hover, hover ? hover.baseR * hover.scale * 3.3 : 0)
+    if (focus && this.auraFor !== focus.id) {
+      // The aura glows in the focused node's own hue (the ring stays ivory).
+      this.aura.material.color.set(NODE_COLORS[focus.type])
+      this.auraFor = focus.id
+    }
     if (focus && this.opts.live) {
       const breathe = 0.5 + 0.5 * Math.sin(now / 1100)
-      this.aura.material.opacity = 0.16 + 0.07 * breathe
-      this.aura.scale.setScalar(FOCUS_R * (5.2 + 0.4 * breathe))
+      this.aura.material.opacity = 0.26 + 0.08 * breathe
+      this.aura.scale.setScalar(focusR * (5.2 + 0.4 * breathe))
     } else if (focus) {
-      this.aura.material.opacity = 0.2
+      this.aura.material.opacity = 0.3
     }
   }
 
@@ -475,16 +535,18 @@ export class GraphScene {
     const { focusId, hoverId } = this
     const list: LabelRequest[] = []
     const seen = new Set<string>()
-    const add = (id: string, must: boolean) => {
+    const add = (id: string, must: boolean): boolean => {
       const node = this.nodeById.get(id)
-      if (!node || seen.has(id) || !this.visuals.has(id)) return
+      if (!node || seen.has(id) || !this.visuals.has(id)) return false
       seen.add(id)
       list.push({ id, must, content: this.contentFor(node) })
+      return true
     }
+    // Priority order: hovered, focus, then the most important neighbours.
     if (hoverId) add(hoverId, true)
     if (focusId) {
       add(focusId, true)
-      const cap = this.opts.lowPower ? 9 : LABEL_CAPACITY - 1
+      const cap = this.opts.lowPower ? NEIGHBOUR_LABELS.phone : NEIGHBOUR_LABELS.desktop
       const typeRank = { root: 0, word: 1, surah: 2 } as const
       const ranked = [...(this.adj.get(focusId) ?? [])]
         .map((id) => this.nodeById.get(id))
@@ -493,9 +555,10 @@ export class GraphScene {
           (a, b) =>
             (b.__baseR ?? 0) - (a.__baseR ?? 0) || typeRank[a.type] - typeRank[b.type],
         )
+      let shown = 0
       for (const n of ranked) {
-        if (list.length >= cap) break
-        add(n.id, false)
+        if (shown >= cap) break
+        if (add(n.id, false)) shown++
       }
     }
     this.labels.request(list)
@@ -506,7 +569,7 @@ export class GraphScene {
     return {
       text: displayLabel(node),
       arabic: focus ? this.focusLemma : undefined,
-      tone: focus ? 'focus' : 'normal',
+      tone: focus ? 'focus' : node.id === this.hoverId ? 'hover' : 'normal',
     }
   }
 
@@ -514,9 +577,8 @@ export class GraphScene {
 
   private onControlsStart = (): void => {
     this.userActive = true
-    this.userMovedSinceData = true
     this.flyUntil = 0
-    window.clearTimeout(this.frameTimer)
+    this.follow = null // the user took the wheel
     if (this.controls) this.controls.autoRotate = false
   }
 
@@ -529,73 +591,157 @@ export class GraphScene {
     const controls = this.controls
     if (!controls) return
     const idle = now - this.lastInteraction > IDLE_MS && now > this.flyUntil + 400
-    controls.autoRotate = this.opts.live && !this.opts.reducedMotion && !this.userActive && !this.hoverId && idle
+    controls.autoRotate =
+      this.opts.live && !this.opts.reducedMotion && !this.userActive && !this.hoverId && !this.follow && idle
   }
 
-  /** Bounding sphere to frame: focus + neighbours (with the rest mostly in view), or everything. */
-  private frameTarget(): { center: Vector3; radius: number } | null {
+  /**
+   * Bounding sphere of the visible nodes, in world units. The few outermost nodes
+   * (4% each side) are trimmed so one stray surah cannot shrink the whole cluster.
+   */
+  private boundingSphere(): { center: Vector3; radius: number } | null {
     const placed = this.nodes.filter((n) => n.x !== undefined)
     if (!placed.length) return null
-    const focus = this.focusId ? this.nodeById.get(this.focusId) : undefined
-    const at = (n: Node3D) => this.scratch.set(n.x ?? 0, n.y ?? 0, n.z ?? 0)
-
-    if (focus && focus.x !== undefined) {
-      const center = new Vector3(focus.x, focus.y ?? 0, focus.z ?? 0)
-      const near = this.adj.get(focus.id)
-      let ring = 0
-      let all = 0
-      for (const n of placed) {
-        const d = at(n).distanceTo(center) + (n.__baseR ?? 3)
-        all = Math.max(all, d)
-        if (n.id === focus.id || near?.has(n.id)) ring = Math.max(ring, d)
-      }
-      return { center, radius: Math.max(40, Math.min(all, Math.max(ring * 1.08, all * 0.72))) }
+    const trim = placed.length >= 12
+    const lo = trim ? 0.04 : 0
+    const hi = trim ? 0.96 : 1
+    const pick = (values: number[], p: number) => {
+      const sorted = [...values].sort((a, b) => a - b)
+      return sorted[Math.min(sorted.length - 1, Math.max(0, Math.round(p * (sorted.length - 1))))]
     }
-
-    const min = new Vector3(Infinity, Infinity, Infinity)
-    const max = new Vector3(-Infinity, -Infinity, -Infinity)
-    for (const n of placed) {
-      min.min(at(n))
-      max.max(at(n))
-    }
-    const center = min.clone().add(max).multiplyScalar(0.5)
-    let radius = 0
-    for (const n of placed) radius = Math.max(radius, at(n).distanceTo(center) + (n.__baseR ?? 3))
-    return { center, radius: Math.max(40, radius) }
+    const mid = (values: number[]) => (pick(values, lo) + pick(values, hi)) / 2
+    const center = new Vector3(
+      mid(placed.map((n) => n.x ?? 0)),
+      mid(placed.map((n) => n.y ?? 0)),
+      mid(placed.map((n) => n.z ?? 0)),
+    )
+    const reach = placed.map(
+      (n) => this.scratch.set(n.x ?? 0, n.y ?? 0, n.z ?? 0).distanceTo(center) + (n.__baseR ?? 3) * this.sizeMul,
+    )
+    return { center, radius: Math.max(MIN_FRAME_RADIUS, pick(reach, hi)) }
   }
 
+  /**
+   * Camera distance at which a sphere of `radius` fills `FILL_*` of the *narrower*
+   * viewport dimension (width on a phone, height on a desktop pane), from the fov and aspect.
+   */
   private fitDistance(radius: number): number {
     const camera = this.fg?.camera() as PerspectiveCamera | undefined
     if (!camera) return radius * 3
-    const vFov = (camera.fov * Math.PI) / 180
-    const hFov = 2 * Math.atan(Math.tan(vFov / 2) * camera.aspect)
-    return clamp((radius / Math.sin(Math.min(vFov, hFov) / 2)) * 1.08, 70, 1800)
+    const tanV = Math.tan((camera.fov * Math.PI) / 360)
+    const tanNarrow = Math.min(tanV, tanV * camera.aspect)
+    const fill = this.mode === 'global' ? FILL_GLOBAL : FILL_LOCAL
+    return clamp(radius / Math.sin(Math.atan(fill * tanNarrow)), 60, 2000)
   }
 
-  private scheduleFrame(delayMs: number, durationMs: number): void {
-    window.clearTimeout(this.frameTimer)
-    this.frameTimer = window.setTimeout(() => this.frame(durationMs), delayMs)
+  /**
+   * Tighter than the sphere: the distance at which the nodes' *projected* extent (from
+   * the current view direction) fills the same fraction of each screen axis. A flat or
+   * elongated cluster is smaller on screen than its bounding sphere, so the sphere alone
+   * would leave it floating in empty space. The sphere distance stays the upper bound,
+   * and the fit never goes closer than 82% of it, so rotating to reveal the long axis
+   * keeps every node in frame.
+   */
+  private projectedFit(sphere: { center: Vector3; radius: number }, dir: Vector3, sphereDist: number): number {
+    const camera = this.fg?.camera() as PerspectiveCamera | undefined
+    const placed = this.nodes.filter((n) => n.x !== undefined)
+    if (!camera || placed.length < 4) return sphereDist
+    const tanV = Math.tan((camera.fov * Math.PI) / 360)
+    const tanH = tanV * camera.aspect
+    const fill = this.mode === 'global' ? FILL_GLOBAL : FILL_LOCAL
+    const right = this.scratch.set(0, 1, 0).cross(dir).normalize() // camera looks along -dir
+    const rx = right.x
+    const ry = right.y
+    const rz = right.z
+    const upX = dir.y * rz - dir.z * ry
+    const upY = dir.z * rx - dir.x * rz
+    const upZ = dir.x * ry - dir.y * rx
+    const needs = placed.map((n) => {
+      const px = (n.x ?? 0) - sphere.center.x
+      const py = (n.y ?? 0) - sphere.center.y
+      const pz = (n.z ?? 0) - sphere.center.z
+      const r = (n.__baseR ?? 3) * this.sizeMul
+      const depth = px * dir.x + py * dir.y + pz * dir.z // toward the camera
+      const across = Math.abs(px * rx + py * ry + pz * rz) + r
+      const vertical = Math.abs(px * upX + py * upY + pz * upZ) + r
+      return depth + Math.max(across / (fill * tanH), vertical / (fill * tanV))
+    })
+    needs.sort((a, b) => a - b)
+    const robust = needs[Math.min(needs.length - 1, Math.round(0.96 * (needs.length - 1)))]
+    return clamp(robust, sphereDist * 0.82, sphereDist)
   }
 
-  /** Fly (keeping the current viewing direction) so the target sphere fills the view. */
-  private frame(durationMs: number): void {
-    const fg = this.fg
-    const target = this.frameTarget()
-    if (!fg || !target || this.disposed || this.userActive) return
-    const camera = fg.camera()
-    const pivot = this.controls?.target ?? new Vector3()
-    const dir = camera.position.clone().sub(pivot)
-    if (dir.lengthSq() < 1e-3) dir.set(0.35, 0.22, 1)
-    dir.normalize()
-    const pos = target.center.clone().addScaledVector(dir, this.fitDistance(target.radius))
-    const ms = this.opts.reducedMotion ? 0 : durationMs
-    this.flyUntil = performance.now() + ms
-    fg.cameraPosition(
-      { x: pos.x, y: pos.y, z: pos.z },
-      { x: target.center.x, y: target.center.y, z: target.center.z },
-      ms,
-    )
+  /** Start following the cluster from wherever the camera is now (first view snaps; later ones ease). */
+  private beginFollow(): void {
+    const camera = this.fg?.camera()
+    const controls = this.controls
+    if (!camera || !controls || !this.nodes.length) {
+      this.follow = null
+      return
+    }
+    const now = performance.now()
+    const first = !this.framed
+    this.follow = {
+      startedAt: now,
+      duration: first || this.opts.reducedMotion ? 0 : FLY_MS,
+      from: { target: controls.target.clone(), dist: camera.position.distanceTo(controls.target) },
+      until: now + FOLLOW_MAX_MS,
+      snapPending: first || this.opts.reducedMotion,
+    }
+    this.lastFollowT = now
     this.framed = true
+  }
+
+  /**
+   * One frame of the follower. The view direction is kept (so rotation and the user's
+   * angle survive); only the pivot and distance move — ease-in/out toward a goal that is
+   * itself still moving as the layout settles. The camera is never allowed inside the
+   * cluster's bounding sphere, so a fly-to always approaches from outside.
+   */
+  private stepFollow(now: number): void {
+    const follow = this.follow
+    const fg = this.fg
+    const controls = this.controls
+    if (!follow || !fg || !controls) return
+    if (this.userActive || now > follow.until) {
+      this.follow = null
+      return
+    }
+    const sphere = this.boundingSphere()
+    if (!sphere) return
+    const camera = fg.camera()
+    const wallDt = clamp((now - this.lastFollowT) / 1000, 0, 0.25)
+    this.lastFollowT = now
+
+    const dir = this.dirVec.copy(camera.position).sub(controls.target)
+    const curDist = dir.length()
+    if (curDist < 1e-3) dir.set(0.35, 0.22, 1)
+    dir.normalize()
+    const goalDist = this.projectedFit(sphere, dir, this.fitDistance(sphere.radius))
+
+    const target = this.targetVec
+    let dist: number
+    const t = follow.duration > 0 ? clamp((now - follow.startedAt) / follow.duration, 0, 1) : 1
+    if (t < 1) {
+      const s = smootherstep(t)
+      target.lerpVectors(follow.from.target, sphere.center, s)
+      dist = follow.from.dist + (goalDist - follow.from.dist) * s
+    } else {
+      const k = follow.snapPending ? 1 : 1 - Math.exp(-wallDt / FOLLOW_TAU_S)
+      follow.snapPending = false
+      target.copy(controls.target).lerp(sphere.center, k)
+      dist = curDist + (goalDist - curDist) * k
+    }
+
+    const pos = this.posVec.copy(target).addScaledVector(dir, dist)
+    const rel = this.relVec.copy(pos).sub(sphere.center)
+    const clearance = sphere.radius * 1.1
+    if (rel.length() < clearance) {
+      if (rel.lengthSq() < 1e-6) rel.copy(dir)
+      pos.copy(sphere.center).addScaledVector(rel.normalize(), clearance)
+    }
+    controls.target.copy(target)
+    camera.position.copy(pos)
   }
 
   /** Double-tap on empty space: glide toward that point, like the 2D view's zoom. */
@@ -604,6 +750,7 @@ export class GraphScene {
     const controls = this.controls
     if (!fg || !controls) return
     const camera = fg.camera() as PerspectiveCamera
+    this.follow = null
     this.pointerNdc(clientX, clientY)
     this.raycaster.setFromCamera(this.ndc, camera)
     const distance = camera.position.distanceTo(controls.target)
