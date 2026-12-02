@@ -10,10 +10,11 @@ import {
   type PointerEvent as ReactPointerEvent,
 } from 'react'
 import MiniSearch from 'minisearch'
-import { displaySlug, trailLabel } from './display'
+import { trailLabel } from './display'
 import { GraphView } from './GraphView'
 import { NotePanel } from './NotePanel'
 import { ResizeHandle } from './ResizeHandle'
+import { buildResultLabels, searchDisplayLabel } from './searchLabels'
 import { TouchGuide } from './TouchGuide'
 import type { GraphData, GraphNode, NoteData, SearchDoc } from './types'
 import { useFocusHistory, type FocusSnap } from './useFocusHistory'
@@ -121,31 +122,6 @@ function rankResults(results: SearchDoc[], query: string, docs: SearchDoc[]): Se
     const bExact = b.type === 'surah' && b.slug.startsWith(String(surahIntent).padStart(3, '0')) ? 0 : 1
     return aExact - bExact
   })
-}
-
-/** English meaning label for a search doc (unpadded surah; gloss for word/root). */
-function searchDisplayLabel(r: SearchDoc): string {
-  return displaySlug(r.label || r.title || r.slug).trim()
-}
-
-/** Buckwalter / slug head before ` - ` (e.g. wqt from `wqt - time`). */
-function slugBw(slug: string): string {
-  const i = slug.indexOf(' - ')
-  return (i > 0 ? slug.slice(0, i) : slug).trim()
-}
-
-/** Keys `${type}::${labelLower}` that collide across the search index. */
-function collidingLabelKeys(docs: SearchDoc[]): Set<string> {
-  const counts = new Map<string, number>()
-  for (const d of docs) {
-    const key = `${d.type}::${searchDisplayLabel(d).toLowerCase()}`
-    counts.set(key, (counts.get(key) ?? 0) + 1)
-  }
-  const out = new Set<string>()
-  for (const [key, n] of counts) {
-    if (n > 1) out.add(key)
-  }
-  return out
 }
 
 export default function App() {
@@ -429,7 +405,9 @@ export default function App() {
     return rankResults(raw, deferredQuery, searchDocs).slice(0, 12)
   }, [mini, deferredQuery, searchDocs])
 
-  const labelCollisions = useMemo(() => collidingLabelKeys(searchDocs), [searchDocs])
+  // Disambiguated labels are computed over the whole index (not just the visible results) so a
+  // result reads the same whatever else is on screen. Ranking above is untouched.
+  const resultLabels = useMemo(() => buildResultLabels(searchDocs), [searchDocs])
 
   const byId = useMemo(() => {
     const m = new Map<string, SearchDoc | GraphNode>()
@@ -796,12 +774,30 @@ export default function App() {
   )
 
   const resultLabel = (r: SearchDoc) => {
-    const meaning = searchDisplayLabel(r)
-    const key = `${r.type}::${meaning.toLowerCase()}`
-    if (!labelCollisions.has(key)) return meaning
-    const bw = slugBw(r.slug)
-    if (!bw || bw.toLowerCase() === meaning.toLowerCase()) return meaning
-    return `${meaning} · ${bw}`
+    const p = resultLabels.get(r.id)
+    if (!p) return searchDisplayLabel(r)
+    return (
+      <>
+        {p.meaning}
+        {p.bw ? ` · ${p.bw}` : null}
+        {p.lemma ? (
+          <>
+            {' · '}
+            <span className="result-lemma" dir="rtl" lang="ar">
+              {p.lemma}
+            </span>
+          </>
+        ) : null}
+        {p.sense != null ? (
+          <>
+            {' · '}
+            <span className="result-sense" title={`Sense ${p.sense}`}>
+              {p.sense}
+            </span>
+          </>
+        ) : null}
+      </>
+    )
   }
 
   if (loadError) {

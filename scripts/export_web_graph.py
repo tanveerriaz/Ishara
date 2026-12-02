@@ -360,8 +360,12 @@ def write_neighborhoods(nodes: list[dict], links: list[dict], meta: dict) -> Non
         )
 
 
+# Fields that live only in the compact search index, not in graph.json / neighborhoods.
+SEARCH_ONLY_FIELDS = {"searchText", "lemma"}
+
+
 def slim_node(node: dict) -> dict:
-    return {k: v for k, v in node.items() if k != "searchText"}
+    return {k: v for k, v in node.items() if k not in SEARCH_ONLY_FIELDS}
 
 
 VERSE_BLOCK = re.compile(
@@ -650,6 +654,7 @@ def main() -> None:
                 "title": slug,
                 "color": COLORS["word"],
                 "searchText": search,
+                "lemma": lemma,
                 "surahCount": int(meta.get("surah_count") or 0),
                 "ayahCount": int(meta.get("ayah_count") or 0),
             }
@@ -749,6 +754,7 @@ def main() -> None:
                         semantic_aliases(slug, arabic, sense),
                     ]
                 ),
+                "lemma": arabic,
                 "surahCount": surah_count,
                 "ayahCount": ayah_count,
             }
@@ -876,9 +882,13 @@ def main() -> None:
     (OUT / "graph.json").write_text(json.dumps(graph, ensure_ascii=False), encoding="utf-8")
     write_neighborhoods(nodes, links, graph_meta)
 
-    # Compact search index (ids + searchText only) — full graph also works
-    search_docs = [
-        {
+    # Compact search index (ids + searchText only) — full graph also works.
+    # `lemma` (Arabic lemma / root from vault front matter) is optional: the UI uses it
+    # only to tell apart results whose English label and Buckwalter head are identical
+    # (see web/src/searchLabels.ts, scripts/audit_search_labels.py). It is not searched.
+    search_docs = []
+    for n in nodes:
+        doc = {
             "id": n["id"],
             "slug": n["slug"],
             "type": n["type"],
@@ -886,8 +896,9 @@ def main() -> None:
             "title": n["title"],
             "searchText": n["searchText"],
         }
-        for n in nodes
-    ]
+        if n.get("lemma"):
+            doc["lemma"] = n["lemma"]
+        search_docs.append(doc)
     (OUT / "search.json").write_text(json.dumps(search_docs, ensure_ascii=False), encoding="utf-8")
 
     print(f"Exported {len(nodes)} nodes, {len(links)} links → {OUT}")

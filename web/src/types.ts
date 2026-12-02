@@ -28,6 +28,8 @@ export type GraphData = {
 
 export type SearchDoc = Pick<GraphNode, 'id' | 'slug' | 'type' | 'label' | 'title'> & {
   searchText: string
+  /** Arabic lemma (word) or root (root) from vault front matter; used only to tell apart identical result labels. */
+  lemma?: string
 }
 
 export type NoteVerse = {
