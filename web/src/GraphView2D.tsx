@@ -5,6 +5,7 @@ import { installDebug, findNode } from './debugHooks'
 import { GraphChip } from './GraphChip'
 import {
   buildAdj,
+  directShownNote,
   displayLabel,
   GHOST_CAP,
   hashId,
@@ -37,6 +38,11 @@ type LabelBox = {
   y1: number
   x2: number
   y2: number
+}
+
+/** Tier of a link end once force-graph has swapped the id for the node object. */
+function ringOfEnd(end: unknown): number | undefined {
+  return end && typeof end === 'object' ? (end as { __ring?: number }).__ring : undefined
 }
 
 function seedXY(id: string): { x: number; y: number } {
@@ -72,6 +78,7 @@ export function GraphView2D({
   onSelect,
   lowPower = false,
   animate = true,
+  scope = 'direct',
 }: GraphViewProps) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
   const containerRef = useRef<HTMLDivElement>(null)
@@ -152,12 +159,17 @@ export function GraphView2D({
       focusId,
       mode,
       lowPower,
+      scope,
     })
     const nodes: GraphNode[] = withCachedPos(visible.nodes)
     return { nodes, links: visible.links as GraphLink[] }
-  }, [graph.links, focusId, mode, quranNodes, adj, lowPower])
+  }, [graph.links, focusId, mode, quranNodes, adj, lowPower, scope])
 
   const firstNodeId = (data.nodes[0] as SimNode | undefined)?.id ?? null
+  const directNote = useMemo(
+    () => directShownNote(focusId, mode, quranNodes.find((n) => n.id === focusId), adj, data.nodes),
+    [focusId, mode, quranNodes, adj, data.nodes],
+  )
 
   // Everything the hover expansion needs to know about what is (not) drawn.
   const drawn = useMemo(
@@ -254,17 +266,17 @@ export function GraphView2D({
                 ? 9.5 * sizeFactor
                 : 8.5 * sizeFactor
             : node.type === 'root'
-              ? 7 * sizeFactor
+              ? 5.8 * sizeFactor
               : node.type === 'word'
-                ? 6 * sizeFactor
-                : 6.5 * sizeFactor
+                ? 5 * sizeFactor
+                : 5.4 * sizeFactor
       const baseR = screenR / scale
       const h = hashId(node.id)
       const t = performance.now() / 1000
       const pulse = liveAnimate ? 0.5 + 0.5 * Math.sin(t * 1.05 + (h % 360) * 0.017) : 0
       const r = isFocus || isHover || isProbe ? baseR + (2.4 + pulse * 0.5) / scale : baseR
 
-      if (liveAnimate && !dimmed) {
+      if (liveAnimate && !dimmed && !(mode === 'local' && ring === 2 && !isHover)) {
         const aura = r + (isFocus || isHover ? 14 + pulse * 8 : 4.5 + pulse * 1.6) / scale
         const grad = ctx.createRadialGradient(x, y, 0, x, y, aura)
         grad.addColorStop(0, hexToRgba(color, isFocus || isHover ? 0.36 : 0.18 + pulse * 0.04))
@@ -278,7 +290,7 @@ export function GraphView2D({
 
       ctx.beginPath()
       ctx.arc(x, y, r, 0, Math.PI * 2)
-      ctx.fillStyle = hexToRgba(color, dimmed ? 0.2 : ring >= 2 && !isHover ? 0.78 : 1)
+      ctx.fillStyle = hexToRgba(color, dimmed ? 0.2 : mode === 'local' && ring === 2 && !isHover ? 0.45 : 1)
       ctx.fill()
 
       if (isFocus || isHover || isProbe) {
@@ -298,7 +310,7 @@ export function GraphView2D({
           isProbe ||
           Boolean(ex?.labelled.has(node.id)) ||
           (ring <= 1 && (!lowPower || globalScale > 0.34)) ||
-          (ex === null && zoomRevealsLabel))
+          (ex === null && zoomRevealsLabel && !(mode === 'local' && ring === 2)))
       if (!showLabel) return
 
       const label = displayLabel(node)
@@ -565,6 +577,8 @@ export function GraphView2D({
       role="application"
       aria-label={`Meaning graph with ${data.nodes.length} nodes. Pinch or double-tap to zoom; drag to move.`}
       data-node-count={data.nodes.length}
+      data-dim="2d"
+      data-scope={mode === 'local' ? scope : undefined}
     >
       {!focusId && mode === 'local' && (
         <div className="hint">Click a node (or search) — Local graph opens like Obsidian, with details on the side.</div>
@@ -595,7 +609,11 @@ export function GraphView2D({
               ? `rgba(250,242,214,${0.92 - 0.42 * crowd})`
               : 'rgba(246,201,69,0.04)'
           }
-          return source === focusId || target === focusId ? 'rgba(244,244,240,0.34)' : 'rgba(246,201,69,0.16)'
+          if (source === focusId || target === focusId) return 'rgba(244,244,240,0.34)'
+          // links into the related tier recede
+          return mode === 'local' && (ringOfEnd(link.source) === 2 || ringOfEnd(link.target) === 2)
+            ? 'rgba(246,201,69,0.07)'
+            : 'rgba(246,201,69,0.16)'
         }}
         linkWidth={(link) => {
           const source = linkEndId(link.source)
@@ -605,7 +623,8 @@ export function GraphView2D({
             const crowd = Math.min(1, Math.max(0, (ex.plan.drawn.length - 14) / 100))
             return source === ex.plan.id || target === ex.plan.id ? 2.2 - 1.1 * crowd : 0.5
           }
-          return source === focusId || target === focusId ? 1.25 : 0.75
+          if (source === focusId || target === focusId) return 1.25
+          return mode === 'local' && (ringOfEnd(link.source) === 2 || ringOfEnd(link.target) === 2) ? 0.55 : 0.75
         }}
         onRenderFramePost={paintExpansion}
         linkDirectionalArrowLength={mode === 'local' ? 3.2 : 0}
@@ -643,6 +662,12 @@ export function GraphView2D({
         <span>
           <i style={{ background: 'var(--surah)' }} /> Surahs
         </span>
+        {mode === 'local' && scope === 'related' && focusId && (
+          <span>
+            <i className="legend-dim" /> Related · 2 hops
+          </span>
+        )}
+        {directNote && <span className="legend-note">{directNote}</span>}
       </div>
     </div>
   )

@@ -14,6 +14,13 @@ export const NODE_COLORS: Record<NodeType, string> = {
 
 export type GraphMode = 'local' | 'global'
 
+/**
+ * What the local view draws around the focus:
+ *   direct  — the focus and ALL of its direct neighbours (so the count matches "N direct links")
+ *   related — those plus the wider cluster (siblings via a root, surahs of those words), shown as a dimmer tier
+ */
+export type LocalScope = 'direct' | 'related'
+
 export type GraphViewProps = {
   graph: GraphData
   focusId: string | null
@@ -24,6 +31,8 @@ export type GraphViewProps = {
   animate?: boolean
   /** Arabic lemma of the focused node (from the evidence panel); shown on 3D labels. */
   focusLemma?: string
+  /** Local view only: direct neighbours (default) or the wider related cluster. */
+  scope?: LocalScope
 }
 
 export type VisibleGraph = { nodes: GraphNode[]; links: GraphLink[] }
@@ -39,6 +48,27 @@ export type GraphCaps = {
     /** Links each surah/root keeps when the picture is thinned; defaults to `HUB_LINKS`. */
     hubLinks?: number
   }
+}
+
+// Fewer nodes and links in 3D than 2D: each node is a mesh + glow sprite, each link a draw call.
+export const CAPS_3D_DESKTOP: GraphCaps = {
+  localMax: 120,
+  global: { words: 200, roots: 80, surahs: 114, maxLinks: 1500 },
+}
+export const CAPS_3D_LOW_POWER: GraphCaps = {
+  localMax: 70,
+  global: { words: 70, roots: 30, surahs: 40, maxLinks: 380 },
+}
+
+/** Caps of a renderer (2D uses the built-in defaults, so it has none). */
+export function capsFor(dim: '2d' | '3d', lowPower: boolean): GraphCaps | undefined {
+  if (dim === '2d') return undefined
+  return lowPower ? CAPS_3D_LOW_POWER : CAPS_3D_DESKTOP
+}
+
+/** Most nodes the local view draws (focus included). */
+export function localMaxFor(caps: GraphCaps | undefined, lowPower: boolean): number {
+  return caps?.localMax ?? (lowPower ? 110 : 120)
 }
 
 export function nodeColor(type: GraphNode['type']): string {
@@ -158,6 +188,64 @@ export function localCluster(
       })
       .slice(0, maxNodes),
   )
+}
+
+/** Direct links of a node: the exported `degree`, else what the adjacency says. */
+export function directDegree(node: GraphNode | undefined, adj: Map<string, Set<string>>): number {
+  return node?.degree ?? (node ? (adj.get(node.id)?.size ?? 0) : 0)
+}
+
+/** Direct neighbours of the focus that exist in `byId`, highest degree first (ids break ties). */
+export function directNeighbours(
+  focusId: string,
+  adj: Map<string, Set<string>>,
+  byId: Map<string, GraphNode>,
+): string[] {
+  const degree = (id: string) => directDegree(byId.get(id), adj)
+  return [...(adj.get(focusId) ?? [])]
+    .filter((id) => byId.has(id))
+    .sort((a, b) => degree(b) - degree(a) || (a < b ? -1 : a > b ? 1 : 0))
+}
+
+/**
+ * Local view node set for a scope. `direct`: the focus and its direct neighbours, highest degree
+ * first, up to `maxNodes` (so a hub with 320 neighbours shows the best of them and says so).
+ * `related`: all of that plus the wider cluster from `localCluster`, which only fills what is left.
+ */
+export function localKeepIds(
+  focusId: string,
+  adj: Map<string, Set<string>>,
+  nodes: GraphNode[],
+  maxNodes: number,
+  scope: LocalScope,
+): Set<string> {
+  const byId = new Map(nodes.map((n) => [n.id, n]))
+  const direct = directNeighbours(focusId, adj, byId).slice(0, Math.max(0, maxNodes - 1))
+  const keep = new Set<string>([focusId, ...direct])
+  if (scope === 'direct') return keep
+  const near = new Set(direct)
+  for (const id of localCluster(focusId, adj, nodes, maxNodes)) {
+    if (keep.size >= maxNodes) break
+    if (id !== focusId && !near.has(id)) keep.add(id)
+  }
+  return keep
+}
+
+/** "showing 119 of 320 direct links" when the local view had to leave some of the focus's links out. */
+export function directShownNote(
+  focusId: string | null,
+  mode: GraphMode,
+  focusNode: GraphNode | undefined,
+  adj: Map<string, Set<string>>,
+  visible: GraphNode[],
+): string | null {
+  if (mode !== 'local' || !focusId) return null
+  const total = directDegree(focusNode, adj)
+  const ids = new Set(visible.map((n) => n.id))
+  let shown = 0
+  for (const n of adj.get(focusId) ?? []) if (ids.has(n)) shown++
+  if (shown >= total) return null
+  return `showing ${shown.toLocaleString('en-US')} of ${total.toLocaleString('en-US')} direct links`
 }
 
 export function connectedSubgraph<N extends GraphNode>(
@@ -330,8 +418,9 @@ export function selectVisibleGraph(input: {
   mode: GraphMode
   lowPower: boolean
   caps?: GraphCaps
+  scope?: LocalScope
 }): VisibleGraph {
-  const { nodes, links, adj, focusId, mode, lowPower, caps } = input
+  const { nodes, links, adj, focusId, mode, lowPower, caps, scope = 'direct' } = input
 
   if (mode === 'global') {
     const keep = globalKeepIds(nodes, links, lowPower, caps?.global)
@@ -356,8 +445,8 @@ export function selectVisibleGraph(input: {
   }
 
   if (!focusId) return { nodes: [], links: [] }
-  const maxNodes = caps?.localMax ?? (lowPower ? 110 : 120)
-  const keep = localCluster(focusId, adj, nodes, maxNodes)
+  const maxNodes = localMaxFor(caps, lowPower)
+  const keep = localKeepIds(focusId, adj, nodes, maxNodes, scope)
   return connectedSubgraph(
     nodes.filter((n) => keep.has(n.id)),
     links.filter((l) => keep.has(l.source) && keep.has(l.target)).map((l) => ({ ...l })),

@@ -177,6 +177,82 @@ a:focus-visible {
   justify-content: flex-start;
 }
 
+/* Local graph scope: "Direct · N" | "+ Related · M" (segmented control). */
+.scope-toggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.header-actions .scope-toggle button {
+  min-height: 38px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.header-actions .scope-toggle button + button {
+  border-left: 1px solid var(--line);
+}
+
+.header-actions .scope-toggle button:hover {
+  background: #323232;
+}
+
+.header-actions .scope-toggle button.active,
+.header-actions .scope-toggle button.active:hover {
+  background: color-mix(in srgb, var(--accent) 16%, var(--bg-elevated));
+  color: var(--accent);
+}
+
+/* In the narrow mobile menu the two options stack, so "+ Related · 53" is never truncated. */
+.graph-menu .scope-toggle {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.graph-menu .scope-toggle button {
+  width: 100%;
+  min-height: 44px;
+  justify-content: center;
+}
+
+.header-actions .graph-menu .scope-toggle button + button {
+  border-left: 0;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 900px) {
+  .header-actions .scope-toggle button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* "showing 119 of 320 direct links" + the related-tier key, in the graph legend. */
+.legend-note {
+  flex-basis: 100%;
+  color: var(--accent-soft);
+}
+
+.legend {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85);
+}
+
+.legend i.legend-dim {
+  background: color-mix(in srgb, var(--muted) 45%, transparent);
+  width: 0.42rem;
+  height: 0.42rem;
+}
+
+.note-graph-line strong {
+  color: var(--accent-soft);
+}
+
 .sheet-dimmer {
   position: absolute;
   inset: 0;

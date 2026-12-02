@@ -12,6 +12,14 @@ import {
 import MiniSearch from 'minisearch'
 import { trailLabel } from './display'
 import { GraphView, type GraphDim } from './GraphView'
+import {
+  buildAdj,
+  capsFor,
+  directDegree,
+  localKeepIds,
+  localMaxFor,
+  type LocalScope,
+} from './graphShared'
 import { NotePanel } from './NotePanel'
 import { ResizeHandle } from './ResizeHandle'
 import { buildResultLabels, searchDisplayLabel } from './searchLabels'
@@ -22,6 +30,7 @@ import { supportsWebGL } from './webgl'
 
 const STACK_MQ = '(max-width: 860px)'
 const LS_GRAPH_DIM = 'ishara-graph-dim'
+const LS_LOCAL_SCOPE = 'ishara-local-scope'
 const LS_NOTE_WIDTH = 'ishara-note-width'
 const LS_NOTE_HEIGHT = 'ishara-note-height-v8'
 const LS_TOUCH_GUIDE = 'ishara-touch-guide-v2'
@@ -59,6 +68,17 @@ function readGraphDim(): GraphDim {
     /* ignore */
   }
   return detectLowPower() ? '2d' : '3d'
+}
+
+/** Local view tier: just the direct links (default) or the wider related cluster too. */
+function readLocalScope(): LocalScope {
+  try {
+    const saved = localStorage.getItem(LS_LOCAL_SCOPE)
+    if (saved === 'direct' || saved === 'related') return saved
+  } catch {
+    /* ignore */
+  }
+  return 'direct'
 }
 
 function readStoredPx(key: string, fallback: number): number {
@@ -151,6 +171,7 @@ export default function App() {
   const [graphDim, setGraphDim] = useState<GraphDim>(readGraphDim)
   const [webglFailed, setWebglFailed] = useState(() => !supportsWebGL())
   const [mode, setMode] = useState<'local' | 'global'>('global')
+  const [localScope, setLocalScope] = useState<LocalScope>(readLocalScope)
   const [resultsOpen, setResultsOpen] = useState(false)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [graphError, setGraphError] = useState<string | null>(null)
@@ -675,7 +696,41 @@ export default function App() {
     return Boolean(el?.closest('.search-wrap') || el?.closest('.sheet-dimmer') || el?.closest('.note-pane'))
   }
 
-  const displayGraph = mode === 'global' ? fullGraph : localGraph
+  // The local view needs ALL of the focus's direct neighbours, which the clipped neighbourhood file
+  // cannot guarantee for a hub; use the full graph once it is loaded (it loads at startup) and keep the
+  // neighbourhood file as the fast first paint / fallback.
+  const displayGraph = mode === 'global' ? fullGraph : (fullGraph ?? localGraph)
+  const effectiveDim: GraphDim = webglFailed ? '2d' : graphDim
+
+  // Numbers for the scope control: the focus's direct links, and how many nodes "+ Related" draws.
+  const localAdj = useMemo(
+    () => (mode === 'local' && displayGraph ? buildAdj(displayGraph.links) : null),
+    [mode, displayGraph],
+  )
+  const scopeCounts = useMemo(() => {
+    if (mode !== 'local' || !focusId || !displayGraph || !localAdj) return null
+    const focusNode = displayGraph.nodes.find((n) => n.id === focusId)
+    if (!focusNode) return null
+    const max = localMaxFor(capsFor(effectiveDim, lowPower), lowPower)
+    const direct = directDegree(focusNode, localAdj)
+    const related = localKeepIds(focusId, localAdj, displayGraph.nodes, max, 'related').size
+    // What "+ Related" would add on top of the direct view (nothing for a hub that already fills the cap).
+    return { direct, related, extra: related - (1 + Math.min(direct, max - 1)) }
+  }, [mode, focusId, displayGraph, localAdj, effectiveDim, lowPower])
+  const noteDegree = useMemo(() => {
+    if (!note) return undefined
+    if (note.degree != null) return note.degree
+    return (fullGraph ?? localGraph)?.nodes.find((n) => n.id === note.id)?.degree
+  }, [note, fullGraph, localGraph])
+  const chooseLocalScope = useCallback((next: LocalScope) => {
+    setGraphMenuOpen(false)
+    setLocalScope(next)
+    try {
+      localStorage.setItem(LS_LOCAL_SCOPE, next)
+    } catch {
+      /* ignore */
+    }
+  }, [])
   const nodeCount = fullGraph?.meta.nodeCount ?? searchDocs.length
   const mobileSheetVisible = stacked && sheetOpen && (noteLoading || !!note)
   const mobileSheetReady = stacked && (noteLoading || !!note)
@@ -832,7 +887,6 @@ export default function App() {
     return <div className="loading">Could not load graph: {loadError}</div>
   }
 
-  const effectiveDim: GraphDim = webglFailed ? '2d' : graphDim
   const graphControls = (
     <>
       <button
@@ -877,6 +931,33 @@ export default function App() {
       >
         Explore all
       </button>
+      {scopeCounts && (
+        <div className="scope-toggle" role="group" aria-label="Local graph scope">
+          <button
+            type="button"
+            className={localScope === 'direct' ? 'active' : ''}
+            aria-pressed={localScope === 'direct'}
+            onClick={() => chooseLocalScope('direct')}
+            title="The focus and all of its direct links"
+          >
+            Direct · {scopeCounts.direct.toLocaleString('en-US')}
+          </button>
+          <button
+            type="button"
+            className={localScope === 'related' ? 'active' : ''}
+            aria-pressed={localScope === 'related'}
+            onClick={() => chooseLocalScope('related')}
+            disabled={scopeCounts.extra <= 0 && localScope !== 'related'}
+            title={
+              scopeCounts.extra <= 0
+                ? 'Nothing more to add: the direct links already fill the view'
+                : 'Also show related nodes two hops away, dimmer'
+            }
+          >
+            + Related · {scopeCounts.related.toLocaleString('en-US')}
+          </button>
+        </div>
+      )}
     </>
   )
 
@@ -1002,6 +1083,7 @@ export default function App() {
               lowPower={lowPower}
               animate={animate}
               dim={effectiveDim}
+              scope={localScope}
               onFallback={() => setWebglFailed(true)}
               focusLemma={note && note.id === focusId ? note.lemma : undefined}
               onSelect={(id) => {
@@ -1053,6 +1135,7 @@ export default function App() {
           onBack={canGoBack ? goBack : undefined}
           backTrail={prevTrail}
           showSheetChrome={stacked}
+          degree={noteDegree}
         />
       </div>
 

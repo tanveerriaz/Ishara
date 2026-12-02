@@ -90,6 +90,8 @@ const IDLE_MS = 6000
 const LABEL_CAPACITY = 16
 /** Neighbour labels shown besides the focus and hovered node. */
 const NEIGHBOUR_LABELS = { desktop: 10, phone: 5 } as const
+/** The related tier (two hops from the focus): smaller, about half as bright, with dimmer links. */
+const RING2 = { emph: 0.34, scale: 0.72, link: 0.5 } as const
 /** Phones get a smaller focus label so it stays in proportion to the graph. */
 const PHONE_FOCUS_LABEL_SCALE = 0.8
 
@@ -471,6 +473,13 @@ export class GraphScene {
     return this.hoverId ?? (this.mode === 'global' ? this.focusId : null)
   }
 
+  /** 0 focus, 1 direct neighbour, 2 related (two hops), 9 = no tiers (Explore all / no focus). */
+  private ringOf(id: string): 0 | 1 | 2 | 9 {
+    if (this.mode !== 'local' || !this.focusId) return 9
+    if (id === this.focusId) return 0
+    return this.adj.get(this.focusId)?.has(id) ? 1 : 2
+  }
+
   private readonly nodePosition = (id: string): Vector3 | null => {
     const n = this.nodeById.get(id)
     return n && n.x !== undefined ? this.scratchPos.set(n.x, n.y ?? 0, n.z ?? 0) : null
@@ -523,10 +532,12 @@ export class GraphScene {
         applyEmphasis(vis)
         applyScale(vis, this.hitMin())
       }
-      // The focus stays at full brightness even while something else is hovered.
-      vis.emphTarget = focused || !probe ? 1 : vis.id === probe || near?.has(vis.id) ? 1 : 0
+      // The focus stays at full brightness even while something else is hovered; the related tier rests dimmer.
+      const ring = this.ringOf(vis.id)
+      vis.emphTarget = focused ? 1 : !probe ? (ring === 2 ? RING2.emph : 1) : vis.id === probe || near?.has(vis.id) ? 1 : 0
       const grow = focused ? Math.max(1, FOCUS_R / vis.baseR) : vis.id === hoverId ? HOVER_GROW : 1
-      vis.scaleTarget = grow * this.sizeMul
+      const tier = ring === 2 && vis.id !== hoverId ? RING2.scale : 1
+      vis.scaleTarget = grow * this.sizeMul * tier
     }
     for (const link of this.links) {
       const s = linkEndId(link.source)
@@ -539,7 +550,9 @@ export class GraphScene {
           : LINK_EMPHASIS.dim
         : focusId && (s === focusId || t === focusId)
           ? LINK_EMPHASIS.focus
-          : LINK_EMPHASIS.idle
+          : this.ringOf(s) === 2 || this.ringOf(t) === 2
+            ? LINK_EMPHASIS.idle * RING2.link
+            : LINK_EMPHASIS.idle
     }
     this.syncExpansion(probe)
     this.requestLabels()
@@ -929,7 +942,7 @@ export class GraphScene {
       stats: () => {
         const ringCounts: Record<string, number> = {}
         for (const n of this.nodes) {
-          const ring = String((n as Node3D & { __ring?: number }).__ring ?? 'none')
+          const ring = String(this.ringOf(n.id))
           ringCounts[ring] = (ringCounts[ring] ?? 0) + 1
         }
         return { nodes: this.nodes.length, links: this.links.length, ringCounts }

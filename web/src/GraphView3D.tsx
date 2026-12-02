@@ -19,11 +19,12 @@ import ForceGraph3D, { type ForceGraphMethods } from 'react-force-graph-3d'
 import {
   buildAdj,
   degreeMap,
+  capsFor,
+  directShownNote,
   hashId,
   linkEndId,
   quranNodes as selectQuranNodes,
   selectVisibleGraph,
-  type GraphCaps,
   type GraphViewProps,
   type VisibleGraph,
 } from './graphShared'
@@ -43,16 +44,6 @@ type ForceTuner = {
   strength?: (n: number) => unknown
   distance?: (n: number) => unknown
   distanceMax?: (n: number) => unknown
-}
-
-// Fewer nodes and links than 2D: each node is a mesh + glow sprite, each link a draw call.
-const CAPS_DESKTOP: GraphCaps = {
-  localMax: 120,
-  global: { words: 200, roots: 80, surahs: 114, maxLinks: 1500 },
-}
-const CAPS_LOW_POWER: GraphCaps = {
-  localMax: 70,
-  global: { words: 70, roots: 30, surahs: 40, maxLinks: 380 },
 }
 
 const RENDERER_CONFIG = { alpha: false, antialias: true, powerPreference: 'high-performance' } as const
@@ -164,6 +155,7 @@ export default function GraphView3D({
   lowPower = false,
   animate = true,
   focusLemma,
+  scope = 'direct',
   onFatal,
 }: Props) {
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
@@ -254,9 +246,10 @@ export default function GraphView3D({
         focusId,
         mode,
         lowPower,
-        caps: lowPower ? CAPS_LOW_POWER : CAPS_DESKTOP,
+        caps: capsFor('3d', lowPower),
+        scope,
       }),
-    [quran, graph.links, adj, focusId, mode, lowPower],
+    [quran, graph.links, adj, focusId, mode, lowPower, scope],
   )
 
   const data = useMemo(
@@ -330,6 +323,10 @@ export default function GraphView3D({
   }, [])
 
   const nodeCount = data.nodes.length
+  const directNote = useMemo(
+    () => directShownNote(focusId, mode, quran.find((n) => n.id === focusId), adj, visible.nodes),
+    [focusId, mode, quran, adj, visible.nodes],
+  )
 
   return (
     <div
@@ -339,6 +336,7 @@ export default function GraphView3D({
       aria-label={`3D meaning graph with ${nodeCount} nodes. Drag to rotate, scroll or pinch to zoom, double-tap empty space to zoom in, tap a node to focus it.`}
       data-node-count={nodeCount}
       data-dim="3d"
+      data-scope={mode === 'local' ? scope : undefined}
       onPointerDown={onPointerDown}
       onClick={onClick}
     >
@@ -396,6 +394,12 @@ export default function GraphView3D({
         <span>
           <i style={{ background: 'var(--surah)' }} /> Surahs
         </span>
+        {mode === 'local' && scope === 'related' && focusId && (
+          <span>
+            <i className="legend-dim" /> Related · 2 hops
+          </span>
+        )}
+        {directNote && <span className="legend-note">{directNote}</span>}
       </div>
     </div>
   )

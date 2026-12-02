@@ -69,4 +69,6 @@ export type NoteData = {
   versesTotal?: number
   versesFile?: string
   versesLoaded?: boolean
+  /** Direct links in the full graph, when the note file carries it; otherwise read from the graph node. */
+  degree?: number
 }

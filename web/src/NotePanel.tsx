@@ -12,6 +12,8 @@ type Props = {
   onBack?: () => void
   backTrail?: string | null
   showSheetChrome?: boolean
+  /** Direct links of the note's node in the full graph (read from the graph node when the note lacks it). */
+  degree?: number
 }
 
 const VERSE_PAGE = 12
@@ -317,6 +319,7 @@ export function NotePanel({
   onBack,
   backTrail,
   showSheetChrome,
+  degree,
 }: Props) {
   const paneRef = useRef<HTMLElement>(null)
   const loadMoreRef = useRef<HTMLDivElement>(null)
@@ -531,6 +534,11 @@ export function NotePanel({
                   <strong>{note.words?.length ?? 0}</strong> words
                 </li>
               </ul>
+            )}
+            {degree != null && (
+              <p className="note-graph-line">
+                <strong>Graph:</strong> {degree.toLocaleString('en-US')} direct link{degree === 1 ? '' : 's'}
+              </p>
             )}
             {note.type === 'word' && note.root && (
               <p>
