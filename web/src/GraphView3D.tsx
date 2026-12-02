@@ -210,6 +210,21 @@ export default function GraphView3D({
     return () => ro.disconnect()
   }, [])
 
+  // The canvas handles its own wheel and gesture events (graph3d/handControls). The overlays on top
+  // of it (legend, hint) must not let a pinch zoom the page or a sideways swipe go back a page
+  // either, so the pane swallows whatever reaches it. The note panel / sheet are not inside this
+  // pane, so they keep scrolling normally.
+  useEffect(() => {
+    const el = containerRef.current
+    if (!el) return
+    const swallow = (e: Event) => e.preventDefault()
+    const types = ['wheel', 'gesturestart', 'gesturechange', 'gestureend'] as const
+    for (const t of types) el.addEventListener(t, swallow, { passive: false })
+    return () => {
+      for (const t of types) el.removeEventListener(t, swallow)
+    }
+  }, [])
+
   // Scene controller: created once the force graph's renderer exists.
   useLayoutEffect(() => {
     const fg = fgRef.current

@@ -1098,6 +1098,7 @@ export class GraphScene {
           goalDistance: hand.goalDistance,
           pan: [hand.pan.x, hand.pan.y],
           angularSpeed: hand.angularSpeed,
+          wheel: hand.wheelInfo(),
           pointers: hand.pointerCount,
           following: this.follow !== null,
           autoRotating: hand.autoRotate,

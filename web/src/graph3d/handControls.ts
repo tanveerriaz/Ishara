@@ -17,13 +17,19 @@
  *                            of the last ~80 ms and decays it frame-rate-independently
  *   2 fingers                pinch = dolly toward the pivot, midpoint drag = pan (no twist)
  *   right/middle/shift-drag  pan
- *   wheel / trackpad pinch   dolly toward the pivot
+ *   mouse wheel              dolly toward the pivot, one notch = 12 % of the distance
+ *   trackpad pinch           dolly toward the pivot (Chrome/Firefox: ctrl+wheel · Safari: gesture* events)
+ *   trackpad 2-finger scroll orbit, same virtual-trackball scale as a drag; shift + scroll pans
  *   tap · double tap         reported to the scene (select · re-centre)
+ *
+ * Which device sent a `wheel` event is decided by `wheelKind.ts` (a pure, unit-tested classifier);
+ * the table of what each kind does lives in `onWheel`.
  *
  * The class owns input and pose only. What to frame, where the limits are and what a tap
  * means is the scene's business (see `HandCallbacks`).
  */
 import { Matrix4, Quaternion, Vector2, Vector3, type PerspectiveCamera } from 'three'
+import { classifyWheel, initialWheelStream, type WheelKind } from './wheelKind'
 
 export type PointerKind = 'mouse' | 'touch' | 'pen'
 
@@ -79,6 +85,33 @@ const VELOCITY_WINDOW_MS = 80
 const HELD_STILL_MS = 100
 
 const ZOOM_TAU = { pinch: 0.05, wheel: 0.11, settle: 0.09 } as const
+
+// ── wheel / trackpad ──
+/** Mouse wheel: one detent (deltaY 100 px, or 3 lines) changes the distance by this fraction. */
+export const WHEEL_NOTCH = 0.12
+const WHEEL_NOTCH_PX = 100
+const WHEEL_LINES_PER_NOTCH = 3
+/** A discrete wheel event always moves the camera visibly, even if the OS reports a small tick. */
+const WHEEL_MIN_NOTCHES = 0.25
+const WHEEL_MAX_NOTCHES = 3
+/** Trackpad pinch (ctrl+wheel): distance × exp(deltaY · gain). Spreading the fingers gives deltaY < 0. */
+export const PINCH_GAIN = 0.01
+/**
+ * Trackpad two-finger scroll orbits the scene. Each pixel of scroll turns it by the angle one pixel of
+ * drag turns it at the centre of the virtual ball (1/ρ rad), with content following the fingers as
+ * delivered: macOS has already applied the user's "natural scrolling" choice, so we only negate the
+ * deltas (a page scrolls opposite to its deltas; the scene should follow the fingers like a drag).
+ */
+export const SCROLL_ROTATE_GAIN = 1
+/** Smoothing of event bursts into frames (time constant, s). */
+const SCROLL_SMOOTH_TAU = 0.04
+/** No event for this long (ms): the stream is over. */
+const SCROLL_END_MS = 110
+/** One event can't move the scene by more than this many drag-pixels (a stray spike never whips it). */
+const SCROLL_MAX_EVENT_PX = 240
+/** Window (ms) and speed (px/s) of the final events that decide whether a stream ended abruptly. */
+const SCROLL_END_WINDOW_MS = 90
+const SCROLL_ABRUPT_PX_PER_S = 700
 /** Pan may carry the pivot at most this fraction of the cluster radius off centre. */
 const PAN_LIMIT = 0.9
 
@@ -151,6 +184,23 @@ export class HandControls {
   private panGrab = { x: 0, y: 0, px: 0, py: 0 }
   private pinch = { a: -1, b: -1, d0: 1, mx: 0, my: 0, dist0: 1, px: 0, py: 0 }
 
+  // wheel / trackpad
+  private wheelStream = initialWheelStream()
+  private lastWheelKind: WheelKind | null = null
+  private wheelEvents = 0
+  /** Pending two-finger-scroll motion in drag-equivalent px, consumed smoothly each frame. */
+  private scroll = {
+    rx: 0,
+    ry: 0,
+    px: 0,
+    py: 0,
+    active: false,
+    lastT: 0,
+    hist: [] as Array<{ t: number; x: number; y: number }>,
+  }
+  /** Safari's pinch gesture: `base` is the distance goal at gesturestart. */
+  private gesture = { active: false, base: 1, endT: -Infinity }
+
   // momentum
   private samples: Sample[] = []
   private omega = 0
@@ -187,6 +237,7 @@ export class HandControls {
     // Safari's own pinch-to-zoom gesture events: the graph owns pinch.
     dom.addEventListener('gesturestart', this.onGesture as EventListener, { passive: false })
     dom.addEventListener('gesturechange', this.onGesture as EventListener, { passive: false })
+    dom.addEventListener('gestureend', this.onGesture as EventListener, { passive: false })
     this.refreshCursor()
   }
 
@@ -203,6 +254,7 @@ export class HandControls {
     dom.removeEventListener('contextmenu', this.onContext)
     dom.removeEventListener('gesturestart', this.onGesture as EventListener)
     dom.removeEventListener('gesturechange', this.onGesture as EventListener)
+    dom.removeEventListener('gestureend', this.onGesture as EventListener)
     dom.style.cursor = ''
     this.ptrs.clear()
   }
@@ -229,6 +281,11 @@ export class HandControls {
 
   get goalDistance(): number {
     return this.goal
+  }
+
+  /** What the last wheel event was taken for, and how many there have been. For tests. */
+  wheelInfo(): { kind: WheelKind | null; count: number; scrolling: boolean } {
+    return { kind: this.lastWheelKind, count: this.wheelEvents, scrolling: this.scroll.active }
   }
 
   /** Jump (not ease) to a depth; used by the scene's framing and fly-to. */
@@ -259,7 +316,8 @@ export class HandControls {
   update(dt: number): void {
     if (this.disposed) return
     const touching = this.ptrs.size > 0
-    if (!touching) {
+    this.updateScroll(dt, touching)
+    if (!touching && !this.scroll.active) {
       if (this.omega > STOP_OMEGA) {
         this.sq.setFromAxisAngle(this.axis, this.omega * dt)
         this.quaternion.premultiply(this.sq)
@@ -285,6 +343,78 @@ export class HandControls {
     this.clampPan()
     this.quaternion.normalize()
     this.apply()
+  }
+
+  /**
+   * Two-finger scroll: feed the pending pixels to the scene a little each frame (so a burst of
+   * events at 120 Hz and a 60 Hz screen look the same), and notice when the stream has ended.
+   * macOS keeps sending a decaying momentum tail after the fingers lift, so while events keep
+   * coming we add no inertia of our own; only a stream that stops dead at speed gets one.
+   */
+  private updateScroll(dt: number, touching: boolean): void {
+    const sc = this.scroll
+    if (!sc.active && sc.rx === 0 && sc.ry === 0 && sc.px === 0 && sc.py === 0) return
+    const ended = sc.active && performance.now() - sc.lastT > SCROLL_END_MS
+    // On the last frame of a stream take all that is left, so the final pose is exactly the input's.
+    const k = ended ? 1 : 1 - Math.exp(-dt / SCROLL_SMOOTH_TAU)
+    if (!touching) {
+      if (sc.rx !== 0 || sc.ry !== 0) {
+        this.rotateByPixels(sc.rx * k, sc.ry * k)
+        this.apply()
+      }
+      if (sc.px !== 0 || sc.py !== 0) {
+        const half = this.dom.getBoundingClientRect().height / 2
+        this.pan.x += (sc.px * k) / half
+        this.pan.y -= (sc.py * k) / half
+        this.clampPan()
+      }
+    }
+    sc.rx -= sc.rx * k
+    sc.ry -= sc.ry * k
+    sc.px -= sc.px * k
+    sc.py -= sc.py * k
+    if (Math.abs(sc.rx) + Math.abs(sc.ry) < 1e-4) sc.rx = sc.ry = 0
+    if (Math.abs(sc.px) + Math.abs(sc.py) < 1e-4) sc.px = sc.py = 0
+    if (ended) {
+      sc.active = false
+      this.endScroll()
+    }
+  }
+
+  /** The stream stopped. If it was still going fast, keep spinning with our own decay; if it died away (macOS momentum), stop. */
+  private endScroll(): void {
+    const sc = this.scroll
+    const hist = sc.hist
+    sc.hist = []
+    this.samples.length = 0
+    if (!this.opts.inertia || hist.length < 3) return
+    const last = hist[hist.length - 1]
+    const recent = hist.filter((h) => last.t - h.t <= SCROLL_END_WINDOW_MS)
+    if (recent.length < 3) return
+    const spanS = Math.max(0.03, (last.t - recent[0].t) / 1000 + 0.012)
+    let sx = 0
+    let sy = 0
+    for (const h of recent) {
+      sx += h.x
+      sy += h.y
+    }
+    const speed = Math.hypot(sx, sy) / spanS // px/s of drag-equivalent motion over the closing window
+    if (speed < SCROLL_ABRUPT_PX_PER_S) return
+    const { rho } = this.computeBall()
+    // Drag-equivalent direction (sx, sy) turns the scene about the camera-space axis (sy, sx, 0); in the
+    // world frame the camera then turns the opposite way (see rotateByPixels).
+    this.axis.set(sy, sx, 0).normalize().applyQuaternion(this.quaternion).negate()
+    this.omega = Math.min(MAX_OMEGA, (speed * SCROLL_ROTATE_GAIN) / rho)
+    if (this.omega < MIN_FLING) this.omega = 0
+  }
+
+  /** Turn the scene by a drag of (dx, dy) screen px at the ball's centre: the camera turns by the inverse, in its own frame. */
+  private rotateByPixels(dx: number, dy: number): void {
+    const len = Math.hypot(dx, dy)
+    if (len < 1e-9) return
+    const { rho } = this.computeBall()
+    this.sq.setFromAxisAngle(this.s1.set(dy / len, dx / len, 0), (len * SCROLL_ROTATE_GAIN) / rho)
+    this.quaternion.multiply(this.sq.invert()).normalize()
   }
 
   private clampPan(): void {
@@ -568,27 +698,110 @@ export class HandControls {
     this.omega = omega
   }
 
+  /**
+   * Every wheel event over the canvas is ours (default prevented: no page zoom, no swipe-back, no scroll).
+   * What it does depends on who sent it (`wheelKind.ts`):
+   *
+   *   mouse wheel       zoom toward the pivot, one notch = 12 % of the distance, eased ~110 ms
+   *   trackpad pinch    zoom toward the pivot, distance × exp(deltaY · 0.01), eased ~50 ms
+   *   trackpad scroll   orbit like a drag of the same pixels, smoothed; shift + scroll pans
+   *
+   * Safari reports the pinch as gesture* events instead (`onGesture`); a ctrl+wheel twin that
+   * arrives while one is live is dropped, so the zoom is never applied twice.
+   */
   private onWheel = (e: WheelEvent): void => {
     if (this.disposed) return
     e.preventDefault()
-    const rect = this.dom.getBoundingClientRect()
-    const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? rect.height : 1
-    const dy = e.deltaY * unit
-    // Trackpad pinch arrives as ctrl+wheel with small deltas, so it gets a larger gain.
-    const gain = e.ctrlKey ? 0.012 : 0.0016
+    const t = stamp(e)
+    const verdict = classifyWheel(this.wheelStream, {
+      t,
+      deltaX: e.deltaX,
+      deltaY: e.deltaY,
+      deltaMode: e.deltaMode,
+      ctrlKey: e.ctrlKey,
+    })
+    this.wheelStream = verdict.stream
+    this.lastWheelKind = verdict.kind
+    this.wheelEvents++
     this.cb.activity()
     this.stopInertia()
+
+    const rect = this.dom.getBoundingClientRect()
+    const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? rect.height : 1
     const { min, max } = this.cb.limits()
-    this.goal = clamp(this.goal * Math.exp(clamp(dy, -240, 240) * gain), min, max)
-    this.zoomTau = ZOOM_TAU.wheel
+
+    if (verdict.kind === 'pinch') {
+      if (this.gesture.active || t - this.gesture.endT < 150) return // Safari's own pinch is driving
+      const dy = clamp(e.deltaY * unit, -50, 50)
+      this.goal = clamp(this.goal * Math.exp(dy * PINCH_GAIN), min, max)
+      this.zoomTau = ZOOM_TAU.pinch
+      return
+    }
+
+    if (verdict.kind === 'mouse') {
+      // Shift turns a wheel notch into horizontal scroll in some browsers: use whichever axis carries it.
+      const raw = e.deltaY !== 0 ? e.deltaY : e.deltaX
+      let notches =
+        e.deltaMode === 1 ? raw / WHEEL_LINES_PER_NOTCH : e.deltaMode === 2 ? raw * WHEEL_LINES_PER_NOTCH : raw / WHEEL_NOTCH_PX
+      if (notches === 0) return
+      notches = Math.sign(notches) * clamp(Math.abs(notches), WHEEL_MIN_NOTCHES, WHEEL_MAX_NOTCHES)
+      this.goal = clamp(this.goal * Math.pow(1 - WHEEL_NOTCH, -notches), min, max)
+      this.zoomTau = ZOOM_TAU.wheel
+      return
+    }
+
+    // Trackpad two-finger scroll. A pointer drag in progress owns the orientation, so it is ignored then.
+    if (this.ptrs.size > 0) return
+    const dx = -clamp(e.deltaX * unit, -SCROLL_MAX_EVENT_PX, SCROLL_MAX_EVENT_PX) // content follows the fingers
+    const dy = -clamp(e.deltaY * unit, -SCROLL_MAX_EVENT_PX, SCROLL_MAX_EVENT_PX)
+    const sc = this.scroll
+    if (!sc.active) {
+      sc.active = true
+      sc.hist = []
+    }
+    sc.lastT = performance.now()
+    sc.hist.push({ t: t, x: dx, y: dy })
+    if (sc.hist.length > 40) sc.hist.shift()
+    if (e.shiftKey) {
+      sc.px += dx
+      sc.py += dy
+    } else {
+      sc.rx += dx
+      sc.ry += dy
+    }
   }
 
   private onContext = (e: Event): void => {
     e.preventDefault()
   }
 
+  /**
+   * Safari desktop reports a trackpad pinch as gesturestart / gesturechange / gestureend with a
+   * cumulative `scale` (and a `rotation`, which we ignore: the graph has no roll). iOS Safari fires
+   * them too, on top of the pointer events that already drive the two-finger pinch, so while a
+   * pointer pinch is running they are only default-prevented.
+   */
   private onGesture = (e: Event): void => {
     e.preventDefault()
+    if (this.disposed) return
+    const now = performance.now()
+    if (e.type === 'gestureend') {
+      this.gesture.active = false
+      this.gesture.endT = now
+      return
+    }
+    if (e.type === 'gesturestart' || !this.gesture.active) {
+      this.gesture = { active: true, base: this.goal, endT: -Infinity }
+      this.cb.activity()
+      this.stopInertia()
+      if (e.type === 'gesturestart') return
+    }
+    if (this.mode === 'pinch' || this.ptrs.size > 1) return
+    const scale = clamp((e as Event & { scale?: number }).scale ?? 1, 0.05, 20)
+    const { min, max } = this.cb.limits()
+    this.goal = clamp(this.gesture.base / scale, min, max)
+    this.zoomTau = ZOOM_TAU.pinch
+    this.cb.activity()
   }
 
   // ───────────────────────────── cursor ─────────────────────────────

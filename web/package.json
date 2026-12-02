@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "test:quality": "node --test scripts/quality.test.mjs",
+    "test:wheel": "node --test scripts/wheelKind.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

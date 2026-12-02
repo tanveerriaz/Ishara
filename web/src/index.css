@@ -460,10 +460,16 @@ button.linkish.inline {
   user-select: none;
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
+  /* A trackpad swipe or fling over the graph never scrolls an ancestor or triggers back/forward. */
+  overscroll-behavior: none;
 }
 
 .graph-pane canvas {
   touch-action: none;
+  overscroll-behavior: none;
+  /* A double-click to re-centre must not select the page's text. */
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .graph-loading {
