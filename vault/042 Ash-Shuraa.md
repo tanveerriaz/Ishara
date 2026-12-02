@@ -14,31 +14,31 @@ The Consultation · 53 ayahs
 
 ## Words in this surah (graph)
 
-- [[bgy - rebellion]] — `بَغْي` · rebellion
-- [[$kwr - grateful]] — `شَكُور` · grateful
-- [[AntSr - defend themselves]] — `انتَصَرَ` · defend themselves
-- [[jmE - two hosts]] — `جَمْع` · two hosts
-- [[m$fq - fearful]] — `مُشْفِق` · fearful
-- [[HfyZ - guardian]] — `حَفِيظ` · guardian
-- [[mrd - return]] — `مَرَدّ` · return
-- [[tfrq - divided]] — `تَفَرَّقَ` · divided
-- [[Hjp - argument]] — `حُجَّة` · argument
-- [[>nAb - turns]] — `أَنابَ` · turns
-- [[Ely - high]] — `عَلِيّ` · high
-- [[>jl - term]] — `أَجَل` · term
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[wkyl - guardian]] — `وَكِيل` · guardian
-- [[bgY - seek it]] — `بَغَى` · seek it
+- [[allah - God]] — `الله` · God
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[>rD - earth]] — `أَرْض` · earth
+- [[rb - lord]] — `رَبّ` · lord
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[wly - protector]] — `وَلِيّ` · protector
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>wHY - we revealed]] — `أَوْحَى` · we revealed
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[bEd - after]] — `بَعْد` · after
+- [[qAl - say]] — `قالَ` · say
+- [[>mr - command]] — `أَمْر` · command
+- [[AstjAb - respond]] — `اسْتَجابَ` · respond
+- [[Ayp - signs]] — `آيَة` · signs
+- [[EfA - pardon]] — `عَفا` · pardon
+- [[Hq - truth]] — `حَقّ` · truth
+- [[byn - between them]] — `بَيْن` · between them
+- [[dwn - besides]] — `دُون` · besides
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[xsr - lost]] — `خَسِرَ` · lost
-- [[*r> - multiplied you]] — `ذَرَأَ` · multiplied you
-- [[whb - grant]] — `وَهَبَ` · grant
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[mlk - angels]] — `مَلَك` · angels
-- [[dEA - call]] — `دَعا` · call
+- [[kAn - is]] — `كانَ` · is
+- [[ktAb - book]] — `كِتاب` · book
+- [[sbyl - way]] — `سَبِيل` · way
 
 ## Roots
 

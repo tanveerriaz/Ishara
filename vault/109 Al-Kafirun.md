@@ -14,12 +14,12 @@ The Disbelievers · 6 ayahs
 
 ## Words in this surah (graph)
 
+- [[Ebd - worship]] — `عَبَدَ` · worship
 - [[EAbd - worshippers]] — `عابِد` · worshippers
+- [[>y - o you]] — `أَيّ` · o you
+- [[dyn - religion]] — `دِين` · religion
 - [[kAfr - disbelievers]] — `كافِر` · disbelievers
 - [[qAl - say]] — `قالَ` · say
-- [[dyn - religion]] — `دِين` · religion
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[>y - o you]] — `أَيّ` · o you
 
 ## Roots
 

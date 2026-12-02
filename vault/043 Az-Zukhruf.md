@@ -14,31 +14,31 @@ The Ornaments of Gold · 89 ayahs
 
 ## Words in this surah (graph)
 
-- [[*hb - gold]] — `ذَهَب` · gold
-- [[Antqm - so we took]] — `انتَقَمْ` · so we took
-- [[qryn - companion]] — `قَرِين` · companion
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[b}s - wretched]] — `بِئْسَ` · wretched
+- [[qAl - say]] — `قالَ` · say
 - [[jEl - we made]] — `جَعَلَ` · we made
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[jA' - came them]] — `جاءَ` · came them
+- [[qwm - people]] — `قَوْم` · people
+- [[rHmn - gracious]] — `رَحْمٰن` · gracious
+- [[>rD - earth]] — `أَرْض` · earth
 - [[mbyn - clear]] — `مُبِين` · clear
-- [[bldp - land]] — `بَلْدَة` · land
-- [[xSym - opponent]] — `خَصِيم` · opponent
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[sqf - roof]] — `سَقْف` · roof
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[mlk - angels]] — `مَلَك` · angels
-- [[dEA - call]] — `دَعا` · call
-- [[nZr - see]] — `نَظَرَ` · see
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[Astxf - you find light]] — `اسْتَخَفَّ` · you find light
-- [[ymtr - doubt]] — `يَمْتَرُ` · doubt
-- [[mtE - then i will]] — `مَتَّعْ` · then i will
-- [[>hdY - better guided]] — `أَهْدَى` · better guided
-- [[fwq - above them]] — `فَوْق` · above them
+- [[mvl - example]] — `مَثَل` · example
+- [[s>l - ask]] — `سَأَلَ` · ask
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[ywm - day]] — `يَوْم` · day
+- [[AbA' - forefathers]] — `آباء` · forefathers
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Drb - strike]] — `ضَرَبَ` · strike
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[Hq - truth]] — `حَقّ` · truth
+- [[byn - between them]] — `بَيْن` · between them
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[xlq - created]] — `خَلَقَ` · created
+- [[*kr - reminder]] — `ذِكْر` · reminder
 
 ## Roots
 

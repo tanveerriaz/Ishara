@@ -15,17 +15,17 @@ The Calamity · 11 ayahs
 ## Words in this surah (graph)
 
 - [[qArEp - striking calamity]] — `قارِعَة` · striking calamity
+- [[>drY - can make you]] — `أَدْرَى` · can make you
+- [[kAn - is]] — `كانَ` · is
+- [[myzAn - scales]] — `مِيزان` · scales
 - [[>m - mother]] — `أُمّ` · mother
+- [[jbl - mountains]] — `جَبَل` · mountains
+- [[nAr - fire]] — `نار` · fire
+- [[nAs - people]] — `ناس` · people
+- [[rADyp - pleasant]] — `راضِيَة` · pleasant
 - [[vqlt - heavy]] — `ثَقُلَتْ` · heavy
 - [[xft - light]] — `خَفَّتْ` · light
 - [[ywm - day]] — `يَوْم` · day
-- [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[nAr - fire]] — `نار` · fire
-- [[rADyp - pleasant]] — `راضِيَة` · pleasant
-- [[myzAn - scales]] — `مِيزان` · scales
-- [[nAs - people]] — `ناس` · people
-- [[jbl - mountains]] — `جَبَل` · mountains
-- [[kAn - is]] — `كانَ` · is
 
 ## Roots
 

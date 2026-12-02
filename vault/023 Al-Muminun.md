@@ -14,31 +14,31 @@ The Believers · 118 ayahs
 
 ## Words in this surah (graph)
 
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[kAn - is]] — `كانَ` · is
+- [[allah - God]] — `الله` · God
+- [[qwm - people]] — `قَوْم` · people
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Hq - truth]] — `حَقّ` · truth
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[ywm - day]] — `يَوْم` · day
+- [[<lh - god]] — `إِلٰه` · god
 - [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[EZAm - bones]] — `عِظام` · bones
-- [[tEAlY - exalted he]] — `تَعالَى` · exalted he
-- [[jnp - madness]] — `جِنَّة` · madness
-- [[xyrp - good deeds]] — `خَيْرَة` · good deeds
-- [[mbEwv - will resurrected]] — `مَبْعُوث` · will resurrected
-- [[rAHm - merciful]] — `راحِم` · merciful
-- [[nTfp - semen-drop]] — `نُطْفَة` · semen-drop
-- [[gmrp - confusion]] — `غَمْرَة` · confusion
-- [[bEd - away]] — `بُعْد` · away
-- [[qrAr - settlement]] — `قَرار` · settlement
-- [[qAdr - able]] — `قادِر` · able
-- [[myzAn - scales]] — `مِيزان` · scales
-- [[kvyrp - many]] — `كَثِيرَة` · many
-- [[ySf - they attribute]] — `يَصِفُ` · they attribute
-- [[trAb - dust]] — `تُراب` · dust
-- [[E* - seek refuge]] — `عُذْ` · seek refuge
-- [[ysArE - hasten]] — `يُسارِعُ` · hasten
-- [[yklf - we burden]] — `يُكَلِّفُ` · we burden
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[ksw - clothe them]] — `كَسَوْ` · clothe them
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[jA' - came them]] — `جاءَ` · came them
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kl - every]] — `كُلّ` · every
+- [[mvl - like]] — `مِثْل` · like
+- [[wEd - promised]] — `وَعَدَ` · promised
+- [[xlq - created]] — `خَلَقَ` · created
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[>wl - first]] — `أَوَّل` · first
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[Axr - other]] — `آخَر` · other
+- [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers
 
 ## Roots
 

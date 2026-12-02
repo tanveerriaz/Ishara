@@ -14,31 +14,31 @@ The Repentance · 129 ayahs
 
 ## Words in this surah (graph)
 
-- [[Hlf - they swear]] — `حَلَفْ` · they swear
-- [[>ErAb - bedouins]] — `أَعْراب` · bedouins
-- [[mrp - time]] — `مَرَّة` · time
-- [[Ast>*n - ask permission]] — `اسْتَأْذَنَ` · ask permission
-- [[nfr - go forth]] — `نَفَرَ` · go forth
-- [[fwz - success]] — `فَوْز` · success
-- [[Sdqp - charities]] — `صَدَقَة` · charities
-- [[>bdA - ever]] — `أَبَدًا` · ever
-- [[swrp - surah]] — `سُورَة` · surah
-- [[qEd - sit]] — `قَعَدَ` · sit
-- [[krh - dislike it]] — `كَرِهَ` · dislike it
-- [[EAhd - they took]] — `عاهَدَ` · they took
-- [[>Hq - more worthy]] — `أَحَقّ` · more worthy
-- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
-- [[mnkr - wrong]] — `مُنكَر` · wrong
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[qAl - say]] — `قالَ` · say
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[qwm - people]] — `قَوْم` · people
+- [[Elm - know]] — `عَلِمَ` · know
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[sbyl - way]] — `سَبِيل` · way
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[mAl - wealth]] — `مال` · wealth
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[ywm - day]] — `يَوْم` · day
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[m$rk - polytheists]] — `مُشْرِك` · polytheists
+- [[tAb - repent]] — `تابَ` · repent
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[E*b - punishes]] — `عَذَّبَ` · punishes
+- [[jAhd - strive]] — `جاهَدَ` · strive
+- [[qAtl - fight]] — `قاتَلَ` · fight
 - [[rDy - they pleased]] — `رَضِيَ` · they pleased
-- [[trbS - so wait]] — `تَرَبَّصْ` · so wait
-- [[rDwAn - pleasure]] — `رِضْوان` · pleasure
-- [[>Ed - prepared]] — `أَعَدَّ` · prepared
-- [[yfqh - understand]] — `يَفْقَهُ` · understand
-- [[EAm - years]] — `عام` · years
-- [[>*n - permits]] — `أَذِنَ` · permits
-- [[>Ejb - pleases you]] — `أَعْجَبَ` · pleases you
-- [[b$r - give tidings]] — `بُشِّرَ` · give tidings
-- [[>fwAh - mouths]] — `أَفْواه` · mouths
+- [[rHym - merciful]] — `رَحِيم` · merciful
 
 ## Roots
 

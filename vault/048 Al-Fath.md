@@ -14,31 +14,31 @@ The Victory · 29 ayahs
 
 ## Words in this surah (graph)
 
-- [[skynp - tranquility]] — `سَكِينَة` · tranquility
-- [[ftH - victory]] — `فَتْح` · victory
-- [[mxlf - remained behind]] — `مُخَلَّف` · remained behind
-- [[>ErAb - bedouins]] — `أَعْراب` · bedouins
-- [[kvyrp - many]] — `كَثِيرَة` · many
-- [[kf - restrain]] — `كَفَّ` · restrain
-- [[sw' - evil 2]] — `سَوْء` · evil
-- [[bAyE - pledging you]] — `بايَعْ` · pledging you
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[rAkE - bow down]] — `راكِع` · bow down
-- [[dEA - call]] — `دَعا` · call
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[E*b - punishes]] — `عَذَّبَ` · punishes
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>dxl - will admit]] — `أُدْخِلَ` · will admit
+- [[>hl - people]] — `أَهْل` · people
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>lym - painful]] — `أَلِيم` · painful
 - [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>x* - we took]] — `أَخَذَ` · we took
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[Hsd - they jealous]] — `حَسَدَ` · they jealous
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[fwq - above them]] — `فَوْق` · above them
+- [[EZym - great]] — `عَظِيم` · great
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
+- [[ftH - victory]] — `فَتْح` · victory
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[kl - every]] — `كُلّ` · every
 
 ## Roots
 

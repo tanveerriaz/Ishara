@@ -14,31 +14,31 @@ The Heights · 206 ayahs
 
 ## Words in this surah (graph)
 
-- [[ml> - chiefs]] — `مَلَأ` · chiefs
-- [[nAdY - he called]] — `نادَى` · he called
-- [[>njY - we saved]] — `أَنجَى` · we saved
-- [[rHm - receive mercy]] — `رَحِمَ` · receive mercy
-- [[rsAlp - messages]] — `رِسالَة` · messages
-- [[Astkbr - were arrogant]] — `اسْتَكْبَرَ` · were arrogant
-- [[t*kr - remember]] — `تَذَكَّرَ` · remember
-- [[sAHr - magician]] — `ساحِر` · magician
-- [[mfsd - corrupters]] — `مُفْسِد` · corrupters
-- [[sw'p - shame]] — `سَوْءَة` · shame
-- [[Eyn - eyes]] — `عَيْن` · eyes
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[allah - God]] — `الله` · God
+- [[qwm - people]] — `قَوْم` · people
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[jA' - came them]] — `جاءَ` · came them
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[>x* - we took]] — `أَخَذَ` · we took
+- [[bEd - after]] — `بَعْد` · after
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[kl - every]] — `كُلّ` · every
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hq - truth]] — `حَقّ` · truth
+- [[dEA - call]] — `دَعا` · call
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[jnp - gardens]] — `جَنَّة` · gardens
 - [[qryp - town]] — `قَرْيَة` · town
-- [[b>s - punishment]] — `بَأْس` · punishment
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[EAqbp - end]] — `عاقِبَة` · end
-- [[qS - we relate]] — `قَصَّ` · we relate
-- [[myqAt - appointment]] — `مِيقات` · appointment
-- [[nSH - i advise]] — `نَصَحُ` · i advise
-- [[ESA - staff]] — `عَصا` · staff
-- [[nzE - stripping]] — `نَزَعَ` · stripping
-- [[ynAl - reach]] — `يَنالُ` · reach
-- [[wqE - became incumbent]] — `وَقَعَ` · became incumbent
-- [[qTE - cut off]] — `قَطَّعَ` · cut off
-- [[>bSr - see]] — `أَبْصَرَ` · see
-- [[>n*r - warn]] — `أَنذَرَ` · warn
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[ywm - day]] — `يَوْم` · day
+- [[$A' - he wills]] — `شاءَ` · he wills
 
 ## Roots
 

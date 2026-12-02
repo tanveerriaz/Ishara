@@ -14,31 +14,31 @@ Ya Sin · 83 ayahs
 
 ## Words in this surah (graph)
 
-- [[SyHp - shout]] — `صَيْحَة` · shout
-- [[mHDr - will brought]] — `مُحْضَر` · will brought
-- [[Hq - was obligated]] — `حَقَّ` · was obligated
-- [[ynbgy - appropriate]] — `يَنۢبَغِي` · appropriate
-- [[>nq* - would saved]] — `أَنقَذَ` · would saved
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[Enq - necks]] — `عُنُق` · necks
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[ydE - they call]] — `يَدَّعُ` · they call
-- [[krym - noble]] — `كَرِيم` · noble
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
 - [[mbyn - clear]] — `مُبِين` · clear
-- [[xSym - opponent]] — `خَصِيم` · opponent
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[Zl - shade]] — `ظِلّ` · shade
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[flk - orbit]] — `فَلَك` · orbit
-- [[nZr - see]] — `نَظَرَ` · see
-- [[>wqd - they kindled]] — `أَوْقَدُ` · they kindled
-- [[$ms - sun]] — `شَمْس` · sun
-- [[lyl - night]] — `لَيْل` · night
-- [[mstqr - dwelling place]] — `مُسْتَقَرّ` · dwelling place
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[kl - every]] — `كُلّ` · every
+- [[mrsl - messengers]] — `مُرْسَل` · messengers
+- [[rb - lord]] — `رَبّ` · lord
+- [[yd - hands]] — `يَد` · hands
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[qwm - people]] — `قَوْم` · people
+- [[rjE - return]] — `رَجَعَ` · return
+- [[xlq - created]] — `خَلَقَ` · created
+- [[ywm - day]] — `يَوْم` · day
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[>HyA - gives life]] — `أَحْيا` · gives life
+- [[>n*r - warn]] — `أَنذَرَ` · warn
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elm - know]] — `عَلِمَ` · know
+- [[qwl - speech]] — `قَوْل` · speech
+- [[rHmn - gracious]] — `رَحْمٰن` · gracious
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[>rD - earth]] — `أَرْض` · earth
+- [[AstTAE - they able]] — `اسْتَطاعَ` · they able
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Mansions of the Stars · 22 ayahs
 
 ## Words in this surah (graph)
 
-- [[mjyd - glorious]] — `مَجِيد` · glorious
-- [[m&mnp - believing women]] — `مُؤْمِنَة` · believing women
-- [[m&mn - believers]] — `مُؤْمِن` · believers
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[rb - lord]] — `رَبّ` · lord
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[mHyT - all-encompassing]] — `مُحِيط` · all-encompassing
-- [[smA' - heavens]] — `سَماء` · heavens
 - [[allah - God]] — `الله` · God
-- [[tAb - repent]] — `تابَ` · repent
-- [[Hryq - burning fire]] — `حَرِيق` · burning fire
-- [[qtl - kill]] — `قَتَلَ` · kill
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[ybd} - allah originates]] — `يُبْدِئُ` · allah originates
 - [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[>rD - earth]] — `أَرْض` · earth
-- [[m$hwd - witnessed]] — `مَشْهُود` · witnessed
-- [[jnp - gardens]] — `جَنَّة` · gardens
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[nhr - rivers]] — `نَهَر` · rivers
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wrA' - behind]] — `وَراء` · behind
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[mjyd - glorious]] — `مَجِيد` · glorious
+- [[smA' - heavens]] — `سَماء` · heavens
 - [[$Y' - thing]] — `شَىْء` · thing
+- [[$dyd - severe]] — `شَدِيد` · severe
+- [[$hyd - witness]] — `شَهِيد` · witness
+- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
+- [[>SHAb - companions]] — `أَصْحاب` · companions
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Er$ - throne]] — `عَرْش` · throne
 - [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[Hdyv - statement]] — `حَدِيث` · statement
+- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
+- [[Hryq - burning fire]] — `حَرِيق` · burning fire
+- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[bT$ - power]] — `بَطْش` · power
+- [[brwj - constellations]] — `بُرُوج` · constellations
+- [[fEl - you do]] — `فَعَلَ` · you do
 
 ## Roots
 

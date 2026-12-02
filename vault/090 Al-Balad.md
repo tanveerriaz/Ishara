@@ -14,31 +14,31 @@ The City · 20 ayahs
 
 ## Words in this surah (graph)
 
-- [[lsAn - tongues]] — `لِسان` · tongues
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[qdr - restricts]] — `قَدَرَ` · restricts
-- [[Hl - lawful]] — `حِلّ` · lawful
-- [[wAld - parents]] — `والِد` · parents
-- [[<TEAm - feeding]] — `إِطْعام` · feeding
-- [[Ayp - signs]] — `آيَة` · signs
-- [[rqbp - slave]] — `رَقَبَة` · slave
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[Sbr - patience]] — `صَبْر` · patience
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[Eyn - eyes]] — `عَيْن` · eyes
-- [[mskyn - needy]] — `مِسْكِين` · needy
-- [[twAS - enjoin each other]] — `تَواصَ` · enjoin each other
-- [[wld - he begot]] — `وَلَدَ` · he begot
+- [[>Hd - anyone]] — `أَحَد` · anyone
+- [[>SHAb - companions]] — `أَصْحاب` · companions
 - [[Hsb - think]] — `حَسِبَ` · think
-- [[xlq - created]] — `خَلَقَ` · created
-- [[mAl - wealth]] — `مال` · wealth
 - [[bld - city]] — `بَلَد` · city
+- [[<TEAm - feeding]] — `إِطْعام` · feeding
+- [[<nsAn - man]] — `إِنسان` · man
 - [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[ywm - day]] — `يَوْم` · day
+- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
+- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Eyn - eyes]] — `عَيْن` · eyes
+- [[Hl - lawful]] — `حِلّ` · lawful
+- [[Sbr - patience]] — `صَبْر` · patience
+- [[hdY - guide]] — `هَدَى` · guide
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[kAn - is]] — `كانَ` · is
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[lsAn - tongues]] — `لِسان` · tongues
+- [[mAl - wealth]] — `مال` · wealth
+- [[mskyn - needy]] — `مِسْكِين` · needy
 - [[nAr - fire]] — `نار` · fire
+- [[qAl - say]] — `قالَ` · say
+- [[qdr - restricts]] — `قَدَرَ` · restricts
 - [[r>Y - you see]] — `رَأَى` · you see
-- [[ytym - orphans]] — `يَتِيم` · orphans
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Clot · 19 ayahs
 
 ## Words in this surah (graph)
 
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[AstgnY - self-sufficient]] — `اسْتَغْنَى` · self-sufficient
-- [[SlY - send blessings]] — `صَلَّى` · send blessings
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[<nsAn - man]] — `إِنسان` · man
 - [[rb - lord]] — `رَبّ` · lord
-- [[qlm - by pen]] — `قَلَم` · by pen
-- [[AnthY - you desist]] — `انتَهَى` · you desist
-- [[Asm - name]] — `اسْم` · name
-- [[allah - God]] — `الله` · God
-- [[>mr - enjoin]] — `أَمَرَ` · enjoin
+- [[Elm - he taught]] — `عَلَّمَ` · he taught
+- [[Elm - know]] — `عَلِمَ` · know
 - [[dEA - call]] — `دَعا` · call
 - [[qr> - read]] — `قَرَأَ` · read
-- [[TgY - has transgressed]] — `طَغَى` · has transgressed
-- [[tqwY - righteousness]] — `تَقْوَى` · righteousness
-- [[Aqtrb - has approached]] — `اقْتَرَبَ` · has approached
 - [[xlq - created]] — `خَلَقَ` · created
-- [[nhY - forbid]] — `نَهَى` · forbid
-- [[r>Y - you see]] — `رَأَى` · you see
+- [[>TAE - obey]] — `أَطاعَ` · obey
+- [[>krm - noble you]] — `أَكْرَم` · noble you
+- [[>mr - enjoin]] — `أَمَرَ` · enjoin
+- [[AnthY - you desist]] — `انتَهَى` · you desist
+- [[Aqtrb - has approached]] — `اقْتَرَبَ` · has approached
+- [[Asm - name]] — `اسْم` · name
+- [[AstgnY - self-sufficient]] — `اسْتَغْنَى` · self-sufficient
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[SlY - send blessings]] — `صَلَّى` · send blessings
+- [[TgY - has transgressed]] — `طَغَى` · has transgressed
+- [[allah - God]] — `الله` · God
 - [[hdY - guidance]] — `هُدًى` · guidance
-- [[kA*b - liars]] — `كاذِب` · liars
-- [[Elm - know]] — `عَلِمَ` · know
 - [[k*b - denied]] — `كَذَّبَ` · denied
-- [[sjd - prostrate]] — `سَجَدَ` · prostrate
-- [[Elm - he taught]] — `عَلَّمَ` · he taught
-- [[twlY - turns away]] — `تَوَلَّى` · turns away
-- [[<nsAn - man]] — `إِنسان` · man
+- [[kA*b - liars]] — `كاذِب` · liars
+- [[kAn - is]] — `كانَ` · is
+- [[nhY - forbid]] — `نَهَى` · forbid
+- [[qlm - by pen]] — `قَلَم` · by pen
 
 ## Roots
 

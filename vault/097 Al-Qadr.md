@@ -16,20 +16,20 @@ The Power · 5 ayahs
 
 - [[lylp - nights]] — `لَيْلَة` · nights
 - [[qdr - power]] — `قَدْر` · power
-- [[slAm - peace]] — `سَلام` · peace
 - [[$hr - months]] — `شَهْر` · months
-- [[tnzlt - descend]] — `تَنَزَّلَتْ` · descend
+- [[<*n - by permission]] — `إِذْن` · by permission
 - [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[rb - lord]] — `رَبّ` · lord
 - [[>lf - thousand]] — `أَلْف` · thousand
 - [[>mr - command]] — `أَمْر` · command
-- [[fjr - dawn]] — `فَجْر` · dawn
-- [[rwH - spirit]] — `رُوح` · spirit
-- [[<*n - by permission]] — `إِذْن` · by permission
-- [[xyr - better]] — `خَيْر` · better
-- [[mlk - angels]] — `مَلَك` · angels
 - [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[fjr - dawn]] — `فَجْر` · dawn
 - [[kl - every]] — `كُلّ` · every
+- [[mlk - angels]] — `مَلَك` · angels
+- [[rb - lord]] — `رَبّ` · lord
+- [[rwH - spirit]] — `رُوح` · spirit
+- [[slAm - peace]] — `سَلام` · peace
+- [[tnzlt - descend]] — `تَنَزَّلَتْ` · descend
+- [[xyr - better]] — `خَيْر` · better
 
 ## Roots
 

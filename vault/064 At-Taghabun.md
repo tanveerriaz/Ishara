@@ -14,31 +14,31 @@ The Mutual Disillusion · 18 ayahs
 
 ## Words in this surah (graph)
 
-- [[zEm - claim]] — `زَعَمَ` · claim
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
+- [[allah - God]] — `الله` · God
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Eml - do]] — `عَمِلَ` · do
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[>rD - earth]] — `أَرْض` · earth
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[mSyr - destination]] — `مَصِير` · destination
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[ySfH - overlook]] — `يَصْفَحُ` · overlook
-- [[>Hsn - do good]] — `أَحْسَنَ` · do good
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>TAE - obey]] — `أَطاعَ` · obey
 - [[>tY - comes them]] — `أَتَى` · comes them
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[mAl - wealth]] — `مال` · wealth
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
-- [[EfA - pardon]] — `عَفا` · pardon
-- [[sy}p - evil deeds]] — `سَيِّئَة` · evil deeds
-- [[Edw - enemy]] — `عَدُوّ` · enemy
-- [[yH*r - beware]] — `يَحْذَرُ` · beware
-- [[Elm - know]] — `عَلِمَ` · know
-- [[SAlH - righteous]] — `صالِح` · righteous
-- [[mlk - dominion]] — `مُلْك` · dominion
+- [[EZym - great]] — `عَظِيم` · great
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[gfr - forgive]] — `غَفَرَ` · forgive
+- [[hdY - guide]] — `هَدَى` · guide
+- [[kl - every]] — `كُلّ` · every
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[mSyr - destination]] — `مَصِير` · destination
+- [[qAl - say]] — `قالَ` · say
+- [[twlY - turns away]] — `تَوَلَّى` · turns away
+- [[wld - children]] — `وَلَد` · children
+- [[xAld - abiding forever]] — `خالِد` · abiding forever
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$H - miserly]] — `شُحّ` · miserly
+- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
+- [[$kwr - grateful]] — `شَكُور` · grateful
 
 ## Roots
 

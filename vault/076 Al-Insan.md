@@ -14,31 +14,31 @@ The Man · 31 ayahs
 
 ## Words in this surah (graph)
 
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[allah - God]] — `الله` · God
+- [[ywm - day]] — `يَوْم` · day
 - [[fDp - silver]] — `فِضَّة` · silver
-- [[k>s - cup]] — `كَأْس` · cup
-- [[TAf - will circulated]] — `طافَ` · will circulated
-- [[>TEm - feed]] — `أَطْعَمَ` · feed
-- [[Hl - they will adorned]] — `حُلُّ` · they will adorned
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[Asm - name]] — `اسْم` · name
-- [[Zl - shade]] — `ظِلّ` · shade
-- [[lqY - it granted]] — `لَقَّى` · it granted
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[$ms - sun]] — `شَمْس` · sun
-- [[lyl - night]] — `لَيْل` · night
-- [[mtk} - reclining]] — `مُتَّكِئ` · reclining
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wrA' - behind]] — `وَراء` · behind
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[>Hbb - love]] — `أَحْبَبْ` · love
 - [[r>Y - you see]] — `رَأَى` · you see
-- [[>Etdt - she prepared]] — `أَعْتَدَتْ` · she prepared
+- [[$r - evil]] — `شَرّ` · evil
+- [[$rb - drink]] — `شَرِبَ` · drink
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>TEm - feed]] — `أَطْعَمَ` · feed
+- [[Eyn - eyes]] — `عَيْن` · eyes
 - [[Sbr - patient]] — `صَبَرَ` · patient
+- [[TAf - will circulated]] — `طافَ` · will circulated
+- [[jzA' - recompense]] — `جَزاء` · recompense
+- [[k>s - cup]] — `كَأْس` · cup
+- [[kfwr - ungrateful]] — `كَفُور` · ungrateful
+- [[sbyl - way]] — `سَبِيل` · way
 - [[xAf - fear]] — `خافَ` · fear
-- [[tbdyl - change]] — `تَبْدِيل` · change
-- [[wlyd - children]] — `وَلِيد` · children
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$Akr - grateful]] — `شاكِر` · grateful
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[$dd - we strengthened]] — `شَدَدْ` · we strengthened
+- [[$kwr - thankful]] — `شُكُور` · thankful
+- [[$ms - sun]] — `شَمْس` · sun
 
 ## Roots
 

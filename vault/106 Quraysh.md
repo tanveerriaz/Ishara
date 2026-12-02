@@ -14,12 +14,12 @@ Quraysh · 4 ayahs
 
 ## Words in this surah (graph)
 
-- [[rb - lord]] — `رَبّ` · lord
-- [[byt - houses]] — `بَيْت` · houses
-- [[Amn - believe]] — `آمَنَ` · believe
 - [[>TEm - feed]] — `أَطْعَمَ` · feed
-- [[jwE - hunger]] — `جُوع` · hunger
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[Ebd - worship]] — `عَبَدَ` · worship
+- [[byt - houses]] — `بَيْت` · houses
+- [[jwE - hunger]] — `جُوع` · hunger
+- [[rb - lord]] — `رَبّ` · lord
 - [[xwf - fear]] — `خَوْف` · fear
 
 ## Roots

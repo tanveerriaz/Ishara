@@ -14,31 +14,31 @@ The Troops · 75 ayahs
 
 ## Words in this surah (graph)
 
-- [[mvwY - abode]] — `مَثْوًى` · abode
-- [[mxlS - being sincere]] — `مُخْلِص` · being sincere
-- [[syq - will driven]] — `سِيقَ` · will driven
-- [[k*b - lied]] — `كَذَبَ` · lied
-- [[hAd - guide]] — `هاد` · guide
-- [[yxwf - frightens you]] — `يُخَوِّفُ` · frightens you
-- [[>nAb - turns]] — `أَنابَ` · turns
-- [[mtkbr - arrogant]] — `مُتَكَبِّر` · arrogant
-- [[bdA - will appear]] — `بَدا` · will appear
-- [[xznt - its keepers]] — `خَزَنَت` · its keepers
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[<slAm - pretense islam]] — `إِسْلام` · pretense islam
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[byn - between them]] — `بَيْن` · between them
-- [[>slm - submits]] — `أَسْلَمَ` · submits
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[>rD - earth]] — `أَرْض` · earth
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[ywm - day]] — `يَوْم` · day
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hq - truth]] — `حَقّ` · truth
+- [[dwn - besides]] — `دُون` · besides
+- [[jA' - came them]] — `جاءَ` · came them
+- [[qbl - before]] — `قَبْل` · before
+- [[qyAmp - resurrection]] — `قِيامَة` · resurrection
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
 - [[>tY - comes them]] — `أَتَى` · comes them
-- [[wEd - promise]] — `وَعْد` · promise
-- [[msmY - appointed]] — `مُسَمًّى` · appointed
-- [[mt$Abh - similar]] — `مُتَشابِه` · similar
-- [[ftnp - trial]] — `فِتْنَة` · trial
-- [[jry - flow]] — `جَرَيْ` · flow
+- [[Ayp - signs]] — `آيَة` · signs
+- [[hdY - guide]] — `هَدَى` · guide
+- [[ktAb - book]] — `كِتاب` · book
+- [[r>Y - you see]] — `رَأَى` · you see
 
 ## Roots
 

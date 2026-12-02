@@ -14,31 +14,31 @@ The Bee · 128 ayahs
 
 ## Words in this surah (graph)
 
-- [[jrm - doubt]] — `جَرَم` · doubt
-- [[bTn - bellies]] — `بَطْن` · bellies
-- [[lsAn - tongues]] — `لِسان` · tongues
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[$rAb - drink]] — `شَراب` · drink
-- [[$jr - trees]] — `شَجَر` · trees
-- [[tEAlY - exalted he]] — `تَعالَى` · exalted he
-- [[dxl - as deception]] — `دَخَل` · as deception
-- [[njm - stars]] — `نَجْم` · stars
-- [[Enb - grapes]] — `عِنَب` · grapes
-- [[>sr - they conceal]] — `أَسَرَّ` · they conceal
-- [[r'wf - full kindness]] — `رَءُوف` · full kindness
-- [[mxtlf - various]] — `مُخْتَلِف` · various
-- [[dm - blood]] — `دَم` · blood
-- [[mstkbr - arrogant]] — `مُسْتَكْبِر` · arrogant
-- [[Hnyf - upright]] — `حَنِيف` · upright
-- [[Edl - justice]] — `عَدْل` · justice
-- [[HlAl - lawful]] — `حَلال` · lawful
-- [[b$rY - glad tidings]] — `بُشْرَى` · glad tidings
-- [[>Eln - they declare]] — `أَعْلَن` · they declare
-- [[slm - peace]] — `سَلَم` · peace
-- [[Hsn - good]] — `حَسَن` · good
-- [[nxyl - date-palms]] — `نَخِيل` · date-palms
-- [[rwH - spirit]] — `رُوح` · spirit
-- [[qdr - restricts]] — `قَدَرَ` · restricts
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[Elm - know]] — `عَلِمَ` · know
+- [[rb - lord]] — `رَبّ` · lord
+- [[qAl - say]] — `قالَ` · say
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Ayp - signs]] — `آيَة` · signs
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[qwm - people]] — `قَوْم` · people
+- [[ywm - day]] — `يَوْم` · day
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[bEd - after]] — `بَعْد` · after
+- [[nEmp - favor]] — `نِعْمَة` · favor
+- [[xlq - created]] — `خَلَقَ` · created
+- [[Eml - do]] — `عَمِلَ` · do
+- [[kl - every]] — `كُلّ` · every
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[>mp - nation]] — `أُمَّة` · nation
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[hdY - guide]] — `هَدَى` · guide
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[nfs - themselves]] — `نَفْس` · themselves
 
 ## Roots
 

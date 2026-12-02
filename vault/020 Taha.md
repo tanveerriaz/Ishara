@@ -14,31 +14,31 @@ Ta-Ha · 135 ayahs
 
 ## Words in this surah (graph)
 
-- [[>bqY - more lasting]] — `أَبْقَى` · more lasting
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Ayp - signs]] — `آيَة` · signs
+- [[ywm - day]] — `يَوْم` · day
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
+- [[qbl - before]] — `قَبْل` · before
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[allah - God]] — `الله` · God
+- [[byn - between them]] — `بَيْن` · between them
+- [[qwl - speech]] — `قَوْل` · speech
+- [[qwm - people]] — `قَوْم` · people
+- [[sHr - magic]] — `سِحْر` · magic
+- [[xAf - fear]] — `خافَ` · fear
+- [[*hb - go]] — `ذَهَبَ` · go
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[<lh - god]] — `إِلٰه` · god
+- [[>mr - command]] — `أَمْر` · command
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Adm - o adam]] — `آدَم` · o adam
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[kl - every]] — `كُلّ` · every
 - [[mwEd - appointment]] — `مَوْعِد` · appointment
-- [[TgY - has transgressed]] — `طَغَى` · has transgressed
-- [[>xlf - break]] — `أَخْلَفُ` · break
-- [[ym - sea]] — `يَمّ` · sea
-- [[sEY - strive]] — `سَعَى` · strive
-- [[Hll - lawful]] — `حَلَلْ` · lawful
-- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
-- [[>vr - footsteps]] — `أَثَر` · footsteps
-- [[dl - direct you]] — `دَلَّ` · direct you
-- [[zynp - adornment]] — `زِينَة` · adornment
-- [[nhY - intelligence]] — `نُهَى` · intelligence
-- [[xAb - disappointed]] — `خابَ` · disappointed
-- [[sAHr - magician]] — `ساحِر` · magician
-- [[Ewj - crookedness]] — `عِوَج` · crookedness
-- [[SnE - do]] — `صَنَعُ` · do
-- [[sbq - preceded]] — `سَبَقَ` · preceded
-- [[EAkf - devoted]] — `عاكِف` · devoted
-- [[sbH - glorify]] — `سَبَّحَ` · glorify
-- [[q*f - cast him]] — `قَذَفَ` · cast him
-- [[Tryqp - way]] — `طَرِيقَة` · way
-- [[Ejl - hasten]] — `عَجِلَ` · hasten
-- [[gDb - wrath]] — `غَضَب` · wrath
-- [[>*n - permits]] — `أَذِنَ` · permits
-- [[m$ - walk]] — `مَشَ` · walk
 
 ## Roots
 

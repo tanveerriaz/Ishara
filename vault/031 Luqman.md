@@ -14,31 +14,31 @@ Luqman · 34 ayahs
 
 ## Words in this surah (graph)
 
-- [[Hmyd - praiseworthy]] — `حَمِيد` · praiseworthy
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[>jl - term]] — `أَجَل` · term
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[krym - noble]] — `كَرِيم` · noble
-- [[Zlp - coverings]] — `ظُلَّة` · coverings
-- [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[allah - God]] — `الله` · God
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kl - every]] — `كُلّ` · every
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[Ayp - signs]] — `آيَة` · signs
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[m$ - walk]] — `مَشَ` · walk
-- [[nfd - will exhausted]] — `نَفِدَ` · will exhausted
-- [[$ms - sun]] — `شَمْس` · sun
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[mxtAl - proud]] — `مُخْتال` · proud
-- [[mtE - then i will]] — `مَتَّعْ` · then i will
-- [[lyl - night]] — `لَيْل` · night
-- [[mSyr - destination]] — `مَصِير` · destination
-- [[tlY - recited]] — `تَلَى` · recited
-- [[>slm - submits]] — `أَسْلَمَ` · submits
-- [[bEd - after]] — `بَعْد` · after
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>Dl - mislead]] — `أَضَلَّ` · mislead
+- [[Elm - knowledge]] — `عِلْم` · knowledge
+- [[Eml - do]] — `عَمِلَ` · do
+- [[nAs - people]] — `ناس` · people
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
+- [[Hq - truth]] — `حَقّ` · truth
+- [[bnY - children]] — `بُنَىّ` · children
+- [[dEA - call]] — `دَعا` · call
+- [[gyr - without]] — `غَيْر` · without
+- [[hdY - guidance]] — `هُدًى` · guidance
+- [[kAn - is]] — `كانَ` · is
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[qAl - say]] — `قالَ` · say
+- [[xbyr - all-aware]] — `خَبِير` · all-aware
+- [[xlq - created]] — `خَلَقَ` · created
+- [[$kr - grateful]] — `شَكَرَ` · grateful
+- [[>$rk - associate]] — `أَشْرَكَ` · associate
+- [[>mr - command]] — `أَمْر` · command
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
 
 ## Roots
 

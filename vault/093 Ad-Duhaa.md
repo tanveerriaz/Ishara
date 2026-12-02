@@ -15,21 +15,21 @@ The Morning Hours · 11 ayahs
 ## Words in this surah (graph)
 
 - [[rb - lord]] — `رَبّ` · lord
-- [[nEmp - favor]] — `نِعْمَة` · favor
-- [[>ETY - they given]] — `أَعْطَى` · they given
-- [[DAl - astray]] — `ضالّ` · astray
-- [[AwY - gave shelter]] — `آوَى` · gave shelter
-- [[tHdv - narrate]] — `تُحَدِّثُ` · narrate
-- [[lyl - night]] — `لَيْل` · night
-- [[Axr - hereafter]] — `آخِر` · hereafter
-- [[rDy - they pleased]] — `رَضِيَ` · they pleased
-- [[ytym - orphans]] — `يَتِيم` · orphans
-- [[>wl - first]] — `أَوَّل` · first
-- [[DHY - its brightness]] — `ضُحًى` · its brightness
 - [[wjd - we found]] — `وَجَدَ` · we found
+- [[ytym - orphans]] — `يَتِيم` · orphans
+- [[>ETY - they given]] — `أَعْطَى` · they given
 - [[>gnY - availed]] — `أَغْنَى` · availed
+- [[>wl - first]] — `أَوَّل` · first
+- [[AwY - gave shelter]] — `آوَى` · gave shelter
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[DAl - astray]] — `ضالّ` · astray
+- [[DHY - its brightness]] — `ضُحًى` · its brightness
 - [[hdY - guide]] — `هَدَى` · guide
+- [[lyl - night]] — `لَيْل` · night
+- [[nEmp - favor]] — `نِعْمَة` · favor
+- [[rDy - they pleased]] — `رَضِيَ` · they pleased
 - [[sA}l - ask]] — `سائِل` · ask
+- [[tHdv - narrate]] — `تُحَدِّثُ` · narrate
 - [[xyr - better]] — `خَيْر` · better
 
 ## Roots

@@ -14,31 +14,31 @@ The Resurrection · 40 ayahs
 
 ## Words in this surah (graph)
 
-- [[swY - proportioned it]] — `سَوَّى` · proportioned it
-- [[>wlY - woe]] — `أَوْلَى` · woe
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[sAq - shins]] — `ساق` · shins
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[$ms - sun]] — `شَمْس` · sun
-- [[mstqr - dwelling place]] — `مُسْتَقَرّ` · dwelling place
+- [[ywm - day]] — `يَوْم` · day
+- [[<nsAn - man]] — `إِنسان` · man
+- [[rb - lord]] — `رَبّ` · lord
 - [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[>Hbb - love]] — `أَحْبَبْ` · love
-- [[qAl - say]] — `قالَ` · say
-- [[Elqp - clinging substance]] — `عَلَقَة` · clinging substance
-- [[blg - he reached]] — `بَلَغَ` · he reached
+- [[>wlY - woe]] — `أَوْلَى` · woe
+- [[Hsb - think]] — `حَسِبَ` · think
+- [[Zn - thought]] — `ظَنَّ` · thought
+- [[jmE - they accumulate]] — `جَمَعَ` · they accumulate
+- [[kAn - is]] — `كانَ` · is
 - [[nfs - themselves]] — `نَفْس` · themselves
+- [[qAdr - able]] — `قادِر` · able
+- [[qAl - say]] — `قالَ` · say
+- [[qmr - moon]] — `قَمَر` · moon
+- [[qr'An - quran]] — `قُرْءان` · quran
+- [[qyAmp - resurrection]] — `قِيامَة` · resurrection
+- [[swY - proportioned it]] — `سَوَّى` · proportioned it
 - [[wjh - faces]] — `وَجْه` · faces
-- [[y*r - leave]] — `يَذَرَ` · leave
-- [[bSr - vision]] — `بَصَر` · vision
-- [[Ejl - hasten]] — `عَجِلَ` · hasten
+- [[$ms - sun]] — `شَمْس` · sun
 - [[*hb - go]] — `ذَهَبَ` · go
-- [[zwj - wives]] — `زَوْج` · wives
-- [[AtbE - follow]] — `اتَّبَعَ` · follow
-- [[qr> - read]] — `قَرَأَ` · read
-- [[jmE - two hosts]] — `جَمْع` · two hosts
-- [[nTfp - semen-drop]] — `نُطْفَة` · semen-drop
-- [[fEl - you do]] — `فَعَلَ` · you do
+- [[*kr - male]] — `ذَكَر` · male
+- [[>Hbb - love]] — `أَحْبَبْ` · love
+- [[>HyA - gives life]] — `أَحْيا` · gives life
+- [[>hl - people]] — `أَهْل` · people
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[>nvY - female]] — `أُنثَى` · female
 
 ## Roots
 

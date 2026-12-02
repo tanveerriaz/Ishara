@@ -13,38 +13,38 @@ Cross-surah word hubs only (fast vault). Open a word → **Local graph**.
 - [[>rD - earth]] — `أَرْض` · earth · 80 surahs
 - [[ywm - day]] — `يَوْم` · day · 80 surahs
 - [[smA' - heavens]] — `سَماء` · heavens · 76 surahs
-- [[kl - every]] — `كُلّ` · every · 73 surahs
 - [[Amn - believe]] — `آمَنَ` · believe · 73 surahs
+- [[kl - every]] — `كُلّ` · every · 73 surahs
 - [[Elm - know]] — `عَلِمَ` · know · 73 surahs
 - [[xlq - created]] — `خَلَقَ` · created · 71 surahs
 - [[r>Y - you see]] — `رَأَى` · you see · 70 surahs
 - [[E*Ab - punishment]] — `عَذاب` · punishment · 68 surahs
 - [[jEl - we made]] — `جَعَلَ` · we made · 66 surahs
 - [[Eml - do]] — `عَمِلَ` · do · 66 surahs
-- [[jnp - gardens]] — `جَنَّة` · gardens · 65 surahs
 - [[$Y' - thing]] — `شَىْء` · thing · 65 surahs
+- [[jnp - gardens]] — `جَنَّة` · gardens · 65 surahs
 - [[>tY - comes them]] — `أَتَى` · comes them · 64 surahs
-- [[jA' - came them]] — `جاءَ` · came them · 62 surahs
-- [[nfs - themselves]] — `نَفْس` · themselves · 62 surahs
 - [[kfr - disbelieved]] — `كَفَرَ` · disbelieved · 62 surahs
+- [[nfs - themselves]] — `نَفْس` · themselves · 62 surahs
+- [[jA' - came them]] — `جاءَ` · came them · 62 surahs
 - [[rswl - messenger]] — `رَسُول` · messenger · 61 surahs
-- [[End - near]] — `عِند` · near · 61 surahs
 - [[qbl - before]] — `قَبْل` · before · 61 surahs
+- [[End - near]] — `عِند` · near · 61 surahs
 - [[Ayp - signs]] — `آيَة` · signs · 59 surahs
 - [[kAfr - disbelievers]] — `كافِر` · disbelievers · 59 surahs
-- [[byn - between them]] — `بَيْن` · between them · 58 surahs
-- [[ktAb - book]] — `كِتاب` · book · 58 surahs
 - [[AtY - give]] — `آتَى` · give · 58 surahs
+- [[ktAb - book]] — `كِتاب` · book · 58 surahs
+- [[byn - between them]] — `بَيْن` · between them · 58 surahs
 - [[Hq - truth]] — `حَقّ` · truth · 57 surahs
 - [[>y - o you]] — `أَيّ` · o you · 57 surahs
 - [[nAr - fire]] — `نار` · fire · 57 surahs
 - [[qwm - people]] — `قَوْم` · people · 55 surahs
 - [[bEd - after]] — `بَعْد` · after · 54 surahs
-- [[>mr - command]] — `أَمْر` · command · 53 surahs
 - [[nAs - people]] — `ناس` · people · 53 surahs
 - [[$A' - he wills]] — `شاءَ` · he wills · 53 surahs
-- [[xyr - better]] — `خَيْر` · better · 52 surahs
+- [[>mr - command]] — `أَمْر` · command · 53 surahs
 - [[k*b - denied]] — `كَذَّبَ` · denied · 52 surahs
+- [[xyr - better]] — `خَيْر` · better · 52 surahs
 - [[dEA - call]] — `دَعا` · call · 52 surahs
 - [[hdY - guide]] — `هَدَى` · guide · 52 surahs
 - [[>nzl - was revealed]] — `أَنزَلَ` · was revealed · 50 surahs
@@ -52,8 +52,8 @@ Cross-surah word hubs only (fast vault). Open a word → **Local graph**.
 - [[Ebd - slaves]] — `عَبْد` · slaves · 48 surahs
 - [[lyl - night]] — `لَيْل` · night · 48 surahs
 - [[m&mn - believers]] — `مُؤْمِن` · believers · 47 surahs
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent · 47 surahs
 - [[sbyl - way]] — `سَبِيل` · way · 47 surahs
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent · 47 surahs
 - [[yd - hands]] — `يَد` · hands · 47 surahs
 - [[dwn - besides]] — `دُون` · besides · 46 surahs
 - [[AtbE - follow]] — `اتَّبَعَ` · follow · 46 surahs
@@ -63,46 +63,46 @@ Cross-surah word hubs only (fast vault). Open a word → **Local graph**.
 - [[>rAd - he intends]] — `أَرادَ` · he intends · 45 surahs
 - [[EZym - great]] — `عَظِيم` · great · 45 surahs
 - [[ZAlm - wrongdoers]] — `ظالِم` · wrongdoers · 44 surahs
+- [[Elym - all-knower]] — `عَلِيم` · all-knower · 43 surahs
+- [[qlb - hearts]] — `قَلْب` · hearts · 43 surahs
+- [[mbyn - clear]] — `مُبِين` · clear · 43 surahs
 - [[Ebd - worship]] — `عَبَدَ` · worship · 43 surahs
 - [[Elm - knowledge]] — `عِلْم` · knowledge · 43 surahs
-- [[qlb - hearts]] — `قَلْب` · hearts · 43 surahs
 - [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth · 43 surahs
 - [[qwl - speech]] — `قَوْل` · speech · 43 surahs
-- [[Elym - all-knower]] — `عَلِيم` · all-knower · 43 surahs
-- [[mbyn - clear]] — `مُبِين` · clear · 43 surahs
-- [[>lym - painful]] — `أَلِيم` · painful · 42 surahs
+- [[AtqY - fear]] — `اتَّقَى` · fear · 42 surahs
+- [[rHym - merciful]] — `رَحِيم` · merciful · 42 surahs
 - [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty · 42 surahs
 - [[Hkym - all-wise]] — `حَكِيم` · all-wise · 42 surahs
-- [[rHym - merciful]] — `رَحِيم` · merciful · 42 surahs
-- [[AtqY - fear]] — `اتَّقَى` · fear · 42 surahs
 - [[s>l - ask]] — `سَأَلَ` · ask · 42 surahs
+- [[>lym - painful]] — `أَلِيم` · painful · 42 surahs
 - [[>x* - we took]] — `أَخَذَ` · we took · 41 surahs
-- [[mA' - water]] — `ماء` · water · 41 surahs
 - [[nZr - see]] — `نَظَرَ` · see · 41 surahs
-- [[dyn - religion]] — `دِين` · religion · 40 surahs
-- [[zwj - wives]] — `زَوْج` · wives · 40 surahs
-- [[fEl - you do]] — `فَعَلَ` · you do · 40 surahs
-- [[smE - we heard]] — `سَمِعَ` · we heard · 40 surahs
-- [[dnyA - world]] — `دُنْيا` · world · 40 surahs
+- [[mA' - water]] — `ماء` · water · 41 surahs
 - [[>hl - people]] — `أَهْل` · people · 40 surahs
+- [[dnyA - world]] — `دُنْيا` · world · 40 surahs
+- [[fEl - you do]] — `فَعَلَ` · you do · 40 surahs
+- [[dyn - religion]] — `دِين` · religion · 40 surahs
+- [[smE - we heard]] — `سَمِعَ` · we heard · 40 surahs
+- [[zwj - wives]] — `زَوْج` · wives · 40 surahs
 - [[>jr - reward]] — `أَجْر` · reward · 39 surahs
-- [[wEd - promised]] — `وَعَدَ` · promised · 39 surahs
 - [[>wl - first]] — `أَوَّل` · first · 39 surahs
-- [[xAf - fear]] — `خافَ` · fear · 38 surahs
-- [[jry - flow]] — `جَرَيْ` · flow · 38 surahs
+- [[wEd - promised]] — `وَعَدَ` · promised · 39 surahs
+- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving · 38 surahs
 - [[bED - others]] — `بَعْض` · others · 38 surahs
 - [[mAl - wealth]] — `مال` · wealth · 38 surahs
+- [[xAf - fear]] — `خافَ` · fear · 38 surahs
 - [[SAlH - righteous]] — `صالِح` · righteous · 38 surahs
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving · 38 surahs
-- [[wjh - faces]] — `وَجْه` · faces · 38 surahs
 - [[qr'An - quran]] — `قُرْءان` · quran · 38 surahs
-- [[jzY - we recompense]] — `جَزَى` · we recompense · 37 surahs
-- [[rHmp - mercy]] — `رَحْمَة` · mercy · 37 surahs
+- [[wjh - faces]] — `وَجْه` · faces · 38 surahs
+- [[jry - flow]] — `جَرَيْ` · flow · 38 surahs
 - [[Atx* - take]] — `اتَّخَذَ` · take · 37 surahs
+- [[rHmp - mercy]] — `رَحْمَة` · mercy · 37 surahs
+- [[mlk - angels]] — `مَلَك` · angels · 37 surahs
 - [[kyf - how]] — `كَيْف` · how · 37 surahs
 - [[HyAp - life]] — `حَياة` · life · 37 surahs
+- [[jzY - we recompense]] — `جَزَى` · we recompense · 37 surahs
 - [[>SHAb - companions]] — `أَصْحاب` · companions · 37 surahs
-- [[mlk - angels]] — `مَلَك` · angels · 37 surahs
+- [[>kvr - them]] — `أَكْثَر` · them · 36 surahs
 - [[rjE - return]] — `رَجَعَ` · return · 36 surahs
-- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds · 36 surahs
-- [[*kr - reminder]] — `ذِكْر` · reminder · 36 surahs
+- [[$yTAn - shaitaan]] — `شَيْطان` · shaitaan · 36 surahs

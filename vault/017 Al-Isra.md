@@ -14,31 +14,31 @@ The Night Journey · 111 ayahs
 
 ## Words in this surah (graph)
 
-- [[qr> - read]] — `قَرَأَ` · read
-- [[kAd - almost]] — `كادَ` · almost
-- [[br - land]] — `بَرّ` · land
-- [[Enq - necks]] — `عُنُق` · necks
-- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
-- [[Elw - haughtiness]] — `عُلُوّ` · haughtiness
-- [[x$yp - fear]] — `خَشْيَة` · fear
-- [[$r - evil]] — `شَرّ` · evil
-- [[>EmY - blind]] — `أَعْمَى` · blind
-- [[lbv - you remained]] — `لَبِثَ` · you remained
-- [[bsT - extends]] — `بَسَطَ` · extends
-- [[mbEwv - will resurrected]] — `مَبْعُوث` · will resurrected
-- [[mnE - prevented you]] — `مَنَعَ` · prevented you
-- [[jdyd - new]] — `جَدِيد` · new
-- [[jAnb - side]] — `جانِب` · side
-- [[>md - reinforces you]] — `أَمَدَّ` · reinforces you
-- [[mfEwl - fulfilled]] — `مَفْعُول` · fulfilled
-- [[mE*b - punish them]] — `مُعَذِّب` · punish them
-- [[nfwr - aversion]] — `نُفُور` · aversion
-- [[kfwr - disbelief]] — `كُفُور` · disbelief
-- [[msHwr - bewitched]] — `مَسْحُور` · bewitched
-- [[kfwr - ungrateful]] — `كَفُور` · ungrateful
-- [[ElA - exalt yourselves]] — `عَلا` · exalt yourselves
-- [[Srf - we explain]] — `صَرَّفْ` · we explain
-- [[>grq - we drowned]] — `أُغْرِقُ` · we drowned
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[rb - lord]] — `رَبّ` · lord
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[>rD - earth]] — `أَرْض` · earth
+- [[allah - God]] — `الله` · God
+- [[qr'An - quran]] — `قُرْءان` · quran
+- [[kl - every]] — `كُلّ` · every
+- [[AtY - give]] — `آتَى` · give
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[<nsAn - man]] — `إِنسان` · man
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[bnY - children]] — `بُنَىّ` · children
+- [[dEA - call]] — `دَعا` · call
+- [[ktAb - book]] — `كِتاب` · book
+- [[sbyl - way]] — `سَبِيل` · way
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[ywm - day]] — `يَوْم` · day
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kbyr - great]] — `كَبِير` · great
+- [[rHmp - mercy]] — `رَحْمَة` · mercy
+- [[wjd - we found]] — `وَجَدَ` · we found
+- [[>Elm - knowing]] — `أَعْلَم` · knowing
 
 ## Roots
 

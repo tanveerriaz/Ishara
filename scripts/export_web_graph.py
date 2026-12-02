@@ -302,13 +302,16 @@ def neighborhood_ids(
         if node_type(nid) == "surah" and nid not in surahs:
             surahs.append(nid)
 
-    for nid in direct:
+    # Iterate in sorted order: these are sets, and when more than the budget of surahs
+    # qualify, set iteration order (hash-seed dependent) used to pick a different 36 on
+    # every run, making neighborhoods/*.json non-reproducible.
+    for nid in sorted(direct):
         add_surah(nid)
     if len(surahs) < NEIGHBORHOOD_SURAH_BUDGET:
-        for kept_id in list(keep):
+        for kept_id in sorted(keep):
             if node_type(kept_id) != "word":
                 continue
-            for nid in adj.get(kept_id, set()):
+            for nid in sorted(adj.get(kept_id, set())):
                 add_surah(nid)
                 if len(surahs) >= NEIGHBORHOOD_SURAH_BUDGET:
                     break
@@ -593,7 +596,7 @@ def main() -> None:
             print("Building gloss→Urdu highlight map…")
             gloss_map = build_gloss_urdu_map(full_verses)
             gloss_map_path.write_text(
-                json.dumps(gloss_map, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps(gloss_map, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
             )
             print(f"  {len(gloss_map)} gloss stems → {gloss_map_path}")
             for slug, verses in full_verses.items():

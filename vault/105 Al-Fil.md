@@ -14,18 +14,18 @@ The Elephant · 5 ayahs
 
 ## Words in this surah (graph)
 
+- [[jEl - we made]] — `جَعَلَ` · we made
 - [[>SHAb - companions]] — `أَصْحاب` · companions
-- [[kyd - plot]] — `كَيْد` · plot
 - [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[ESf - husk]] — `عَصْف` · husk
+- [[HjArp - stones]] — `حِجارَة` · stones
+- [[Tyr - birds]] — `طَيْر` · birds
+- [[fEl - you do]] — `فَعَلَ` · you do
+- [[kyd - plot]] — `كَيْد` · plot
+- [[kyf - how]] — `كَيْف` · how
+- [[r>Y - you see]] — `رَأَى` · you see
 - [[rb - lord]] — `رَبّ` · lord
 - [[rmY - accuse]] — `رَمَى` · accuse
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[Tyr - birds]] — `طَيْر` · birds
-- [[ESf - husk]] — `عَصْف` · husk
-- [[kyf - how]] — `كَيْف` · how
-- [[HjArp - stones]] — `حِجارَة` · stones
-- [[fEl - you do]] — `فَعَلَ` · you do
 - [[sjyl - baked clay]] — `سِجِّيل` · baked clay
 
 ## Roots

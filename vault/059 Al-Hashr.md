@@ -14,31 +14,31 @@ The Exile · 24 ayahs
 
 ## Words in this surah (graph)
 
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[mhAjr - emigrants]] — `مُهاجِر` · emigrants
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[Asm - name]] — `اسْم` · name
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[xAlq - creator]] — `خالِق` · creator
+- [[allah - God]] — `الله` · God
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[kAn - is]] — `كانَ` · is
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[nZr - see]] — `نَظَرَ` · see
-- [[ytfkr - reflect]] — `يَتَفَكَّرُ` · reflect
-- [[dAr - home]] — `دار` · home
-- [[Hyv - wherever]] — `حَيْث` · wherever
-- [[yfqh - understand]] — `يَفْقَهُ` · understand
-- [[byn - between them]] — `بَيْن` · between them
-- [[bEd - after]] — `بَعْد` · after
-- [[HsnY - best]] — `حُسْنَى` · best
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wrA' - behind]] — `وَراء` · behind
+- [[$dyd - severe]] — `شَدِيد` · severe
+- [[>hl - people]] — `أَهْل` · people
 - [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[dAr - home]] — `دار` · home
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[mvl - example]] — `مَثَل` · example
+- [[nAr - fire]] — `نار` · fire
+- [[nSr - will helped]] — `نَصَرَ` · will helped
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[qAl - say]] — `قالَ` · say
+- [[qAtl - fight]] — `قاتَلَ` · fight
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[xrj - come forth]] — `خَرَجَ` · come forth
+- [[<lh - god]] — `إِلٰه` · god
+- [[<ymAn - faith]] — `إِيمان` · faith
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>x - brother]] — `أَخ` · brother
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtY - give]] — `آتَى` · give
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[E*Ab - punishment]] — `عَذاب` · punishment
 
 ## Roots
 

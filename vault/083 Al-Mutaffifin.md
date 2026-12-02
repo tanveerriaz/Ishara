@@ -14,31 +14,31 @@ The Defrauding · 36 ayahs
 
 ## Words in this surah (graph)
 
-- [[mqrb - brought near]] — `مُقَرَّب` · brought near
+- [[ywm - day]] — `يَوْم` · day
+- [[kAn - is]] — `كانَ` · is
+- [[ktAb - book]] — `كِتاب` · book
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[qAl - say]] — `قالَ` · say
+- [[>drY - can make you]] — `أَدْرَى` · can make you
 - [[>rA}k - couches]] — `أَرائِك` · couches
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[DHkt - laugh]] — `ضَحِكَتْ` · laugh
 - [[Ely - illiyin]] — `عِلِّيّ` · illiyin
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[rb - lord]] — `رَبّ` · lord
-- [[Erf - they recognize]] — `عَرَفَ` · they recognize
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[>vym - sinful]] — `أَثِيم` · sinful
-- [[ktAb - book]] — `كِتاب` · book
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[wzn - weigh]] — `وَزَنُ` · weigh
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[DAl - astray]] — `ضالّ` · astray
-- [[wjh - faces]] — `وَجْه` · faces
-- [[mEtd - transgressor]] — `مُعْتَد` · transgressor
-- [[>hl - people]] — `أَهْل` · people
-- [[fjAr - wicked]] — `فُجّار` · wicked
-- [[qAm - stand]] — `قامَ` · stand
-- [[Ayp - signs]] — `آيَة` · signs
-- [[nZr - see]] — `نَظَرَ` · see
-- [[HAfZ - guardians]] — `حافِظ` · guardians
-- [[Anqlb - turns back]] — `انقَلَبَ` · turns back
+- [[br - land]] — `بَرّ` · land
 - [[kAfr - disbelievers]] — `كافِر` · disbelievers
-- [[mk*b - deniers]] — `مُكَذِّب` · deniers
+- [[mqrb - brought near]] — `مُقَرَّب` · brought near
+- [[nAs - people]] — `ناس` · people
+- [[nEym - delight]] — `نَعِيم` · delight
+- [[nZr - see]] — `نَظَرَ` · see
+- [[rb - lord]] — `رَبّ` · lord
+- [[$hd - bear witness]] — `شَهِدَ` · bear witness
+- [[$rb - drink]] — `شَرِبَ` · drink
+- [[>hl - people]] — `أَهْل` · people
+- [[>jrm - committed crimes]] — `أَجْرَمُ` · committed crimes
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[>sATyr - tales]] — `أَساطِير` · tales
+- [[>sqy - we give you]] — `أَسْقَيْ` · we give you
+- [[>vym - sinful]] — `أَثِيم` · sinful
 
 ## Roots
 

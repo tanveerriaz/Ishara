@@ -14,31 +14,31 @@ The Sovereignty · 30 ayahs
 
 ## Words in this surah (graph)
 
-- [[SAfp - wings outspread]] — `صافَّة` · wings outspread
-- [[grwr - delusion]] — `غُرُور` · delusion
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[ydE - they call]] — `يَدَّعُ` · they call
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[mEyn - water springs]] — `مَعِين` · water springs
-- [[*r> - multiplied you]] — `ذَرَأَ` · multiplied you
-- [[mSbAH - lamp]] — `مِصْباح` · lamp
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[m$ - walk]] — `مَشَ` · walk
-- [[fwq - above them]] — `فَوْق` · above them
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[mSyr - destination]] — `مَصِير` · destination
-- [[>hdY - better guided]] — `أَهْدَى` · better guided
-- [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[gyZ - rage]] — `غَيْظ` · rage
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[wEd - promise]] — `وَعْد` · promise
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
-- [[jnd - hosts]] — `جُند` · hosts
+- [[qAl - say]] — `قالَ` · say
 - [[r>Y - you see]] — `رَأَى` · you see
+- [[kAn - is]] — `كانَ` · is
+- [[n*yr - warner]] — `نَذِير` · warner
+- [[rHmn - gracious]] — `رَحْمٰن` · gracious
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>rD - earth]] — `أَرْض` · earth
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Elm - know]] — `عَلِمَ` · know
+- [[allah - God]] — `الله` · God
+- [[bSr - vision]] — `بَصَر` · vision
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[sEyr - blaze]] — `سَعِير` · blaze
+- [[xlq - created]] — `خَلَقَ` · created
+- [[>SHAb - companions]] — `أَصْحاب` · companions
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[>mn - you secure]] — `أَمِنَ` · you secure
+- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[DlAl - error]] — `ضَلال` · error
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[kbyr - great]] — `كَبِير` · great
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
 
 ## Roots
 

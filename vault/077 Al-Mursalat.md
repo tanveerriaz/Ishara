@@ -14,31 +14,31 @@ The Emissaries · 50 ayahs
 
 ## Words in this surah (graph)
 
+- [[ywm - day]] — `يَوْم` · day
+- [[mk*b - deniers]] — `مُكَذِّب` · deniers
 - [[fSl - judgment]] — `فَصْل` · judgment
-- [[AnTlq - proceed]] — `انطَلَقَ` · proceed
-- [[rmY - accuse]] — `رَمَى` · accuse
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[hny} - satisfaction]] — `هَنِيئ` · satisfaction
-- [[rswl - messenger]] — `رَسُول` · messenger
+- [[kAn - is]] — `كانَ` · is
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[>wl - first]] — `أَوَّل` · first
+- [[>y - o you]] — `أَيّ` · o you
+- [[AnTlq - proceed]] — `انطَلَقَ` · proceed
 - [[Zl - shade]] — `ظِلّ` · shade
-- [[Tmst - we efface]] — `طُمِسَتْ` · we efface
+- [[mA' - water]] — `ماء` · water
+- [[mjrm - criminals]] — `مُجْرِم` · criminals
+- [[$rb - drink]] — `شَرِبَ` · drink
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[>*n - permits]] — `أَذِنَ` · permits
+- [[>drY - can make you]] — `أَدْرَى` · can make you
+- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
 - [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[bEd - after]] — `بَعْد` · after
-- [[yEt*r - make excuse]] — `يَعْتَذِرُ` · make excuse
-- [[ynTq - speak]] — `يَنطِقُ` · speak
-- [[mtqy - righteous]] — `مُتَّقي` · righteous
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[kyd - surely]] — `كِيدُ` · surely
-- [[tmtE - enjoy yourselves]] — `تَمَتَّعَ` · enjoy yourselves
-- [[qAl - say]] — `قالَ` · say
-- [[mkyn - firmly established]] — `مَكِين` · firmly established
-- [[qSr - palaces]] — `قَصْر` · palaces
-- [[fwAkh - fruits]] — `فَواكِه` · fruits
+- [[>jl - you appointed]] — `أَجَّلَ` · you appointed
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>sqy - we give you]] — `أَسْقَيْ` · we give you
 - [[>tbE - he followed]] — `أَتْبَعَ` · he followed
-- [[mElwm - known]] — `مَعْلُوم` · known
 - [[A$tht - they desire]] — `اشْتَهَتْ` · they desire
 - [[Amn - believe]] — `آمَنَ` · believe
+- [[Axr - hereafter]] — `آخِر` · hereafter
 
 ## Roots
 

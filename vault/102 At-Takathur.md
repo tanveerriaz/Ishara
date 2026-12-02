@@ -14,16 +14,16 @@ The Rivalry in world increase · 8 ayahs
 
 ## Words in this surah (graph)
 
+- [[Elm - know]] — `عَلِمَ` · know
+- [[r>Y - you see]] — `رَأَى` · you see
 - [[yqyn - certainty]] — `يَقِين` · certainty
 - [[>lhY - diverted them]] — `أَلْهَى` · diverted them
-- [[ywm - day]] — `يَوْم` · day
-- [[s>l - ask]] — `سَأَلَ` · ask
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[nEym - delight]] — `نَعِيم` · delight
 - [[Elm - knowledge]] — `عِلْم` · knowledge
 - [[Eyn - eyes]] — `عَيْن` · eyes
-- [[Elm - know]] — `عَلِمَ` · know
+- [[jHym - hellfire]] — `جَحِيم` · hellfire
+- [[nEym - delight]] — `نَعِيم` · delight
+- [[s>l - ask]] — `سَأَلَ` · ask
+- [[ywm - day]] — `يَوْم` · day
 
 ## Roots
 

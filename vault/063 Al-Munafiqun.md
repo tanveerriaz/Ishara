@@ -14,31 +14,31 @@ The Hypocrites · 11 ayahs
 
 ## Words in this surah (graph)
 
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
 - [[>jl - term]] — `أَجَل` · term
 - [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[tSdq - gives charity]] — `تَصَدَّقَ` · gives charity
-- [[yfqh - understand]] — `يَفْقَهُ` · understand
-- [[SyHp - shout]] — `صَيْحَة` · shout
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[mAl - wealth]] — `مال` · wealth
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[Edw - enemy]] — `عَدُوّ` · enemy
-- [[yH*r - beware]] — `يَحْذَرُ` · beware
-- [[Elm - know]] — `عَلِمَ` · know
-- [[Sd - hinder]] — `صَدَّ` · hinder
-- [[rzq - provides you]] — `رَزَقَ` · provides you
-- [[SAlH - righteous]] — `صالِح` · righteous
-- [[qwl - speech]] — `قَوْل` · speech
-- [[qAl - say]] — `قالَ` · say
-- [[gfr - forgive]] — `غَفَرَ` · forgive
-- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
-- [[swA' - it same]] — `سَواء` · it same
-- [[>Ejb - pleases you]] — `أَعْجَبَ` · pleases you
+- [[>xr - we delay]] — `أَخَّرَ` · we delay
 - [[Amn - believe]] — `آمَنَ` · believe
+- [[Astgfr - ask forgiveness]] — `اسْتَغْفَرَ` · ask forgiveness
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Sd - hinder]] — `صَدَّ` · hinder
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kAn - is]] — `كانَ` · is
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[yfqh - understand]] — `يَفْقَهُ` · understand
+- [[$hd - bear witness]] — `شَهِدَ` · bear witness
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[>Ejb - pleases you]] — `أَعْجَبَ` · pleases you
+- [[>Ez - mightier]] — `أَعَزّ` · mightier
+- [[>Hd - anyone]] — `أَحَد` · anyone
+- [[>fk - they deluded]] — `أُفِكَ` · they deluded
+- [[>lhY - diverted them]] — `أَلْهَى` · diverted them
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>tY - comes them]] — `أَتَى` · comes them
 
 ## Roots
 

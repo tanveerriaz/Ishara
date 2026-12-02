@@ -14,31 +14,31 @@ The Prostration · 30 ayahs
 
 ## Words in this surah (graph)
 
-- [[ftH - victory]] — `فَتْح` · victory
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>kbr - greater]] — `أَكْبَر` · greater
-- [[xrj - come forth]] — `خَرَجَ` · come forth
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[qAl - say]] — `قالَ` · say
+- [[ywm - day]] — `يَوْم` · day
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Eml - do]] — `عَمِلَ` · do
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[mlk - angels]] — `مَلَك` · angels
-- [[dEA - call]] — `دَعا` · call
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[m$ - walk]] — `مَشَ` · walk
+- [[lqA' - meeting]] — `لِقاء` · meeting
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[rjE - return]] — `رَجَعَ` · return
+- [[*Aq - taste]] — `ذاقُ` · taste
+- [[*kr - they reminded]] — `ذُكِّرَ` · they reminded
+- [[>ErD - turn away]] — `أَعْرَضَ` · turn away
+- [[>bSr - see]] — `أَبْصَرَ` · see
+- [[>mr - command]] — `أَمْر` · command
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AstwY - equal]] — `اسْتَوَى` · equal
+- [[AtY - give]] — `آتَى` · give
 - [[byn - between them]] — `بَيْن` · between them
-- [[ml}t - surely]] — `مُلِئَتْ` · surely
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[AftrY - invent]] — `افْتَرَى` · invent
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>Hsn - do good]] — `أَحْسَنَ` · do good
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[>Eyd - repeats it]] — `أُعِيدُ` · repeats it
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[mwqn - certain]] — `مُوقِن` · certain
-- [[>lf - thousand]] — `أَلْف` · thousand
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[Ed - you count]] — `عَدَّ` · you count
-- [[Sbr - patient]] — `صَبَرَ` · patient
-- [[Elm - know]] — `عَلِمَ` · know
+- [[dwn - besides]] — `دُون` · besides
+- [[ftH - victory]] — `فَتْح` · victory
+- [[hdY - guidance]] — `هُدًى` · guidance
+- [[hdY - guide]] — `هَدَى` · guide
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Reality · 52 ayahs
 
 ## Words in this surah (graph)
 
+- [[ywm - day]] — `يَوْم` · day
+- [[rb - lord]] — `رَبّ` · lord
+- [[>x* - we took]] — `أَخَذَ` · we took
+- [[Hml - will bear]] — `حَمَلَ` · will bear
+- [[qwl - speech]] — `قَوْل` · speech
+- [[>bSr - see]] — `أَبْصَرَ` · see
+- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
+- [[>kl - eat]] — `أَكَلَ` · eat
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtY - give]] — `آتَى` · give
+- [[EAd - aad]] — `عاد` · aad
+- [[EZym - great]] — `عَظِيم` · great
+- [[HsAb - account]] — `حِساب` · account
+- [[TEAm - food]] — `طَعام` · food
+- [[kAn - is]] — `كانَ` · is
+- [[ktAb - book]] — `كِتاب` · book
+- [[qAl - say]] — `قالَ` · say
+- [[qlyl - little]] — `قَلِيل` · little
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[sbE - seven]] — `سَبْع` · seven
 - [[t*krp - reminder]] — `تَذْكِرَة` · reminder
 - [[vmAnyp - eight]] — `ثَمانِيَة` · eight
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[krym - noble]] — `كَرِيم` · noble
-- [[Asm - name]] — `اسْم` · name
-- [[nxl - date-palms]] — `نَخْل` · date-palms
-- [[hny} - satisfaction]] — `هَنِيئ` · satisfaction
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[mlk - angels]] — `مَلَك` · angels
-- [[hlk - died]] — `هَلَكَ` · died
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[fwq - above them]] — `فَوْق` · above them
-- [[lyl - night]] — `لَيْل` · night
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[qArEp - striking calamity]] — `قارِعَة` · striking calamity
-- [[jAryp - sailing]] — `جارِيَة` · sailing
-- [[mAl - wealth]] — `مال` · wealth
-- [[>x* - we took]] — `أَخَذَ` · we took
-- [[r>Y - you see]] — `رَأَى` · you see
-- [[rADyp - pleasant]] — `راضِيَة` · pleasant
-- [[mtqy - righteous]] — `مُتَّقي` · righteous
+- [[wAHdp - single]] — `واحِدَة` · single
+- [[ymyn - oaths]] — `يَمِين` · oaths
 
 ## Roots
 

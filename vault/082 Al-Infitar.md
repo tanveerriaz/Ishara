@@ -14,31 +14,31 @@ The Cleaving · 19 ayahs
 
 ## Words in this surah (graph)
 
-- [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[Swrp - forms]] — `صُورَة` · forms
-- [[>xr - we delay]] — `أَخَّرَ` · we delay
-- [[rb - lord]] — `رَبّ` · lord
-- [[gA}b - absent]] — `غائِب` · absent
-- [[$A' - he wills]] — `شاءَ` · he wills
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[nEym - delight]] — `نَعِيم` · delight
-- [[krym - noble]] — `كَرِيم` · noble
-- [[>mr - command]] — `أَمْر` · command
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[allah - God]] — `الله` · God
-- [[fjAr - wicked]] — `فُجّار` · wicked
-- [[HAfZ - guardians]] — `حافِظ` · guardians
-- [[br - land]] — `بَرّ` · land
-- [[>y - o you]] — `أَيّ` · o you
-- [[$Y' - thing]] — `شَىْء` · thing
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[xlq - created]] — `خَلَقَ` · created
+- [[dyn - religion]] — `دِين` · religion
 - [[ywm - day]] — `يَوْم` · day
-- [[fjrt - we caused gush]] — `فُجِّرَتْ` · we caused gush
-- [[gr - deceive you]] — `غَرَّ` · deceive you
+- [[>drY - can make you]] — `أَدْرَى` · can make you
+- [[>y - o you]] — `أَيّ` · o you
 - [[Elm - know]] — `عَلِمَ` · know
-- [[kwkb - stars]] — `كَوْكَب` · stars
+- [[krym - noble]] — `كَرِيم` · noble
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>mr - command]] — `أَمْر` · command
+- [[>xr - we delay]] — `أَخَّرَ` · we delay
+- [[Edl - deal justly]] — `عَدَلَ` · deal justly
+- [[HAfZ - guardians]] — `حافِظ` · guardians
+- [[Swrp - forms]] — `صُورَة` · forms
+- [[allah - God]] — `الله` · God
+- [[bHr - sea]] — `بَحْر` · sea
+- [[br - land]] — `بَرّ` · land
+- [[fEl - you do]] — `فَعَلَ` · you do
+- [[fjAr - wicked]] — `فُجّار` · wicked
+- [[fjrt - we caused gush]] — `فُجِّرَتْ` · we caused gush
+- [[gA}b - absent]] — `غائِب` · absent
+- [[gr - deceive you]] — `غَرَّ` · deceive you
+- [[jHym - hellfire]] — `جَحِيم` · hellfire
+- [[k*b - denied]] — `كَذَّبَ` · denied
 
 ## Roots
 

@@ -14,15 +14,15 @@ The Small kindnesses · 7 ayahs
 
 ## Words in this surah (graph)
 
-- [[mnE - prevented you]] — `مَنَعَ` · prevented you
-- [[TEAm - food]] — `طَعام` · food
-- [[mSly - pray]] — `مُصَلّي` · pray
-- [[ytym - orphans]] — `يَتِيم` · orphans
-- [[r>Y - you see]] — `رَأَى` · you see
 - [[SlAp - prayer]] — `صَلاة` · prayer
+- [[TEAm - food]] — `طَعام` · food
 - [[dyn - religion]] — `دِين` · religion
-- [[mskyn - needy]] — `مِسْكِين` · needy
 - [[k*b - denied]] — `كَذَّبَ` · denied
+- [[mSly - pray]] — `مُصَلّي` · pray
+- [[mnE - prevented you]] — `مَنَعَ` · prevented you
+- [[mskyn - needy]] — `مِسْكِين` · needy
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[ytym - orphans]] — `يَتِيم` · orphans
 
 ## Roots
 

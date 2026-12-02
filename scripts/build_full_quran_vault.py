@@ -724,7 +724,9 @@ Arabic + English (Sahih International) + English (Yusuf Ali) + Urdu. Showing up 
     print("Building gloss→Urdu highlight map…")
     gloss_map = build_gloss_urdu_map(web_full_verses)
     gloss_map_path = DATA / "gloss_urdu_map.json"
-    gloss_map_path.write_text(json.dumps(gloss_map, ensure_ascii=False, indent=2), encoding="utf-8")
+    gloss_map_path.write_text(
+        json.dumps(gloss_map, ensure_ascii=False, indent=2, sort_keys=True), encoding="utf-8"
+    )
     print(f"  {len(gloss_map)} gloss stems → {gloss_map_path}")
     for slug, verses in web_full_verses.items():
         sense = slug_sense(slug)
@@ -746,27 +748,20 @@ Arabic + English (Sahih International) + English (Yusuf Ali) + Urdu. Showing up 
 
     # Surah hubs — LIGHT (no full mushaf text)
     print("Writing surah hubs…")
+    # Per-lemma ayah counts by surah (exact, from every occurrence — not the 10-verse sample).
+    lemma_surah_ayahs: dict[str, Counter] = {
+        lk: Counter(int(k.split(":", 1)[0]) for k in lemma_meta[lk]["ayahs"]) for lk in keep_lemmas
+    }
     for ch in chapters:
         s = ch["id"]
         fname = surah_filename(s, ch["name_simple"])
-        freq = Counter()
-        for lk in surah_lemma_keys[s]:
-            if lk not in keep_lemmas:
-                continue
-            freq[lk] = sum(1 for ss, _a, _ar, _g in lemma_meta[lk]["occs"] if ss == s) + len(
-                [1 for ss in lemma_meta[lk]["surahs"] if ss == s]
-            )
-        # better freq: count from surah's lemmas by how often they appear in this surah via occs
-        freq = Counter()
-        for lk in surah_lemma_keys[s]:
-            if lk not in word_slug and lk != "ALLAH":
-                continue
-            if lk not in keep_lemmas:
-                continue
-            freq[lk] = sum(1 for ss, _a, _ar, _g in lemma_meta[lk]["occs"] if ss == s) or 1
+        # Top words of this surah: rank by ayahs of THIS surah containing the lemma, ties by slug.
+        # (Was: matches inside each lemma's first-10 sample occurrences, over an unordered set —
+        # mostly 1s, so the top-25 differed on every run. Now byte-identical across runs.)
+        freq = {lk: lemma_surah_ayahs[lk][s] for lk in surah_lemma_keys[s] if lk in keep_lemmas}
 
         word_lines = []
-        for lk, _ in freq.most_common(MAX_WORDS_PER_SURAH):
+        for lk in sorted(freq, key=lambda k: (-freq[k], word_slug[k]))[:MAX_WORDS_PER_SURAH]:
             slug = word_slug[lk]
             gloss = "God" if lk == "ALLAH" else pick_word_gloss(lemma_meta[lk])
             lem = "الله" if lk == "ALLAH" else lemma_meta[lk]["lemma"]
@@ -825,7 +820,9 @@ tags: [surah]
     # Indexes + welcome
     top = sorted(
         ((lk, lemma_meta[lk]) for lk in keep_lemmas),
-        key=lambda x: -len(x[1]["surahs"]),
+        # ties: more ayahs first, then lemma key — keep_lemmas is a set, so without this the
+        # ordering (and which words make the top 100) changed on every run.
+        key=lambda x: (-len(x[1]["surahs"]), -len(x[1]["ayahs"]), x[0]),
     )[:100]
     idx = [
         "---",

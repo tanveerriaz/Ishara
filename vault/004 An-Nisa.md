@@ -14,31 +14,31 @@ The Women · 176 ayahs
 
 ## Words in this surah (graph)
 
-- [[nSyb - share]] — `نَصِيب` · share
-- [[kfY - sufficient]] — `كَفَى` · sufficient
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[rjAl - men]] — `رِجال` · men
-- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
-- [[ytym - orphans]] — `يَتِيم` · orphans
-- [[>dxl - will admit]] — `أُدْخِلَ` · will admit
-- [[xAf - fear]] — `خافَ` · fear
-- [[trk - we left]] — `تَرَكَ` · we left
-- [[rd - returned]] — `رَدَّ` · returned
-- [[>Dl - mislead]] — `أَضَلَّ` · mislead
-- [[sy}p - evil deeds]] — `سَيِّئَة` · evil deeds
-- [[lEn - curse them]] — `لَعَنَ` · curse them
-- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
-- [[ymyn - oaths]] — `يَمِين` · oaths
-- [[Dl - lost]] — `ضَلَّ` · lost
-- [[nSyr - any helper]] — `نَصِير` · any helper
-- [[sw' - evil]] — `سُوء` · evil
-- [[nSf - half]] — `نِصْف` · half
-- [[wAld - parents]] — `والِد` · parents
-- [[Zlm - wrongdoing]] — `ظُلْم` · wrongdoing
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[AtY - give]] — `آتَى` · give
+- [[qAl - say]] — `قالَ` · say
+- [[sbyl - way]] — `سَبِيل` · way
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[nsA' - women]] — `نِساء` · women
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[nAs - people]] — `ناس` · people
+- [[byn - between them]] — `بَيْن` · between them
+- [[ktAb - book]] — `كِتاب` · book
 - [[wjd - we found]] — `وَجَدَ` · we found
-- [[xbyr - all-aware]] — `خَبِير` · all-aware
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[wld - children]] — `وَلَد` · children
+- [[>y - o you]] — `أَيّ` · o you
+- [[EZym - great]] — `عَظِيم` · great
+- [[kl - every]] — `كُلّ` · every
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>jr - reward]] — `أَجْر` · reward
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Eml - do]] — `عَمِلَ` · do
+- [[Hkym - all-wise]] — `حَكِيم` · all-wise
 
 ## Roots
 

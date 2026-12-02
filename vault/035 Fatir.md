@@ -14,31 +14,31 @@ Originator · 45 ayahs
 
 ## Words in this surah (graph)
 
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[$kwr - grateful]] — `شَكُور` · grateful
-- [[>*hb - remove]] — `أَذْهَبَ` · remove
-- [[$rk - associating partners]] — `شِرْك` · associating partners
-- [[mxtlf - various]] — `مُخْتَلِف` · various
-- [[lwn - colors]] — `لَوْن` · colors
-- [[yEmr - granted life]] — `يُعَمَّرُ` · granted life
-- [[Hl - they will adorned]] — `حُلُّ` · they will adorned
-- [[>jl - term]] — `أَجَل` · term
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[lbAs - garments]] — `لِباس` · garments
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[grwr - delusion]] — `غُرُور` · delusion
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[yEjz - escape]] — `يُعْجِزَ` · escape
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[mlk - angels]] — `مَلَك` · angels
+- [[allah - God]] — `الله` · God
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kAn - is]] — `كانَ` · is
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[ktAb - book]] — `كِتاب` · book
+- [[nAs - people]] — `ناس` · people
 - [[dEA - call]] — `دَعا` · call
-- [[mkr - plotted]] — `مَكَرَ` · plotted
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[rb - lord]] — `رَبّ` · lord
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[fDl - bounty]] — `فَضْل` · bounty
+- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kl - every]] — `كُلّ` · every
+- [[n*yr - warner]] — `نَذِير` · warner
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[zAd - increase]] — `زادَ` · increase
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>y - o you]] — `أَيّ` · o you
+- [[AstwY - equal]] — `اسْتَوَى` · equal
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
-- [[>fk - they deluded]] — `أُفِكَ` · they deluded
-- [[Zl - shade]] — `ظِلّ` · shade
+- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
+- [[Hq - truth]] — `حَقّ` · truth
 
 ## Roots
 

@@ -14,31 +14,31 @@ Muhammad · 38 ayahs
 
 ## Words in this surah (graph)
 
-- [[bAl - case]] — `بال` · case
-- [[bxl - withhold]] — `بَخِلَ` · withhold
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[Drb - move about]] — `ضَرْب` · move about
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[mlk - angels]] — `مَلَك` · angels
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[nZr - see]] — `نَظَرَ` · see
-- [[dEA - call]] — `دَعا` · call
-- [[Ezm - they resolve]] — `عَزَمَ` · they resolve
-- [[rqbp - slave]] — `رَقَبَة` · slave
-- [[swl - have enticed]] — `سَوَّلَ` · have enticed
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[bEd - after]] — `بَعْد` · after
-- [[symA - by marks]] — `سِيما` · by marks
-- [[tqwY - righteousness]] — `تَقْوَى` · righteousness
-- [[>tY - comes them]] — `أَتَى` · comes them
+- [[allah - God]] — `الله` · God
+- [[Eml - deeds]] — `عَمَل` · deeds
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[sbyl - way]] — `سَبِيل` · way
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
+- [[Elm - know]] — `عَلِمَ` · know
+- [[kAn - is]] — `كانَ` · is
+- [[mvl - example]] — `مَثَل` · example
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[rb - lord]] — `رَبّ` · lord
 - [[>Dl - mislead]] — `أَضَلَّ` · mislead
-- [[mrD - disease]] — `مَرَض` · disease
 - [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[AtY - give]] — `آتَى` · give
+- [[Sd - hinder]] — `صَدَّ` · hinder
+- [[bEd - after]] — `بَعْد` · after
+- [[hdY - guidance]] — `هُدًى` · guidance
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[krh - dislike it]] — `كَرِهَ` · dislike it
+- [[nZr - see]] — `نَظَرَ` · see
+- [[nzl - sends down]] — `نَزَّلَ` · sends down
+- [[qAl - say]] — `قالَ` · say
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[>SlH - reforms]] — `أَصْلَحَ` · reforms
 
 ## Roots
 

@@ -14,17 +14,17 @@ The Traducer · 9 ayahs
 
 ## Words in this surah (graph)
 
-- [[f&Ad - hearts]] — `فُؤاد` · hearts
-- [[Emd - pillars]] — `عَمَد` · pillars
-- [[allah - God]] — `الله` · God
-- [[nb* - threw away]] — `نَبَذَ` · threw away
-- [[Hsb - think]] — `حَسِبَ` · think
 - [[mAl - wealth]] — `مال` · wealth
 - [[>drY - can make you]] — `أَدْرَى` · can make you
-- [[nAr - fire]] — `نار` · fire
+- [[Emd - pillars]] — `عَمَد` · pillars
+- [[Hsb - think]] — `حَسِبَ` · think
 - [[TlE - discover]] — `طَلَعَ` · discover
+- [[allah - God]] — `الله` · God
+- [[f&Ad - hearts]] — `فُؤاد` · hearts
 - [[jmE - they accumulate]] — `جَمَعَ` · they accumulate
 - [[kl - every]] — `كُلّ` · every
+- [[nAr - fire]] — `نار` · fire
+- [[nb* - threw away]] — `نَبَذَ` · threw away
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Light · 64 ayahs
 
 ## Words in this surah (graph)
 
-- [[rmY - accuse]] — `رَمَى` · accuse
-- [[rjl - feet]] — `رِجْل` · feet
-- [[Ast>*n - ask permission]] — `اسْتَأْذَنَ` · ask permission
-- [[>rbE - forty]] — `أَرْبَع` · forty
-- [[m&mnp - believing women]] — `مُؤْمِنَة` · believing women
-- [[mbynp - clear]] — `مُبَيِّنَة` · clear
-- [[vyAb - garments]] — `ثِياب` · garments
-- [[>rbEp - four]] — `أَرْبَعَة` · four
-- [[ygD - lower]] — `يَغُضُّ` · lower
-- [[<fk - lie]] — `إِفْك` · lie
-- [[slm - you pay]] — `سَلَّمَ` · you pay
-- [[sHAb - clouds]] — `سَحاب` · clouds
-- [[mHSnp - chaste women]] — `مُحْصَنَة` · chaste women
-- [[nkAH - marriage]] — `نِكاح` · marriage
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
-- [[frj - chastity]] — `فَرْج` · chastity
-- [[Tfl - as child]] — `طِفْل` · as child
-- [[Hlm - dreams]] — `حُلُم` · dreams
-- [[mbArkp - blessed]] — `مُبارَكَة` · blessed
-- [[>zkY - purer]] — `أَزْكَى` · purer
-- [[HfZ - guard]] — `حَفِظَ` · guard
-- [[>xt - sisters]] — `أُخْت` · sisters
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[mSbAH - lamp]] — `مِصْباح` · lamp
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Elm - know]] — `عَلِمَ` · know
+- [[fDl - bounty]] — `فَضْل` · bounty
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[Ayp - signs]] — `آيَة` · signs
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Eml - do]] — `عَمِلَ` · do
+- [[kl - every]] — `كُلّ` · every
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>TAE - obey]] — `أَطاعَ` · obey
+- [[EZym - great]] — `عَظِيم` · great
+- [[bEd - after]] — `بَعْد` · after
+- [[bSr - vision]] — `بَصَر` · vision
+- [[gyr - without]] — `غَيْر` · without
+- [[lys - not]] — `لَيْسَ` · not
+- [[rHym - merciful]] — `رَحِيم` · merciful
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[xyr - better]] — `خَيْر` · better
 
 ## Roots
 

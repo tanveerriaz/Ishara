@@ -14,17 +14,17 @@ The Relief · 8 ayahs
 
 ## Words in this surah (graph)
 
-- [[ysr - ease 2]] — `يُسْر` · ease
 - [[Esr - hardship]] — `عُسْر` · hardship
+- [[ysr - ease 2]] — `يُسْر` · ease
 - [[$rH - he expands]] — `شَرَحَ` · he expands
-- [[rb - lord]] — `رَبّ` · lord
-- [[wzr - burden]] — `وِزْر` · burden
-- [[Zhr - backs]] — `ظَهْر` · backs
-- [[Sdr - breasts]] — `صَدْر` · breasts
-- [[rfE - we raised]] — `رَفَعَ` · we raised
-- [[yrgb - you desire]] — `يَرْغَبُ` · you desire
 - [[*kr - reminder]] — `ذِكْر` · reminder
+- [[Sdr - breasts]] — `صَدْر` · breasts
+- [[Zhr - backs]] — `ظَهْر` · backs
+- [[rb - lord]] — `رَبّ` · lord
+- [[rfE - we raised]] — `رَفَعَ` · we raised
 - [[wDE - she delivered]] — `وَضَعَ` · she delivered
+- [[wzr - burden]] — `وِزْر` · burden
+- [[yrgb - you desire]] — `يَرْغَبُ` · you desire
 
 ## Roots
 

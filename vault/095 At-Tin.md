@@ -14,28 +14,28 @@ The Fig · 8 ayahs
 
 ## Words in this surah (graph)
 
-- [[gyr - without]] — `غَيْر` · without
-- [[>sfl - lowest]] — `أَسْفَل` · lowest
-- [[sAfl - its downside]] — `سافِل` · its downside
-- [[rd - returned]] — `رَدَّ` · returned
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[allah - God]] — `الله` · God
-- [[lys - not]] — `لَيْسَ` · not
-- [[bEd - after]] — `بَعْد` · after
-- [[zytwn - olives]] — `زَيْتُون` · olives
-- [[Twr - mount]] — `طُور` · mount
-- [[mmnwn - ending]] — `مَمْنُون` · ending
-- [[xlq - created]] — `خَلَقَ` · created
-- [[bld - city]] — `بَلَد` · city
-- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
-- [[>myn - trustworthy]] — `أَمِين` · trustworthy
-- [[Eml - do]] — `عَمِلَ` · do
-- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[<nsAn - man]] — `إِنسان` · man
 - [[>Hsn - best]] — `أَحْسَن` · best
 - [[>jr - reward]] — `أَجْر` · reward
-- [[<nsAn - man]] — `إِنسان` · man
-- [[dyn - religion]] — `دِين` · religion
+- [[>myn - trustworthy]] — `أَمِين` · trustworthy
+- [[>sfl - lowest]] — `أَسْفَل` · lowest
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Eml - do]] — `عَمِلَ` · do
 - [[HAkm - judges]] — `حاكِم` · judges
+- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[Twr - mount]] — `طُور` · mount
+- [[allah - God]] — `الله` · God
+- [[bEd - after]] — `بَعْد` · after
+- [[bld - city]] — `بَلَد` · city
+- [[dyn - religion]] — `دِين` · religion
+- [[gyr - without]] — `غَيْر` · without
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[lys - not]] — `لَيْسَ` · not
+- [[mmnwn - ending]] — `مَمْنُون` · ending
+- [[rd - returned]] — `رَدَّ` · returned
+- [[sAfl - its downside]] — `سافِل` · its downside
+- [[xlq - created]] — `خَلَقَ` · created
+- [[zytwn - olives]] — `زَيْتُون` · olives
 
 ## Roots
 

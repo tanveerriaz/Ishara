@@ -14,31 +14,31 @@ The Pleading Woman · 22 ayahs
 
 ## Words in this surah (graph)
 
-- [[njwY - private conversation]] — `نَجْوَى` · private conversation
-- [[ZAhr - pronounce zihar]] — `ظاهَرُ` · pronounce zihar
-- [[EdwAn - transgression]] — `عُدْوان` · transgression
-- [[>TAE - obey]] — `أَطاعَ` · obey
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[br - righteousness]] — `بِرّ` · righteousness
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[$hyd - witness]] — `شَهِيد` · witness
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
+- [[allah - God]] — `الله` · God
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[xAsr - losers]] — `خاسِر` · losers
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Eml - do]] — `عَمِلَ` · do
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[njwY - private conversation]] — `نَجْوَى` · private conversation
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[glb - overcame]] — `غَلَبُ` · overcame
-- [[tHryr - then freeing]] — `تَحْرِير` · then freeing
-- [[rqbp - slave]] — `رَقَبَة` · slave
-- [[mSyr - destination]] — `مَصِير` · destination
-- [[byn - between them]] — `بَيْن` · between them
-- [[wld - he begot]] — `وَلَدَ` · he begot
-- [[tqwY - righteousness]] — `تَقْوَى` · righteousness
-- [[zwr - lie]] — `زُور` · lie
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[>x - brother]] — `أَخ` · brother
+- [[qAl - say]] — `قالَ` · say
+- [[ywm - day]] — `يَوْم` · day
+- [[>y - o you]] — `أَيّ` · o you
+- [[kAn - is]] — `كانَ` · is
+- [[qbl - before]] — `قَبْل` · before
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[wjd - we found]] — `وَجَدَ` · we found
+- [[xbyr - all-aware]] — `خَبِير` · all-aware
+- [[$yTAn - shaitaan]] — `شَيْطان` · shaitaan
+- [[<vm - sin]] — `إِثْم` · sin
+- [[AtY - give]] — `آتَى` · give
+- [[EAd - you return]] — `عادَ` · you return
+- [[EdwAn - transgression]] — `عُدْوان` · transgression
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hlf - they swear]] — `حَلَفْ` · they swear
+- [[Hzb - party]] — `حِزْب` · party
+- [[Sdqp - charities]] — `صَدَقَة` · charities
+- [[ZAhr - pronounce zihar]] — `ظاهَرُ` · pronounce zihar
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Moon · 55 ayahs
 
 ## Words in this surah (graph)
 
-- [[ysr - ease]] — `يَسَّرَ` · ease
-- [[mstqr - placed]] — `مُسْتَقِرّ` · placed
-- [[k*Ab - liar]] — `كَذّاب` · liar
-- [[mqtdr - all able]] — `مُقْتَدِر` · all able
-- [[zbr - scriptures]] — `زُبُر` · scriptures
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[Artqb - watch]] — `ارْتَقِبْ` · watch
-- [[mntSr - he supported]] — `مُنتَصِر` · he supported
-- [[nxl - date-palms]] — `نَخْل` · date-palms
-- [[nAqp - she-camel]] — `ناقَة` · she-camel
-- [[dEA - call]] — `دَعا` · call
+- [[n*yr - warner]] — `نَذِير` · warner
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[ms - touch]] — `مَسّ` · touch
-- [[ftH - we opened]] — `فَتَحَ` · we opened
-- [[Tmst - we efface]] — `طُمِسَتْ` · we efface
-- [[SyHp - shout]] — `صَيْحَة` · shout
-- [[$yEp - sects]] — `شِيعَة` · sects
-- [[byn - between them]] — `بَيْن` · between them
-- [[sHr - magic]] — `سِحْر` · magic
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[AltqY - met]] — `الْتَقَى` · met
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[sHr - before dawn]] — `سَحَر` · before dawn
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[kAn - is]] — `كانَ` · is
+- [[kl - every]] — `كُلّ` · every
+- [[*kr - reminder]] — `ذِكْر` · reminder
+- [[qAl - say]] — `قالَ` · say
+- [[kyf - how]] — `كَيْف` · how
+- [[qr'An - quran]] — `قُرْءان` · quran
+- [[ysr - ease]] — `يَسَّرَ` · ease
+- [[ywm - day]] — `يَوْم` · day
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[*Aq - taste]] — `ذاقُ` · taste
+- [[>mr - command]] — `أَمْر` · command
 - [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[>x* - we took]] — `أَخَذَ` · we took
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Eyn - eyes]] — `عَيْن` · eyes
+- [[mA' - water]] — `ماء` · water
+- [[Al - people]] — `آل` · people
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
+- [[DlAl - error]] — `ضَلال` · error
+- [[End - near]] — `عِند` · near
+- [[bSr - vision]] — `بَصَر` · vision
+- [[byn - between them]] — `بَيْن` · between them
+- [[dEA - call]] — `دَعا` · call
 
 ## Roots
 

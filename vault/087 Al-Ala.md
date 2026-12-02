@@ -14,31 +14,31 @@ The Most High · 19 ayahs
 
 ## Words in this surah (graph)
 
-- [[SHf - scriptures]] — `صُحُف` · scriptures
-- [[SlY - send blessings]] — `صَلَّى` · send blessings
-- [[rb - lord]] — `رَبّ` · lord
-- [[*krY - reminder]] — `ذِكْرَى` · reminder
-- [[$A' - he wills]] — `شاءَ` · he wills
-- [[jEl - we made]] — `جَعَلَ` · we made
 - [[Asm - name]] — `اسْم` · name
-- [[allah - God]] — `الله` · God
-- [[kbrY - greatest]] — `كُبْرَى` · greatest
-- [[tzkY - purifies himself]] — `تَزَكَّى` · purifies himself
-- [[yxfY - hidden]] — `يَخْفَى` · hidden
-- [[mAt - died]] — `ماتَ` · died
-- [[Avr - but prefer]] — `آثَرَ` · but prefer
+- [[SHf - scriptures]] — `صُحُف` · scriptures
+- [[rb - lord]] — `رَبّ` · lord
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[*kr - they reminded]] — `ذُكِّرَ` · they reminded
+- [[*krY - reminder]] — `ذِكْرَى` · reminder
+- [[>$qY - wretched one]] — `أَشْقَى` · wretched one
 - [[>ElY - highest]] — `أَعْلَى` · highest
-- [[Axr - hereafter]] — `آخِر` · hereafter
-- [[ySlY - burn therein]] — `يَصْلَى` · burn therein
-- [[ysr - ease]] — `يَسَّرَ` · ease
-- [[xlq - created]] — `خَلَقَ` · created
-- [[nsy - they forgot]] — `نَسِيَ` · they forgot
-- [[nfE - benefits]] — `نَفَعَ` · benefits
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[nAr - fire]] — `نار` · fire
+- [[>bqY - more lasting]] — `أَبْقَى` · more lasting
 - [[>flH - successful]] — `أَفْلَحَ` · successful
+- [[>wl - first]] — `أَوَّل` · first
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[Avr - but prefer]] — `آثَرَ` · but prefer
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[Elm - know]] — `عَلِمَ` · know
+- [[HY - we live]] — `حَىَّ` · we live
+- [[HyAp - life]] — `حَياة` · life
+- [[SlY - send blessings]] — `صَلَّى` · send blessings
+- [[allah - God]] — `الله` · God
+- [[dnyA - world]] — `دُنْيا` · world
+- [[hdY - guide]] — `هَدَى` · guide
+- [[jEl - we made]] — `جَعَلَ` · we made
 - [[jhr - public mention]] — `جَهْر` · public mention
+- [[kbrY - greatest]] — `كُبْرَى` · greatest
 
 ## Roots
 

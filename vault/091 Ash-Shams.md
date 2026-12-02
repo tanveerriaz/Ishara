@@ -14,31 +14,31 @@ The Sun · 15 ayahs
 
 ## Words in this surah (graph)
 
-- [[rb - lord]] — `رَبّ` · lord
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[Eqr - hamstrung]] — `عَقَرَ` · hamstrung
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[bnY - construct]] — `بَنَى` · construct
-- [[allah - God]] — `الله` · God
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[nAqp - she-camel]] — `ناقَة` · she-camel
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[swY - proportioned it]] — `سَوَّى` · proportioned it
 - [[$ms - sun]] — `شَمْس` · sun
-- [[lyl - night]] — `لَيْل` · night
+- [[*nb - sins]] — `ذَنب` · sins
+- [[>$qY - wretched one]] — `أَشْقَى` · wretched one
+- [[>flH - successful]] — `أَفْلَحَ` · successful
 - [[>rD - earth]] — `أَرْض` · earth
+- [[DHY - its brightness]] — `ضُحًى` · its brightness
+- [[Eqr - hamstrung]] — `عَقَرَ` · hamstrung
+- [[allah - God]] — `الله` · God
+- [[bnY - construct]] — `بَنَى` · construct
+- [[g$y - overcoming]] — `غَشِيَ` · overcoming
+- [[lyl - night]] — `لَيْل` · night
+- [[nAqp - she-camel]] — `ناقَة` · she-camel
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[nhAr - day]] — `نَهار` · day
+- [[qAl - say]] — `قالَ` · say
 - [[qmr - moon]] — `قَمَر` · moon
+- [[rb - lord]] — `رَبّ` · lord
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[smA' - heavens]] — `سَماء` · heavens
 - [[tlY - recited]] — `تَلَى` · recited
 - [[tqwY - righteousness]] — `تَقْوَى` · righteousness
 - [[xAb - disappointed]] — `خابَ` · disappointed
-- [[g$y - overcoming]] — `غَشِيَ` · overcoming
-- [[>flH - successful]] — `أَفْلَحَ` · successful
-- [[zkY - purify them]] — `زَكَّى` · purify them
-- [[DHY - its brightness]] — `ضُحًى` · its brightness
-- [[nhAr - day]] — `نَهار` · day
-- [[k*b - denied]] — `كَذَّبَ` · denied
 - [[xAf - fear]] — `خافَ` · fear
-- [[swY - proportioned it]] — `سَوَّى` · proportioned it
-- [[qAl - say]] — `قالَ` · say
-- [[*nb - sins]] — `ذَنب` · sins
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Crouching · 37 ayahs
 
 ## Words in this surah (graph)
 
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[xsr - lost]] — `خَسِرَ` · lost
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[dEA - call]] — `دَعا` · call
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[allah - God]] — `الله` · God
+- [[Ayp - signs]] — `آيَة` · signs
+- [[>rD - earth]] — `أَرْض` · earth
+- [[kAn - is]] — `كانَ` · is
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[ywm - day]] — `يَوْم` · day
+- [[Eml - do]] — `عَمِلَ` · do
+- [[qAl - say]] — `قالَ` · say
+- [[qwm - people]] — `قَوْم` · people
+- [[rb - lord]] — `رَبّ` · lord
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Atx* - take]] — `اتَّخَذَ` · take
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[qAm - stand]] — `قامَ` · stand
-- [[ytfkr - reflect]] — `يَتَفَكَّرُ` · reflect
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[bgy - rebellion]] — `بَغْي` · rebellion
-- [[lyl - night]] — `لَيْل` · night
-- [[tlY - recited]] — `تَلَى` · recited
-- [[byn - between them]] — `بَيْن` · between them
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
+- [[Hq - truth]] — `حَقّ` · truth
 - [[bEd - after]] — `بَعْد` · after
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wrA' - behind]] — `وَراء` · behind
-- [[>Dl - mislead]] — `أَضَلَّ` · mislead
-- [[Ezyz - all-mighty]] — `عَزِيز` · all-mighty
-- [[wEd - promise]] — `وَعْد` · promise
-- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
-- [[ynTq - speak]] — `يَنطِقُ` · speak
-- [[r>Y - you see]] — `رَأَى` · you see
+- [[ktAb - book]] — `كِتاب` · book
+- [[tlY - recited]] — `تَلَى` · recited
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>mr - command]] — `أَمْر` · command
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Elm - knowledge]] — `عِلْم` · knowledge
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[jzY - we recompense]] — `جَزَى` · we recompense
+- [[kl - every]] — `كُلّ` · every
+- [[ksb - earn]] — `كَسَبَ` · earn
 
 ## Roots
 

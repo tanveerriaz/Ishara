@@ -14,31 +14,31 @@ The Divorce · 12 ayahs
 
 ## Words in this surah (graph)
 
-- [[ysr - ease 2]] — `يُسْر` · ease
-- [[mbynp - clear]] — `مُبَيِّنَة` · clear
-- [[Hml - burden]] — `حَمْل` · burden
-- [[Edp - number]] — `عِدَّة` · number
-- [[>jl - term]] — `أَجَل` · term
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[yklf - we burden]] — `يُكَلِّفُ` · we burden
-- [[xrj - come forth]] — `خَرَجَ` · come forth
+- [[allah - God]] — `الله` · God
+- [[>mr - command]] — `أَمْر` · command
+- [[AtqY - fear]] — `اتَّقَى` · fear
 - [[jEl - we made]] — `جَعَلَ` · we made
-- [[HAsb - will call you]] — `حاسَبْ` · will call you
-- [[xAld - abiding forever]] — `خالِد` · abiding forever
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
-- [[$hAdp - witnessed]] — `شَهادَة` · witnessed
-- [[>HAT - they encompass]] — `أَحاطَ` · they encompass
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[wDE - she delivered]] — `وَضَعَ` · she delivered
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[kAn - is]] — `كانَ` · is
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[$dyd - severe]] — `شَدِيد` · severe
+- [[>jl - term]] — `أَجَل` · term
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>nfq - spend]] — `أَنفَقَ` · spend
 - [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[skn - dwell]] — `سَكَنَ` · dwell
+- [[>xrj - brings forth]] — `أَخْرَجَ` · brings forth
+- [[AtY - give]] — `آتَى` · give
 - [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[tdry - i know]] — `تَدْرِي` · i know
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
+- [[Edp - number]] — `عِدَّة` · number
+- [[Hml - burden]] — `حَمْل` · burden
 - [[Hyv - wherever]] — `حَيْث` · wherever
-- [[tlY - recited]] — `تَلَى` · recited
+- [[bEd - after]] — `بَعْد` · after
 - [[byn - between them]] — `بَيْن` · between them
+- [[kl - every]] — `كُلّ` · every
+- [[mErwf - fair manner]] — `مَعْرُوف` · fair manner
+- [[mbynp - clear]] — `مُبَيِّنَة` · clear
+- [[nfs - themselves]] — `نَفْس` · themselves
+- [[nsA' - women]] — `نِساء` · women
 
 ## Roots
 

@@ -14,31 +14,31 @@ The Sundering · 25 ayahs
 
 ## Words in this surah (graph)
 
-- [[HsAb - account]] — `حِساب` · account
-- [[gyr - without]] — `غَيْر` · without
-- [[>*n - permits]] — `أَذِنَ` · permits
 - [[rb - lord]] — `رَبّ` · lord
-- [[ymyn - oaths]] — `يَمِين` · oaths
-- [[Zn - thought]] — `ظَنَّ` · thought
-- [[Amn - believe]] — `آمَنَ` · believe
-- [[HAsb - will call you]] — `حاسَبْ` · will call you
-- [[ktAb - book]] — `كِتاب` · book
-- [[b$r - give tidings]] — `بُشِّرَ` · give tidings
-- [[rkb - embark]] — `رَكِبَ` · embark
-- [[smA' - heavens]] — `سَماء` · heavens
-- [[allah - God]] — `الله` · God
+- [[>*n - permits]] — `أَذِنَ` · permits
 - [[>hl - people]] — `أَهْل` · people
-- [[An$q - splits asunder]] — `انشَقَّ` · splits asunder
-- [[dEA - call]] — `دَعا` · call
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[Anqlb - turns back]] — `انقَلَبَ` · turns back
-- [[>rD - earth]] — `أَرْض` · earth
-- [[lyl - night]] — `لَيْل` · night
-- [[qmr - moon]] — `قَمَر` · moon
-- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
-- [[qr> - read]] — `قَرَأَ` · read
+- [[Amn - believe]] — `آمَنَ` · believe
 - [[AtY - give]] — `آتَى` · give
-- [[md - spread]] — `مَدَّ` · spread
+- [[Hq - was obligated]] — `حَقَّ` · was obligated
+- [[kAn - is]] — `كانَ` · is
+- [[ktAb - book]] — `كِتاب` · book
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>Elm - knowing]] — `أَعْلَم` · knowing
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[>lym - painful]] — `أَلِيم` · painful
+- [[>qsm - i swear]] — `أَقْسَمُ` · i swear
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>y - o you]] — `أَيّ` · o you
+- [[An$q - splits asunder]] — `انشَقَّ` · splits asunder
+- [[Anqlb - turns back]] — `انقَلَبَ` · turns back
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[Eml - do]] — `عَمِلَ` · do
+- [[HAsb - will call you]] — `حاسَبْ` · will call you
+- [[HsAb - account]] — `حِساب` · account
+- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[Tbq - stage]] — `طَبَق` · stage
+- [[Zhr - backs]] — `ظَهْر` · backs
 
 ## Roots
 

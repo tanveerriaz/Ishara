@@ -14,31 +14,31 @@ The Enshrouded One · 20 ayahs
 
 ## Words in this surah (graph)
 
-- [[nSf - half]] — `نِصْف` · half
-- [[wkyl - guardian]] — `وَكِيل` · guardian
-- [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[Asm - name]] — `اسْم` · name
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[qAm - stand]] — `قامَ` · stand
-- [[E*Ab - punishment]] — `عَذاب` · punishment
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
+- [[rb - lord]] — `رَبّ` · lord
+- [[kAn - is]] — `كانَ` · is
 - [[lyl - night]] — `لَيْل` · night
-- [[mfEwl - fulfilled]] — `مَفْعُول` · fulfilled
-- [[wEd - promise]] — `وَعْد` · promise
-- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[>EZm - greater]] — `أَعْظَم` · greater
-- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
-- [[>x* - we took]] — `أَخَذَ` · we took
-- [[ESA - they disobeyed]] — `عَصا` · they disobeyed
-- [[Sbr - patient]] — `صَبَرَ` · patient
+- [[qlyl - little]] — `قَلِيل` · little
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Atx* - take]] — `اتَّخَذَ` · take
+- [[nSf - half]] — `نِصْف` · half
 - [[nhAr - day]] — `نَهار` · day
-- [[Elm - know]] — `عَلِمَ` · know
+- [[qAm - stand]] — `قامَ` · stand
+- [[qr'An - quran]] — `قُرْءان` · quran
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[sbyl - way]] — `سَبِيل` · way
+- [[ywm - day]] — `يَوْم` · day
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[$Ahd - witnesses]] — `شاهِد` · witnesses
+- [[*kr - remember]] — `ذَكَرَ` · remember
+- [[<lh - god]] — `إِلٰه` · god
+- [[>$d - stronger]] — `أَشَدّ` · stronger
+- [[>EZm - greater]] — `أَعْظَم` · greater
+- [[>HSY - best calculated]] — `أَحْصَى` · best calculated
+- [[>dnY - nearer]] — `أَدْنَى` · nearer
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>lqY - throw]] — `أَلْقَى` · throw
+- [[>lym - painful]] — `أَلِيم` · painful
 - [[>qAm - establish]] — `أَقامَ` · establish
-- [[wlyd - children]] — `وَلِيد` · children
-- [[qwl - speech]] — `قَوْل` · speech
-- [[qAl - say]] — `قالَ` · say
 
 ## Roots
 

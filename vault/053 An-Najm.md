@@ -14,31 +14,31 @@ The Star · 62 ayahs
 
 ## Words in this surah (graph)
 
-- [[hwY - desire]] — `هَوَى` · desire
-- [[smY - name them]] — `سَمَّى` · name them
-- [[tmAr - dispute]] — `تَمارَ` · dispute
-- [[$dyd - severe]] — `شَدِيد` · severe
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[zAg - deviated]] — `زاغَ` · deviated
-- [[Asm - name]] — `اسْم` · name
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[mlk - angels]] — `مَلَك` · angels
-- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
-- [[kbyrp - great]] — `كَبِيرَة` · great
-- [[bqy - remained]] — `بَقِيَ` · remained
-- [[>n$> - we produced]] — `أَنشَأَ` · we produced
-- [[>hlk - we destroyed]] — `أَهْلَكَ` · we destroyed
-- [[gwY - erred]] — `غَوَى` · erred
-- [[bEd - after]] — `بَعْد` · after
-- [[HsnY - best]] — `حُسْنَى` · best
-- [[>Hsn - do good]] — `أَحْسَنَ` · do good
-- [[g$y - overcoming]] — `غَشِيَ` · overcoming
-- [[ynTq - speak]] — `يَنطِقُ` · speak
 - [[r>Y - you see]] — `رَأَى` · you see
-- [[Ajtnb - avoid]] — `اجْتَنَبُ` · avoid
-- [[Hdyv - statement]] — `حَدِيث` · statement
-- [[bkt - weeping]] — `بَكَتْ` · weeping
-- [[Ejb - you wonder]] — `عَجِبُ` · you wonder
+- [[rb - lord]] — `رَبّ` · lord
+- [[allah - God]] — `الله` · God
+- [[Axr - other]] — `آخَر` · other
+- [[>nvY - female]] — `أُنثَى` · female
+- [[>wl - first]] — `أَوَّل` · first
+- [[Elm - knowledge]] — `عِلْم` · knowledge
+- [[End - near]] — `عِند` · near
+- [[hwY - desire]] — `هَوَى` · desire
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[*kr - male]] — `ذَكَر` · male
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>Elm - knowing]] — `أَعْلَم` · knowing
+- [[>gnt - will avail]] — `أَغْنَتْ` · will avail
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>wHY - we revealed]] — `أَوْحَى` · we revealed
+- [[AtbE - follow]] — `اتَّبَعَ` · follow
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[Dl - lost]] — `ضَلَّ` · lost
+- [[Zn - assumption]] — `ظَنّ` · assumption
+- [[jzY - we recompense]] — `جَزَى` · we recompense
+- [[kAn - is]] — `كانَ` · is
+- [[lys - not]] — `لَيْسَ` · not
+- [[mlk - angels]] — `مَلَك` · angels
+- [[nfs - themselves]] — `نَفْس` · themselves
 
 ## Roots
 

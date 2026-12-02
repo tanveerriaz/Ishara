@@ -14,31 +14,31 @@ Those who set the Ranks · 182 ayahs
 
 ## Words in this surah (graph)
 
-- [[mxlS - chosen ones]] — `مُخْلَص` · chosen ones
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[allah - God]] — `الله` · God
+- [[rb - lord]] — `رَبّ` · lord
+- [[Ebd - slaves]] — `عَبْد` · slaves
 - [[jHym - hellfire]] — `جَحِيم` · hellfire
-- [[mHDr - will brought]] — `مُحْضَر` · will brought
-- [[>qbl - will approach]] — `أَقْبَلَ` · will approach
-- [[mn*r - were warned]] — `مُنذَر` · were warned
-- [[mElwm - known]] — `مَعْلُوم` · known
-- [[ytsA'l - you ask]] — `يَتَساءَلُ` · you ask
-- [[<fk - lie]] — `إِفْك` · lie
-- [[Sdq - found true]] — `صَدَّقَ` · found true
-- [[EZAm - bones]] — `عِظام` · bones
-- [[krb - distress]] — `كَرْب` · distress
-- [[ystft - inquire]] — `يَسْتَفْتُ` · inquire
-- [[bnt - daughters]] — `بِنْت` · daughters
-- [[Drb - move about]] — `ضَرْب` · move about
+- [[jzY - we recompense]] — `جَزَى` · we recompense
 - [[mHsn - good-doers]] — `مُحْسِن` · good-doers
-- [[xAlq - creator]] — `خالِق` · creator
-- [[dEA - call]] — `دَعا` · call
-- [[dAxr - humble]] — `داخِر` · humble
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[byn - between them]] — `بَيْن` · between them
-- [[>slm - submits]] — `أَسْلَمَ` · submits
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[>lf - thousand]] — `أَلْف` · thousand
-- [[Ejb - you wonder]] — `عَجِبُ` · you wonder
-- [[TlE - its spathe]] — `طَلْع` · its spathe
+- [[mrsl - messengers]] — `مُرْسَل` · messengers
+- [[<lh - god]] — `إِلٰه` · god
+- [[>wl - first]] — `أَوَّل` · first
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[mxlS - chosen ones]] — `مُخْلَص` · chosen ones
+- [[slAm - peace]] — `سَلام` · peace
+- [[ywm - day]] — `يَوْم` · day
+- [[Axr - hereafter]] — `آخِر` · hereafter
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[EZym - great]] — `عَظِيم` · great
+- [[Ebd - worship]] — `عَبَدَ` · worship
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[nZr - see]] — `نَظَرَ` · see
+- [[qwm - people]] — `قَوْم` · people
+- [[trk - we left]] — `تَرَكَ` · we left
+- [[$jrp - tree]] — `شَجَرَة` · tree
 
 ## Roots
 

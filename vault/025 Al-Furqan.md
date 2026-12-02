@@ -14,31 +14,31 @@ The Criterion · 77 ayahs
 
 ## Words in this surah (graph)
 
-- [[n$wr - resurrection]] — `نُشُور` · resurrection
-- [[mstqr - dwelling place]] — `مُسْتَقَرّ` · dwelling place
-- [[>Dl - more astray]] — `أَضَلّ` · more astray
-- [[tbArk - blessed]] — `تَبارَكَ` · blessed
-- [[zwr - lie]] — `زُور` · lie
-- [[Hjr - partition]] — `حِجْر` · partition
-- [[m$ - walk]] — `مَشَ` · walk
-- [[>Etdt - she prepared]] — `أَعْتَدَتْ` · she prepared
-- [[mqAm - resting place]] — `مُقام` · resting place
-- [[swq - markets]] — `سُوق` · markets
-- [[>nfq - spend]] — `أَنفَقَ` · spend
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[Atx* - take]] — `اتَّخَذَ` · take
+- [[ywm - day]] — `يَوْم` · day
+- [[r>Y - you see]] — `رَأَى` · you see
+- [[sbyl - way]] — `سَبِيل` · way
+- [[allah - God]] — `الله` · God
 - [[byn - between them]] — `بَيْن` · between them
-- [[>tY - comes them]] — `أَتَى` · comes them
-- [[wEd - promise]] — `وَعْد` · promise
-- [[Hsn - good 3]] — `حَسُنَ` · good
-- [[qdr - determined it]] — `قَدَّرَ` · determined it
-- [[ftnp - trial]] — `فِتْنَة` · trial
-- [[jry - flow]] — `جَرَيْ` · flow
-- [[bHr - sea]] — `بَحْر` · sea
-- [[nfs - themselves]] — `نَفْس` · themselves
-- [[sAEp - hour]] — `ساعَة` · hour
-- [[Amn - believe]] — `آمَنَ` · believe
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[$A' - he wills]] — `شاءَ` · he wills
+- [[E*Ab - punishment]] — `عَذاب` · punishment
+- [[k*b - denied]] — `كَذَّبَ` · denied
+- [[qwm - people]] — `قَوْم` · people
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[xlq - created]] — `خَلَقَ` · created
+- [[<lh - god]] — `إِلٰه` · god
+- [[>nzl - was revealed]] — `أَنزَلَ` · was revealed
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[dwn - besides]] — `دُون` · besides
+- [[jnp - gardens]] — `جَنَّة` · gardens
+- [[kl - every]] — `كُلّ` · every
+- [[mlk - angels]] — `مَلَك` · angels
 
 ## Roots
 

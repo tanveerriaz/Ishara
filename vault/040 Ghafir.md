@@ -14,31 +14,31 @@ The Forgiver · 85 ayahs
 
 ## Words in this surah (graph)
 
-- [[wqY - save us]] — `وَقَى` · save us
-- [[mtkbr - arrogant]] — `مُتَكَبِّر` · arrogant
-- [[>vr - footsteps]] — `أَثَر` · footsteps
-- [[mxlS - being sincere]] — `مُخْلِص` · being sincere
-- [[HAq - enveloped]] — `حاقَ` · enveloped
-- [[Hmym - scalding water]] — `حَمِيم` · scalding water
-- [[sbb - course]] — `سَبَب` · course
-- [[mqt - hatred]] — `مَقْت` · hatred
-- [[k*Ab - liar]] — `كَذّاب` · liar
-- [[qrAr - settlement]] — `قَرار` · settlement
-- [[E$y - evening]] — `عَشِيّ` · evening
-- [[wHd - alone]] — `وَحْد` · alone
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[Enq - necks]] — `عُنُق` · necks
-- [[b}s - wretched]] — `بِئْسَ` · wretched
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[EbAdt - worship]] — `عِبادَت` · worship
+- [[allah - God]] — `الله` · God
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
 - [[dEA - call]] — `دَعا` · call
-- [[mkr - plotted]] — `مَكَرَ` · plotted
-- [[dAr - home]] — `دار` · home
-- [[dAxr - humble]] — `داخِر` · humble
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
-- [[byn - between them]] — `بَيْن` · between them
-- [[>slm - submits]] — `أَسْلَمَ` · submits
+- [[rb - lord]] — `رَبّ` · lord
+- [[ywm - day]] — `يَوْم` · day
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[Ayp - signs]] — `آيَة` · signs
+- [[qwm - people]] — `قَوْم` · people
+- [[rswl - messenger]] — `رَسُول` · messenger
+- [[>rD - earth]] — `أَرْض` · earth
+- [[Hq - truth]] — `حَقّ` · truth
+- [[jA' - came them]] — `جاءَ` · came them
+- [[kfr - disbelieved]] — `كَفَرَ` · disbelieved
+- [[kl - every]] — `كُلّ` · every
+- [[nAr - fire]] — `نار` · fire
+- [[qbl - before]] — `قَبْل` · before
+- [[bynp - clear proofs]] — `بَيِّنَة` · clear proofs
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[jAdl - dispute]] — `جادَلُ` · dispute
+- [[kAfr - disbelievers]] — `كافِر` · disbelievers
+- [[sbyl - way]] — `سَبِيل` · way
+- [[*nb - sins]] — `ذَنب` · sins
 
 ## Roots
 

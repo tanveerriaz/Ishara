@@ -14,31 +14,31 @@ The Combined Forces · 73 ayahs
 
 ## Words in this surah (graph)
 
-- [[mrD - disease]] — `مَرَض` · disease
-- [[Hrj - any blame]] — `حَرَج` · any blame
-- [[ysyr - easy]] — `يَسِير` · easy
-- [[>w*y - hurt]] — `أُوذِيَ` · hurt
-- [[ZAhr - pronounce zihar]] — `ظاهَرُ` · pronounce zihar
-- [[frAr - flight]] — `فِرار` · flight
-- [[SlY - send blessings]] — `صَلَّى` · send blessings
-- [[Hzb - party]] — `حِزْب` · party
-- [[jmyl - good]] — `جَمِيل` · good
-- [[frD - undertakes]] — `فَرَضَ` · undertakes
-- [[tqr - may cooled]] — `تَقَرَّ` · may cooled
-- [[Sdq - truth]] — `صِدْق` · truth
-- [[>dnY - nearer]] — `أَدْنَى` · nearer
-- [[nkH - marry]] — `نَكَحَ` · marry
-- [[snp - way]] — `سُنَّة` · way
-- [[DEf - double]] — `ضِعْف` · double
-- [[tbdyl - change]] — `تَبْدِيل` · change
-- [[bnt - daughters]] — `بِنْت` · daughters
-- [[EAhd - they took]] — `عاهَدَ` · they took
-- [[E*b - punishes]] — `عَذَّبَ` · punishes
+- [[allah - God]] — `الله` · God
+- [[kAn - is]] — `كانَ` · is
+- [[qAl - say]] — `قالَ` · say
+- [[m&mn - believers]] — `مُؤْمِن` · believers
+- [[nby - prophet]] — `نَبِيّ` · prophet
+- [[>y - o you]] — `أَيّ` · o you
 - [[rswl - messenger]] — `رَسُول` · messenger
-- [[dEA - call]] — `دَعا` · call
-- [[dAr - home]] — `دار` · home
-- [[>msk - he withholds]] — `أَمْسَكَ` · he withholds
-- [[$Ahd - witnesses]] — `شاهِد` · witnesses
+- [[qlb - hearts]] — `قَلْب` · hearts
+- [[Amn - believe]] — `آمَنَ` · believe
+- [[zwj - wives]] — `زَوْج` · wives
+- [[>Ed - prepared]] — `أَعَدَّ` · prepared
+- [[>TAE - obey]] — `أَطاعَ` · obey
+- [[>rAd - he intends]] — `أَرادَ` · he intends
+- [[AtY - give]] — `آتَى` · give
+- [[kl - every]] — `كُلّ` · every
+- [[m&mnp - believing women]] — `مُؤْمِنَة` · believing women
+- [[mnAfq - hypocrites]] — `مُنافِق` · hypocrites
+- [[rHym - merciful]] — `رَحِيم` · merciful
+- [[$Y' - thing]] — `شَىْء` · thing
+- [[>jr - reward]] — `أَجْر` · reward
+- [[>w*y - hurt]] — `أُوذِيَ` · hurt
+- [[AtqY - fear]] — `اتَّقَى` · fear
+- [[gfwr - oft-forgiving]] — `غَفُور` · oft-forgiving
+- [[nsA' - women]] — `نِساء` · women
+- [[s>l - ask]] — `سَأَلَ` · ask
 
 ## Roots
 

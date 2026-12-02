@@ -14,20 +14,20 @@ The Courser · 11 ayahs
 
 ## Words in this surah (graph)
 
-- [[$dyd - severe]] — `شَدِيد` · severe
 - [[rb - lord]] — `رَبّ` · lord
-- [[>vAr - plough]] — `أَثارُ` · plough
+- [[$dyd - severe]] — `شَدِيد` · severe
 - [[$hyd - witness]] — `شَهِيد` · witness
+- [[<nsAn - man]] — `إِنسان` · man
+- [[>vAr - plough]] — `أَثارُ` · plough
+- [[Elm - know]] — `عَلِمَ` · know
 - [[Hb - love]] — `حُبّ` · love
+- [[SbH - morning]] — `صُبْح` · morning
+- [[Sdr - breasts]] — `صَدْر` · breasts
 - [[jmE - two hosts]] — `جَمْع` · two hosts
 - [[qbr - graves]] — `قَبْر` · graves
-- [[ywm - day]] — `يَوْم` · day
-- [[Sdr - breasts]] — `صَدْر` · breasts
-- [[Elm - know]] — `عَلِمَ` · know
-- [[SbH - morning]] — `صُبْح` · morning
 - [[xbyr - all-aware]] — `خَبِير` · all-aware
-- [[<nsAn - man]] — `إِنسان` · man
 - [[xyr - better]] — `خَيْر` · better
+- [[ywm - day]] — `يَوْم` · day
 
 ## Roots
 

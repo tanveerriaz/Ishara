@@ -14,12 +14,12 @@ The Declining Day · 3 ayahs
 
 ## Words in this surah (graph)
 
-- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[<nsAn - man]] — `إِنسان` · man
 - [[Amn - believe]] — `آمَنَ` · believe
 - [[Eml - do]] — `عَمِلَ` · do
-- [[Sbr - patience]] — `صَبْر` · patience
-- [[<nsAn - man]] — `إِنسان` · man
 - [[Hq - truth]] — `حَقّ` · truth
+- [[SAlHp - righteous deeds]] — `صالِحَة` · righteous deeds
+- [[Sbr - patience]] — `صَبْر` · patience
 - [[twAS - enjoin each other]] — `تَواصَ` · enjoin each other
 - [[xsr - loss]] — `خُسْر` · loss
 

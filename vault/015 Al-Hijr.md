@@ -14,31 +14,31 @@ The Rocky Tract · 99 ayahs
 
 ## Words in this surah (graph)
 
+- [[qAl - say]] — `قالَ` · say
+- [[kAn - is]] — `كانَ` · is
+- [[rb - lord]] — `رَبّ` · lord
+- [[>jmE - all]] — `أَجْمَع` · all
+- [[jEl - we made]] — `جَعَلَ` · we made
+- [[>tY - comes them]] — `أَتَى` · comes them
+- [[Ayp - signs]] — `آيَة` · signs
+- [[Elm - know]] — `عَلِمَ` · know
+- [[Hq - truth]] — `حَقّ` · truth
+- [[kl - every]] — `كُلّ` · every
+- [[mbyn - clear]] — `مُبِين` · clear
+- [[mlk - angels]] — `مَلَك` · angels
+- [[nzl - sends down]] — `نَزَّلَ` · sends down
+- [[sAjd - prostrating]] — `ساجِد` · prostrating
+- [[smA' - heavens]] — `سَماء` · heavens
+- [[xlq - created]] — `خَلَقَ` · created
+- [[>rD - earth]] — `أَرْض` · earth
+- [[>rsl - we sent]] — `أَرْسَلَ` · we sent
+- [[Ebd - slaves]] — `عَبْد` · slaves
+- [[Elym - all-knower]] — `عَلِيم` · all-knower
+- [[b$r - give tidings]] — `بُشِّرَ` · give tidings
+- [[jA' - came them]] — `جاءَ` · came them
 - [[mElwm - known]] — `مَعْلُوم` · known
 - [[mrsl - messengers]] — `مُرْسَل` · messengers
-- [[>jmE - all]] — `أَجْمَع` · all
-- [[SyHp - shout]] — `صَيْحَة` · shout
-- [[Amn - secure]] — `آمِن` · secure
-- [[md - spread]] — `مَدَّ` · spread
-- [[b$r - man]] — `بَشَر` · man
-- [[sAjd - prostrating]] — `ساجِد` · prostrating
-- [[Dyf - guests]] — `ضَيْف` · guests
-- [[rjym - accursed]] — `رَجِيم` · accursed
-- [[*kr - reminder]] — `ذِكْر` · reminder
-- [[mSbH - morning]] — `مُصْبِح` · morning
-- [[mnZr - given respite]] — `مُنظَر` · given respite
-- [[sjd - prostrate]] — `سَجَدَ` · prostrate
-- [[>jl - term]] — `أَجَل` · term
-- [[>HyA - gives life]] — `أَحْيا` · gives life
-- [[xrj - come forth]] — `خَرَجَ` · come forth
-- [[mErD - turn away]] — `مُعْرِض` · turn away
-- [[wqt - time]] — `وَقْت` · time
-- [[jEl - we made]] — `جَعَلَ` · we made
-- [[mbyn - clear]] — `مُبِين` · clear
-- [[Ebd - worship]] — `عَبَدَ` · worship
-- [[xAlq - creator]] — `خالِق` · creator
-- [[rswl - messenger]] — `رَسُول` · messenger
-- [[$hAb - burning flame]] — `شِهاب` · burning flame
+- [[qr'An - quran]] — `قُرْءان` · quran
 
 ## Roots
 
