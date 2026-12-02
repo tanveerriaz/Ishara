@@ -265,11 +265,12 @@ export function GraphView2D({
               : node.type === 'word'
                 ? 9.5 * sizeFactor
                 : 8.5 * sizeFactor
-            : node.type === 'root'
-              ? 5.8 * sizeFactor
+            : // the related tier (local view, two hops out) is drawn smaller; Explore all keeps its original sizes
+              node.type === 'root'
+              ? (mode === 'local' ? 5.8 : 7) * sizeFactor
               : node.type === 'word'
-                ? 5 * sizeFactor
-                : 5.4 * sizeFactor
+                ? (mode === 'local' ? 5 : 6) * sizeFactor
+                : (mode === 'local' ? 5.4 : 6.5) * sizeFactor
       const baseR = screenR / scale
       const h = hashId(node.id)
       const t = performance.now() / 1000

@@ -1107,19 +1107,21 @@ button.linkish.inline {
     white-space: nowrap;
   }
 
+  /* Above the search box (4) and the note sheet (6), so the open Graph menu is never painted under them. */
+  .header {
+    position: relative;
+    z-index: 10;
+  }
+
+  /* Only "Back" and "Graph" live here on a phone, so it never needs to scroll; `overflow-x: auto` would
+     also turn overflow-y into `auto` and clip the absolutely positioned Graph menu to the 44px row. */
   .header-actions {
     flex: 0 0 auto;
     width: auto;
     flex-wrap: nowrap;
     gap: 0.28rem;
-    overflow-x: auto;
+    overflow: visible;
     padding-bottom: 0.05rem;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .header-actions::-webkit-scrollbar {
-    display: none;
   }
 
   .header-actions button {
@@ -1503,7 +1505,7 @@ button.linkish.inline {
   .header-actions {
     display: flex;
     flex-wrap: nowrap;
-    overflow-x: auto;
+    overflow: visible; /* a scroll box here would clip the Graph menu (see the 860px block) */
     flex: 0 0 auto;
     width: auto;
   }
