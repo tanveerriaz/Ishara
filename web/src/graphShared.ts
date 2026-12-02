@@ -220,7 +220,8 @@ export const HUB_LINKS = { desktop: 6, lowPower: 4 } as const
 /** Most nodes the hub guarantee may pull back in when a capped view filtered a hub's best neighbours. */
 const EXTRA_HUB_NODES = 24
 
-const pairKey = (a: string, b: string) => (a < b ? `${a}\u0000${b}` : `${b}\u0000${a}`)
+/** Order-independent key for the link between two nodes. */
+export const pairKey = (a: string, b: string) => (a < b ? `${a}\u0000${b}` : `${b}\u0000${a}`)
 
 /** Highest degree first; ids break ties so the pick is the same on every run. */
 function byDegreeDesc(degree: Map<string, number>) {
@@ -389,4 +390,73 @@ export function quranNodes(graph: GraphData): GraphNode[] {
   return graph.nodes
     .filter((n) => n.type === 'word' || n.type === 'root' || n.type === 'surah')
     .map((n) => ({ ...n, color: nodeColor(n.type) }))
+}
+
+// ───────────────────────── hover / selection expansion (Explore all) ─────────────────────────
+
+/** Ghost neighbours drawn around an expanded node, at most (the rest are only counted). */
+export const GHOST_CAP = { desktop: 36, lowPower: 16 } as const
+/** Neighbours that get a name label while a node is expanded, highest degree first. */
+export const NEIGHBOUR_LABEL_CAP = 12
+
+/**
+ * Everything the picture needs to show ALL direct links of one node while it is hovered
+ * (or selected) in Explore all, whatever the base sampling left out.
+ */
+export type Expansion = {
+  id: string
+  /** Direct links in the full graph. */
+  degree: number
+  /** Neighbours already in the drawn graph, highest degree first. */
+  drawn: string[]
+  /** The subset of `drawn` whose link to this node was thinned out of the base picture. */
+  undrawnLinks: string[]
+  /** Neighbours that are not drawn at all, shown as transient ghosts (capped, highest degree first). */
+  ghosts: string[]
+  /** Neighbours left out of the picture entirely by the ghost cap (still counted in `degree`). */
+  hidden: number
+  /** Highest-degree neighbours (drawn or ghost) that get a name label. */
+  labelled: string[]
+}
+
+export function planExpansion(input: {
+  id: string
+  adj: Map<string, Set<string>>
+  drawnNodes: Set<string>
+  drawnLinks: Set<string>
+  degreeOf: (id: string) => number
+  ghostCap: number
+  labelCap?: number
+}): Expansion {
+  const { id, adj, drawnNodes, drawnLinks, degreeOf, ghostCap, labelCap = NEIGHBOUR_LABEL_CAP } = input
+  const byDegree = (a: string, b: string) => degreeOf(b) - degreeOf(a) || (a < b ? -1 : a > b ? 1 : 0)
+  const near = [...(adj.get(id) ?? [])].sort(byDegree)
+  const drawn = near.filter((n) => drawnNodes.has(n))
+  const undrawnLinks = drawn.filter((n) => !drawnLinks.has(pairKey(id, n)))
+  const notDrawn = near.filter((n) => !drawnNodes.has(n))
+  const ghosts = notDrawn.slice(0, ghostCap)
+  const labelled = [...drawn, ...ghosts].sort(byDegree).slice(0, labelCap)
+  return {
+    id,
+    degree: near.length,
+    drawn,
+    undrawnLinks,
+    ghosts,
+    hidden: notDrawn.length - ghosts.length,
+    labelled,
+  }
+}
+
+/** `1 direct link`, `10 direct links`. */
+export function directLinksText(n: number): string {
+  return `${n.toLocaleString('en-US')} direct link${n === 1 ? '' : 's'}`
+}
+
+/** Text of the hover chip: `10 Al-Kafirun · 10 direct links`, plus how many of them are on screen. */
+export function chipContent(node: GraphNode, degree: number, shown: number): { title: string; count: string; note: string } {
+  return {
+    title: displayLabel(node),
+    count: directLinksText(degree),
+    note: shown < degree ? `showing ${shown.toLocaleString('en-US')} of ${degree.toLocaleString('en-US')}` : '',
+  }
 }

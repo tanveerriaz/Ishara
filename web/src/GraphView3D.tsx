@@ -27,6 +27,8 @@ import {
   type GraphViewProps,
   type VisibleGraph,
 } from './graphShared'
+import { installDebug } from './debugHooks'
+import { GraphChip } from './GraphChip'
 import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
 import { linkMaterialFor, SCENE_BG } from './graph3d/materials'
@@ -167,6 +169,7 @@ export default function GraphView3D({
   const fgRef = useRef<ForceGraphMethods | undefined>(undefined)
   const sceneRef = useRef<GraphScene | null>(null)
   const containerRef = useRef<HTMLDivElement>(null)
+  const chipRef = useRef<HTMLDivElement>(null)
   const poolRef = useRef(new Map<string, Node3D>())
   const hasData = useRef(false)
   const pointerDown = useRef<{ x: number; y: number } | null>(null)
@@ -204,6 +207,7 @@ export default function GraphView3D({
       onContextLost: () => onFatalRef.current?.(),
     })
     scene.attach(fg)
+    scene.setChip(chipRef.current)
     sceneRef.current = scene
     void ensureLabelFonts().then(() => sceneRef.current?.refreshLabels())
     return () => {
@@ -221,6 +225,25 @@ export default function GraphView3D({
   const adj = useMemo(() => buildAdj(graph.links), [graph.links])
   const degree = useMemo(() => degreeMap(graph.links), [graph.links])
   const quran = useMemo(() => selectQuranNodes(graph), [graph])
+
+  // Explore all names neighbours that are not drawn (ghosts): the scene needs every node.
+  useLayoutEffect(() => {
+    sceneRef.current?.setLookup(quran)
+  }, [quran])
+
+  // Test hooks, only with `?debug=1`.
+  useEffect(() => {
+    const d = () => sceneRef.current?.debug()
+    return installDebug({
+      dim: '3d',
+      nodeScreenPos: (key) => d()?.nodeScreenPos(key) ?? null,
+      hoverId: () => d()?.hoverId() ?? null,
+      setHover: (id) => d()?.setHover(id),
+      expansion: () => d()?.expansion() ?? null,
+      highlightedLinkCount: () => d()?.highlightedLinkCount() ?? 0,
+      stats: () => d()?.stats() ?? { nodes: 0, links: 0, ringCounts: {} },
+    })
+  }, [])
 
   const visible = useMemo(
     () =>
@@ -362,6 +385,7 @@ export default function GraphView3D({
         }}
       />
       <div className="graph3d-vignette" aria-hidden="true" />
+      <GraphChip chipRef={chipRef} />
       <div className="legend">
         <span>
           <i style={{ background: 'var(--word)' }} /> Words

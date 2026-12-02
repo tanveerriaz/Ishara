@@ -1,0 +1,60 @@
+/* Hover chip: "<label> · N direct links" beside the hovered/selected node (2D + 3D). */
+
+.graph-chip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 3;
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  max-width: min(22rem, calc(100% - 1rem));
+  padding: 0.32rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--line));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-deep) 90%, transparent);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  line-height: 1.25;
+  white-space: nowrap;
+  color: var(--ink);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 120ms ease;
+  will-change: transform;
+}
+
+.graph-chip.is-on {
+  opacity: 1;
+}
+
+.graph-chip__title {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.graph-chip__count {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.graph-chip__count::before {
+  content: '· ';
+  color: var(--muted);
+}
+
+.graph-chip__note {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .graph-chip {
+    transition: none;
+  }
+}

@@ -207,7 +207,7 @@ type Slot = {
   target: number
 }
 
-type Rect = { x0: number; x1: number; y0: number; y1: number }
+export type Rect = { x0: number; x1: number; y0: number; y1: number }
 type Placement = 'below' | 'beside' | 'above' | 'left'
 
 const overlaps = (a: Rect, b: Rect) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0
@@ -222,6 +222,8 @@ export type LabelFrame = {
   /** Extra size multiplier per tier (e.g. a smaller focus label on phones). */
   scale: { focus: number; other: number }
   locate: (id: string) => LabelAnchor | null
+  /** Screen rectangles (px) that non-essential labels keep clear of, e.g. the hover chip. */
+  avoid?: Rect[]
 }
 
 export class LabelLayer {
@@ -295,12 +297,12 @@ export class LabelLayer {
   }
 
   update(dt: number, frame: LabelFrame): void {
-    const { camera, width, height, refDistance, scale, locate } = frame
+    const { camera, width, height, refDistance, scale, locate, avoid } = frame
     camera.updateMatrixWorld()
     this.up.set(0, 1, 0).applyQuaternion(camera.quaternion)
     this.right.set(1, 0, 0).applyQuaternion(camera.quaternion)
     const tanHalf = Math.tan((camera.fov * Math.PI) / 360)
-    const placed: Rect[] = []
+    const placed: Rect[] = avoid ? [...avoid] : []
 
     for (const req of this.requests) {
       const slot = this.slots.find((s) => s.id === req.id)
