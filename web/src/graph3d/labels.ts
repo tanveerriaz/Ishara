@@ -25,6 +25,7 @@ import { IVORY } from './materials'
 
 export type LabelContent = {
   text: string
+  /** Arabic line drawn above the English one (focus, hover and neighbours; none for surahs). */
   arabic?: string
   /** Visual tier: focus > hover > neighbours. */
   tone: 'focus' | 'hover' | 'normal'
@@ -45,8 +46,10 @@ const UI_FONT = '"DM Sans", "Avenir Next", system-ui, sans-serif'
 const AR_FONT = 'Amiri, "Noto Naskh Arabic", "Traditional Arabic", serif'
 const MAX_CACHED = 96
 const GAP_PX = 5
-/** Line box for Arabic: tall enough that stacked diacritics are never clipped. */
+/** Fallback Arabic line box (x font size) when the browser cannot measure glyph ink. */
 const ARABIC_LINE = 1.65
+/** Arabic font size (CSS px) per label tier; the English line keeps its own sizes. */
+const ARABIC_PX = { focus: 28, hover: 21, normal: 18 } as const
 
 const cache = new Map<string, LabelTexture>()
 let textureColorSpace: ColorSpace = SRGBColorSpace
@@ -93,7 +96,9 @@ function drawLabel(content: LabelContent): LabelTexture {
   const focus = tone === 'focus'
   // Neighbours are 14px semibold at rest (never the old 13px/500 hairline text).
   const enPx = focus ? 16 : tone === 'hover' ? 15 : 14
-  const arPx = focus ? 28 : 0
+  // Arabic steps down with the tier but never below ARABIC_PX.normal: smaller Arabic
+  // loses its diacritics, so neighbours stay readable instead of shrinking further.
+  const arPx = content.arabic ? ARABIC_PX[tone] : 0
   const enFont = `${tone === 'normal' ? 600 : 700} ${enPx}px ${UI_FONT}`
   const arFont = `400 ${arPx}px ${AR_FONT}`
   const padX = 10
@@ -103,13 +108,29 @@ function drawLabel(content: LabelContent): LabelTexture {
   const m = measure()
   m.font = enFont
   const enW = m.measureText(content.text).width
+  // Arabic line box, sized from the glyphs' real ink: stacked marks (hamza + damma,
+  // shadda + fatha, dagger alif) rise to ~1.2em above the centre line and kasra/tanwin
+  // dip ~0.8em below it, which a fixed multiple of the font size would clip.
+  const arLineWidth = arPx >= 24 ? 5 : 4 // dark halo, a touch lighter on the smaller tiers
   let arW = 0
+  let arUp = 0 // box height above the text's centre line
+  let arDown = 0 // ...and below it
   if (content.arabic && arPx) {
     m.font = arFont
-    arW = m.measureText(content.arabic).width
+    m.textBaseline = 'middle' // same alignment as the draw below
+    m.direction = 'rtl'
+    const t = m.measureText(content.arabic)
+    m.direction = 'ltr'
+    m.textBaseline = 'alphabetic'
+    const inkW = t.actualBoundingBoxLeft + t.actualBoundingBoxRight
+    arW = Math.max(t.width, Number.isFinite(inkW) ? inkW : 0)
+    const halo = arLineWidth / 2 + 2 // stroke half-width plus a little of the shadow blur
+    const fixed = (arPx * ARABIC_LINE) / 2
+    arUp = Number.isFinite(t.actualBoundingBoxAscent) ? Math.max(t.actualBoundingBoxAscent, arPx * 0.5) + halo : fixed
+    arDown = Number.isFinite(t.actualBoundingBoxDescent) ? Math.max(t.actualBoundingBoxDescent, arPx * 0.3) + halo : fixed
   }
   const cssW = Math.ceil(Math.max(enW, arW) + padX * 2)
-  const cssH = Math.ceil((arW ? arPx * ARABIC_LINE + lineGap : 0) + enPx * 1.3 + padY * 2)
+  const cssH = Math.ceil((arW ? arUp + arDown + lineGap : 0) + enPx * 1.3 + padY * 2)
 
   const density = Math.min(3, Math.max(2, (window.devicePixelRatio || 1) * 1.5))
   const canvas = document.createElement('canvas')
@@ -128,15 +149,14 @@ function drawLabel(content: LabelContent): LabelTexture {
 
     let y = padY
     if (arW) {
-      const h = arPx * ARABIC_LINE
       ctx.font = arFont
       ctx.direction = 'rtl'
-      ctx.lineWidth = 5
+      ctx.lineWidth = arLineWidth
       ctx.fillStyle = '#e8d49a'
-      ctx.strokeText(content.arabic ?? '', cssW / 2, y + h / 2)
-      ctx.fillText(content.arabic ?? '', cssW / 2, y + h / 2)
+      ctx.strokeText(content.arabic ?? '', cssW / 2, y + arUp)
+      ctx.fillText(content.arabic ?? '', cssW / 2, y + arUp)
       ctx.direction = 'ltr'
-      y += h + lineGap
+      y += arUp + arDown + lineGap
     }
     const h = enPx * 1.3
     ctx.font = enFont

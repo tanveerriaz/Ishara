@@ -21,6 +21,7 @@ import {
   type Points,
 } from 'three'
 import type { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
+import { spacedRoot } from '../display'
 import { displayLabel, linkEndId, NODE_COLORS, type GraphMode } from '../graphShared'
 import {
   LabelLayer,
@@ -566,9 +567,13 @@ export class GraphScene {
 
   private contentFor(node: Node3D): LabelContent {
     const focus = node.id === this.focusId
+    // The focused node prefers the loaded note's lemma; every other label (neighbours,
+    // hover) uses the lemma exported on the graph node. Surahs have none, so no Arabic line.
+    const lemma = (focus ? this.focusLemma : undefined) || node.lemma
     return {
       text: displayLabel(node),
-      arabic: focus ? this.focusLemma : undefined,
+      // Root letters read as letters, not as a word: عذب → ع ذ ب (as in the note panel).
+      arabic: lemma ? (node.type === 'root' ? spacedRoot(lemma) || lemma : lemma) : undefined,
       tone: focus ? 'focus' : node.id === this.hoverId ? 'hover' : 'normal',
     }
   }
