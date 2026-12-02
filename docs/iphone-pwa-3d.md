@@ -5,6 +5,9 @@
 > quality that follows what the device really delivers, and a release path that cannot
 > leave a days-old installed app on yesterday's data.
 
+> **Related:** [Navigation (touch, mouse, trackpad)](navigation.md) ·
+> [The details sheet on a phone](bottom-sheet.md)
+
 <p align="center">
   <img src="img/iphone-3d-update-toast.png" alt="Ishara on an iPhone 15 Pro profile: 3D graph, 3D toggle in the header, and the Updated — tap to reload notice" width="320">
 </p>
@@ -164,3 +167,70 @@ GPU. The thresholds below were chosen, not measured on an iPhone.
   `index.html`); in-graph pinch replaces it.
 - **Pre-existing bug fixed on the way:** the sheet's drag handle covered the top 6 px of
   the Back / Close buttons, so taps there hit the handle.
+
+## 📱 Check it on a real iPhone: five steps
+
+Everything above was verified in headless Chrome and WebKit on a software renderer. These five
+steps are the part only a phone can answer. Deploy a build, then on the iPhone:
+
+1. **Add to Home Screen.** In Safari open the site, Share, *Add to Home Screen*, keep the name
+   *Ishara*. *Expect:* the app icon (`web/public/app-icon-180.png`, with the maskable variant for
+   Android) not clipped or squashed, and a launch with no Safari bars. *Look for:* a white flash or a letterboxed splash, the status bar over the header (the
+   header must clear the notch or Dynamic Island), the home-indicator strip empty under the sheet.
+2. **Open it online, then offline.** Open the app from the icon and let the graph load; select a
+   couple of words so their notes are fetched. Turn on Airplane Mode, force-quit the app, open it
+   again. *Expect:* the shell opens, the graph you already loaded draws, the notes you opened open.
+   Words you never opened online will not have their notes (the cache holds what was fetched, under
+   this build's versioned URLs). Turn Airplane Mode off: it should carry on without a reload.
+3. **Orbit, pinch, double-tap.** Put one finger anywhere on the graph and turn it: the point under
+   the finger should stay under it, like a globe in the hand. Flick and let go: it should coast and
+   settle (about a second), and a touch should stop it dead. Pinch: it zooms toward the middle and
+   never turns. Two-finger drag: it moves across the screen. Double-tap on empty space: it glides back
+   to the framed view. Tap a word: it selects, with a forgiving target (a finger-width off still
+   works). *Look for:* hitches during any of these (note whether Low Power Mode is on: iOS then runs
+   animation at 30 fps), the page itself ever zooming or scrolling, labels fuzzy or too small to read.
+   To read the quality tier and frame times, open the site once in Safari with `?perf=1` added
+   to the address; the read-out is an on-screen overlay.
+4. **The sheet.** Select a word: only the title card shows at the bottom and the word sits in the
+   middle of the graph above it. Tap the grip: half, then full. Drag it, and flick it. At half, drag
+   the note up: the sheet should grow first and only then scroll. At full, scroll the verses (Arabic,
+   English, Urdu), reach the very end, then drag down from the top of the note: the sheet should
+   collapse. Tap empty graph: back to peek. *Look for:* the sheet lagging or snapping under the thumb,
+   the note scrolling when it should have moved the sheet (or the reverse), the safe-area inset
+   under the peek, the search field pushing the layout when the keyboard opens.
+5. **The update path.** With the installed app already open or recently used, deploy a new build.
+   Then bring the app back to the foreground (switch away and back, or reopen it). *Expect:* within
+   a few seconds the **Updated — tap to reload** notice appears, nothing reloads by itself, and
+   tapping it loads the new build (the graph data URL ends in the new `?v=`). *Look for:* no notice
+   after a minute (iOS may hold a background web app for a while: force-quit and reopen once),
+   or a notice that comes back after dismissing for the same build.
+
+## ⚠️ What cannot be verified without a real iPhone
+
+Stated plainly so nobody takes a green test run for more than it is:
+
+- **Real GPU performance.** The adaptive-quality thresholds, the tier an iPhone starts on and how
+  often it steps down were chosen and tested against a software renderer. WebGL on iOS Safari,
+  ProMotion at 120 Hz and Low Power Mode at 30 fps were not measured.
+- **How touch feels.** The arcball scale, inertia friction, pinch and double-tap thresholds, the
+  sheet's momentum, settle time and rubber band are checked numerically with synthetic fingers.
+  Whether they feel natural under a thumb is the owner's call, and the constants are named and
+  commented so they are one-line changes.
+- **Safari's touch-event behaviour.** The sheet takes a drag away from native scrolling by
+  default-preventing the first `touchmove` (standard, but exercised in Chromium only). Playwright's
+  WebKit cannot synthesise touch swipes: it covers the title-card drag, snaps, layout and console
+  errors, not dragging the note itself.
+- **iOS standalone behaviour.** Real safe-area values (notch, Dynamic Island, home indicator),
+  status-bar styling, the on-screen keyboard resizing the page, long-press callouts, input focus
+  zoom, and rubber-banding at the page edge. The safe-area insets are simulated with CSS
+  variables.
+- **Service workers on iOS.** Install and update timing, how long iOS keeps a background web app
+  alive, and the offline path were verified in Chromium. `public/_headers` is a Cloudflare Pages
+  file that `vite preview` ignores.
+- **WebGL context loss under memory pressure.** The fall-back to the 2D view exists and is wired
+  to the context-lost event; no iPhone has been run to the point of losing a context.
+- **Add to Home Screen assets.** The maskable icon and manifest are valid files; how iOS crops
+  and presents them (icon, splash colour) is only visible on the device.
+- **Landscape and iPad.** Not exercised; the sheet and graph recompute on resize, but no
+  landscape phone or iPad layout was inspected by eye.
+

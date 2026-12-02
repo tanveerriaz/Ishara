@@ -145,6 +145,9 @@ node ~/ishara-3d-work/iph/nav-test.mjs        # touch + mouse suites (CDP touch,
 node ~/ishara-3d-work/iph/trackpad-test.mjs   # synthetic wheel / gesture streams, Chromium + WebKit
 ```
 
+Last run: `nav-test.mjs` 115 of 115 checks, `trackpad-test.mjs` 46 of 46 (Chromium, plus a WebKit smoke test),
+`npm run test:wheel` 14 of 14.
+
 The two browser suites live outside the repo, in `~/ishara-3d-work/iph/` (they drive the
 Playwright install next to them) and use the `?debug=1` hook `window.__ishara3d`, which exposes camera
 pose, node screen positions and the classifier verdict. They assert numbers, not
