@@ -16,7 +16,8 @@ Rules re-implemented from the builder's documented behaviour:
 
 Usage:
     python3 scripts/verify_kb_notes.py                 # spot-check set, human table
-    python3 scripts/verify_kb_notes.py --md            # spot-check set, markdown table
+    python3 scripts/verify_kb_notes.py --md            # spot-check set, markdown table (every check)
+    python3 scripts/verify_kb_notes.py --brief         # spot-check set, key fields only, full values
     python3 scripts/verify_kb_notes.py --all           # every Words/ and Roots/ note
     python3 scripts/verify_kb_notes.py --note "rb - lord" --note "rbb - Lord"
 Exit status is 1 if any check fails.
@@ -40,6 +41,10 @@ TOP_N = 5
 
 SPOT_WORDS = ["Hsn - good 2", "Hsn - good", "ywm - day", "Ebd - worship", "rHym - merciful", "rb - lord"]
 SPOT_ROOTS = ["Hsn - good", "allah - God", "$TT - exceed just limit", "rbb - Lord"]
+# Fields shown by --brief (prefix match on the check name)
+BRIEF_FIELDS = (
+    "surah_count", "ayah_count", "occurrence_count", "word_count", "glance", "top ",
+)
 
 AR_TO_BW = {
     "ء": "'", "آ": "A", "أ": ">", "ؤ": "&", "إ": "<", "ئ": "}", "ا": "A", "ب": "b", "ة": "p",
@@ -207,7 +212,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--all", action="store_true", help="verify every Words/ and Roots/ note")
     ap.add_argument("--note", action="append", default=[], help="slug to verify (word and/or root); repeatable")
-    ap.add_argument("--md", action="store_true", help="print a markdown table")
+    ap.add_argument("--md", action="store_true", help="print a markdown table (every check)")
+    ap.add_argument("--brief", action="store_true", help="markdown table of the key count/list fields only")
     args = ap.parse_args()
 
     src = load_source()
@@ -339,19 +345,25 @@ def main() -> int:
     if args.all:
         print(f"verified {len(targets)} notes, {len(rows)} checks, {len(bad)} failed")
     else:
-        if args.md:
+        if args.md or args.brief:
+            esc = lambda t: t.replace("|", "\\|")
             print("| Note | Field | In note | Source data (location → value) | OK? |")
             print("|---|---|---|---|---|")
             for r in rows:
-                esc = lambda t: t.replace("|", "\\|")
+                kind, fld = r.field.split(":", 1)
+                if args.brief and not any(fld.startswith(p) for p in BRIEF_FIELDS):
+                    continue
+                if args.brief:
+                    # full values, so a reader can compare them by eye
+                    print(f"| `{esc(r.note)}` ({kind}) | {esc(fld)} | {esc(r.in_note)} | {esc(r.expected)} ← {esc(r.source)} | {'✅' if r.ok else '❌'} |")
+                    continue
                 shown = esc(r.in_note)
-                src_v = esc(r.expected) if not r.ok or len(r.expected) < 70 else "identical (all 5 entries + counts)"
                 if r.ok and len(r.in_note) >= 70:
                     shown = esc(r.in_note.split(";")[0]) + " …"
                     src_v = f"{esc(r.expected.split(';')[0])} … ← {esc(r.source)} (5/5 entries + counts identical)"
                 else:
-                    src_v = f"{src_v} ← {esc(r.source)}"
-                print(f"| `{esc(r.note)}` ({r.field.split(':')[0]}) | {esc(r.field.split(':', 1)[1])} | {shown} | {src_v} | {'✅' if r.ok else '❌'} |")
+                    src_v = f"{esc(r.expected)} ← {esc(r.source)}"
+                print(f"| `{esc(r.note)}` ({kind}) | {esc(fld)} | {shown} | {src_v} | {'✅' if r.ok else '❌'} |")
         else:
             for r in rows:
                 print(f"{'OK  ' if r.ok else 'FAIL'} {r.field:<8} {r.note:<28} {r.in_note} == {r.expected}   [{r.source}]")
