@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { displaySlug, formatSurahLabel, formatVerseRef } from './display'
+import { displaySlug, formatSurahLabel, formatVerseRef, spacedRoot } from './display'
 import type { NoteData, NoteVerse, TrMode } from './types'
 
 type Props = {
@@ -186,12 +186,6 @@ function highlightUrdu(
       </mark>
     )
   })
-}
-
-/** Space Arabic root letters for display: عذب → ع ذ ب */
-function spacedRoot(arabic: string): string {
-  const letters = [...arabic.replace(/\s+/g, '')].filter((ch) => /[\u0621-\u064A]/.test(ch))
-  return letters.join(' ')
 }
 
 function glossTokens(text: string): Set<string> {

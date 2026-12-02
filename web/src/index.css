@@ -453,6 +453,54 @@ button.linkish.inline {
   margin-bottom: 0.35rem;
 }
 
+/* ── 3D graph ─────────────────────────────────────────────────────────── */
+
+.graph-pane--3d {
+  overflow: hidden;
+  background: #141414;
+}
+
+.graph-pane--3d canvas {
+  display: block;
+  outline: none;
+  animation: graph3d-in 700ms ease both;
+}
+
+/* Warm centre glow + soft edge falloff; sits above the opaque canvas, never blocks input. */
+.graph3d-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 46%, color-mix(in srgb, var(--accent) 5%, transparent), transparent 58%),
+    radial-gradient(ellipse at 50% 50%, transparent 54%, rgba(6, 6, 6, 0.5) 100%);
+}
+
+@keyframes graph3d-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .graph-pane--3d canvas {
+    animation: none;
+  }
+}
+
+.header-actions button:disabled:not(.back-btn),
+.header-actions button:disabled:not(.back-btn):hover {
+  opacity: 0.4;
+  cursor: not-allowed;
+  border-color: var(--line);
+  background: var(--bg-elevated);
+  color: var(--muted);
+}
+
 .search-wrap {
   position: absolute;
   top: 0.75rem;
