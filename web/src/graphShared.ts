@@ -31,7 +31,14 @@ export type VisibleGraph = { nodes: GraphNode[]; links: GraphLink[] }
 /** Node/link budget for a renderer. Omit to get the 2D defaults. */
 export type GraphCaps = {
   localMax: number
-  global: { words: number; roots: number; surahs: number; maxLinks: number }
+  global: {
+    words: number
+    roots: number
+    surahs: number
+    maxLinks: number
+    /** Links each surah/root keeps when the picture is thinned; defaults to `HUB_LINKS`. */
+    hubLinks?: number
+  }
 }
 
 export function nodeColor(type: GraphNode['type']): string {
@@ -205,36 +212,109 @@ export function globalKeepIds(
   return keep
 }
 
-export function prioritizeMobileLinks(
-  links: GraphLink[],
-  degree: Map<string, number>,
-  maxLinks: number,
-): GraphLink[] {
-  const ranked = [...links].sort((a, b) => {
-    const aScore = (degree.get(a.source) ?? 0) + (degree.get(a.target) ?? 0)
-    const bScore = (degree.get(b.source) ?? 0) + (degree.get(b.target) ?? 0)
-    return bScore - aScore
-  })
-  const selected: GraphLink[] = []
-  const selectedKeys = new Set<string>()
+/**
+ * Links every surah/root hub keeps in Explore all (when it has that many): the picture
+ * is thinned, but a hub that has 10 links must not look like it has 1.
+ */
+export const HUB_LINKS = { desktop: 6, lowPower: 4 } as const
+/** Most nodes the hub guarantee may pull back in when a capped view filtered a hub's best neighbours. */
+const EXTRA_HUB_NODES = 24
+
+const pairKey = (a: string, b: string) => (a < b ? `${a}\u0000${b}` : `${b}\u0000${a}`)
+
+/** Highest degree first; ids break ties so the pick is the same on every run. */
+function byDegreeDesc(degree: Map<string, number>) {
+  return (a: string, b: string) => (degree.get(b) ?? 0) - (degree.get(a) ?? 0) || (a < b ? -1 : a > b ? 1 : 0)
+}
+
+/**
+ * Pick the links Explore all draws.
+ *
+ *  1. Hub guarantee — each kept surah/root keeps min(degree, hubK) of its links, to its
+ *     highest-degree neighbours (so the picture stays structured around the big nodes).
+ *     A hub whose best neighbours were filtered out may pull a few of them back in
+ *     (`extraIds`, at most `maxExtras` nodes in all; surahs go first).
+ *  2. Cover — any other kept node that would otherwise float alone gets its best link.
+ *  3. Fill — the rest of the budget, by endpoint-degree score.
+ *
+ * Only links with both endpoints in `keep ∪ extraIds` are returned, so nothing dangles.
+ * `maxLinks` null = no budget (everything eligible is drawn). The guarantee is never cut
+ * by the budget: the cap only limits step 3.
+ */
+export function sampleGlobalLinks(input: {
+  links: GraphLink[]
+  adj: Map<string, Set<string>>
+  degree: Map<string, number>
+  keep: Set<string>
+  typeOf: (id: string) => NodeType | undefined
+  hubK: number
+  maxLinks: number | null
+  maxExtras: number
+}): { links: GraphLink[]; extraIds: Set<string> } {
+  const { links, adj, degree, keep, typeOf, hubK, maxLinks, maxExtras } = input
+  const rank = byDegreeDesc(degree)
+  const linkByPair = new Map<string, GraphLink>()
+  for (const l of links) linkByPair.set(pairKey(l.source, l.target), l)
+
+  const picked = new Map<string, GraphLink>()
+  const extraIds = new Set<string>()
   const covered = new Set<string>()
-  const add = (link: GraphLink) => {
-    const key = `${link.source}\u0000${link.target}`
-    if (selectedKeys.has(key)) return
-    selectedKeys.add(key)
-    selected.push({ ...link })
-    covered.add(link.source)
-    covered.add(link.target)
+  const take = (a: string, b: string) => {
+    const key = pairKey(a, b)
+    const link = linkByPair.get(key)
+    if (!link) return
+    if (!picked.has(key)) picked.set(key, { ...link })
+    covered.add(a)
+    covered.add(b)
   }
 
-  for (const link of ranked) {
-    if (!covered.has(link.source) || !covered.has(link.target)) add(link)
+  // 1. Hub guarantee: surahs first (the biggest hubs), then roots, each by degree.
+  const hubs = [...keep]
+    .filter((id) => typeOf(id) === 'surah' || typeOf(id) === 'root')
+    .sort((a, b) => (typeOf(a) === typeOf(b) ? rank(a, b) : typeOf(a) === 'surah' ? -1 : 1))
+  const guarantee = (hub: string, mayPullIn: boolean) => {
+    const near = [...(adj.get(hub) ?? [])].sort(rank)
+    const want = Math.min(near.length, hubK)
+    const chosen = near.filter((id) => keep.has(id) || extraIds.has(id)).slice(0, want)
+    for (const id of near) {
+      if (!mayPullIn || chosen.length >= want || extraIds.size >= maxExtras) break
+      // Never a surah: the surah cap is deliberate, and a lone pulled-in surah with one
+      // link would look exactly like the bug this guarantee exists to remove.
+      if (!keep.has(id) && !extraIds.has(id) && typeOf(id) !== 'surah') {
+        chosen.push(id)
+        extraIds.add(id)
+      }
+    }
+    for (const id of chosen) take(hub, id)
   }
-  for (const link of ranked) {
-    if (selected.length >= maxLinks) break
-    add(link)
+  for (const hub of hubs) guarantee(hub, true)
+  // A root pulled in above is a hub as well: give it its own links, not just the one that pulled it in.
+  for (const id of [...extraIds].filter((x) => typeOf(x) === 'root').sort(rank)) guarantee(id, false)
+
+  const drawn = (id: string) => keep.has(id) || extraIds.has(id)
+
+  // 2. Cover: a kept node with no link yet gets its best one to another kept node.
+  for (const id of [...keep].sort(rank)) {
+    if (covered.has(id)) continue
+    const best = [...(adj.get(id) ?? [])].filter((n) => drawn(n)).sort(rank)[0]
+    if (best) take(id, best)
   }
-  return selected
+
+  // 3. Fill by score (or everything, with no budget).
+  const eligible = links.filter((l) => drawn(l.source) && drawn(l.target))
+  if (maxLinks == null) {
+    for (const l of eligible) take(l.source, l.target)
+  } else if (picked.size < maxLinks) {
+    const score = (l: GraphLink) => (degree.get(l.source) ?? 0) + (degree.get(l.target) ?? 0)
+    const ranked = eligible
+      .filter((l) => !picked.has(pairKey(l.source, l.target)))
+      .sort((a, b) => score(b) - score(a) || (pairKey(a.source, a.target) < pairKey(b.source, b.target) ? -1 : 1))
+    for (const l of ranked) {
+      if (picked.size >= maxLinks) break
+      take(l.source, l.target)
+    }
+  }
+  return { links: [...picked.values()], extraIds }
 }
 
 /**
@@ -254,14 +334,22 @@ export function selectVisibleGraph(input: {
 
   if (mode === 'global') {
     const keep = globalKeepIds(nodes, links, lowPower, caps?.global)
-    const degree = degreeMap(links)
-    const eligible = links.filter((l) => keep.has(l.source) && keep.has(l.target))
+    const typeById = new Map(nodes.map((n) => [n.id, n.type]))
     const maxLinks = caps?.global.maxLinks ?? (lowPower ? 1800 : null)
-    const picked =
-      maxLinks != null ? prioritizeMobileLinks(eligible, degree, maxLinks) : eligible.map((l) => ({ ...l }))
+    const sampled = sampleGlobalLinks({
+      links,
+      adj,
+      degree: degreeMap(links),
+      keep,
+      typeOf: (id) => typeById.get(id),
+      hubK: caps?.global.hubLinks ?? (lowPower ? HUB_LINKS.lowPower : HUB_LINKS.desktop),
+      maxLinks,
+      // Uncapped 2D keeps its node set (a hub's filtered-out low-degree words appear on hover instead).
+      maxExtras: maxLinks == null ? 0 : EXTRA_HUB_NODES,
+    })
     return connectedSubgraph(
-      nodes.filter((n) => keep.has(n.id)),
-      picked,
+      nodes.filter((n) => keep.has(n.id) || sampled.extraIds.has(n.id)),
+      sampled.links,
       null,
     )
   }

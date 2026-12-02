@@ -46,7 +46,7 @@ type ForceTuner = {
 // Fewer nodes and links than 2D: each node is a mesh + glow sprite, each link a draw call.
 const CAPS_DESKTOP: GraphCaps = {
   localMax: 120,
-  global: { words: 200, roots: 80, surahs: 114, maxLinks: 1100 },
+  global: { words: 200, roots: 80, surahs: 114, maxLinks: 1500 },
 }
 const CAPS_LOW_POWER: GraphCaps = {
   localMax: 70,
