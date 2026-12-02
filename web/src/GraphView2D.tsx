@@ -40,10 +40,17 @@ type LabelBox = {
   y2: number
 }
 
+/** While a node is probed, everything that is not its neighbour is drawn this much smaller and fainter, so a dense core does not pile up into a solid mass. */
+const DIM_SIZE = 0.55
+const DIM_ALPHA = 0.16
+
 /** Tier of a link end once force-graph has swapped the id for the node object. */
 function ringOfEnd(end: unknown): number | undefined {
   return end && typeof end === 'object' ? (end as { __ring?: number }).__ring : undefined
 }
+
+/** A label that passed collision in the node pass; drawn in the post pass so no later node paints over it. */
+type PendingLabel = { text: string; x: number; y: number; font: string; fill: string; box: LabelBox; pad: number }
 
 function seedXY(id: string): { x: number; y: number } {
   const h = hashId(id)
@@ -95,6 +102,7 @@ export function GraphView2D({
     scale: 0,
     boxes: [],
   })
+  const pendingLabelsRef = useRef<PendingLabel[]>([])
   const fittedFor = useRef<string | null>(null)
   const lastBackgroundTap = useRef<{ at: number; x: number; y: number } | null>(null)
   const [size, setSize] = useState({ w: 600, h: 500 })
@@ -236,11 +244,14 @@ export function GraphView2D({
     (node: SimNode, ctx: CanvasRenderingContext2D, globalScale: number) => {
       const scale = Math.max(globalScale, 0.05)
       if (node.id === firstNodeId || Math.abs(labelBoxesRef.current.scale - scale) > 0.03) {
+        const m = 8 / scale // breathing room around the chip (its shadow and pill edge are not part of its box)
+        const chip = chipBoxRef.current
         labelBoxesRef.current = {
           firstId: firstNodeId,
           scale,
-          boxes: chipBoxRef.current ? [{ ...chipBoxRef.current }] : [],
+          boxes: chip ? [{ x1: chip.x1 - m, y1: chip.y1 - m, x2: chip.x2 + m, y2: chip.y2 + m }] : [],
         }
+        pendingLabelsRef.current.length = 0
       }
       const x = node.x ?? 0
       const y = node.y ?? 0
@@ -271,7 +282,7 @@ export function GraphView2D({
               : node.type === 'word'
                 ? (mode === 'local' ? 5 : 6) * sizeFactor
                 : (mode === 'local' ? 5.4 : 6.5) * sizeFactor
-      const baseR = screenR / scale
+      const baseR = (dimmed ? screenR * DIM_SIZE : screenR) / scale
       const h = hashId(node.id)
       const t = performance.now() / 1000
       const pulse = liveAnimate ? 0.5 + 0.5 * Math.sin(t * 1.05 + (h % 360) * 0.017) : 0
@@ -291,12 +302,17 @@ export function GraphView2D({
 
       ctx.beginPath()
       ctx.arc(x, y, r, 0, Math.PI * 2)
-      ctx.fillStyle = hexToRgba(color, dimmed ? 0.2 : mode === 'local' && ring === 2 && !isHover ? 0.45 : 1)
+      ctx.fillStyle = hexToRgba(color, dimmed ? DIM_ALPHA : mode === 'local' && ring === 2 && !isHover ? 0.45 : 1)
       ctx.fill()
 
       if (isFocus || isHover || isProbe) {
         ctx.strokeStyle = 'rgba(244,244,240,0.92)'
         ctx.lineWidth = 1.8 / scale
+        ctx.stroke()
+      } else if (ex !== null && ex.near.has(node.id)) {
+        // a drawn neighbour of the probed node: ring it so it stays findable against the dimmed crowd
+        ctx.strokeStyle = 'rgba(250,242,214,0.85)'
+        ctx.lineWidth = 1.3 / scale
         ctx.stroke()
       }
 
@@ -330,17 +346,37 @@ export function GraphView2D({
       )
       if (overlaps && !isFocus && !isHover && !isProbe) return
       labelBoxesRef.current.boxes.push(box)
-      ctx.textAlign = 'center'
-      ctx.textBaseline = 'top'
-      ctx.fillStyle = 'rgba(25,25,25,0.62)'
-      ctx.fillRect(box.x1, box.y1 - 2 / scale, box.x2 - box.x1, box.y2 - box.y1)
-      ctx.fillStyle = `rgba(250,242,214,${isFocus || isHover || isProbe ? 0.96 : ring <= 1 || ex ? 0.88 : 0.56})`
-      ctx.fillText(label, x, y + r + 6 / scale)
+      // Drawn after every node (see flushLabels), so a later node's circle never paints over this text.
+      pendingLabelsRef.current.push({
+        text: label,
+        x,
+        y: y + r + 6 / scale,
+        font: ctx.font,
+        fill: `rgba(250,242,214,${isFocus || isHover || isProbe ? 0.96 : ring <= 1 || ex ? 0.88 : 0.56})`,
+        box,
+        pad: 2 / scale,
+      })
       // `node.lemma` (Arabic, now exported on word/root nodes) is deliberately not
       // drawn here: the 2D view keeps its English-only labels; only the 3D view shows it.
     },
     [firstNodeId, focusId, liveAnimate, lowPower, mode],
   )
+
+  /** Draws the labels the node pass accepted, on top of all nodes. */
+  const flushLabels = useCallback((ctx: CanvasRenderingContext2D) => {
+    const list = pendingLabelsRef.current
+    if (list.length === 0) return
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'top'
+    for (const l of list) {
+      ctx.font = l.font
+      ctx.fillStyle = 'rgba(25,25,25,0.62)'
+      ctx.fillRect(l.box.x1, l.box.y1 - l.pad, l.box.x2 - l.box.x1, l.box.y2 - l.box.y1)
+      ctx.fillStyle = l.fill
+      ctx.fillText(l.text, l.x, l.y)
+    }
+    list.length = 0
+  }, [])
 
   /**
    * After the nodes: everything the base picture left out for the probed node. Neighbours that are
@@ -353,6 +389,7 @@ export function GraphView2D({
       const fg = fgRef.current
       const hub = ex ? drawn.nodes.get(ex.plan.id) : undefined
       const hubNode = hub ? lookup.get(hub.id) : undefined
+      flushLabels(ctx)
       if (!ex || !fg || !hub || !hubNode || hub.x == null || hub.y == null) {
         hideChip(chipRef.current, chipState.current)
         chipBoxRef.current = null
@@ -454,7 +491,7 @@ export function GraphView2D({
         }
       }
     },
-    [drawn, lookup, lowPower, size.h, size.w],
+    [drawn, lookup, lowPower, size.h, size.w, flushLabels],
   )
 
   // Test hooks, only with `?debug=1`.
