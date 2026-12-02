@@ -12,6 +12,7 @@ import {
   type GraphViewProps,
 } from './graphShared'
 import type { GraphLink, GraphNode } from './types'
+import { GraphLegend } from './GraphLegend'
 
 type SimNode = GraphNode & {
   x?: number
@@ -367,17 +368,7 @@ export function GraphView2D({
         enableZoomInteraction
         enablePanInteraction
       />
-      <div className="legend">
-        <span>
-          <i style={{ background: 'var(--word)' }} /> Words
-        </span>
-        <span>
-          <i style={{ background: 'var(--root)' }} /> Roots
-        </span>
-        <span>
-          <i style={{ background: 'var(--surah)' }} /> Surahs
-        </span>
-      </div>
+      <GraphLegend />
     </div>
   )
 }

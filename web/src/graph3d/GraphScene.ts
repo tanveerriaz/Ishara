@@ -94,9 +94,23 @@ const LABEL_CAPACITY = 16
 /** Pick radius floor in CSS px: 22 on touch (a 44 px target), 12 with a mouse (24 px). */
 const HIT_MIN_RADIUS_PX: Record<PointerKind, number> = { touch: 22, pen: 18, mouse: 12 }
 /** Neighbour labels shown besides the focus and hovered node. */
-const NEIGHBOUR_LABELS = { desktop: 10, phone: 5 } as const
-/** Phones get a smaller focus label so it stays in proportion to the graph. */
-const PHONE_FOCUS_LABEL_SCALE = 0.8
+const NEIGHBOUR_LABELS = { desktop: 10, phone: 6 } as const
+/**
+ * Phones get larger labels, rasterised at the larger size: the focus label's English line is
+ * 16 x 1.15 = 18.4 px (Arabic 32 px, 1.75x), neighbours 14 x 1.08 = 15 px.
+ */
+const PHONE_LABEL_SIZE = { focus: 1.15, other: 1.08 } as const
+/** How often neighbour labels are re-ranked by distance from the camera (ms). */
+const RANK_EVERY_MS = 350
+/** A neighbour that already has a label keeps it unless another beats it by this much (no flicker). */
+const RANK_HYSTERESIS = 0.15
+/** The focus ring: brighter than the hover ring, with a 1 Hz, 6% pulse when the camera is at rest. */
+const RING_BRIGHT = '#fffdf2'
+const PULSE_HZ = 1
+const PULSE_DEPTH = 0.06
+/** Camera speed (relative units/s) above which the ghost ring shows, and the speed at which it is fullest. */
+const GHOST_MIN_SPEED = 0.12
+const GHOST_FULL_SPEED = 0.9
 
 /** How much of the narrower viewport dimension the cluster's bounding sphere fills. */
 const FILL_LOCAL = 0.7
@@ -176,7 +190,9 @@ export class GraphScene {
   private readonly labels = new LabelLayer(LABEL_CAPACITY)
   private readonly lighting = createLighting()
   private readonly aura = marker(glowTexture(), IVORY, 0.2)
-  private readonly focusRing = marker(ringTexture(), IVORY, 0.9)
+  private readonly focusRing = marker(ringTexture(), RING_BRIGHT, 1)
+  /** A fainter, larger copy of the focus ring that shows only while the camera moves: a trail to follow by eye. */
+  private readonly ghostRing = marker(ringTexture(), IVORY, 0)
   private readonly hoverRing = marker(ringTexture(), IVORY, 0.7)
   private stars: Points | null = null
   private bloom: BloomPipeline | null = null
@@ -208,6 +224,15 @@ export class GraphScene {
   private framed = false
   private follow: Follow | null = null
   private lastFollowT = 0
+  /** Smoothed camera speed (rotation + travel + zoom, relative to the view distance), per second. */
+  private camSpeed = 0
+  private readonly prevQuat = new Quaternion()
+  private readonly prevTarget = new Vector3()
+  private prevDist = 0
+  private pulseAmt = 0
+  private ghostAmt = 0
+  private lastRank = 0
+  private shownNeighbours = new Set<string>()
 
   private readonly pickVec = new Vector3()
   private readonly viewport = new Vector2()
@@ -247,7 +272,7 @@ export class GraphScene {
     fg.scene().background = new Color(SCENE_BG)
     this.stars = createStarfield(this.quality.settings.reducedGraph ? 220 : 520)
     fg.scene().add(this.stars)
-    for (const m of [this.aura, this.focusRing, this.hoverRing]) fg.scene().add(m)
+    for (const m of [this.aura, this.focusRing, this.ghostRing, this.hoverRing]) fg.scene().add(m)
 
     this.bloom = new BloomPipeline(fg.postProcessingComposer(), renderer, camera)
     // The library's own OrbitControls stay constructed but switched off (the React wrapper also
@@ -290,7 +315,7 @@ export class GraphScene {
     this.removeDebug()
     this.bloom?.dispose()
     this.labels.dispose()
-    for (const m of [this.aura, this.focusRing, this.hoverRing]) m.removeFromParent()
+    for (const m of [this.aura, this.focusRing, this.ghostRing, this.hoverRing]) m.removeFromParent()
     if (this.stars) {
       this.stars.removeFromParent()
       this.stars.geometry.dispose()
@@ -474,16 +499,17 @@ export class GraphScene {
     this.stepFollow(now)
     this.updateAutoRotate(now)
     hand.update(dt)
+    this.trackCameraSpeed(dt)
+    this.reRankNeighbours(now)
     this.lighting.follow(camera, hand.target)
 
     const size = fg.renderer().getSize(this.viewport)
-    const phone = this.opts.compact
     this.labels.update(dt, {
       camera,
       width: size.x,
       height: size.y,
       refDistance: Math.max(60, hand.distance),
-      scale: { focus: phone ? PHONE_FOCUS_LABEL_SCALE : 1, other: 1 },
+      scale: { focus: 1, other: 1 }, // sizes are baked into the label textures (see `contentFor`)
       locate: (id) => this.locate(id),
     })
   }
@@ -505,7 +531,7 @@ export class GraphScene {
       this.recomputeTargets()
     }
     if (this.dirty) this.ease(dt)
-    this.syncMarkers(now)
+    this.syncMarkers(now, dt)
 
     const size = fg.renderer().getSize(this.viewport)
     this.quality?.frame(now)
@@ -596,14 +622,29 @@ export class GraphScene {
     this.dirty = moving
   }
 
-  /** Aura, focus ring and hover ring ride along on their node's group. */
-  private syncMarkers(now: number): void {
+  /** How fast the view is changing (rotation + travel + zoom, relative to the view distance), smoothed over ~120 ms. */
+  private trackCameraSpeed(dt: number): void {
+    const hand = this.hand
+    if (!hand) return
+    const rot = this.prevQuat.angleTo(hand.quaternion)
+    const travel = this.prevTarget.distanceTo(hand.target) / Math.max(hand.distance, 1)
+    const zoom = Math.abs(hand.distance - this.prevDist) / Math.max(hand.distance, 1)
+    this.prevQuat.copy(hand.quaternion)
+    this.prevTarget.copy(hand.target)
+    this.prevDist = hand.distance
+    const inst = (rot + travel + zoom) / Math.max(dt, 1e-3)
+    this.camSpeed += (inst - this.camSpeed) * (1 - Math.exp(-dt / 0.12))
+  }
+
+  /** Aura, focus ring, ghost ring and hover ring ride along on their node's group. */
+  private syncMarkers(now: number, dt: number): void {
     const focus = this.focusId ? this.visuals.get(this.focusId) : undefined
     const hover = this.hoverId && this.hoverId !== this.focusId ? this.visuals.get(this.hoverId) : undefined
 
     const focusR = FOCUS_R * this.sizeMul
     this.attachMarker(this.aura, focus, focusR * 5.4)
     this.attachMarker(this.focusRing, focus, focusR * 3.7)
+    this.attachMarker(this.ghostRing, focus, focusR * 3.7)
     this.attachMarker(this.hoverRing, hover, hover ? hover.baseR * hover.scale * 3.3 : 0)
     if (focus && this.auraFor !== focus.id) {
       // The aura glows in the focused node's own hue (the ring stays ivory).
@@ -617,6 +658,25 @@ export class GraphScene {
     } else if (focus) {
       this.aura.material.opacity = 0.3
     }
+    if (!focus) {
+      this.ghostRing.visible = false
+      return
+    }
+
+    // Idle pulse: 1 Hz, +6% scale, only while the camera is at rest and the user is not touching.
+    const still = this.camSpeed < 0.05 && !this.userActive && this.opts.live && !this.opts.reducedMotion
+    this.pulseAmt += ((still ? 1 : 0) - this.pulseAmt) * (1 - Math.exp(-dt / 0.25))
+    const wave = 0.5 + 0.5 * Math.sin(2 * Math.PI * PULSE_HZ * (now / 1000))
+    this.focusRing.scale.setScalar(focusR * 3.7 * (1 + PULSE_DEPTH * this.pulseAmt * wave))
+    this.focusRing.material.opacity = 1 - 0.14 * this.pulseAmt * (1 - wave)
+
+    // Ghost ring: a faint, larger echo that fades in with camera speed and lingers briefly after.
+    const moving = this.camSpeed > GHOST_MIN_SPEED
+    const target = moving ? 0.1 + 0.26 * Math.min(1, this.camSpeed / GHOST_FULL_SPEED) : 0
+    this.ghostAmt += (target - this.ghostAmt) * (1 - Math.exp(-dt / (target > this.ghostAmt ? 0.1 : 0.4)))
+    this.ghostRing.material.opacity = this.ghostAmt
+    this.ghostRing.scale.setScalar(focusR * 3.7 * (1.32 + 0.5 * this.ghostAmt))
+    this.ghostRing.visible = this.ghostAmt > 0.01
   }
 
   private attachMarker(sprite: Sprite, vis: NodeVisual | undefined, size: number): void {
@@ -627,6 +687,53 @@ export class GraphScene {
     if (sprite.parent !== vis.group) vis.group.add(sprite)
     if (!(sprite === this.aura && this.opts.live)) sprite.scale.setScalar(size)
     sprite.visible = true
+  }
+
+  /**
+   * The neighbours worth a label: ranked by degree (hubs first) and by how close they are to
+   * the camera (nearer ones read better and are less likely to be hidden behind others).
+   * Labels already showing get a head start so rotating does not make them flicker.
+   */
+  private pickNeighbours(): string[] {
+    const { focusId } = this
+    if (!focusId) return []
+    const cap = this.opts.compact ? NEIGHBOUR_LABELS.phone : NEIGHBOUR_LABELS.desktop
+    const camPos = this.fg?.camera().position
+    const ids = [...(this.adj.get(focusId) ?? [])].filter((id) => this.nodeById.has(id) && this.visuals.has(id))
+    let maxDeg = 1
+    let dMin = Infinity
+    let dMax = 0
+    const dist = new Map<string, number>()
+    for (const id of ids) {
+      maxDeg = Math.max(maxDeg, this.adj.get(id)?.size ?? 0)
+      const pos = this.visuals.get(id)?.group.position
+      const d = camPos && pos ? camPos.distanceTo(pos) : 0
+      dist.set(id, d)
+      dMin = Math.min(dMin, d)
+      dMax = Math.max(dMax, d)
+    }
+    const span = Math.max(1e-6, dMax - dMin)
+    const typeRank = { root: 0, word: 1, surah: 2 } as const
+    const scored = ids.map((id) => {
+      const node = this.nodeById.get(id) as Node3D
+      const degree = (this.adj.get(id)?.size ?? 0) / maxDeg
+      const near = 1 - ((dist.get(id) ?? 0) - dMin) / span
+      const keep = this.shownNeighbours.has(id) ? RANK_HYSTERESIS : 0
+      // node size and type break ties, as before
+      const tie = (node.__baseR ?? 0) * 1e-3 - typeRank[node.type] * 1e-4
+      return { id, score: 0.6 * degree + 0.4 * near + keep + tie }
+    })
+    scored.sort((a, b) => b.score - a.score)
+    return scored.slice(0, cap).map((x) => x.id)
+  }
+
+  /** The camera moved, so the nearest neighbours change: re-rank a few times a second, not every frame. */
+  private reRankNeighbours(now: number): void {
+    if (!this.focusId || now - this.lastRank < RANK_EVERY_MS) return
+    this.lastRank = now
+    const next = this.pickNeighbours()
+    if (next.length === this.shownNeighbours.size && next.every((id) => this.shownNeighbours.has(id))) return
+    this.requestLabels()
   }
 
   private requestLabels(): void {
@@ -640,24 +747,12 @@ export class GraphScene {
       list.push({ id, must, content: this.contentFor(node) })
       return true
     }
-    // Priority order: hovered, focus, then the most important neighbours.
+    // Priority order: hovered, focus, then the best-ranked neighbours.
     if (hoverId) add(hoverId, true)
+    this.shownNeighbours = new Set()
     if (focusId) {
       add(focusId, true)
-      const cap = this.opts.compact ? NEIGHBOUR_LABELS.phone : NEIGHBOUR_LABELS.desktop
-      const typeRank = { root: 0, word: 1, surah: 2 } as const
-      const ranked = [...(this.adj.get(focusId) ?? [])]
-        .map((id) => this.nodeById.get(id))
-        .filter((n): n is Node3D => Boolean(n))
-        .sort(
-          (a, b) =>
-            (b.__baseR ?? 0) - (a.__baseR ?? 0) || typeRank[a.type] - typeRank[b.type],
-        )
-      let shown = 0
-      for (const n of ranked) {
-        if (shown >= cap) break
-        if (add(n.id, false)) shown++
-      }
+      for (const id of this.pickNeighbours()) if (add(id, false)) this.shownNeighbours.add(id)
     }
     this.labels.request(list)
   }
@@ -672,6 +767,7 @@ export class GraphScene {
       // Root letters read as letters, not as a word: عذب → ع ذ ب (as in the note panel).
       arabic: lemma ? (node.type === 'root' ? spacedRoot(lemma) || lemma : lemma) : undefined,
       tone: focus ? 'focus' : node.id === this.hoverId ? 'hover' : 'normal',
+      size: this.opts.compact ? (focus ? PHONE_LABEL_SIZE.focus : PHONE_LABEL_SIZE.other) : 1,
     }
   }
 
@@ -1018,6 +1114,7 @@ export class GraphScene {
         }
       },
       projectNode: (id: string) => this.screenOf(id),
+      pick: (x: number, y: number, kind: PointerKind = 'mouse') => this.pickNode(x, y, kind),
       nodes: () => {
         const out: Array<{ id: string; x: number; y: number; r: number; depth: number; type: string }> = []
         for (const id of this.visuals.keys()) {

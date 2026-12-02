@@ -32,6 +32,8 @@ const MAX_NOTE_FRAC = 0.82
 const DEFAULT_NOTE_WIDTH = 380
 const DEFAULT_NOTE_HEIGHT_FRAC = 0.64
 const MOBILE_SHEET_PEEK_PX = 52
+/** The 36 px drag handle is centred on the sheet's top edge, so 18 px of it stands above the peek. */
+const SHEET_HANDLE_OVERHANG_PX = 18
 const MOBILE_SHEET_TOP_GAP_PX = 104
 const MAX_RECENT = 8
 
@@ -945,6 +947,9 @@ export default function App() {
             '--note-width': `${noteWidth}px`,
             '--note-height': `${noteHeight}px`,
             '--note-max-height': `${noteMaxHeight}px`,
+            // How far the collapsed bottom sheet (peek + its drag handle) rises from the screen edge;
+            // the graph legend sits above it.
+            '--sheet-peek-height': mobileSheetReady ? `${MOBILE_SHEET_PEEK_PX + SHEET_HANDLE_OVERHANG_PX}px` : '0px',
           } as CSSProperties
         }
       >

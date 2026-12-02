@@ -25,6 +25,7 @@ import {
   type GraphViewProps,
   type VisibleGraph,
 } from './graphShared'
+import { GraphLegend } from './GraphLegend'
 import { GraphScene, type Link3D } from './graph3d/GraphScene'
 import { ensureLabelFonts } from './graph3d/labels'
 import { linkMaterialFor, SCENE_BG } from './graph3d/materials'
@@ -347,17 +348,7 @@ export default function GraphView3D({
         onEngineStop={() => sceneRef.current?.onEngineStop()}
       />
       <div className="graph3d-vignette" aria-hidden="true" />
-      <div className="legend">
-        <span>
-          <i style={{ background: 'var(--word)' }} /> Words
-        </span>
-        <span>
-          <i style={{ background: 'var(--root)' }} /> Roots
-        </span>
-        <span>
-          <i style={{ background: 'var(--surah)' }} /> Surahs
-        </span>
-      </div>
+      <GraphLegend />
     </div>
   )
 }
